@@ -9,6 +9,7 @@ on:
       - "data/visuals/regional-mega-assets.json"
       - "tools/generate_concept_sprites.py"
       - "tools/build_sprite_contact_sheet.py"
+      - "tools/build_sprite_art_review.py"
       - "tools/validate_generated_sprite_pack.py"
       - ".github/workflows/generate-concept-sprites.yml"
   workflow_dispatch:
@@ -32,7 +33,9 @@ jobs:
         run: python tools/generate_concept_sprites.py --output build/concept-sprites
       - name: Build front/back contact sheet
         run: python tools/build_sprite_contact_sheet.py
-      - name: Validate generated sprite pack
+      - name: Build art-direction and technical review
+        run: python tools/build_sprite_art_review.py --root build/concept-sprites
+      - name: Validate complete sprite pack
         run: python tools/validate_generated_sprite_pack.py --root build/concept-sprites
       - name: Upload generated sprite pack
         uses: actions/upload-artifact@v4
