@@ -223,7 +223,7 @@
       "dex_id": 9032,
       "species_key": "pokemon_solgaleo",
       "name_es": "Solgaleo",
-      "generation": 4,
+      "generation": 7,
       "types": [
         "psychic",
         "steel"
@@ -244,7 +244,7 @@
       "dex_id": 9033,
       "species_key": "pokemon_lunala",
       "name_es": "Lunala",
-      "generation": 4,
+      "generation": 7,
       "types": [
         "psychic",
         "ghost"
@@ -265,7 +265,7 @@
       "dex_id": 9034,
       "species_key": "pokemon_xerneas",
       "name_es": "Xerneas",
-      "generation": 4,
+      "generation": 6,
       "types": [
         "fairy"
       ],
@@ -285,7 +285,7 @@
       "dex_id": 9035,
       "species_key": "pokemon_yveltal",
       "name_es": "Yveltal",
-      "generation": 4,
+      "generation": 6,
       "types": [
         "dark",
         "flying"
@@ -321,6 +321,72 @@
       "abilities": [
         "astral_dream"
       ]
+    },
+    {
+      "dex_id": 9037,
+      "species_key": "pokemon_reshiram",
+      "name_es": "Reshiram",
+      "generation": 5,
+      "types": [
+        "dragon",
+        "fire"
+      ],
+      "base_stats": {
+        "hp": 100,
+        "attack": 120,
+        "defense": 100,
+        "sp_attack": 150,
+        "sp_defense": 120,
+        "speed": 90
+      },
+      "abilities": [
+        "turboblaze"
+      ],
+      "description_es": "Dragón de la verdad; aporta la llama blanca al pacto de la tríada."
+    },
+    {
+      "dex_id": 9038,
+      "species_key": "pokemon_kyurem",
+      "name_es": "Kyurem",
+      "generation": 5,
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "base_stats": {
+        "hp": 125,
+        "attack": 130,
+        "defense": 90,
+        "sp_attack": 130,
+        "sp_defense": 90,
+        "speed": 95
+      },
+      "abilities": [
+        "pressure"
+      ],
+      "description_es": "Dragón del vacío; actúa como núcleo de la fusión simultánea que origina a Dracósmico."
+    },
+    {
+      "dex_id": 9039,
+      "species_key": "pokemon_zekrom",
+      "name_es": "Zekrom",
+      "generation": 5,
+      "types": [
+        "dragon",
+        "electric"
+      ],
+      "base_stats": {
+        "hp": 100,
+        "attack": 150,
+        "defense": 120,
+        "sp_attack": 120,
+        "sp_defense": 100,
+        "speed": 90
+      },
+      "abilities": [
+        "teravolt"
+      ],
+      "description_es": "Dragón de los ideales; aporta la energía eléctrica al pacto de la tríada."
     }
   ]
 }
