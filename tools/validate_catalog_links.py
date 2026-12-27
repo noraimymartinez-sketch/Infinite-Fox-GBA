@@ -8,7 +8,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 # Canonical species and abilities supplied by the pinned upstream game data.
-BASE_GAME_SPECIES = {"raichu", "growlithe", "vulpix", "corsola", "magnemite", "phanpy", "slugma", "noctowl", "shinx", "lapras"}
+BASE_GAME_SPECIES = {"raichu", "growlithe", "vulpix", "corsola", "magnemite", "phanpy", "slugma", "noctowl", "shinx", "lapras", "rattata", "paras", "ponyta", "ledyba", "mareep", "sneasel", "cacnea", "numel", "spheal", "dunsparce", "wingull", "stantler", "burmy", "buizel", "trubbish", "yamask", "flabebe", "skiddo", "yungoos", "mareanie", "sandshrew", "oddish", "geodude", "hoothoot", "sudowoodo", "lotad", "aron", "tropius", "krabby", "snover", "buneary", "skorupi", "deerling", "joltik", "espurr", "honedge", "cutiefly", "rockruff"}
 BASE_GAME_ABILITIES = {"chlorophyll", "flower_veil", "levitate", "infiltrator", "solid_rock", "regenerator", "tough_claws", "swift_swim", "prankster", "flame_body", "sand_force", "lightning_rod", "sturdy", "overgrow"}
 FILES = {
     "species": ROOT / "data/pokedex/species.json",
@@ -53,7 +53,7 @@ def validate_links(species: Any, forms: Any, abilities: Any, regions: Any) -> li
         species_key = entry.get("species_key")
         if species_key not in species_keys and species_key not in BASE_GAME_SPECIES:
             errors.append(f"forms[{i}] references unknown species '{species_key}'")
-        if entry.get("form_kind") == "regional":
+        if entry.get("form_kind") in {"regional", "convergent"}:
             region_key = entry.get("region_key")
             if region_key not in region_keys:
                 errors.append(f"forms[{i}] references unknown region '{region_key}'")
