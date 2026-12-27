@@ -48,3 +48,18 @@ Se añadió `data/visuals/battle-sprite-animation-spec.json` con seis estados re
 Se añadió `data/visuals/trainer-and-character-graphics-spec.json` como inventario de producción para protagonistas, clases de entrenadores, NPC, personajes del mapa e interfaz/efectos de combate. Es una especificación pendiente; no se han creado todavía esos sprites. Los tamaños de mapa indicados son objetivos iniciales que deberán confirmarse contra el motor.
 
 También se añadió `tools/validate_sprite_asset_manifest.py`, que cruza el inventario de 80 sprites con los registros de formas y Mega Evoluciones, comprueba 50 + 30 entradas y exige 240 rutas únicas para 160 PNG y 80 paletas. El workflow ejecuta esta comprobación antes de publicar el paquete conceptual.
+
+## Nueva fase: bocetos por familia anatómica y estudios de movimiento
+
+El generador de criaturas se amplió para dibujar siluetas originales por familias anatómicas (mamíferos, aves, insectos, plantas, reptiles, criaturas acuáticas, espectros, armaduras, etc.) y añadir motivos regionales o adornos de Mega Evolución. También recupera los tipos base desde la Pokédex cuando una ficha de forma no los declara.
+
+Se generan además estudios de movimiento de 18 fotogramas por vista (frontal y trasera) para cada uno de los 80 diseños. Son transformaciones automáticas de escala, posición y deformación para evaluar ritmo y encuadre; **no son animaciones finales dibujadas a mano** y no se deben importar al motor como producto terminado.
+
+Se generan 24 clases de entrenador y dos conceptos de protagonista, cada uno con vista frontal, trasera y una miniatura de mapa. Son siluetas conceptuales para revisar dirección visual; todavía no representan diseños definitivos de personajes ni sprites ajustados al motor.
+
+El workflow publica tres artefactos independientes:
+- `infinite-regions-concept-sprites`: criaturas, paletas, lámina y fichas de revisión.
+- `infinite-regions-animation-motion-studies`: láminas de movimiento para las 80 criaturas.
+- `infinite-regions-character-concepts`: clases de entrenador, protagonistas e índice visual.
+
+Los resultados automáticos certifican que los archivos se generaron y tienen dimensiones/formatos previstos. La aprobación artística humana, las animaciones definitivas, los NPC concretos, los iconos/efectos de interfaz y la integración con el motor siguen pendientes.
