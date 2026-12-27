@@ -7,6 +7,7 @@ on:
       - "data/pokedex/**"
       - "data/moves/**"
       - "data/abilities/**"
+      - "data/forms/**"
       - "tools/**"
       - "tests/**"
       - ".github/workflows/project-data-check.yml"
@@ -42,5 +43,7 @@ jobs:
         run: python tools/validate_moves_data.py
       - name: Validate ability catalog
         run: python tools/validate_abilities_data.py
+      - name: Validate alternate form registry
+        run: python tools/validate_forms_data.py
       - name: Run automated tests
         run: python -m unittest discover -s tests -v
