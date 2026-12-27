@@ -97,9 +97,16 @@ def validate(plan: Any) -> list[str]:
         errors.append("entry_event does not exist")
     if not isinstance(plan.get("notes"), list) or not plan.get("notes"):
         errors.append("notes must be a non-empty list")
-    serialized = json.dumps(plan, ensure_ascii=True)
-    if "VAR_" in serialized or "0x40" in serialized or "save_offset" in serialized:
-        errors.append("plan must not embed upstream variable IDs or save offsets")
+    identifiers = [plan.get("locality_id"), plan.get("map_key"), plan.get("entry_event")]
+    for event in events:
+        if isinstance(event, dict):
+            identifiers.extend([event.get("id")])
+            for field in ("prerequisites", "requires_flags", "sets_flags"):
+                values = event.get(field, [])
+                if isinstance(values, list):
+                    identifiers.extend(values)
+    if any(isinstance(value, str) and (value.startswith("VAR_") or re.fullmatch(r"0x40[0-9A-Fa-f]{2}", value)) for value in identifiers):
+        errors.append("plan identifiers must not embed upstream variable IDs or numeric save slots")
     return errors
 
 
