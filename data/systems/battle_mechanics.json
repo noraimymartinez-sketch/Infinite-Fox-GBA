@@ -896,6 +896,606 @@
       "mega_stone": "STORMFLYGONITE",
       "display_name": "Mega Flygon Tormenta",
       "design_note_es": "Segunda variante original con piedra y diseño propios."
+    },
+    {
+      "form_id": "mega_sandslash_ir2",
+      "species_id": "SANDSLASH",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "KANTONITE",
+      "display_name": "Mega Sandslash (Infinite Regions)",
+      "region_origin": "kanto",
+      "types": [
+        "ground",
+        "steel"
+      ],
+      "ability_id": "burrow_guard",
+      "ability_name_es": "Burrow Guard",
+      "design_note_es": "Defensa reforzada y control de hazards; sus púas forman una coraza segmentada.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_golduck_ir2",
+      "species_id": "GOLDUCK",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "GOLDUCKITE",
+      "display_name": "Mega Golduck (Infinite Regions)",
+      "region_origin": "kanto",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "ability_id": "tidal_focus",
+      "ability_name_es": "Tidal Focus",
+      "design_note_es": "Ataques especiales ganan precisión bajo lluvia; controla ondas psíquicas.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_arcanine_ir2",
+      "species_id": "ARCANINE",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "ARCANINITE",
+      "display_name": "Mega Arcanine (Infinite Regions)",
+      "region_origin": "kanto",
+      "types": [
+        "fire",
+        "fairy"
+      ],
+      "ability_id": "guardian_flame",
+      "ability_name_es": "Guardian Flame",
+      "design_note_es": "Reduce daño de movimientos de prioridad; llama protectora.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_slowking_ir2",
+      "species_id": "SLOWKING",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "SLOWKINGITE",
+      "display_name": "Mega Slowking (Infinite Regions)",
+      "region_origin": "johto",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "ability_id": "royal_insight",
+      "ability_name_es": "Royal Insight",
+      "design_note_es": "Al entrar, revela la estrategia rival y refuerza defensa especial.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_xatu_ir2",
+      "species_id": "XATU",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "XATUITE",
+      "display_name": "Mega Xatu (Infinite Regions)",
+      "region_origin": "johto",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "ability_id": "future_sight",
+      "ability_name_es": "Future Sight",
+      "design_note_es": "Potencia movimientos de apoyo y protege frente a cambios de clima.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_jumpluff_ir2",
+      "species_id": "JUMPLUFF",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "JUMPLUFFITE",
+      "display_name": "Mega Jumpluff (Infinite Regions)",
+      "region_origin": "johto",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "ability_id": "wind_courier",
+      "ability_name_es": "Wind Courier",
+      "design_note_es": "Velocidad aumentada y apoyo de campo con viento favorable.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_mightyena_ir2",
+      "species_id": "MIGHTYENA",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "MIGHTYENITE",
+      "display_name": "Mega Mightyena (Infinite Regions)",
+      "region_origin": "hoenn",
+      "types": [
+        "dark",
+        "fighting"
+      ],
+      "ability_id": "pack_tactics",
+      "ability_name_es": "Pack Tactics",
+      "design_note_es": "Mejora movimientos de equipo y castiga cambios repetidos.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_ludicolo_ir2",
+      "species_id": "LUDICOLO",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "LUDICOLOITE",
+      "display_name": "Mega Ludicolo (Infinite Regions)",
+      "region_origin": "hoenn",
+      "types": [
+        "water",
+        "grass"
+      ],
+      "ability_id": "rain_carnival",
+      "ability_name_es": "Rain Carnival",
+      "design_note_es": "Recupera una pequeña cantidad de energía bajo lluvia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_shiftry_ir2",
+      "species_id": "SHIFTRY",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "SHIFTRITE",
+      "display_name": "Mega Shiftry (Infinite Regions)",
+      "region_origin": "hoenn",
+      "types": [
+        "grass",
+        "dark"
+      ],
+      "ability_id": "gale_reaper",
+      "ability_name_es": "Gale Reaper",
+      "design_note_es": "Aumenta movilidad durante clima ventoso.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_torkoal_ir2",
+      "species_id": "TORKOAL",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "TORKOALITE",
+      "display_name": "Mega Torkoal (Infinite Regions)",
+      "region_origin": "hoenn",
+      "types": [
+        "fire",
+        "rock"
+      ],
+      "ability_id": "caldera_core",
+      "ability_name_es": "Caldera Core",
+      "design_note_es": "Refuerza defensa y potencia fuego bajo sol.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_luxray_ir2",
+      "species_id": "LUXRAY",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "LUXRAYITE",
+      "display_name": "Mega Luxray (Infinite Regions)",
+      "region_origin": "sinnoh",
+      "types": [
+        "electric",
+        "dark"
+      ],
+      "ability_id": "prism_gaze",
+      "ability_name_es": "Prism Gaze",
+      "design_note_es": "Sus ataques eléctricos ignoran pequeñas penalizaciones de precisión.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_roserade_ir2",
+      "species_id": "ROSERADE",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "ROSERADITE",
+      "display_name": "Mega Roserade (Infinite Regions)",
+      "region_origin": "sinnoh",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "ability_id": "thorn_ballet",
+      "ability_name_es": "Thorn Ballet",
+      "design_note_es": "Mejora efectos secundarios de movimientos de polen.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_floatzel_ir2",
+      "species_id": "FLOATZEL",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "FLOATZELITE",
+      "display_name": "Mega Floatzel (Infinite Regions)",
+      "region_origin": "sinnoh",
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "ability_id": "rapid_current",
+      "ability_name_es": "Rapid Current",
+      "design_note_es": "La velocidad aumenta tras usar un movimiento de agua.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_mismagius_ir2",
+      "species_id": "MISMAGIUS",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "MISMAGITE",
+      "display_name": "Mega Mismagius (Infinite Regions)",
+      "region_origin": "sinnoh",
+      "types": [
+        "ghost",
+        "fairy"
+      ],
+      "ability_id": "witchlight",
+      "ability_name_es": "Witchlight",
+      "design_note_es": "Potencia movimientos de estado y protección espectral.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_krookodile_ir2",
+      "species_id": "KROOKODILE",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "KROOKODILITE",
+      "display_name": "Mega Krookodile (Infinite Regions)",
+      "region_origin": "unova",
+      "types": [
+        "ground",
+        "dark"
+      ],
+      "ability_id": "dune_tyrant",
+      "ability_name_es": "Dune Tyrant",
+      "design_note_es": "Golpes eficaces contra rivales debilitados.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_zoroark_ir2",
+      "species_id": "ZOROARK",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "ZOROARKITE",
+      "display_name": "Mega Zoroark (Infinite Regions)",
+      "region_origin": "unova",
+      "types": [
+        "dark",
+        "fire"
+      ],
+      "ability_id": "mirage_engine",
+      "ability_name_es": "Mirage Engine",
+      "design_note_es": "Al entrar crea una ilusión táctica sin alterar reglas de daño.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_haxorus_ir2",
+      "species_id": "HAXORUS",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "HAXORITE",
+      "display_name": "Mega Haxorus (Infinite Regions)",
+      "region_origin": "unova",
+      "types": [
+        "dragon",
+        "steel"
+      ],
+      "ability_id": "adamant_edge",
+      "ability_name_es": "Adamant Edge",
+      "design_note_es": "Aumenta potencia de ataques de contacto, con menor defensa especial.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_golurk_ir2",
+      "species_id": "GOLURK",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "GOLURKITE",
+      "display_name": "Mega Golurk (Infinite Regions)",
+      "region_origin": "unova",
+      "types": [
+        "ground",
+        "ghost"
+      ],
+      "ability_id": "ancient_reactor",
+      "ability_name_es": "Ancient Reactor",
+      "design_note_es": "Refuerza movimientos físicos y resiste retroceso.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_talonflame_ir2",
+      "species_id": "TALONFLAME",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "TALONFLAMITE",
+      "display_name": "Mega Talonflame (Infinite Regions)",
+      "region_origin": "kalos",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "ability_id": "thermal_draft",
+      "ability_name_es": "Thermal Draft",
+      "design_note_es": "Gana velocidad al entrar si no hay clima extremo.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_aegislash_ir2",
+      "species_id": "AEGISLASH",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "AEGISLASHITE",
+      "display_name": "Mega Aegislash (Infinite Regions)",
+      "region_origin": "kalos",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "ability_id": "royal_bastion",
+      "ability_name_es": "Royal Bastion",
+      "design_note_es": "Alterna enfoque defensivo/ofensivo con reglas limitadas por turno.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_goodra_ir2",
+      "species_id": "GOODRA",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "GOODRAITE",
+      "display_name": "Mega Goodra (Infinite Regions)",
+      "region_origin": "kalos",
+      "types": [
+        "dragon",
+        "water"
+      ],
+      "ability_id": "mucous_bulwark",
+      "ability_name_es": "Mucous Bulwark",
+      "design_note_es": "Reduce daño especial recibido tras protegerse.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_pangoro_ir2",
+      "species_id": "PANGORO",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "PANGORITE",
+      "display_name": "Mega Pangoro (Infinite Regions)",
+      "region_origin": "kalos",
+      "types": [
+        "fighting",
+        "dark"
+      ],
+      "ability_id": "iron_resolve",
+      "ability_name_es": "Iron Resolve",
+      "design_note_es": "Evita reducción de ataque una vez por combate.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_decidueye_ir2",
+      "species_id": "DECIDUEYE",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "DECIDUYEITE",
+      "display_name": "Mega Decidueye (Infinite Regions)",
+      "region_origin": "alola",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "ability_id": "spectral_archer",
+      "ability_name_es": "Spectral Archer",
+      "design_note_es": "Flechas espectrales atraviesan sustitutos, no protección total.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_vikavolt_ir2",
+      "species_id": "VIKAVOLT",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "VIKAVOLITE",
+      "display_name": "Mega Vikavolt (Infinite Regions)",
+      "region_origin": "alola",
+      "types": [
+        "bug",
+        "electric"
+      ],
+      "ability_id": "capacitor_wing",
+      "ability_name_es": "Capacitor Wing",
+      "design_note_es": "Carga energía al resistir un ataque.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_mimikyu_ir2",
+      "species_id": "MIMIKYU",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "MIMIKYITE",
+      "display_name": "Mega Mimikyu (Infinite Regions)",
+      "region_origin": "alola",
+      "types": [
+        "ghost",
+        "fairy"
+      ],
+      "ability_id": "shattered_veil",
+      "ability_name_es": "Shattered Veil",
+      "design_note_es": "Su velo mitiga una vez un golpe, con potencia equilibrada.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_tsareena_ir2",
+      "species_id": "TSAREENA",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "TSAREENITE",
+      "display_name": "Mega Tsareena (Infinite Regions)",
+      "region_origin": "alola",
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "ability_id": "royal_heel",
+      "ability_name_es": "Royal Heel",
+      "design_note_es": "Potencia patadas y protege aliados de prioridad.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_mudsdale_ir2",
+      "species_id": "MUDSDALE",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "MUDSDALEITE",
+      "display_name": "Mega Mudsdale (Infinite Regions)",
+      "region_origin": "alola",
+      "types": [
+        "ground",
+        "steel"
+      ],
+      "ability_id": "iron_hoof",
+      "ability_name_es": "Iron Hoof",
+      "design_note_es": "Aumenta defensa tras recibir daño físico.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_cacturne_ir2",
+      "species_id": "CACTURNE",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "CACTURNITE",
+      "display_name": "Mega Cacturne (Infinite Regions)",
+      "region_origin": "hoenn",
+      "types": [
+        "grass",
+        "dark"
+      ],
+      "ability_id": "night_harvest",
+      "ability_name_es": "Night Harvest",
+      "design_note_es": "Mejora ataques en tormenta de arena.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_walrein_ir2",
+      "species_id": "WALREIN",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "WALREINITE",
+      "display_name": "Mega Walrein (Infinite Regions)",
+      "region_origin": "hoenn",
+      "types": [
+        "ice",
+        "water"
+      ],
+      "ability_id": "glacial_armor",
+      "ability_name_es": "Glacial Armor",
+      "design_note_es": "Reduce daño de ataques de contacto y gana resistencia al hielo.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_id": "mega_braviary_ir2",
+      "species_id": "BRAVIARY",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_mega_wave_3",
+      "mega_stone": "BRAVIARITE",
+      "display_name": "Mega Braviary (Infinite Regions)",
+      "region_origin": "unova",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "ability_id": "liberty_heart",
+      "ability_name_es": "Liberty Heart",
+      "design_note_es": "Aumenta ataque al superar una prueba de resistencia.",
+      "implementation_status": "design_only"
     }
   ],
   "regional_unlocks": [
@@ -936,7 +1536,7 @@
   "mega_registry_metadata": {
     "official_legends_za_base_forms": 26,
     "official_mega_dimension_forms": 21,
-    "project_original_forms": 23,
+    "project_original_forms": 53,
     "notes_es": [
       "Las formas oficiales se registran para adaptación con su identidad de Legends: Z-A; el listado no incluye sprites, código o recursos extraídos del juego.",
       "Mega Raichu X/Y, Absol Z, Garchomp Z y Lucario Z se mantienen como formas diferenciadas.",
@@ -944,7 +1544,8 @@
       "La compatibilidad con Pokémon Emerald exige crear datos de forma, piedras, estadísticas, habilidades, gráficos y rutinas de batalla compatibles; este registro por sí solo no las implementa.",
       "Mega Magearna (Original Color) y las formas Droopy/Stretchy de Mega Tatsugiri se registran separadas de sus variantes para no perder identidad de forma.",
       "Se añaden 12 propuestas originales adicionales para misiones opcionales de Kanto, Johto, Hoenn e Islas Sete; ninguna se atribuye a Legends: Z-A.",
-      "Ocho propuestas originales adicionales; las variantes de especies con mega previa deben tener identidad visual, piedra y datos separados."
+      "Ocho propuestas originales adicionales; las variantes de especies con mega previa deben tener identidad visual, piedra y datos separados.",
+      "Se incorporan 30 megaevoluciones originales adicionales en la tercera oleada; todas son propuestas de Infinite Regions, no formas oficiales. Requieren sprites, estadísticas, habilidades, piedras y rutinas del motor."
     ]
   }
 }
