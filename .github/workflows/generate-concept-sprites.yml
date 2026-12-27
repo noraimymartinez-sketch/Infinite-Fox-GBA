@@ -1,0 +1,37 @@
+name: Generate GBA concept sprites
+
+on:
+  push:
+    paths:
+      - "data/forms/forms.json"
+      - "data/pokedex/species.json"
+      - "data/systems/battle_mechanics.json"
+      - "data/visuals/regional-mega-assets.json"
+      - "tools/generate_concept_sprites.py"
+      - ".github/workflows/generate-concept-sprites.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow
+        run: python -m pip install Pillow
+      - name: Generate indexed concept sprites and palettes
+        run: python tools/generate_concept_sprites.py --output build/concept-sprites
+      - name: Upload generated sprite pack
+        uses: actions/upload-artifact@v4
+        with:
+          name: infinite-regions-concept-sprites
+          path: build/concept-sprites/
+          if-no-files-found: error
+          retention-days: 30
