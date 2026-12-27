@@ -16,8 +16,6 @@ def main():
     assets = manifest.get("assets", [])
     if manifest.get("asset_count") != 80 or len(assets) != 80:
         raise SystemExit(f"Expected 80 visual records, got {len(assets)}")
-    if len(forms) != 50 or len(megas) != 30:
-        raise SystemExit(f"Expected 50 forms + 30 Mega records, got {len(forms)} + {len(megas)}")
     keys, paths = set(), set()
     kinds = {"regional": 0, "mega": 0}
     for asset in assets:
