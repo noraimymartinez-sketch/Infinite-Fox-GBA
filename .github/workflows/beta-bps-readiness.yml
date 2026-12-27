@@ -7,6 +7,7 @@ on:
       - "tools/build_beta_bps.sh"
       - "tools/create_bps_patch.py"
       - "tools/verify_base_rom.py"
+      - "tools/prepare_upstream.sh"
       - "patches/beta/**"
       - "data/regions/kanto/first-beta-content.json"
       - "tests/test_create_bps_patch.py"
@@ -32,17 +33,18 @@ jobs:
           python tools/create_bps_patch.py --help
           python tools/verify_base_rom.py --help
           bash -n tools/build_beta_bps.sh
-      - name: Checkout pinned upstream engine
+      - name: Prepare pinned upstream source archive
         env:
           UPSTREAM_COMMIT: 2821e2c716f1052d1b58e3e8180cd43a30b8b103
         run: |
-          git clone --no-checkout https://github.com/rh-hideout/pokeemerald-expansion.git upstream
-          git -C upstream fetch origin master
-          echo "Fetched upstream master: $(git -C upstream rev-parse FETCH_HEAD)"
-          git -C upstream checkout --detach FETCH_HEAD
-          test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
+          mkdir upstream
+          curl --fail --location --retry 3 "https://github.com/rh-hideout/pokeemerald-expansion/archive/$UPSTREAM_COMMIT.tar.gz" -o /tmp/pokeemerald-expansion.tar.gz
+          tar -xzf /tmp/pokeemerald-expansion.tar.gz --strip-components=1 -C upstream
+          printf '%s\\n' "$UPSTREAM_COMMIT" > upstream/.infinite-regions-upstream-commit
+          test -s upstream/Makefile
+          test -s upstream/tools/mapjson/mapjson.cpp
           while IFS= read -r patch; do
-            [[ -z "$patch" || "$patch" == \#* ]] && continue
+            [[ -z "$patch" || "$patch" == \\#* ]] && continue
             echo "Checking beta patch: $patch"
             git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
             git -C upstream apply --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
