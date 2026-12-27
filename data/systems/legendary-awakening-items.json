@@ -152,7 +152,7 @@
       "quest_id": "side_legendary_ho_oh",
       "species": "ho_oh",
       "species_name_es": "Ho-Oh",
-      "item_id": "ASCua_SAGRADA",
+      "item_id": "ASCUA_SAGRADA",
       "item_name_es": "Brasa Sagrada",
       "awakening_form_id": "awakening_ho_oh",
       "awakening_form_name_es": "Forma Arcoíris Ancestral",
@@ -171,7 +171,7 @@
         "kind": "pokemon",
         "project_species_id": "pokemon_ho_oh",
         "form_id": "legendary_ho_oh",
-        "held_item_id": "ASCua_SAGRADA",
+        "held_item_id": "ASCUA_SAGRADA",
         "exclusive_to_side_quest": true
       }
     },
