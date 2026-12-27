@@ -534,11 +534,13 @@
       "objectives": [
         {
           "id": "find_tracks",
-          "description_es": "Encuentra tres rastros en el bosque."
+          "description_es": "Encuentra tres rastros en el bosque.",
+          "completion_event": "objective_side_kanto_echoes_of_the_forest_find_tracks_completed"
         },
         {
           "id": "report_research",
-          "description_es": "Entrega tus hallazgos a la investigadora."
+          "description_es": "Entrega tus hallazgos a la investigadora.",
+          "completion_event": "objective_side_kanto_echoes_of_the_forest_report_research_completed"
         }
       ],
       "rewards": [
@@ -581,11 +583,13 @@
       "objectives": [
         {
           "id": "restore_wetland",
-          "description_es": "Ayuda a restaurar el humedal."
+          "description_es": "Ayuda a restaurar el humedal.",
+          "completion_event": "objective_side_johto_moonlit_migration_restore_wetland_completed"
         },
         {
           "id": "record_migration",
-          "description_es": "Completa el registro de la migración."
+          "description_es": "Completa el registro de la migración.",
+          "completion_event": "objective_side_johto_moonlit_migration_record_migration_completed"
         }
       ],
       "rewards": [
@@ -628,11 +632,13 @@
       "objectives": [
         {
           "id": "solve_tide_puzzle",
-          "description_es": "Resuelve el mecanismo de las mareas."
+          "description_es": "Resuelve el mecanismo de las mareas.",
+          "completion_event": "objective_side_hoenn_prism_of_the_tides_solve_tide_puzzle_completed"
         },
         {
           "id": "calm_current",
-          "description_es": "Estabiliza el santuario."
+          "description_es": "Estabiliza el santuario.",
+          "completion_event": "objective_side_hoenn_prism_of_the_tides_calm_current_completed"
         }
       ],
       "rewards": [
@@ -675,11 +681,13 @@
       "objectives": [
         {
           "id": "decode_abyssal_signal",
-          "description_es": "Descifra la señal que emite la cámara submarina."
+          "description_es": "Descifra la señal que emite la cámara submarina.",
+          "completion_event": "objective_side_hoenn_convergent_legend_decode_abyssal_signal_completed"
         },
         {
           "id": "complete_abyssal_trial",
-          "description_es": "Supera la prueba y demuestra que puedes proteger el santuario."
+          "description_es": "Supera la prueba y demuestra que puedes proteger el santuario.",
+          "completion_event": "objective_side_hoenn_convergent_legend_complete_abyssal_trial_completed"
         }
       ],
       "rewards": [
@@ -729,11 +737,13 @@
       "objectives": [
         {
           "id": "collect_regional_seals",
-          "description_es": "Consigue los tres sellos regionales."
+          "description_es": "Consigue los tres sellos regionales.",
+          "completion_event": "objective_side_world_regional_legend_collect_regional_seals_completed"
         },
         {
           "id": "complete_sanctum_trial",
-          "description_es": "Supera la prueba del santuario."
+          "description_es": "Supera la prueba del santuario.",
+          "completion_event": "objective_side_world_regional_legend_complete_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -783,11 +793,13 @@
       "objectives": [
         {
           "id": "side_kanto_lost_cartographer_step_1",
-          "description_es": "Encuentra los fragmentos del mapa antiguo."
+          "description_es": "Encuentra los fragmentos del mapa antiguo.",
+          "completion_event": "objective_side_kanto_lost_cartographer_side_kanto_lost_cartographer_step_1_completed"
         },
         {
           "id": "side_kanto_lost_cartographer_step_2",
-          "description_es": "Reconstruye la ruta y devuelve el mapa a su dueño."
+          "description_es": "Reconstruye la ruta y devuelve el mapa a su dueño.",
+          "completion_event": "objective_side_kanto_lost_cartographer_side_kanto_lost_cartographer_step_2_completed"
         }
       ],
       "rewards": [
@@ -830,11 +842,13 @@
       "objectives": [
         {
           "id": "side_kanto_moonlit_signal_step_1",
-          "description_es": "Repara el transmisor del faro."
+          "description_es": "Repara el transmisor del faro.",
+          "completion_event": "objective_side_kanto_moonlit_signal_side_kanto_moonlit_signal_step_1_completed"
         },
         {
           "id": "side_kanto_moonlit_signal_step_2",
-          "description_es": "Sigue la señal hasta su origen."
+          "description_es": "Sigue la señal hasta su origen.",
+          "completion_event": "objective_side_kanto_moonlit_signal_side_kanto_moonlit_signal_step_2_completed"
         }
       ],
       "rewards": [
@@ -877,11 +891,13 @@
       "objectives": [
         {
           "id": "side_kanto_mega_stone_trial_step_1",
-          "description_es": "Recupera el registro de investigación."
+          "description_es": "Recupera el registro de investigación.",
+          "completion_event": "objective_side_kanto_mega_stone_trial_side_kanto_mega_stone_trial_step_1_completed"
         },
         {
           "id": "side_kanto_mega_stone_trial_step_2",
-          "description_es": "Supera la prueba del laboratorio."
+          "description_es": "Supera la prueba del laboratorio.",
+          "completion_event": "objective_side_kanto_mega_stone_trial_side_kanto_mega_stone_trial_step_2_completed"
         }
       ],
       "rewards": [
@@ -924,11 +940,13 @@
       "objectives": [
         {
           "id": "side_johto_embers_of_the_past_step_1",
-          "description_es": "Apaga los focos de energía inestable."
+          "description_es": "Apaga los focos de energía inestable.",
+          "completion_event": "objective_side_johto_embers_of_the_past_side_johto_embers_of_the_past_step_1_completed"
         },
         {
           "id": "side_johto_embers_of_the_past_step_2",
-          "description_es": "Ayuda a los Pokémon desplazados a regresar."
+          "description_es": "Ayuda a los Pokémon desplazados a regresar.",
+          "completion_event": "objective_side_johto_embers_of_the_past_side_johto_embers_of_the_past_step_2_completed"
         }
       ],
       "rewards": [
@@ -971,11 +989,13 @@
       "objectives": [
         {
           "id": "side_johto_sky_library_step_1",
-          "description_es": "Descifra las inscripciones antiguas."
+          "description_es": "Descifra las inscripciones antiguas.",
+          "completion_event": "objective_side_johto_sky_library_side_johto_sky_library_step_1_completed"
         },
         {
           "id": "side_johto_sky_library_step_2",
-          "description_es": "Registra el patrón estelar completo."
+          "description_es": "Registra el patrón estelar completo.",
+          "completion_event": "objective_side_johto_sky_library_side_johto_sky_library_step_2_completed"
         }
       ],
       "rewards": [
@@ -1018,11 +1038,13 @@
       "objectives": [
         {
           "id": "side_johto_mega_duel_step_1",
-          "description_es": "Derrota a los dos guardianes del torneo."
+          "description_es": "Derrota a los dos guardianes del torneo.",
+          "completion_event": "objective_side_johto_mega_duel_side_johto_mega_duel_step_1_completed"
         },
         {
           "id": "side_johto_mega_duel_step_2",
-          "description_es": "Completa el combate final con una estrategia distinta."
+          "description_es": "Completa el combate final con una estrategia distinta.",
+          "completion_event": "objective_side_johto_mega_duel_side_johto_mega_duel_step_2_completed"
         }
       ],
       "rewards": [
@@ -1065,11 +1087,13 @@
       "objectives": [
         {
           "id": "side_hoenn_sunken_archive_step_1",
-          "description_es": "Encuentra las tres cámaras del archivo."
+          "description_es": "Encuentra las tres cámaras del archivo.",
+          "completion_event": "objective_side_hoenn_sunken_archive_side_hoenn_sunken_archive_step_1_completed"
         },
         {
           "id": "side_hoenn_sunken_archive_step_2",
-          "description_es": "Activa el registro submarino."
+          "description_es": "Activa el registro submarino.",
+          "completion_event": "objective_side_hoenn_sunken_archive_side_hoenn_sunken_archive_step_2_completed"
         }
       ],
       "rewards": [
@@ -1112,11 +1136,13 @@
       "objectives": [
         {
           "id": "side_hoenn_gigantamax_research_step_1",
-          "description_es": "Analiza las lecturas de energía."
+          "description_es": "Analiza las lecturas de energía.",
+          "completion_event": "objective_side_hoenn_gigantamax_research_side_hoenn_gigantamax_research_step_1_completed"
         },
         {
           "id": "side_hoenn_gigantamax_research_step_2",
-          "description_es": "Completa la prueba de control del fenómeno."
+          "description_es": "Completa la prueba de control del fenómeno.",
+          "completion_event": "objective_side_hoenn_gigantamax_research_side_hoenn_gigantamax_research_step_2_completed"
         }
       ],
       "rewards": [
@@ -1157,11 +1183,13 @@
       "objectives": [
         {
           "id": "side_interregional_convergent_guardian_step_1",
-          "description_es": "Reúne las tres piezas del espejo."
+          "description_es": "Reúne las tres piezas del espejo.",
+          "completion_event": "objective_side_interregional_convergent_guardian_side_interregional_convergent_guardian_step_1_completed"
         },
         {
           "id": "side_interregional_convergent_guardian_step_2",
-          "description_es": "Supera el desafío de la cámara convergente."
+          "description_es": "Supera el desafío de la cámara convergente.",
+          "completion_event": "objective_side_interregional_convergent_guardian_side_interregional_convergent_guardian_step_2_completed"
         }
       ],
       "rewards": [
@@ -1204,11 +1232,13 @@
       "objectives": [
         {
           "id": "side_interregional_mega_z_trials_step_1",
-          "description_es": "Investiga los registros de las formas Z."
+          "description_es": "Investiga los registros de las formas Z.",
+          "completion_event": "objective_side_interregional_mega_z_trials_side_interregional_mega_z_trials_step_1_completed"
         },
         {
           "id": "side_interregional_mega_z_trials_step_2",
-          "description_es": "Completa la prueba de sincronización."
+          "description_es": "Completa la prueba de sincronización.",
+          "completion_event": "objective_side_interregional_mega_z_trials_side_interregional_mega_z_trials_step_2_completed"
         }
       ],
       "rewards": [
@@ -1257,11 +1287,13 @@
       "objectives": [
         {
           "id": "side_sevii_one_island_lighthouse_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_one_island_lighthouse_side_sevii_one_island_lighthouse_step_1_completed"
         },
         {
           "id": "side_sevii_one_island_lighthouse_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_one_island_lighthouse_side_sevii_one_island_lighthouse_step_2_completed"
         }
       ],
       "rewards": [
@@ -1303,11 +1335,13 @@
       "objectives": [
         {
           "id": "side_sevii_two_island_artisan_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_two_island_artisan_side_sevii_two_island_artisan_step_1_completed"
         },
         {
           "id": "side_sevii_two_island_artisan_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_two_island_artisan_side_sevii_two_island_artisan_step_2_completed"
         }
       ],
       "rewards": [
@@ -1349,11 +1383,13 @@
       "objectives": [
         {
           "id": "side_sevii_three_island_forest_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_three_island_forest_side_sevii_three_island_forest_step_1_completed"
         },
         {
           "id": "side_sevii_three_island_forest_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_three_island_forest_side_sevii_three_island_forest_step_2_completed"
         }
       ],
       "rewards": [
@@ -1396,11 +1432,13 @@
       "objectives": [
         {
           "id": "side_sevii_four_island_ice_cavern_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_four_island_ice_cavern_side_sevii_four_island_ice_cavern_step_1_completed"
         },
         {
           "id": "side_sevii_four_island_ice_cavern_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_four_island_ice_cavern_side_sevii_four_island_ice_cavern_step_2_completed"
         }
       ],
       "rewards": [
@@ -1442,11 +1480,13 @@
       "objectives": [
         {
           "id": "side_sevii_four_island_mega_ninetales_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_four_island_mega_ninetales_side_sevii_four_island_mega_ninetales_step_1_completed"
         },
         {
           "id": "side_sevii_four_island_mega_ninetales_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_four_island_mega_ninetales_side_sevii_four_island_mega_ninetales_step_2_completed"
         }
       ],
       "rewards": [
@@ -1489,11 +1529,13 @@
       "objectives": [
         {
           "id": "side_sevii_five_island_meadow_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_five_island_meadow_side_sevii_five_island_meadow_step_1_completed"
         },
         {
           "id": "side_sevii_five_island_meadow_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_five_island_meadow_side_sevii_five_island_meadow_step_2_completed"
         }
       ],
       "rewards": [
@@ -1535,11 +1577,13 @@
       "objectives": [
         {
           "id": "side_sevii_five_island_mega_butterfree_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_five_island_mega_butterfree_side_sevii_five_island_mega_butterfree_step_1_completed"
         },
         {
           "id": "side_sevii_five_island_mega_butterfree_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_five_island_mega_butterfree_side_sevii_five_island_mega_butterfree_step_2_completed"
         }
       ],
       "rewards": [
@@ -1582,11 +1626,13 @@
       "objectives": [
         {
           "id": "side_sevii_six_island_ruins_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_six_island_ruins_side_sevii_six_island_ruins_step_1_completed"
         },
         {
           "id": "side_sevii_six_island_ruins_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_six_island_ruins_side_sevii_six_island_ruins_step_2_completed"
         }
       ],
       "rewards": [
@@ -1627,11 +1673,13 @@
       "objectives": [
         {
           "id": "side_sevii_six_island_mega_marowak_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_six_island_mega_marowak_side_sevii_six_island_mega_marowak_step_1_completed"
         },
         {
           "id": "side_sevii_six_island_mega_marowak_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_six_island_mega_marowak_side_sevii_six_island_mega_marowak_step_2_completed"
         }
       ],
       "rewards": [
@@ -1674,11 +1722,13 @@
       "objectives": [
         {
           "id": "side_sevii_seven_island_rocket_cache_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_seven_island_rocket_cache_side_sevii_seven_island_rocket_cache_step_1_completed"
         },
         {
           "id": "side_sevii_seven_island_rocket_cache_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_seven_island_rocket_cache_side_sevii_seven_island_rocket_cache_step_2_completed"
         }
       ],
       "rewards": [
@@ -1720,11 +1770,13 @@
       "objectives": [
         {
           "id": "side_sevii_seven_island_mega_aerodactyl_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_seven_island_mega_aerodactyl_side_sevii_seven_island_mega_aerodactyl_step_1_completed"
         },
         {
           "id": "side_sevii_seven_island_mega_aerodactyl_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_seven_island_mega_aerodactyl_side_sevii_seven_island_mega_aerodactyl_step_2_completed"
         }
       ],
       "rewards": [
@@ -1767,11 +1819,13 @@
       "objectives": [
         {
           "id": "side_sevii_dotted_hole_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_dotted_hole_side_sevii_dotted_hole_step_1_completed"
         },
         {
           "id": "side_sevii_dotted_hole_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_dotted_hole_side_sevii_dotted_hole_step_2_completed"
         }
       ],
       "rewards": [
@@ -1813,11 +1867,13 @@
       "objectives": [
         {
           "id": "side_sevii_berry_forest_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_berry_forest_side_sevii_berry_forest_step_1_completed"
         },
         {
           "id": "side_sevii_berry_forest_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_berry_forest_side_sevii_berry_forest_step_2_completed"
         }
       ],
       "rewards": [
@@ -1859,11 +1915,13 @@
       "objectives": [
         {
           "id": "side_sevii_water_labyrinth_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_water_labyrinth_side_sevii_water_labyrinth_step_1_completed"
         },
         {
           "id": "side_sevii_water_labyrinth_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_water_labyrinth_side_sevii_water_labyrinth_step_2_completed"
         }
       ],
       "rewards": [
@@ -1905,11 +1963,13 @@
       "objectives": [
         {
           "id": "side_sevii_rocket_remnant_leader_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_rocket_remnant_leader_side_sevii_rocket_remnant_leader_step_1_completed"
         },
         {
           "id": "side_sevii_rocket_remnant_leader_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_rocket_remnant_leader_side_sevii_rocket_remnant_leader_step_2_completed"
         }
       ],
       "rewards": [
@@ -1952,11 +2012,13 @@
       "objectives": [
         {
           "id": "side_sevii_legendary_shrine_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_legendary_shrine_side_sevii_legendary_shrine_step_1_completed"
         },
         {
           "id": "side_sevii_legendary_shrine_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_legendary_shrine_side_sevii_legendary_shrine_step_2_completed"
         }
       ],
       "rewards": [
@@ -1998,11 +2060,13 @@
       "objectives": [
         {
           "id": "side_sevii_trainer_tower_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_trainer_tower_side_sevii_trainer_tower_step_1_completed"
         },
         {
           "id": "side_sevii_trainer_tower_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_trainer_tower_side_sevii_trainer_tower_step_2_completed"
         }
       ],
       "rewards": [
@@ -2044,11 +2108,13 @@
       "objectives": [
         {
           "id": "side_sevii_mega_pinsir_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_mega_pinsir_side_sevii_mega_pinsir_step_1_completed"
         },
         {
           "id": "side_sevii_mega_pinsir_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_mega_pinsir_side_sevii_mega_pinsir_step_2_completed"
         }
       ],
       "rewards": [
@@ -2091,11 +2157,13 @@
       "objectives": [
         {
           "id": "side_sevii_mega_tauros_step_1",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_mega_tauros_side_sevii_mega_tauros_step_1_completed"
         },
         {
           "id": "side_sevii_mega_tauros_step_2",
-          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión.",
+          "completion_event": "objective_side_sevii_mega_tauros_side_sevii_mega_tauros_step_2_completed"
         }
       ],
       "rewards": [
@@ -2138,11 +2206,13 @@
       "objectives": [
         {
           "id": "side_kanto_mega_arbok_step_1",
-          "description_es": "Investiga las señales de megaenergía."
+          "description_es": "Investiga las señales de megaenergía.",
+          "completion_event": "objective_side_kanto_mega_arbok_side_kanto_mega_arbok_step_1_completed"
         },
         {
           "id": "side_kanto_mega_arbok_step_2",
-          "description_es": "Supera el desafío del especialista."
+          "description_es": "Supera el desafío del especialista.",
+          "completion_event": "objective_side_kanto_mega_arbok_side_kanto_mega_arbok_step_2_completed"
         }
       ],
       "rewards": [
@@ -2185,11 +2255,13 @@
       "objectives": [
         {
           "id": "side_johto_mega_kingdra_step_1",
-          "description_es": "Investiga las señales de megaenergía."
+          "description_es": "Investiga las señales de megaenergía.",
+          "completion_event": "objective_side_johto_mega_kingdra_side_johto_mega_kingdra_step_1_completed"
         },
         {
           "id": "side_johto_mega_kingdra_step_2",
-          "description_es": "Supera el desafío del especialista."
+          "description_es": "Supera el desafío del especialista.",
+          "completion_event": "objective_side_johto_mega_kingdra_side_johto_mega_kingdra_step_2_completed"
         }
       ],
       "rewards": [
@@ -2232,11 +2304,13 @@
       "objectives": [
         {
           "id": "side_hoenn_mega_flygon_step_1",
-          "description_es": "Investiga las señales de megaenergía."
+          "description_es": "Investiga las señales de megaenergía.",
+          "completion_event": "objective_side_hoenn_mega_flygon_side_hoenn_mega_flygon_step_1_completed"
         },
         {
           "id": "side_hoenn_mega_flygon_step_2",
-          "description_es": "Supera el desafío del especialista."
+          "description_es": "Supera el desafío del especialista.",
+          "completion_event": "objective_side_hoenn_mega_flygon_side_hoenn_mega_flygon_step_2_completed"
         }
       ],
       "rewards": [
@@ -2279,11 +2353,13 @@
       "objectives": [
         {
           "id": "side_hoenn_mega_milotic_step_1",
-          "description_es": "Investiga las señales de megaenergía."
+          "description_es": "Investiga las señales de megaenergía.",
+          "completion_event": "objective_side_hoenn_mega_milotic_side_hoenn_mega_milotic_step_1_completed"
         },
         {
           "id": "side_hoenn_mega_milotic_step_2",
-          "description_es": "Supera el desafío del especialista."
+          "description_es": "Supera el desafío del especialista.",
+          "completion_event": "objective_side_hoenn_mega_milotic_side_hoenn_mega_milotic_step_2_completed"
         }
       ],
       "rewards": [
@@ -2326,11 +2402,13 @@
       "objectives": [
         {
           "id": "side_kanto_mega_vileplume_step_1",
-          "description_es": "Investiga las señales de megaenergía."
+          "description_es": "Investiga las señales de megaenergía.",
+          "completion_event": "objective_side_kanto_mega_vileplume_side_kanto_mega_vileplume_step_1_completed"
         },
         {
           "id": "side_kanto_mega_vileplume_step_2",
-          "description_es": "Supera el desafío del especialista."
+          "description_es": "Supera el desafío del especialista.",
+          "completion_event": "objective_side_kanto_mega_vileplume_side_kanto_mega_vileplume_step_2_completed"
         }
       ],
       "rewards": [
@@ -2373,11 +2451,13 @@
       "objectives": [
         {
           "id": "side_johto_mega_donphan_step_1",
-          "description_es": "Investiga las señales de megaenergía."
+          "description_es": "Investiga las señales de megaenergía.",
+          "completion_event": "objective_side_johto_mega_donphan_side_johto_mega_donphan_step_1_completed"
         },
         {
           "id": "side_johto_mega_donphan_step_2",
-          "description_es": "Supera el desafío del especialista."
+          "description_es": "Supera el desafío del especialista.",
+          "completion_event": "objective_side_johto_mega_donphan_side_johto_mega_donphan_step_2_completed"
         }
       ],
       "rewards": [
@@ -2420,11 +2500,13 @@
       "objectives": [
         {
           "id": "kanto_solar_grove_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_kanto_solar_grove_kanto_solar_grove_investigate_completed"
         },
         {
           "id": "kanto_solar_grove_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_kanto_solar_grove_kanto_solar_grove_resolve_completed"
         }
       ],
       "rewards": [
@@ -2467,11 +2549,13 @@
       "objectives": [
         {
           "id": "kanto_old_power_station_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_kanto_old_power_station_kanto_old_power_station_investigate_completed"
         },
         {
           "id": "kanto_old_power_station_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_kanto_old_power_station_kanto_old_power_station_resolve_completed"
         }
       ],
       "rewards": [
@@ -2514,11 +2598,13 @@
       "objectives": [
         {
           "id": "johto_mistwood_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_johto_mistwood_johto_mistwood_investigate_completed"
         },
         {
           "id": "johto_mistwood_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_johto_mistwood_johto_mistwood_resolve_completed"
         }
       ],
       "rewards": [
@@ -2561,11 +2647,13 @@
       "objectives": [
         {
           "id": "johto_tidal_temple_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_johto_tidal_temple_johto_tidal_temple_investigate_completed"
         },
         {
           "id": "johto_tidal_temple_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_johto_tidal_temple_johto_tidal_temple_resolve_completed"
         }
       ],
       "rewards": [
@@ -2607,11 +2695,13 @@
       "objectives": [
         {
           "id": "johto_mountain_migration_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_johto_mountain_migration_johto_mountain_migration_investigate_completed"
         },
         {
           "id": "johto_mountain_migration_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_johto_mountain_migration_johto_mountain_migration_resolve_completed"
         }
       ],
       "rewards": [
@@ -2654,11 +2744,13 @@
       "objectives": [
         {
           "id": "hoenn_reef_rescue_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_hoenn_reef_rescue_hoenn_reef_rescue_investigate_completed"
         },
         {
           "id": "hoenn_reef_rescue_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_hoenn_reef_rescue_hoenn_reef_rescue_resolve_completed"
         }
       ],
       "rewards": [
@@ -2701,11 +2793,13 @@
       "objectives": [
         {
           "id": "hoenn_volcanic_observatory_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_hoenn_volcanic_observatory_hoenn_volcanic_observatory_investigate_completed"
         },
         {
           "id": "hoenn_volcanic_observatory_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_hoenn_volcanic_observatory_hoenn_volcanic_observatory_resolve_completed"
         }
       ],
       "rewards": [
@@ -2748,11 +2842,13 @@
       "objectives": [
         {
           "id": "hoenn_mega_gardevoir_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_hoenn_mega_gardevoir_hoenn_mega_gardevoir_investigate_completed"
         },
         {
           "id": "hoenn_mega_gardevoir_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_hoenn_mega_gardevoir_hoenn_mega_gardevoir_resolve_completed"
         }
       ],
       "rewards": [
@@ -2795,11 +2891,13 @@
       "objectives": [
         {
           "id": "kanto_mega_rapidash_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_kanto_mega_rapidash_kanto_mega_rapidash_investigate_completed"
         },
         {
           "id": "kanto_mega_rapidash_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_kanto_mega_rapidash_kanto_mega_rapidash_resolve_completed"
         }
       ],
       "rewards": [
@@ -2842,11 +2940,13 @@
       "objectives": [
         {
           "id": "johto_mega_umbreon_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_johto_mega_umbreon_johto_mega_umbreon_investigate_completed"
         },
         {
           "id": "johto_mega_umbreon_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_johto_mega_umbreon_johto_mega_umbreon_resolve_completed"
         }
       ],
       "rewards": [
@@ -2889,11 +2989,13 @@
       "objectives": [
         {
           "id": "sevii_convergent_tidepool_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_convergent_tidepool_sevii_convergent_tidepool_investigate_completed"
         },
         {
           "id": "sevii_convergent_tidepool_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_sevii_convergent_tidepool_sevii_convergent_tidepool_resolve_completed"
         }
       ],
       "rewards": [
@@ -2936,11 +3038,13 @@
       "objectives": [
         {
           "id": "sevii_regional_corsola_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_regional_corsola_sevii_regional_corsola_investigate_completed"
         },
         {
           "id": "sevii_regional_corsola_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_sevii_regional_corsola_sevii_regional_corsola_resolve_completed"
         }
       ],
       "rewards": [
@@ -2983,11 +3087,13 @@
       "objectives": [
         {
           "id": "sevii_mega_lapras_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_mega_lapras_sevii_mega_lapras_investigate_completed"
         },
         {
           "id": "sevii_mega_lapras_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_sevii_mega_lapras_sevii_mega_lapras_resolve_completed"
         }
       ],
       "rewards": [
@@ -3030,11 +3136,13 @@
       "objectives": [
         {
           "id": "sevii_mega_dragonite_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_mega_dragonite_sevii_mega_dragonite_investigate_completed"
         },
         {
           "id": "sevii_mega_dragonite_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_sevii_mega_dragonite_sevii_mega_dragonite_resolve_completed"
         }
       ],
       "rewards": [
@@ -3077,11 +3185,13 @@
       "objectives": [
         {
           "id": "sevii_ancient_archive_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_sevii_ancient_archive_sevii_ancient_archive_investigate_completed"
         },
         {
           "id": "sevii_ancient_archive_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_sevii_ancient_archive_sevii_ancient_archive_resolve_completed"
         }
       ],
       "rewards": [
@@ -3123,11 +3233,13 @@
       "objectives": [
         {
           "id": "interregional_tera_trial_investigate",
-          "description_es": "Investiga la zona y reúne las pistas necesarias."
+          "description_es": "Investiga la zona y reúne las pistas necesarias.",
+          "completion_event": "objective_side_interregional_tera_trial_interregional_tera_trial_investigate_completed"
         },
         {
           "id": "interregional_tera_trial_resolve",
-          "description_es": "Completa el desafío y entrega el informe."
+          "description_es": "Completa el desafío y entrega el informe.",
+          "completion_event": "objective_side_interregional_tera_trial_interregional_tera_trial_resolve_completed"
         }
       ],
       "rewards": [
@@ -3169,11 +3281,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Registra el rastro de hielo."
+          "description_es": "Registra el rastro de hielo.",
+          "completion_event": "objective_side_legendary_articuno_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Desactiva los sellos inestables y demuestra que puedes acercarte al guardián. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Desactiva los sellos inestables y demuestra que puedes acercarte al guardián. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_articuno_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3243,11 +3357,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Repara tres nodos eléctricos."
+          "description_es": "Repara tres nodos eléctricos.",
+          "completion_event": "objective_side_legendary_zapdos_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Supera la prueba de energía sin dañar el hábitat. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Supera la prueba de energía sin dañar el hábitat. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_zapdos_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3317,11 +3433,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Recupera las tablillas antiguas."
+          "description_es": "Recupera las tablillas antiguas.",
+          "completion_event": "objective_side_legendary_moltres_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba de resistencia del santuario. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Completa la prueba de resistencia del santuario. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_moltres_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3391,11 +3509,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Contrasta cuatro testimonios."
+          "description_es": "Contrasta cuatro testimonios.",
+          "completion_event": "objective_side_legendary_mew_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Resuelve el acertijo y encuentra el claro secreto. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Resuelve el acertijo y encuentra el claro secreto. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_mew_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3465,11 +3585,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Activa los cuatro mecanismos."
+          "description_es": "Activa los cuatro mecanismos.",
+          "completion_event": "objective_side_legendary_lugia_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba de las corrientes. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Completa la prueba de las corrientes. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_lugia_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3539,11 +3661,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Reúne tres fragmentos de campana."
+          "description_es": "Reúne tres fragmentos de campana.",
+          "completion_event": "objective_side_legendary_ho_oh_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Restaura el santuario y supera su prueba. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Restaura el santuario y supera su prueba. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_ho_oh_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3613,11 +3737,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Registra tres huellas eléctricas."
+          "description_es": "Registra tres huellas eléctricas.",
+          "completion_event": "objective_side_legendary_raikou_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba de velocidad del santuario. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Completa la prueba de velocidad del santuario. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_raikou_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3687,11 +3813,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Estabiliza tres fumarolas."
+          "description_es": "Estabiliza tres fumarolas.",
+          "completion_event": "objective_side_legendary_entei_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Supera la prueba de la cámara volcánica. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Supera la prueba de la cámara volcánica. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_entei_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3761,11 +3889,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Purifica tres manantiales."
+          "description_es": "Purifica tres manantiales.",
+          "completion_event": "objective_side_legendary_suicune_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba del lago. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Completa la prueba del lago. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_suicune_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3835,11 +3965,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Descifra las inscripciones."
+          "description_es": "Descifra las inscripciones.",
+          "completion_event": "objective_side_legendary_regirock_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Activa el mecanismo y supera la prueba de la cámara. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Activa el mecanismo y supera la prueba de la cámara. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_regirock_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3909,11 +4041,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Registra cuatro marcas térmicas."
+          "description_es": "Registra cuatro marcas térmicas.",
+          "completion_event": "objective_side_legendary_regice_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Resuelve el patrón de la cámara. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Resuelve el patrón de la cámara. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_regice_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -3983,11 +4117,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Recupera los datos de resonancia."
+          "description_es": "Recupera los datos de resonancia.",
+          "completion_event": "objective_side_legendary_registeel_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Sincroniza los dispositivos y supera la prueba final. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Sincroniza los dispositivos y supera la prueba final. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_registeel_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -4057,11 +4193,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Reúne cuatro fragmentos del mapa."
+          "description_es": "Reúne cuatro fragmentos del mapa.",
+          "completion_event": "objective_side_legendary_latias_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba de navegación aérea."
+          "description_es": "Completa la prueba de navegación aérea.",
+          "completion_event": "objective_side_legendary_latias_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -4116,11 +4254,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Compara los registros gemelos."
+          "description_es": "Compara los registros gemelos.",
+          "completion_event": "objective_side_legendary_latios_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Resuelve la ruta y completa la prueba."
+          "description_es": "Resuelve la ruta y completa la prueba.",
+          "completion_event": "objective_side_legendary_latios_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -4175,11 +4315,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Registra la constelación."
+          "description_es": "Registra la constelación.",
+          "completion_event": "objective_side_legendary_jirachi_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Resuelve el desafío astral. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Resuelve el desafío astral. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_jirachi_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -4249,11 +4391,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Analiza tres fragmentos."
+          "description_es": "Analiza tres fragmentos.",
+          "completion_event": "objective_side_legendary_deoxys_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Calibra el dispositivo y accede al cráter. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Calibra el dispositivo y accede al cráter. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_deoxys_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -4323,11 +4467,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Restaura tres sellos térmicos."
+          "description_es": "Restaura tres sellos térmicos.",
+          "completion_event": "objective_side_legendary_groudon_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba de la cámara terrestre."
+          "description_es": "Completa la prueba de la cámara terrestre.",
+          "completion_event": "objective_side_legendary_groudon_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -4382,11 +4528,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Reactiva tres mecanismos submarinos."
+          "description_es": "Reactiva tres mecanismos submarinos.",
+          "completion_event": "objective_side_legendary_kyogre_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba de la cámara oceánica."
+          "description_es": "Completa la prueba de la cámara oceánica.",
+          "completion_event": "objective_side_legendary_kyogre_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -4441,11 +4589,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Entrega los registros de Groudon y Kyogre."
+          "description_es": "Entrega los registros de Groudon y Kyogre.",
+          "completion_event": "objective_side_legendary_rayquaza_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Supera la prueba del Pilar Celeste."
+          "description_es": "Supera la prueba del Pilar Celeste.",
+          "completion_event": "objective_side_legendary_rayquaza_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -4500,11 +4650,13 @@
       "objectives": [
         {
           "id": "investigation",
-          "description_es": "Restaura tres altares."
+          "description_es": "Restaura tres altares.",
+          "completion_event": "objective_side_legendary_celebi_investigation_completed"
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba del bosque antiguo. Prepárate para enfrentarte a su forma de despertar ancestral."
+          "description_es": "Completa la prueba del bosque antiguo. Prepárate para enfrentarte a su forma de despertar ancestral.",
+          "completion_event": "objective_side_legendary_celebi_sanctum_trial_completed"
         }
       ],
       "rewards": [
@@ -4574,23 +4726,28 @@
       "objectives": [
         {
           "id": "side_legendary_dracosmico_step_1",
-          "description_es": "Investiga las leyendas de Reshiram y Zekrom y recupera sus dos sellos gemelos."
+          "description_es": "Investiga las leyendas de Reshiram y Zekrom y recupera sus dos sellos gemelos.",
+          "completion_event": "objective_side_legendary_dracosmico_side_legendary_dracosmico_step_1_completed"
         },
         {
           "id": "side_legendary_dracosmico_step_2",
-          "description_es": "Supera la prueba de Reshiram y recibe el Sello de la Verdad."
+          "description_es": "Supera la prueba de Reshiram y recibe el Sello de la Verdad.",
+          "completion_event": "objective_side_legendary_dracosmico_side_legendary_dracosmico_step_2_completed"
         },
         {
           "id": "side_legendary_dracosmico_step_3",
-          "description_es": "Supera la prueba de Zekrom y recibe el Sello de los Ideales."
+          "description_es": "Supera la prueba de Zekrom y recibe el Sello de los Ideales.",
+          "completion_event": "objective_side_legendary_dracosmico_side_legendary_dracosmico_step_3_completed"
         },
         {
           "id": "side_legendary_dracosmico_step_4",
-          "description_es": "Encuentra a Kyurem y supera su prueba en la cámara del vacío."
+          "description_es": "Encuentra a Kyurem y supera su prueba en la cámara del vacío.",
+          "completion_event": "objective_side_legendary_dracosmico_side_legendary_dracosmico_step_4_completed"
         },
         {
           "id": "side_legendary_dracosmico_step_5",
-          "description_es": "Activa el altar de la tríada: Kyurem se fusiona simultáneamente con Reshiram y Zekrom; derrota a Dracósmico en su Forma Dragón Supremo."
+          "description_es": "Activa el altar de la tríada: Kyurem se fusiona simultáneamente con Reshiram y Zekrom; derrota a Dracósmico en su Forma Dragón Supremo.",
+          "completion_event": "objective_side_legendary_dracosmico_side_legendary_dracosmico_step_5_completed"
         }
       ],
       "rewards": [
@@ -4666,11 +4823,13 @@
       "objectives": [
         {
           "id": "side_legendary_regigigas_step_1",
-          "description_es": "Activa los seis pedestales de los gigantes."
+          "description_es": "Activa los seis pedestales de los gigantes.",
+          "completion_event": "objective_side_legendary_regigigas_side_legendary_regigigas_step_1_completed"
         },
         {
           "id": "side_legendary_regigigas_step_2",
-          "description_es": "Supera la prueba de fuerza y despierta a Regigigas."
+          "description_es": "Supera la prueba de fuerza y despierta a Regigigas.",
+          "completion_event": "objective_side_legendary_regigigas_side_legendary_regigigas_step_2_completed"
         }
       ],
       "rewards": [
@@ -4735,11 +4894,13 @@
       "objectives": [
         {
           "id": "side_legendary_solgaleo_step_1",
-          "description_es": "Investiga la anomalía del Ultraumbral."
+          "description_es": "Investiga la anomalía del Ultraumbral.",
+          "completion_event": "objective_side_legendary_solgaleo_side_legendary_solgaleo_step_1_completed"
         },
         {
           "id": "side_legendary_solgaleo_step_2",
-          "description_es": "Recupera la reliquia solar y supera el combate del altar."
+          "description_es": "Recupera la reliquia solar y supera el combate del altar.",
+          "completion_event": "objective_side_legendary_solgaleo_side_legendary_solgaleo_step_2_completed"
         }
       ],
       "rewards": [
@@ -4804,11 +4965,13 @@
       "objectives": [
         {
           "id": "side_legendary_lunala_step_1",
-          "description_es": "Investiga las señales nocturnas del Ultraumbral."
+          "description_es": "Investiga las señales nocturnas del Ultraumbral.",
+          "completion_event": "objective_side_legendary_lunala_side_legendary_lunala_step_1_completed"
         },
         {
           "id": "side_legendary_lunala_step_2",
-          "description_es": "Recupera la reliquia lunar y supera el combate del altar."
+          "description_es": "Recupera la reliquia lunar y supera el combate del altar.",
+          "completion_event": "objective_side_legendary_lunala_side_legendary_lunala_step_2_completed"
         }
       ],
       "rewards": [
@@ -4873,11 +5036,13 @@
       "objectives": [
         {
           "id": "side_legendary_xerneas_step_1",
-          "description_es": "Recupera tres semillas de energía vital."
+          "description_es": "Recupera tres semillas de energía vital.",
+          "completion_event": "objective_side_legendary_xerneas_side_legendary_xerneas_step_1_completed"
         },
         {
           "id": "side_legendary_xerneas_step_2",
-          "description_es": "Restaura el santuario y supera la prueba de Xerneas."
+          "description_es": "Restaura el santuario y supera la prueba de Xerneas.",
+          "completion_event": "objective_side_legendary_xerneas_side_legendary_xerneas_step_2_completed"
         }
       ],
       "rewards": [
@@ -4942,11 +5107,13 @@
       "objectives": [
         {
           "id": "side_legendary_yveltal_step_1",
-          "description_es": "Estabiliza los tres sellos del cráter."
+          "description_es": "Estabiliza los tres sellos del cráter.",
+          "completion_event": "objective_side_legendary_yveltal_side_legendary_yveltal_step_1_completed"
         },
         {
           "id": "side_legendary_yveltal_step_2",
-          "description_es": "Supera la prueba de Yveltal y sella la energía del ocaso."
+          "description_es": "Supera la prueba de Yveltal y sella la energía del ocaso.",
+          "completion_event": "objective_side_legendary_yveltal_side_legendary_yveltal_step_2_completed"
         }
       ],
       "rewards": [
@@ -5011,11 +5178,13 @@
       "objectives": [
         {
           "id": "side_legendary_cresselia_step_1",
-          "description_es": "Reúne los fragmentos de luz lunar."
+          "description_es": "Reúne los fragmentos de luz lunar.",
+          "completion_event": "objective_side_legendary_cresselia_side_legendary_cresselia_step_1_completed"
         },
         {
           "id": "side_legendary_cresselia_step_2",
-          "description_es": "Purifica el santuario y supera la prueba de Cresselia."
+          "description_es": "Purifica el santuario y supera la prueba de Cresselia.",
+          "completion_event": "objective_side_legendary_cresselia_side_legendary_cresselia_step_2_completed"
         }
       ],
       "rewards": [
