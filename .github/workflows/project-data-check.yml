@@ -49,6 +49,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_gba_visual_assets.py' -v
       - name: Validate expanded sprite inventory
         run: python tools/validate_gba_visual_assets.py
+      - name: Validate regional and Mega asset inventory
+        run: python tools/validate_regional_mega_assets.py
+      - name: Test regional and Mega asset inventory
+        run: python -m unittest discover -s tests -p 'test_regional_mega_assets.py' -v
       - name: Validate mega runtime contract
         run: python tools/mega_evolution_runtime.py --self-test
       - name: Test mega runtime contract
