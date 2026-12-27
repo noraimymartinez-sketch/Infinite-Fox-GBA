@@ -16,12 +16,14 @@ def build_expected(mapping):
         entries.append({"id":next_id,"symbol":item["proposed_custom_symbol"],"kind":"custom_base_species","key":item["species_key"],"base_species_symbol":None,"base_species_id":None})
         next_id+=1
     for item in mapping["regional_forms"]:
-        entries.append({"id":next_id,"symbol":"SPECIES_"+item["form_key"].upper()+"_IR","kind":"regional_form","key":item["form_key"],"base_species_symbol":item["base_species_symbol"],"base_species_id":item["base_species_id"]})
+        normalized_key=item["form_key"].removesuffix("_ir")
+        entries.append({"id":next_id,"symbol":"SPECIES_"+normalized_key.upper()+"_IR","kind":"regional_form","key":item["form_key"],"base_species_symbol":item["base_species_symbol"],"base_species_id":item["base_species_id"]})
         next_id+=1
     project_species={x["species_key"]:x for x in mapping["project_species"]}
     for item in mapping["special_forms"]:
         base= item.get("base_species_symbol") or project_species.get(item["species_key"],{}).get("proposed_custom_symbol")
-        entries.append({"id":next_id,"symbol":"SPECIES_"+item["form_key"].upper()+"_IR","kind":"awakening_form","key":item["form_key"],"base_species_symbol":base,"base_species_id":item.get("base_species_id")})
+        normalized_key=item["form_key"].removesuffix("_ir")
+        entries.append({"id":next_id,"symbol":"SPECIES_"+normalized_key.upper()+"_IR","kind":"awakening_form","key":item["form_key"],"base_species_symbol":base,"base_species_id":item.get("base_species_id")})
         next_id+=1
     for item in mapping["mega_forms"]:
         if not item.get("requires_custom_mega_species"):
