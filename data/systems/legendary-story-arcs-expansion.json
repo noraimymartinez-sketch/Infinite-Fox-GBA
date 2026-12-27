@@ -148,9 +148,9 @@
     {
       "quest_id": "side_legendary_eevee",
       "pokemon_name_es": "Eevee",
-      "region": "sevii_islands",
-      "location_key": "sevii_moon_garden",
-      "location_name_es": "Jardín de las Mareas",
+      "region": "alola",
+      "location_key": "alola_mist_garden",
+      "location_name_es": "Jardín de la Niebla",
       "relic_id": "PRISMA_EEVEE_PRIMORDIAL",
       "relic_name_es": "Prisma Primordial de Eevee",
       "species_id": "pokemon_eevee",
