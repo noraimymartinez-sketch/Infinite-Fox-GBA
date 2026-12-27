@@ -30,3 +30,8 @@ Las formas regionales propias, las especies convergentes y las Mega originales t
 5. compilación y pruebas en juego.
 
 tools/validate_upstream_species_symbol_map.py y su prueba automática comprueban que el mapa siga coincidiendo con los catálogos del proyecto. No descargan ni compilan el motor.
+
+
+## Asignación de IDs propuesta
+
+La siguiente etapa prepara 131 IDs candidatos, sin insertarlos todavía en C. Consulta [CUSTOM-SPECIES-ID-ALLOCATION.md](CUSTOM-SPECIES-ID-ALLOCATION.md) y el manifiesto [custom-species-id-allocation.json](../data/project/custom-species-id-allocation.json).
