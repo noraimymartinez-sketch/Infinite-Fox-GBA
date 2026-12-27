@@ -129,3 +129,10 @@ Se amplió la tabla de encuentros de Ruta 1 para representar especies de las gen
 Se añadió `data/systems/dexnav.json` como contrato de diseño del DexNav: índice de especies por ruta, generación, formas, rareza, vistos/capturados, búsqueda dirigida, rango de búsqueda y captura directa sin combate. La captura directa requiere y consume un objeto, tiene probabilidad limitada y puede fallar; no se garantiza una captura.
 
 Se añadieron `tools/validate_dexnav.py`, seis pruebas y un paso de CI. Todo permanece `design_only`: todavía no existe interfaz DexNav, búsqueda en tiempo real ni captura directa dentro del motor GBA. La integración requiere conectar las tablas reales de encuentros, datos de captura, inventario, interfaz y guardado, además de pruebas en emulador.
+
+
+## Prototipo de reglas DexNav (2026-12-27)
+
+Se añadió `tools/dexnav_rules.py` como prototipo Python ejecutable e independiente del motor. Construye un índice por ruta a partir de tablas de encuentros, conserva metadatos de formas y horario, incrementa el rango de búsqueda hasta 10 y calcula una probabilidad de captura directa limitada al 85 %. La fórmula de diseño es 30 % base + 5 puntos por rango + hasta 5 puntos por cadena. Cada intento consume un objeto; una captura puede tener éxito, fallar o provocar la huida del objetivo y romper la cadena. Las tiradas aleatorias se inyectan como valores para permitir pruebas deterministas.
+
+Se añadieron diez pruebas de reglas y un paso específico de CI. Este prototipo valida la lógica de datos y probabilidades, pero no está enlazado a menús, inventario, encuentros ni guardado del motor GBA; no se presenta como función ya jugable.
