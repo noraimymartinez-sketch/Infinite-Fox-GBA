@@ -242,6 +242,246 @@
       "boss_activation": "automatic_on_boss_intro",
       "visual_asset_key": "dracosmico_supreme",
       "animation_set_key": "anim_awakening_dracosmico"
+    },
+    {
+      "form_key": "awakening_uxie",
+      "species_key": "pokemon_uxie",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Primordial del Conocimiento",
+      "types": [
+        "psychic"
+      ],
+      "base_stats": {
+        "hp": 90,
+        "attack": 80,
+        "defense": 155,
+        "sp_attack": 100,
+        "sp_defense": 155,
+        "speed": 105
+      },
+      "ability_id": "memory_aegis",
+      "signature_move_id": "memoria_infinita",
+      "awakening_item_id": "RELIQUIA_MEMORIA",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "awakening_uxie_sprite",
+      "animation_set_key": "anim_awakening_uxie"
+    },
+    {
+      "form_key": "awakening_mesprit",
+      "species_key": "pokemon_mesprit",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Primordial del Vínculo",
+      "types": [
+        "psychic"
+      ],
+      "base_stats": {
+        "hp": 100,
+        "attack": 115,
+        "defense": 115,
+        "sp_attack": 115,
+        "sp_defense": 115,
+        "speed": 90
+      },
+      "ability_id": "empathy_wave",
+      "signature_move_id": "pulso_empatico",
+      "awakening_item_id": "RELIQUIA_EMOCION",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "awakening_mesprit_sprite",
+      "animation_set_key": "anim_awakening_mesprit"
+    },
+    {
+      "form_key": "awakening_azelf",
+      "species_key": "pokemon_azelf",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Primordial de la Voluntad",
+      "types": [
+        "psychic"
+      ],
+      "base_stats": {
+        "hp": 85,
+        "attack": 145,
+        "defense": 85,
+        "sp_attack": 145,
+        "sp_defense": 85,
+        "speed": 135
+      },
+      "ability_id": "willpower_drive",
+      "signature_move_id": "voluntad_primordial",
+      "awakening_item_id": "RELIQUIA_VOLUNTAD",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "awakening_azelf_sprite",
+      "animation_set_key": "anim_awakening_azelf"
+    },
+    {
+      "form_key": "awakening_arceus",
+      "species_key": "pokemon_arceus",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Trascendente del Origen",
+      "types": [
+        "normal"
+      ],
+      "base_stats": {
+        "hp": 130,
+        "attack": 130,
+        "defense": 130,
+        "sp_attack": 130,
+        "sp_defense": 130,
+        "speed": 130
+      },
+      "ability_id": "origin_matrix",
+      "signature_move_id": "juicio_del_origen",
+      "awakening_item_id": "PLACA_DEL_PRIMER_ORIGEN",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "awakening_arceus_sprite",
+      "animation_set_key": "anim_awakening_arceus"
+    },
+    {
+      "form_key": "awakening_marshadow",
+      "species_key": "pokemon_marshadow",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Primordial Umbría",
+      "types": [
+        "fighting"
+      ],
+      "base_stats": {
+        "hp": 100,
+        "attack": 145,
+        "defense": 95,
+        "sp_attack": 100,
+        "sp_defense": 100,
+        "speed": 140
+      },
+      "ability_id": "astral_shadow",
+      "signature_move_id": "sombra_del_olvido",
+      "awakening_item_id": "NUCLEO_SOMBRA_ASTRAL",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "awakening_marshadow_sprite",
+      "animation_set_key": "anim_awakening_marshadow"
+    },
+    {
+      "form_key": "awakening_dragonite",
+      "species_key": "pokemon_dragonite",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Dragonite Eón",
+      "types": [
+        "dragon"
+      ],
+      "base_stats": {
+        "hp": 105,
+        "attack": 155,
+        "defense": 110,
+        "sp_attack": 120,
+        "sp_defense": 110,
+        "speed": 100
+      },
+      "ability_id": "eon_ancestry",
+      "signature_move_id": "aliento_eon",
+      "awakening_item_id": "RELIQUIA_ESCAMA_EON",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "awakening_dragonite_sprite",
+      "animation_set_key": "anim_awakening_dragonite"
+    },
+    {
+      "form_key": "awakening_tyranitar",
+      "species_key": "pokemon_tyranitar",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Tyranitar Colosal",
+      "types": [
+        "rock"
+      ],
+      "base_stats": {
+        "hp": 115,
+        "attack": 155,
+        "defense": 135,
+        "sp_attack": 105,
+        "sp_defense": 125,
+        "speed": 75
+      },
+      "ability_id": "tectonic_heart",
+      "signature_move_id": "fractura_tectonica",
+      "awakening_item_id": "CORAZON_TECTONICO",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "awakening_tyranitar_sprite",
+      "animation_set_key": "anim_awakening_tyranitar"
+    },
+    {
+      "form_key": "awakening_gardevoir",
+      "species_key": "pokemon_gardevoir",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Gardevoir Astral",
+      "types": [
+        "psychic"
+      ],
+      "base_stats": {
+        "hp": 90,
+        "attack": 85,
+        "defense": 90,
+        "sp_attack": 145,
+        "sp_defense": 135,
+        "speed": 100
+      },
+      "ability_id": "astral_guardian",
+      "signature_move_id": "destello_astral",
+      "awakening_item_id": "LAGRIMA_ASTRAL",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "awakening_gardevoir_sprite",
+      "animation_set_key": "anim_awakening_gardevoir"
+    },
+    {
+      "form_key": "awakening_pikachu_legendary",
+      "species_key": "pokemon_pikachu_legendary",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Pikachu Legendario",
+      "types": [
+        "electric"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 110,
+        "defense": 80,
+        "sp_attack": 110,
+        "sp_defense": 90,
+        "speed": 155
+      },
+      "ability_id": "eternal_thunder",
+      "signature_move_id": "trueno_eterno",
+      "awakening_item_id": "INSIGNIA_TRUENO_ETERNAL",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "awakening_pikachu_legendary_sprite",
+      "animation_set_key": "anim_awakening_pikachu_legendary"
+    },
+    {
+      "form_key": "awakening_eevee",
+      "species_key": "pokemon_eevee",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Eevee Primordial",
+      "types": [
+        "normal"
+      ],
+      "base_stats": {
+        "hp": 100,
+        "attack": 100,
+        "defense": 100,
+        "sp_attack": 100,
+        "sp_defense": 100,
+        "speed": 100
+      },
+      "ability_id": "primal_adaptability",
+      "signature_move_id": "prisma_primordial",
+      "awakening_item_id": "PRISMA_EEVEE_PRIMORDIAL",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "awakening_eevee_sprite",
+      "animation_set_key": "anim_awakening_eevee"
     }
   ]
 }
