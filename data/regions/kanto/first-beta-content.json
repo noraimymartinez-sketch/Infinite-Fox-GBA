@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "project": "Pokemon Infinite Regions",
+  "beta": "Kanto foundation",
+  "status": "content_contract_pending_map_and_script_engine_registration",
+  "region": "KANTO",
+  "starting_location": "MAP_PALLET_TOWN",
+  "campaign_flow": [
+    "Pallet Town: player home and introductory dialogue",
+    "Pallet Town: meet Professor Oak",
+    "Professor Oak's Lab: choose the first partner Pokemon",
+    "Pallet Town: receive Pokedex and Pokeballs",
+    "Route 1: first trainer encounters",
+    "Viridian City: first Pokemon Center and Mart access"
+  ],
+  "pallet_town_events": [
+    {
+      "id": "IR_PALLET_EVENT_START",
+      "trigger": "new_game_entry",
+      "action": "initialize Kanto campaign flags and show original opening dialogue"
+    },
+    {
+      "id": "IR_PALLET_EVENT_MOM",
+      "trigger": "talk_to_mother",
+      "action": "heal party and explain save/region travel basics"
+    },
+    {
+      "id": "IR_PALLET_EVENT_OAK",
+      "trigger": "enter_north_exit_before_starter",
+      "action": "Professor Oak stops the player and escorts them to the lab"
+    },
+    {
+      "id": "IR_PALLET_EVENT_STARTER",
+      "trigger": "interact_with_starter_podium",
+      "action": "offer one of the three Kanto starter species and persist starter selection"
+    },
+    {
+      "id": "IR_PALLET_EVENT_POKEDEX",
+      "trigger": "after_starter_selection",
+      "action": "Oak grants Pokedex and unlocks Route 1 progression"
+    },
+    {
+      "id": "IR_PALLET_EVENT_TRAVEL_GUIDE",
+      "trigger": "talk_to_region_guide",
+      "action": "show only unlocked regions; call guarded travel preparation for configured destinations"
+    },
+    {
+      "id": "IR_PALLET_EVENT_SIGN",
+      "trigger": "read_town_signs",
+      "action": "display original Pallet Town and Route 1 sign text"
+    }
+  ],
+  "route_1_trainers": [
+    {
+      "id": "TRAINER_TOMAS_KANTO_ROUTE1",
+      "display_name": "Tomás",
+      "class": "Youngster",
+      "party": [
+        {
+          "species": "Pidgey",
+          "level": 4,
+          "ivs": [
+            31,
+            31,
+            31,
+            31,
+            31,
+            31
+          ]
+        }
+      ],
+      "placement_status": "trainer_party_added_to_upstream_trainer_catalog; map_object_pending"
+    },
+    {
+      "id": "TRAINER_MIGUEL_KANTO_ROUTE1",
+      "display_name": "Miguel",
+      "class": "School Kid",
+      "party": [
+        {
+          "species": "Rattata",
+          "level": 4,
+          "ivs": [
+            31,
+            31,
+            31,
+            31,
+            31,
+            31
+          ]
+        }
+      ],
+      "placement_status": "trainer_party_added_to_upstream_trainer_catalog; map_object_pending"
+    }
+  ],
+  "travel_rules": {
+    "starting_region": "KANTO",
+    "initially_unlocked": [
+      "KANTO"
+    ],
+    "requires_region_unlocked": true,
+    "destination_map_and_warp_must_be_configured": true,
+    "c_api": "InfiniteRegions_PrepareTravel(region, mapGroup, mapNum, warpId)",
+    "api_behavior": "validates unlock, stores current region in SaveBlock3 and sets the standard Emerald warp destination; the caller's field script performs the transition",
+    "destinations": {
+      "KANTO": "MAP_PALLET_TOWN",
+      "JOHTO": null,
+      "HOENN": null,
+      "SEVII": null,
+      "SINNOH": null,
+      "UNOVA": null,
+      "KALOS": null,
+      "ALOLA": null
+    }
+  },
+  "implementation_gates": [
+    "SaveBlock3 persistence must pass a clean compile and save/load emulator test.",
+    "Pallet Town and Route 1 map headers, layouts, event scripts, and map-group registration are not yet included in the beta patch series.",
+    "The two trainer parties are defined in the engine trainer catalog but are not yet attached to Route 1 map objects.",
+    "A local compatible Emerald base ROM and verified SHA-256 are required to create the user's BPS."
+  ]
+}
