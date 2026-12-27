@@ -9,7 +9,8 @@ PLAN = ROOT / "data/regions/legendary-expeditions-plan.json"
 EXPECTED = {
     "articuno", "zapdos", "moltres", "mew", "lugia", "ho_oh", "raikou",
     "entei", "suicune", "celebi", "regirock", "regice", "registeel",
-    "latias", "latios", "jirachi", "deoxys", "groudon", "kyogre", "rayquaza"
+    "latias", "latios", "jirachi", "deoxys", "groudon", "kyogre", "rayquaza",
+    "regigigas", "solgaleo", "lunala", "xerneas", "yveltal", "cresselia"
 }
 def validate(journal, plan):
     errors = []
