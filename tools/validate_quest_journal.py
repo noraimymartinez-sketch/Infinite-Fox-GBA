@@ -54,6 +54,18 @@ def validate(data: Any) -> list[str]:
             errors.append(f"{oid}: prerequisites must be a list")
         if not isinstance(objective.get("completion_event"), str) or not objective["completion_event"]:
             errors.append(f"{oid}: completion_event is required")
+        activation = objective.get("activation")
+        if not isinstance(activation, dict):
+            errors.append(f"{oid}: explicit activation contract is required")
+        else:
+            required = ("policy", "unlock_event", "required_completed_objectives", "activation_event", "activation_type", "start_location_key", "start_interaction", "availability_state", "completion_event", "persistence", "duplicate_policy")
+            for key in required:
+                if not activation.get(key):
+                    errors.append(f"{oid}: activation.{key} is required")
+            if activation.get("required_completed_objectives") != (objective.get("prerequisites") or []):
+                errors.append(f"{oid}: activation prerequisites must exactly match objective prerequisites")
+            if activation.get("completion_event") != objective.get("completion_event"):
+                errors.append(f"{oid}: activation completion event must match completion_event")
     for i, quest in enumerate(quests):
         if not isinstance(quest, dict):
             errors.append(f"side_quests[{i}] must be an object")
@@ -93,6 +105,24 @@ def validate(data: Any) -> list[str]:
                         errors.append(f"{qid}: Pokémon rewards need project_species_id and form_id")
                     if reward.get("exclusive_to_side_quest") is not True:
                         errors.append(f"{qid}: special Pokémon rewards must be side-quest exclusive")
+        activation = quest.get("activation")
+        if not isinstance(activation, dict):
+            errors.append(f"{qid}: explicit activation contract is required")
+        else:
+            required = ("policy", "unlock_event", "required_completed_objectives", "activation_event", "activation_type", "start_location_key", "start_interaction", "availability_state", "objectives_start_policy", "completion_event", "persistence", "duplicate_policy")
+            for key in required:
+                if not activation.get(key):
+                    errors.append(f"{qid}: activation.{key} is required")
+            if activation.get("required_completed_objectives") != prerequisites:
+                errors.append(f"{qid}: activation prerequisites must exactly match quest prerequisites")
+            if activation.get("start_location_key") != quest.get("location_key"):
+                errors.append(f"{qid}: activation start location must match location_key")
+            if activation.get("completion_event") != f"complete_{qid}":
+                errors.append(f"{qid}: activation completion event must be stable and quest-specific")
+            if quest.get("category") == "legendary":
+                for key in ("additional_gate", "boss_start_event", "boss_form_activation", "boss_form_duration", "capture_policy"):
+                    if not activation.get(key):
+                        errors.append(f"{qid}: legendary activation.{key} is required")
         if quest.get("repeatable") is not False:
             errors.append(f"{qid}: unique Pokémon rewards require non-repeatable quests")
     rules = data.get("reward_rules", {})
