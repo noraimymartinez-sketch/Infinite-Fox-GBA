@@ -11,7 +11,7 @@ SPEC.loader.exec_module(MODULE)
 REGIONS = ["kanto","johto","hoenn","sevii_islands","sinnoh","unova","kalos","alola"]
 VALID = {"schema_version":1,"status":"design_only_not_engine_integrated","archetypes":[
  {"id":f"trainer_{r}_{i}","region":r,"name_es":f"Especialista {r} {i}","identity_es":"Identidad propia","battle_role":"support","difficulty_tier":"mid_game","unlock_gate":"after_region_access","signature_props":["objeto_a"],"ai_plan_es":"Plan táctico","team_rules":{"battle_phenomenon":"only_if_unlocked_by_player_and_compatible"}}
- for r in REGIONS for i in range(8)
+ for r in REGIONS for i in range(12)
 ]}
 
 class TrainerArchetypeTests(unittest.TestCase):
@@ -20,12 +20,12 @@ class TrainerArchetypeTests(unittest.TestCase):
     def test_rejects_missing_region(self):
         bad = {"schema_version":1,"status":"design_only_not_engine_integrated","archetypes":[x for x in VALID["archetypes"] if x["region"]!="alola"]}
         self.assertTrue(any("all eight regions" in e for e in MODULE.validate(bad)))
-    def test_rejects_region_below_eight_archetypes(self):
-        bad = {"schema_version":1,"status":"design_only_not_engine_integrated","archetypes":[x for x in VALID["archetypes"] if not (x["region"]=="alola" and x["id"].endswith("_7"))]}
-        self.assertTrue(any("alola must have at least 8" in e for e in MODULE.validate(bad)))
-    def test_rejects_catalog_below_64(self):
+    def test_rejects_region_below_twelve_archetypes(self):
+        bad = {"schema_version":1,"status":"design_only_not_engine_integrated","archetypes":[x for x in VALID["archetypes"] if not (x["region"]=="alola" and x["id"].endswith("_11"))]}
+        self.assertTrue(any("alola must have at least 12" in e for e in MODULE.validate(bad)))
+    def test_rejects_catalog_below_96(self):
         bad = {"schema_version":1,"status":"design_only_not_engine_integrated","archetypes":VALID["archetypes"][:-1]}
-        self.assertTrue(any("at least 64" in e for e in MODULE.validate(bad)))
+        self.assertTrue(any("at least 96" in e for e in MODULE.validate(bad)))
     def test_rejects_duplicate_id(self):
         bad = {"schema_version":1,"status":"design_only_not_engine_integrated","archetypes":[dict(x) for x in VALID["archetypes"]]}
         bad["archetypes"][1]["id"] = bad["archetypes"][0]["id"]
