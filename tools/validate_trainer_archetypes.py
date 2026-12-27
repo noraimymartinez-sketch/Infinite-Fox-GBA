@@ -53,12 +53,12 @@ def validate(data: Any) -> list[str]:
             errors.append(f"{p} must enforce player-unlocked compatible battle phenomena")
     if not REGIONS.issubset(regions):
         errors.append("trainer archetypes must cover all eight regions")
-    if len(entries) < 64:
-        errors.append("at least 64 distinct archetypes are required")
+    if len(entries) < 96:
+        errors.append("at least 96 distinct archetypes are required")
     for region in sorted(REGIONS):
         count = sum(1 for item in entries if isinstance(item, dict) and item.get("region") == region)
-        if count < 8:
-            errors.append(f"{region} must have at least 8 distinct archetypes (found {count})")
+        if count < 12:
+            errors.append(f"{region} must have at least 12 distinct archetypes (found {count})")
     return errors
 
 def main() -> None:
