@@ -35,14 +35,22 @@ EXPECTED="2821e2c716f1052d1b58e3e8180cd43a30b8b103"
 [[ -d "$UPSTREAM_DIR/.git" ]] || { echo "ERROR: Prepare upstream first with bash tools/prepare_upstream.sh." >&2; exit 1; }
 ACTUAL="$(git -C "$UPSTREAM_DIR" rev-parse HEAD)"
 [[ "$ACTUAL" == "$EXPECTED" ]] || { echo "ERROR: Wrong upstream commit: $ACTUAL" >&2; exit 1; }
+TMP_ROOT="$(mktemp -d)"
+WORKTREE_DIR="$TMP_ROOT/upstream"
+cleanup() {
+  git -C "$UPSTREAM_DIR" worktree remove --force "$WORKTREE_DIR" >/dev/null 2>&1 || true
+  rm -rf "$TMP_ROOT"
+}
+trap cleanup EXIT
+git -C "$UPSTREAM_DIR" worktree add --detach "$WORKTREE_DIR" "$EXPECTED"
 for patch in "${PATCHES[@]}"; do
  PATCH_PATH="$ROOT/patches/beta/$patch"
  [[ -f "$PATCH_PATH" ]] || { echo "ERROR: Missing listed patch: $PATCH_PATH" >&2; exit 1; }
- git -C "$UPSTREAM_DIR" apply --check "$PATCH_PATH"
- git -C "$UPSTREAM_DIR" apply "$PATCH_PATH"
+ git -C "$WORKTREE_DIR" apply --check "$PATCH_PATH"
+ git -C "$WORKTREE_DIR" apply "$PATCH_PATH"
 done
-make -C "$UPSTREAM_DIR" -j"$JOBS"
-TARGET="$UPSTREAM_DIR/pokeemerald.gba"
+make -C "$WORKTREE_DIR" -j"$JOBS"
+TARGET="$WORKTREE_DIR/pokeemerald.gba"
 [[ -s "$TARGET" ]] || { echo "ERROR: Build did not produce pokeemerald.gba." >&2; exit 1; }
 mkdir -p "$(dirname "$OUTPUT")"
 python3 "$ROOT/tools/create_bps_patch.py" --source "$BASE_ROM" --target "$TARGET" --output "$OUTPUT"
