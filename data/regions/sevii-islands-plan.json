@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "region_id": "sevii_islands",
+  "display_name_es": "Islas Sete",
+  "region_type": "postgame_archipelago",
+  "implementation_status": "design_only",
+  "unlock": {
+    "story_objective": "main_kanto_league",
+    "event": "sevii_islands_expedition_complete",
+    "transport": "ferry_from_kanto"
+  },
+  "design_rules": {
+    "seven_major_islands": true,
+    "distinct_habitats": true,
+    "optional_content_never_blocks_main_campaign": true,
+    "rocket_remnant_arc_is_separate": true,
+    "rare_mega_stones_are_optional_rewards": true
+  },
+  "islands": [
+    {
+      "id": "one_island",
+      "name_es": "Isla 1",
+      "identity_es": "Puerto, faro y costa termal",
+      "areas": [
+        "puerto",
+        "centro_pokemon",
+        "faro",
+        "costa_termal"
+      ],
+      "quest_ids": [
+        "side_sevii_one_island_lighthouse"
+      ],
+      "habitats": [
+        "coastal",
+        "volcanic_spring"
+      ],
+      "unlock": "sevii_islands_expedition_complete"
+    },
+    {
+      "id": "two_island",
+      "name_es": "Isla 2",
+      "identity_es": "Pueblo comercial y artesanos",
+      "areas": [
+        "pueblo",
+        "mercado",
+        "casa_de_juegos",
+        "sendero_del_cabo"
+      ],
+      "quest_ids": [
+        "side_sevii_two_island_artisan"
+      ],
+      "habitats": [
+        "coastal",
+        "grassland"
+      ],
+      "unlock": "sevii_islands_expedition_complete"
+    },
+    {
+      "id": "three_island",
+      "name_es": "Isla 3",
+      "identity_es": "Bosque, praderas y asentamiento rural",
+      "areas": [
+        "pueblo",
+        "bosque",
+        "prado",
+        "sendero_del_bosque"
+      ],
+      "quest_ids": [
+        "side_sevii_three_island_forest",
+        "side_sevii_mega_pinsir",
+        "side_sevii_berry_forest"
+      ],
+      "habitats": [
+        "forest",
+        "grassland",
+        "cave"
+      ],
+      "unlock": "sevii_islands_expedition_complete"
+    },
+    {
+      "id": "four_island",
+      "name_es": "Isla 4",
+      "identity_es": "Caverna helada y refugio de investigadores",
+      "areas": [
+        "pueblo",
+        "cascada",
+        "caverna_helada",
+        "lago_glaciar"
+      ],
+      "quest_ids": [
+        "side_sevii_four_island_ice_cavern",
+        "side_sevii_four_island_mega_ninetales"
+      ],
+      "habitats": [
+        "ice_cave",
+        "mountain",
+        "lake"
+      ],
+      "unlock": "sevii_islands_expedition_complete"
+    },
+    {
+      "id": "five_island",
+      "name_es": "Isla 5",
+      "identity_es": "Prados, pilares conmemorativos y costa",
+      "areas": [
+        "prado",
+        "almacen_costero",
+        "pilares_conmemorativos",
+        "cala"
+      ],
+      "quest_ids": [
+        "side_sevii_five_island_meadow",
+        "side_sevii_five_island_mega_butterfree"
+      ],
+      "habitats": [
+        "meadow",
+        "coastal",
+        "ruins"
+      ],
+      "unlock": "sevii_islands_expedition_complete"
+    },
+    {
+      "id": "six_island",
+      "name_es": "Isla 6",
+      "identity_es": "Ruinas antiguas, matorral y laberintos",
+      "areas": [
+        "matorral_patron",
+        "ruinas",
+        "cueva_punteada",
+        "rancho_antiguo"
+      ],
+      "quest_ids": [
+        "side_sevii_six_island_ruins",
+        "side_sevii_six_island_mega_marowak",
+        "side_sevii_dotted_hole",
+        "side_sevii_mega_tauros",
+        "side_sevii_water_labyrinth"
+      ],
+      "habitats": [
+        "ruins",
+        "forest",
+        "cave"
+      ],
+      "unlock": "sevii_islands_expedition_complete"
+    },
+    {
+      "id": "seven_island",
+      "name_es": "Isla 7",
+      "identity_es": "Valle antiguo, torre de entrenadores y restos Rocket",
+      "areas": [
+        "valle_antiguo",
+        "almacen_rocket",
+        "torre_entrenadores",
+        "centro_de_comunicaciones"
+      ],
+      "quest_ids": [
+        "side_sevii_seven_island_rocket_cache",
+        "side_sevii_seven_island_mega_aerodactyl",
+        "side_sevii_rocket_remnant_leader",
+        "side_sevii_trainer_tower",
+        "side_sevii_legendary_shrine"
+      ],
+      "habitats": [
+        "ancient_valley",
+        "mountain",
+        "cave"
+      ],
+      "unlock": "sevii_rocket_remnants_defeated"
+    }
+  ],
+  "additional_locations": [
+    {
+      "id": "dotted_hole",
+      "name_es": "Cueva Punteada",
+      "island": "six_island",
+      "quest_ids": [
+        "side_sevii_dotted_hole"
+      ]
+    },
+    {
+      "id": "berry_forest",
+      "name_es": "Bosque Baya",
+      "island": "three_island",
+      "quest_ids": [
+        "side_sevii_berry_forest"
+      ]
+    },
+    {
+      "id": "water_labyrinth",
+      "name_es": "Laberinto Acuático",
+      "island": "six_island",
+      "quest_ids": [
+        "side_sevii_water_labyrinth"
+      ]
+    },
+    {
+      "id": "faraway_shrine",
+      "name_es": "Santuario de Isla Lejana",
+      "island": "seven_island",
+      "quest_ids": [
+        "side_sevii_legendary_shrine"
+      ]
+    }
+  ],
+  "campaign_arcs": [
+    {
+      "id": "sevii_exploration",
+      "name_es": "Exploración del archipiélago",
+      "objective": "main_sevii_islands",
+      "quest_count": 16
+    },
+    {
+      "id": "sevii_rocket_remnants",
+      "name_es": "Los últimos ecos del Team Rocket",
+      "objective": "main_sevii_rocket_remnants",
+      "quest_count": 2
+    }
+  ],
+  "integration_notes_es": [
+    "Plan de contenido: todavía no son mapas compilados de GBA.",
+    "Cada zona necesitará mapas, conexiones, encuentros, scripts y pruebas propias.",
+    "Las misiones opcionales tienen recompensas explícitas y no bloquean la campaña principal."
+  ]
+}
