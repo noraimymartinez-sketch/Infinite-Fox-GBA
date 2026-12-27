@@ -56,3 +56,10 @@ La ejecución experimental 52053047545 terminó fallando en el enlazador. Los sc
 La causa es la selección condicional de include/constants/vars.h: Emerald y FRLG cargan conjuntos de variables distintos. No se debe incluir el conjunto FRLG sin auditar colisiones de IDs, capacidad del guardado y semántica de cada escena. El próximo paso es diseñar un espacio híbrido no solapado o reducir el prototipo a una localidad con eventos propios. Ver docs/HYBRID-VARIABLE-ARCHITECTURE.md.
 
 La validación de datos más reciente, ejecución 52053781650, terminó correctamente con 107 pruebas automatizadas. Los validadores específicos de Kanto, Johto y Hoenn se ejecutaron satisfactoriamente. Esto valida documentos y herramientas, no el contenido jugable.
+
+
+## Contrato de estado regional aislado (2026-12-27)
+
+Se añadió `data/project/kanto-state.schema.json`, un ejemplo versionado `data/project/regional-event-state.example.json` y el validador `tools/validate_regional_event_state.py`. El contrato separa los indicadores lógicos de Kanto, Johto y Hoenn en registros distintos, usa claves nombradas y rechaza campos que pudieran introducir offsets/variables globales ajenas. Se añadieron pruebas unitarias y un paso de CI.
+
+Esto es una estructura de datos y una validación previa: todavía no está conectada al sistema de guardado del motor, no realiza migraciones de partidas y no demuestra persistencia en emulador. No debe utilizarse como formato de guardado final hasta implementar y probar su serialización/migración dentro del motor.
