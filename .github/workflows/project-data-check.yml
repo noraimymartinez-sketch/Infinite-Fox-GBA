@@ -43,6 +43,10 @@ jobs:
           python-version: "3.12"
       - name: Validate project configuration
         run: python tools/validate_project_data.py
+      - name: Validate engine integration map
+        run: python tools/validate_engine_integration_map.py
+      - name: Test engine integration map
+        run: python -m unittest discover -s tests -p 'test_engine_integration_map.py' -v
       - name: Validate GBA visual asset profiles
         run: python tools/validate_gba_visual_assets.py
       - name: Test GBA visual asset profiles
