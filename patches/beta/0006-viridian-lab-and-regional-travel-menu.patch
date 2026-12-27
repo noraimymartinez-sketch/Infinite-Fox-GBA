@@ -31,7 +31,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
  #include "global.h"
  #include "infinite_regions/region_state.h"
  #include "overworld.h"
-+#include "script.h"
++#include "event_data.h"
  
  #define INFINITE_REGIONS_SAVE_MAGIC 0x4952
 @@ -109,2 +110,19 @@
