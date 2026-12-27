@@ -196,3 +196,10 @@ Los nombres y enlaces de catálogo se validan mediante GitHub Actions. Estos ele
 Se corrigió la normalización de símbolos de formas para evitar sufijos repetidos, se regeneró la asignación propuesta de 131 IDs y se añadió `tools/render_custom_species_enum.py`. El generador produce `data/project/species-custom-enum.proposal.inc`, un fragmento C de revisión con los IDs 1573–1703 y `SPECIES_CUSTOM_END = 1704`. Se añadieron cuatro pruebas y comprobación de vigencia en CI. La ejecución `52150024452` terminó correctamente; las 255 pruebas automatizadas pasaron y los pasos del generador/propuesta también.
 
 **No es integración del motor:** el fragmento no está incluido por ningún archivo C y no hay todavía entradas `SpeciesInfo`, learnsets, gráficos finales ni tablas de formas. Se mantiene como propuesta hasta completar esos datos y compilar un checkout de trabajo modificado.
+
+
+## Auditoría de preparación de SpeciesInfo (2026-12-27)
+
+Se examinó el esquema C de `SpeciesInfo` y se cruzó con los catálogos de especies, habilidades y movimientos. El catálogo tiene 49 especies con identidad, tipos, habilidades y seis estadísticas completas; no hay IDs de Pokédex repetidos ni estadísticas incompletas. El proyecto tiene 59 habilidades y 17 movimientos. Se identificaron siete habilidades usadas que no existen en el enum upstream y 14 descripciones de Pokédex ausentes. También faltan metadatos de compilación uniformes, learnsets por especie, referencias de gráficos finales y los comportamientos C de las habilidades nuevas. El informe `docs/SPECIES-C-READINESS-AUDIT.md` detalla los bloqueos y el orden recomendado.
+
+**Límite:** no se generaron inicializadores `SpeciesInfo` porque faltan datos obligatorios; no se añadió código de motor ni se compiló una ROM modificada.
