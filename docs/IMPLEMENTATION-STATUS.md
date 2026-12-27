@@ -88,3 +88,9 @@ Esto es el primer contrato de eventos aislados para una localidad, no una escena
 Se añadió `tools/simulate_kanto_locality.py` y seis pruebas para simular la secuencia del primer mapa sobre el contrato JSON regional. La simulación comprueba que no se pueda saltar directamente a la elección del inicial, que los eventos se completen en orden, que el progreso Kanto sobreviva a un ciclo JSON de guardado/carga y que Johto/Hoenn permanezcan intactos. El workflow de CI ejecuta esta simulación.
 
 **Límite importante:** es una simulación de datos Python; no usa el motor, no modifica una partida GBA y no demuestra persistencia real en el archivo de guardado de Emerald. Esa integración requiere código C en el checkout upstream, selección de una estructura/espacio de guardado seguro, migración versionada y pruebas en emulador.
+
+## Verificación de la simulación y auditoría del guardado (2026-12-27)
+
+La ejecución CI `52055873339` completó correctamente con 144 pruebas. El log confirma tanto `Kanto Pallet Town event plan: OK` como `Kanto event-state simulation: OK`. La simulación es JSON/Python, no persistencia dentro de una ROM.
+
+Se amplió `docs/KANTO-ISOLATED-EVENT-STATE.md` con la auditoría del sistema SaveBlock3 del upstream fijado: fragmentos de 116 bytes, máximo estructural de 1.624 bytes y aserción de tamaño en compilación. El espacio libre real sigue sin medirse con la configuración final; no se ha cambiado todavía el formato de guardado del motor.
