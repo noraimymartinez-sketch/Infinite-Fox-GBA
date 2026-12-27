@@ -20,7 +20,8 @@
     "custom_mega_targets_required": 53,
     "special_base_species_resolved_upstream": 15,
     "special_base_species_resolved_in_project": 17,
-    "mega_project_species_references_missing": 1
+    "mega_project_species_references_missing": 1,
+    "custom_species_registrations_required": 30
   },
   "regional_forms": [
     {
@@ -1400,7 +1401,8 @@
       "requires_custom_base_species": true,
       "requires_custom_mega_species": true,
       "project_species_record_exists": true,
-      "missing_project_species_record": false
+      "missing_project_species_record": false,
+      "custom_base_species_symbol": "SPECIES_MOSSLING"
     },
     {
       "form_id": "mega_horizon_wyrm_ir",
@@ -1414,7 +1416,8 @@
       "requires_custom_base_species": true,
       "requires_custom_mega_species": true,
       "project_species_record_exists": false,
-      "missing_project_species_record": true
+      "missing_project_species_record": true,
+      "custom_base_species_symbol": null
     },
     {
       "form_id": "mega_magearna_original_color",
