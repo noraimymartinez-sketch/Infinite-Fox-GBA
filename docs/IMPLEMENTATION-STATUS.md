@@ -10,7 +10,7 @@ Este archivo diferencia lo que está realmente guardado en el repositorio de lo 
 | IV perfectos | Especificación | Falta implementar inicialización en todos los generadores |
 | Catálogos Pokémon/movimientos/habilidades/formas | Esquemas y catálogos vacíos | Poblar y validar con fuentes y permisos adecuados |
 | Regiones Kanto/Johto/Hoenn | Configuración y validador | Falta integrar progresión al motor |
-| Progresión regional | Borrador general validado; recorrido de los ocho gimnasios de Kanto definido y validado automáticamente | `data/regions/progression-plan.json`, `data/regions/kanto-route-plan.json`, `tools/validate_kanto_route_plan.py`; falta integrar mapas, conexiones, eventos y pruebas en juego |
+| Progresión regional | Rutas de diseño para los ocho gimnasios de Kanto, Johto y Hoenn; validadores automáticos y pruebas de progresión añadidos | `data/regions/*-route-plan.json`, `tools/validate_*_route_plan.py`; los workflows comprueban los tres planes. Falta integrar mapas, conexiones, eventos, equipos y pruebas dentro del juego |
 | Mapas Kanto upstream | Auditor estático y prototipo de modo híbrido añadidos | `tools/audit_hybrid_map_assets.py` revisa mapas/layouts/conexiones/warps; `tools/prepare_hybrid_mapjson.py` parchea el generador solo en el checkout externo; compilación experimental pendiente |
 | Motor upstream | Compilación limpia del upstream fijado confirmada por GitHub Actions | `pokeemerald.gba` generado y verificado; SHA-256 `583d23dd3a6d11f49e4d0506eefc61115c411e271c89fd74041a46c3cb507496`; es el motor original sin cambios de Infinite Regions |
 | Traducción española | Objetivo definido | Falta traducir y probar textos del juego |
@@ -40,3 +40,10 @@ La compilación híbrida `52052171214` ya completó la instalación, clonación 
 Se añadió `tools/create_bps_patch.py`, un generador BPS1 determinista con acciones SourceRead/TargetRead y CRC32 de origen, destino y parche. Se añadieron pruebas de ida y vuelta con un decodificador de prueba y comprobaciones de codificación variable; las comprobaciones sintéticas locales pasaron. El workflow de validación ahora comprueba también la CLI del generador. Esto prepara el último paso de empaquetado, pero no crea todavía el parche del juego: faltan la ROM objetivo modificada, la base compatible verificada y la prueba de aplicación byte por byte. Ver `docs/BPS-PATCH-GENERATION.md`.
 
 La ejecución de CI `52052714510` terminó correctamente: validadores, CLI del generador BPS y **96 pruebas automatizadas** finalizaron sin errores. Esto incluye cinco pruebas nuevas del generador BPS. La compilación híbrida continúa separada y pendiente de completar.
+
+
+## Diseño de progresión de Johto y Hoenn (2026-12-27)
+
+Se añadieron planes de ruta separados para Johto y Hoenn, cada uno con entrada postgame condicionada a completar la Liga de Kanto, ocho gimnasios en orden y una Liga regional. Se añadieron validadores y pruebas unitarias para detectar órdenes incorrectos, requisitos de entrada inválidos y accesos prematuros a la Liga. El workflow de datos ejecuta ahora los validadores de Kanto, Johto y Hoenn.
+
+Estos documentos son diseño de progresión, no contenido jugable: todavía no crean mapas, NPC, entrenadores, eventos, scripts, medallas ni viajes dentro de la ROM. La compatibilidad de las regiones y la secuencia de juego requieren integración real en el motor y pruebas en emulador.
