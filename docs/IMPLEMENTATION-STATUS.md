@@ -226,3 +226,10 @@ Se añadieron contratos de diseño para las siete habilidades que aparecen en el
 La auditoría directa de `include/constants/abilities.h` del commit upstream fijado confirma que `ABILITY_SPECIAL_ORDER` termina en ID 320 y que el siguiente rango libre comienza en 321. Se preparó una asignación de revisión para las siete habilidades personalizadas, IDs 321–327, junto con fragmentos propuestos para el enum y `gAbilitiesInfo`, usando los nombres y descripciones españolas del catálogo.
 
 **Límite:** los fragmentos no están incluidos por el motor; los ratings de IA son provisionales y no hay handlers de combate. No se cambió ningún archivo del motor upstream ni se compiló una ROM modificada.
+
+
+## Descripciones de Pokédex completadas (2026-12-27)
+
+Se completaron las 14 descripciones españolas que faltaban en el catálogo de 49 especies: ocho convergentes originales y seis legendarios (Regigigas, Solgaleo, Lunala, Xerneas, Yveltal y Cresselia). El esquema y el validador ahora exigen una descripción de al menos 20 caracteres; se añadieron pruebas para descripciones ausentes o demasiado cortas.
+
+**Límite:** las descripciones ya están en el catálogo de datos, pero el menú Pokédex del juego aún no está integrado con estas entradas.
