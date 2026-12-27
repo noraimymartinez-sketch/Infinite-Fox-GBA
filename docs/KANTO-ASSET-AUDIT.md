@@ -19,6 +19,8 @@ El archivo `data/maps/PalletTown_Frlg/map.json` declara `REGION_KANTO`, conexion
 
 La inspección de `tools/mapjson/mapjson.cpp` encontró filtros explícitos: al generar grupos con versión `emerald`, el generador descarta mapas cuyo campo `region` no sea `REGION_HOENN`; al generar con `firered`, conserva `REGION_KANTO`. El mismo generador filtra los layouts por versión: Emerald acepta layouts `emerald` y FireRed acepta layouts `frlg`. Por tanto, los mapas FRLG detectados no entran automáticamente en el objetivo Emerald. No basta con cambiar una lista de mapas: también hay que adaptar la generación de grupos, las tablas de layouts y validar la compatibilidad de tilesets, eventos y recursos.
 
+La misma auditoría de `map_groups.json` encontró 1.010 entradas de mapas en total: 417 asociadas a grupos FRLG y 593 a los grupos restantes del árbol. No aparecieron nombres de localidades o rutas de Johto en el inventario consultado (por ejemplo, New Bark, Cherrygrove, Goldenrod o Ecruteak). Por ello, no se debe contar con mapas Johto ya preparados en este upstream: esa región requerirá creación/adaptación de mapas y recursos propios, o una fuente compatible cuyo uso esté autorizado.
+
 ## Qué significa para Infinite Regions
 
 La estrategia más prometedora es auditar la compatibilidad de esos mapas con el objetivo Emerald antes de dibujarlos de nuevo. Se debe revisar:
