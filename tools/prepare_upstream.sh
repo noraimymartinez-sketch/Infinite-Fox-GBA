@@ -11,8 +11,11 @@ command -v git >/dev/null 2>&1 || { echo "ERROR: Git is required." >&2; exit 1; 
 
 if [ -e "$DESTINATION" ]; then
   if [ -f "$MARKER" ] && [ "$(cat "$MARKER")" = "$PINNED_COMMIT" ] && [ -d "$DESTINATION/.git" ]; then
-    echo "Pinned upstream checkout is already prepared at: $DESTINATION"
-    exit 0
+    ACTUAL="$(git -C "$DESTINATION" rev-parse HEAD)"
+    if [ "$ACTUAL" = "$PINNED_COMMIT" ]; then
+      echo "Pinned upstream checkout is already prepared at: $DESTINATION"
+      exit 0
+    fi
   fi
   echo "ERROR: Destination exists but is not a verified pinned checkout: $DESTINATION" >&2
   echo "Move it aside or choose another destination; this script will not overwrite it." >&2
