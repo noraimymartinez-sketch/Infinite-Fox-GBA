@@ -25,7 +25,7 @@ def validate(plan: dict) -> list[str]:
         errors.append("Los IDs de gimnasio deben ser consecutivos del 01 al 08.")
 
     for index, gym in enumerate(gyms):
-        expected_prereqs = [] if index == 0 else [expected_ids[index - 1]]
+        expected_prereqs = ["kanto_start"] if index == 0 else [expected_ids[index - 1]]
         if gym.get("prerequisites") != expected_prereqs:
             errors.append(f"Prerrequisitos incorrectos en {gym.get('id', index)}.")
 
