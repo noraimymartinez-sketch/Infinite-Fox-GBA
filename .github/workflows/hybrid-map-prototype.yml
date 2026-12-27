@@ -1,0 +1,48 @@
+name: Experimental hybrid map build
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/hybrid-map-prototype.yml"
+      - "tools/audit_hybrid_map_assets.py"
+      - "tools/prepare_hybrid_mapjson.py"
+      - "docs/MAP-INTEGRATION-PLAN.md"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hybrid-map-prototype
+  cancel-in-progress: false
+
+jobs:
+  build-hybrid-prototype:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out project tools
+        uses: actions/checkout@v4
+      - name: Install upstream build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi git libpng-dev python3
+      - name: Clone pinned upstream source
+        env:
+          UPSTREAM_COMMIT: 2821e2c716f1052d1b58e3b8180cd43a30b8b103
+        run: |
+          git clone https://github.com/rh-hideout/pokeemerald-expansion.git upstream
+          git -C upstream checkout --detach "$UPSTREAM_COMMIT"
+          test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
+      - name: Audit upstream map assets
+        run: python tools/audit_hybrid_map_assets.py --root upstream --json
+      - name: Apply guarded hybrid mapjson patch
+        run: python tools/prepare_hybrid_mapjson.py --root upstream --apply
+      - name: Compile experimental Emerald plus FRLG map tables
+        run: make -C upstream MAP_VERSION=hybrid -j2
+      - name: Verify experimental output
+        run: |
+          test -s upstream/pokeemerald.gba
+          sha256sum upstream/pokeemerald.gba
+          echo "Experimental hybrid map-table build completed; gameplay is not yet validated."
+          echo "No ROM artifact is uploaded."
