@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "display_name_es": "Inventario visual de las 40 formas nuevas y 30 megaevoluciones",
+  "display_name_es": "Inventario visual de las 50 formas nuevas y 30 megaevoluciones",
   "implementation_status": "asset_specification_only",
   "gba_profile": {
     "format": "4bpp_indexed",
@@ -17,7 +17,7 @@
     "alignment_px": 8,
     "notes_es": "Inventario y rutas previstas; los archivos PNG/PAL aún no existen. Crear arte original y convertirlo con herramientas del upstream."
   },
-  "asset_count": 70,
+  "asset_count": 80,
   "assets": [
     {
       "asset_key": "sprite_rattata_kanto_regional_ir",
@@ -1758,6 +1758,246 @@
       "production_status": "not_created",
       "ability_id": "liberty_heart",
       "mega_stone": "BRAVIARITE"
+    },
+    {
+      "asset_key": "sprite_raichu_kanto_storm",
+      "asset_kind": "regional",
+      "form_key": "raichu_kanto_storm",
+      "species_key": "raichu",
+      "display_name_es": "Raichu de Kanto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/raichu_kanto_storm/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/raichu_kanto_storm/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/raichu_kanto_storm/palette.pal",
+      "animation_set_key": "anim_raichu_kanto_storm",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_growlithe_johto_ash",
+      "asset_kind": "regional",
+      "form_key": "growlithe_johto_ash",
+      "species_key": "growlithe",
+      "display_name_es": "Growlithe de Johto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/growlithe_johto_ash/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/growlithe_johto_ash/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/growlithe_johto_ash/palette.pal",
+      "animation_set_key": "anim_growlithe_johto_ash",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_vulpix_hoenn_rainforest",
+      "asset_kind": "regional",
+      "form_key": "vulpix_hoenn_rainforest",
+      "species_key": "vulpix",
+      "display_name_es": "Vulpix de Hoenn",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/vulpix_hoenn_rainforest/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/vulpix_hoenn_rainforest/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/vulpix_hoenn_rainforest/palette.pal",
+      "animation_set_key": "anim_vulpix_hoenn_rainforest",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_corsola_sevii_sunlit",
+      "asset_kind": "regional",
+      "form_key": "corsola_sevii_sunlit",
+      "species_key": "corsola",
+      "display_name_es": "Corsola de las Islas Sete",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/corsola_sevii_sunlit/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/corsola_sevii_sunlit/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/corsola_sevii_sunlit/palette.pal",
+      "animation_set_key": "anim_corsola_sevii_sunlit",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_magnemite_kanto_industrial",
+      "asset_kind": "regional",
+      "form_key": "magnemite_kanto_industrial",
+      "species_key": "magnemite",
+      "display_name_es": "Magnemite industrial de Kanto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/magnemite_kanto_industrial/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/magnemite_kanto_industrial/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/magnemite_kanto_industrial/palette.pal",
+      "animation_set_key": "anim_magnemite_kanto_industrial",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_phanpy_johto_highland",
+      "asset_kind": "regional",
+      "form_key": "phanpy_johto_highland",
+      "species_key": "phanpy",
+      "display_name_es": "Phanpy de las tierras altas de Johto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/phanpy_johto_highland/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/phanpy_johto_highland/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/phanpy_johto_highland/palette.pal",
+      "animation_set_key": "anim_phanpy_johto_highland",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_slugma_hoenn_volcanic",
+      "asset_kind": "regional",
+      "form_key": "slugma_hoenn_volcanic",
+      "species_key": "slugma",
+      "display_name_es": "Slugma volcánico de Hoenn",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/slugma_hoenn_volcanic/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/slugma_hoenn_volcanic/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/slugma_hoenn_volcanic/palette.pal",
+      "animation_set_key": "anim_slugma_hoenn_volcanic",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_noctowl_johto_dusk",
+      "asset_kind": "regional",
+      "form_key": "noctowl_johto_dusk",
+      "species_key": "noctowl",
+      "display_name_es": "Noctowl crepuscular de Johto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/noctowl_johto_dusk/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/noctowl_johto_dusk/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/noctowl_johto_dusk/palette.pal",
+      "animation_set_key": "anim_noctowl_johto_dusk",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_shinx_sevii_tropic",
+      "asset_kind": "regional",
+      "form_key": "shinx_sevii_tropic",
+      "species_key": "shinx",
+      "display_name_es": "Shinx tropical de las Islas Sete",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/shinx_sevii_tropic/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/shinx_sevii_tropic/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/shinx_sevii_tropic/palette.pal",
+      "animation_set_key": "anim_shinx_sevii_tropic",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_lapras_sevii_glacier",
+      "asset_kind": "regional",
+      "form_key": "lapras_sevii_glacier",
+      "species_key": "lapras",
+      "display_name_es": "Lapras glaciar de las Islas Sete",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/lapras_sevii_glacier/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/lapras_sevii_glacier/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/lapras_sevii_glacier/palette.pal",
+      "animation_set_key": "anim_lapras_sevii_glacier",
+      "production_status": "not_created"
     }
   ],
   "animation_contract": {
