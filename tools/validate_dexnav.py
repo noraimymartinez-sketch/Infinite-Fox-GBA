@@ -29,6 +29,14 @@ def validate(dexnav, route):
         errors.append("capture chance bounds are invalid")
     elif maximum == 100:
         errors.append("direct capture must not become guaranteed")
+    search = dexnav.get("search", {})
+    if search.get("search_rank_max") != 10:
+        errors.append("search_rank_max must be 10")
+    if type(chance.get("per_search_rank_percent")) is not int or chance.get("per_search_rank_percent") < 0:
+        errors.append("per_search_rank_percent must be a non-negative integer")
+    failed = capture.get("failed_attempt", {})
+    if failed.get("base_escape_percent") != 20 or failed.get("chain_breaks_on_escape") is not True:
+        errors.append("failed-attempt escape and chain rules are invalid")
     if not isinstance(route, dict) or route.get("implementation_status") != "design_only":
         errors.append("route encounter data must remain design_only")
         return errors
