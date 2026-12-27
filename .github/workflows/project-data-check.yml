@@ -105,6 +105,10 @@ jobs:
         run: python tools/validate_trainer_strategy.py
       - name: Audit trainer species, ability and held-item compatibility
         run: python tools/validate_trainer_compatibility.py
+      - name: Validate trainer nature and EV alignment
+        run: python tools/validate_trainer_nature_alignment.py
+      - name: Test trainer nature and EV alignment
+        run: python -m unittest discover -s tests -p 'test_trainer_nature_alignment.py' -v
       - name: Test trainer compatibility audit rules
         run: python -m unittest discover -s tests -p 'test_trainer_compatibility.py' -v
       - name: Validate trainer move symbols against pinned upstream registry
