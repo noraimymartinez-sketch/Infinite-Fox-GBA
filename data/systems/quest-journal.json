@@ -11270,6 +11270,150 @@
         "duplicate_policy": "never_reactivate_completed_quest",
         "repeatable": false
       }
+    },
+    {
+      "id": "side_kanto_atlas_de_formas",
+      "title_es": "La doble huella de Kanto",
+      "region": "kanto",
+      "location_key": "kanto_field_lab_01",
+      "category": "research",
+      "description_es": "Ayuda al equipo de naturalistas a completar el atlas de formas de kanto. regional rattata y paras; registra diferencias de hábitat y confirma el avistamiento de Luminish. Entrega observaciones verificables y protege los hábitats durante el estudio.",
+      "prerequisites": [
+        "main_kanto_league"
+      ],
+      "objectives": [
+        {
+          "id": "field_observations",
+          "description_es": "Visita los hábitats señalados, registra huellas y observa las formas regionales y convergentes sin alterar su entorno.",
+          "completion_event": "objective_side_kanto_atlas_de_formas_field_observations_completed"
+        },
+        {
+          "id": "submit_atlas",
+          "description_es": "Compara los datos, identifica los linajes convergentes y entrega el atlas al investigador regional.",
+          "completion_event": "objective_side_kanto_atlas_de_formas_submit_atlas_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_league",
+        "required_completed_objectives": [
+          "main_kanto_league"
+        ],
+        "activation_event": "accept_side_kanto_atlas_de_formas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_field_lab_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_atlas_de_formas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_johto_atlas_de_formas",
+      "title_es": "Ecos que no son parientes",
+      "region": "johto",
+      "location_key": "johto_field_lab_01",
+      "category": "research",
+      "description_es": "Ayuda al equipo de naturalistas a completar el atlas de formas de johto. compara Ledyba regional con Chronhoot y Cryslug; documenta cómo especies distintas ocupan nichos parecidos. Entrega observaciones verificables y protege los hábitats durante el estudio.",
+      "prerequisites": [
+        "main_johto_guardians"
+      ],
+      "objectives": [
+        {
+          "id": "field_observations",
+          "description_es": "Visita los hábitats señalados, registra huellas y observa las formas regionales y convergentes sin alterar su entorno.",
+          "completion_event": "objective_side_johto_atlas_de_formas_field_observations_completed"
+        },
+        {
+          "id": "submit_atlas",
+          "description_es": "Compara los datos, identifica los linajes convergentes y entrega el atlas al investigador regional.",
+          "completion_event": "objective_side_johto_atlas_de_formas_submit_atlas_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_guardians",
+        "required_completed_objectives": [
+          "main_johto_guardians"
+        ],
+        "activation_event": "accept_side_johto_atlas_de_formas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_field_lab_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_atlas_de_formas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_atlas_de_formas",
+      "title_es": "El cuaderno de la isla cambiante",
+      "region": "alola",
+      "location_key": "alola_field_lab_01",
+      "category": "research",
+      "description_es": "Ayuda al equipo de naturalistas a completar el atlas de formas de alola. estudia Yungoos y Mareanie regionales, y documenta Bloomidge y Basalup como linajes independientes. Entrega observaciones verificables y protege los hábitats durante el estudio.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "field_observations",
+          "description_es": "Visita los hábitats señalados, registra huellas y observa las formas regionales y convergentes sin alterar su entorno.",
+          "completion_event": "objective_side_alola_atlas_de_formas_field_observations_completed"
+        },
+        {
+          "id": "submit_atlas",
+          "description_es": "Compara los datos, identifica los linajes convergentes y entrega el atlas al investigador regional.",
+          "completion_event": "objective_side_alola_atlas_de_formas_submit_atlas_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_atlas_de_formas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_field_lab_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_atlas_de_formas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     }
   ],
   "reward_rules": {
