@@ -71,6 +71,10 @@ def validate_catalog(data: Any) -> list[str]:
                 errors.append(f"{p}.boss_activation is invalid")
             if not isinstance(form.get("awakening_item_id"), str) or not re.fullmatch(r"[A-Z0-9_]+", form["awakening_item_id"]):
                 errors.append(f"{p}.awakening_item_id is invalid")
+        if kind == "convergent":
+            convergent_key = form.get("convergent_species_key")
+            if not isinstance(convergent_key, str) or not IDENTIFIER.fullmatch(convergent_key):
+                errors.append(f"{p}.convergent_species_key is required for convergent forms")
         name = form["name_es"]
         if not isinstance(name, str) or not name.strip():
             errors.append(f"{p}.name_es must be a non-empty string")
