@@ -4,10 +4,10 @@
   "status": "metadata_audit_only_not_battle_simulation",
   "upstream": {
     "repository": "rh-hideout/pokeemerald-expansion",
-    "commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103",
     "source": "src/data/moves_info.h",
     "ref": "master",
-    "note": "Metadata file was retrieved from the upstream master ref for this audit; this report does not claim byte-for-byte pin verification."
+    "note": "Metadata file was retrieved from the upstream master ref for this audit; this report does not claim byte-for-byte pin verification.",
+    "commit_verification": "not_verified"
   },
   "source_presets": "data/trainers/trainer-team-presets.json",
   "summary": {
