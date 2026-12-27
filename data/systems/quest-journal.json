@@ -1349,6 +1349,483 @@
         }
       ],
       "repeatable": false
+    },
+    {
+      "id": "side_kanto_solar_grove",
+      "title_es": "El santuario de la luz verde",
+      "region": "kanto",
+      "location_key": "kanto_solar_grove",
+      "category": "Investigación de especies",
+      "description_es": "Explora un claro donde una población ha desarrollado adaptaciones solares.",
+      "prerequisites": [
+        "main_kanto_badges"
+      ],
+      "objectives": [
+        {
+          "id": "kanto_solar_grove_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "kanto_solar_grove_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_convergent_solbloom",
+          "form_id": "solbloom_kanto",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_kanto_old_power_station",
+      "title_es": "Energía bajo la central",
+      "region": "kanto",
+      "location_key": "kanto_power_plant",
+      "category": "Investigación de especies",
+      "description_es": "Repara los generadores y estudia una forma eléctrica regional.",
+      "prerequisites": [
+        "main_kanto_team_rocket"
+      ],
+      "objectives": [
+        {
+          "id": "kanto_old_power_station_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "kanto_old_power_station_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_regional_magnemite",
+          "form_id": "magnemite_kanto_industrial",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_johto_mistwood",
+      "title_es": "El bosque de la niebla azul",
+      "region": "johto",
+      "location_key": "johto_mistwood",
+      "category": "Investigación de especies",
+      "description_es": "Documenta una especie convergente nocturna.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "objectives": [
+        {
+          "id": "johto_mistwood_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "johto_mistwood_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_convergent_wispine",
+          "form_id": "wispine_johto",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_johto_tidal_temple",
+      "title_es": "El templo de las mareas",
+      "region": "johto",
+      "location_key": "johto_tidal_temple",
+      "category": "Exploración",
+      "description_es": "Resuelve los mecanismos del templo y recupera un cristal Z acuático.",
+      "prerequisites": [
+        "main_johto_guardians"
+      ],
+      "objectives": [
+        {
+          "id": "johto_tidal_temple_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "johto_tidal_temple_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "WATERIUM_Z",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_johto_mountain_migration",
+      "title_es": "La migración de la montaña",
+      "region": "johto",
+      "location_key": "johto_mountain_pass",
+      "category": "Investigación de especies",
+      "description_es": "Ayuda a una manada y registra una forma regional.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "objectives": [
+        {
+          "id": "johto_mountain_migration_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "johto_mountain_migration_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_regional_phanpy",
+          "form_id": "phanpy_johto_highland",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_hoenn_reef_rescue",
+      "title_es": "Rescate del arrecife coralino",
+      "region": "hoenn",
+      "location_key": "hoenn_coral_reef",
+      "category": "Investigación de especies",
+      "description_es": "Limpia el arrecife y documenta una especie convergente marina.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "hoenn_reef_rescue_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "hoenn_reef_rescue_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_convergent_coralisk",
+          "form_id": "coralisk_hoenn",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_hoenn_volcanic_observatory",
+      "title_es": "El observatorio del volcán",
+      "region": "hoenn",
+      "location_key": "hoenn_volcanic_observatory",
+      "category": "Investigación de especies",
+      "description_es": "Estudia las corrientes térmicas y encuentra una forma regional.",
+      "prerequisites": [
+        "main_hoenn_crisis"
+      ],
+      "objectives": [
+        {
+          "id": "hoenn_volcanic_observatory_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "hoenn_volcanic_observatory_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_regional_slugma",
+          "form_id": "slugma_hoenn_volcanic",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_hoenn_mega_gardevoir",
+      "title_es": "El eco del vínculo",
+      "region": "hoenn",
+      "location_key": "hoenn_ever_grande",
+      "category": "Mega desafío",
+      "description_es": "Supera un combate de sincronía y recupera la megapiedra de Gardevoir.",
+      "prerequisites": [
+        "main_hoenn_crisis"
+      ],
+      "objectives": [
+        {
+          "id": "hoenn_mega_gardevoir_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "hoenn_mega_gardevoir_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_gardevoir_ir",
+          "item_id": "GARDEVOIRITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_kanto_mega_rapidash",
+      "title_es": "La carrera de las llamas",
+      "region": "kanto",
+      "location_key": "kanto_cinnabar_track",
+      "category": "Mega desafío",
+      "description_es": "Gana la prueba del criador y recupera la megapiedra de Rapidash.",
+      "prerequisites": [
+        "main_kanto_team_rocket"
+      ],
+      "objectives": [
+        {
+          "id": "kanto_mega_rapidash_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "kanto_mega_rapidash_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_rapidash_ir",
+          "item_id": "RAPIDASHITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_johto_mega_umbreon",
+      "title_es": "El eclipse de cristal",
+      "region": "johto",
+      "location_key": "johto_lyra_cavern",
+      "category": "Mega desafío",
+      "description_es": "Resuelve el enigma nocturno y supera al guardián.",
+      "prerequisites": [
+        "main_johto_guardians"
+      ],
+      "objectives": [
+        {
+          "id": "johto_mega_umbreon_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "johto_mega_umbreon_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_umbreon_ir",
+          "item_id": "UMBREONITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_convergent_tidepool",
+      "title_es": "Habitantes de la poza escondida",
+      "region": "sevii_islands",
+      "location_key": "sevii_tidepool",
+      "category": "Investigación de especies",
+      "description_es": "Protege una poza aislada y registra una especie convergente anfibia.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "sevii_convergent_tidepool_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "sevii_convergent_tidepool_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_convergent_tideclaw",
+          "form_id": "tideclaw_sevii",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_regional_corsola",
+      "title_es": "El coral que canta",
+      "region": "sevii_islands",
+      "location_key": "sevii_coral_cave",
+      "category": "Investigación de especies",
+      "description_es": "Restaura una cueva coralina y encuentra una forma regional de Corsola.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "sevii_regional_corsola_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "sevii_regional_corsola_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_regional_corsola",
+          "form_id": "corsola_sevii_sunlit",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_mega_lapras",
+      "title_es": "La canción de la bahía",
+      "region": "sevii_islands",
+      "location_key": "sevii_bay",
+      "category": "Mega desafío",
+      "description_es": "Sigue el canto marino y consigue la megapiedra de Lapras.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "sevii_mega_lapras_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "sevii_mega_lapras_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_lapras_ir",
+          "item_id": "LAPRASITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_mega_dragonite",
+      "title_es": "El guardián del faro antiguo",
+      "region": "sevii_islands",
+      "location_key": "sevii_old_lighthouse",
+      "category": "Mega desafío",
+      "description_es": "Investiga el faro y derrota al guardián de la megapiedra.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "sevii_mega_dragonite_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "sevii_mega_dragonite_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_dragonite_ir",
+          "item_id": "DRAGONINITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_ancient_archive",
+      "title_es": "El archivo de los navegantes",
+      "region": "sevii_islands",
+      "location_key": "sevii_six_island_ruins",
+      "category": "Exploración",
+      "description_es": "Reúne tablillas y descifra el registro de los primeros navegantes.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "sevii_ancient_archive_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "sevii_ancient_archive_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "ANCIENT_CHART",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_interregional_tera_trial",
+      "title_es": "La prueba de los tres tipos",
+      "region": "kanto",
+      "location_key": "interregional_battle_lab",
+      "category": "Exploración",
+      "description_es": "Completa una prueba con tres especialistas y recibe materiales de teracristalización.",
+      "prerequisites": [
+        "main_interregional"
+      ],
+      "objectives": [
+        {
+          "id": "interregional_tera_trial_investigate",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "interregional_tera_trial_resolve",
+          "description_es": "Completa el desafío y entrega el informe."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "TERA_SHARD_BUNDLE",
+          "quantity": 10
+        }
+      ],
+      "repeatable": false
     }
   ],
   "reward_rules": {
