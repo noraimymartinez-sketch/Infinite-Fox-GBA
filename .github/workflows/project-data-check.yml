@@ -43,6 +43,10 @@ jobs:
           python-version: "3.12"
       - name: Validate project configuration
         run: python tools/validate_project_data.py
+      - name: Audit alternate-form and Mega engine readiness
+        run: python tools/audit_form_engine_readiness.py
+      - name: Test alternate-form and Mega engine readiness audit
+        run: python -m unittest discover -s tests -p 'test_form_engine_readiness.py' -v
       - name: Validate engine integration map
         run: python tools/validate_engine_integration_map.py
       - name: Test engine integration map
