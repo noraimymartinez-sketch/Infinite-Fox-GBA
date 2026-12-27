@@ -62,8 +62,8 @@ def audit(root: Path) -> dict[str, Any]:
                 "layout_found": layout is not None,
                 "border_found": bool(layout and (root / layout.get("border_filepath", "")).is_file()),
                 "blockdata_found": bool(layout and (root / layout.get("blockdata_filepath", "")).is_file()),
-                "connections": [x.get("map") for x in data.get("connections", []) if isinstance(x, dict) and x.get("map")],
-                "warp_destinations": [x.get("dest_map") for x in data.get("warp_events", []) if isinstance(x, dict) and x.get("dest_map")],
+                "connections": [x.get("map") for x in (data.get("connections") or []) if isinstance(x, dict) and x.get("map")],
+                "warp_destinations": [x.get("dest_map") for x in (data.get("warp_events") or []) if isinstance(x, dict) and x.get("dest_map")],
             })
 
     known_ids = {item["id"] for item in records if item["id"]}
