@@ -10,7 +10,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "forms" / "forms.json"
 IDENTIFIER = re.compile(r"^[a-z0-9_]+$")
-KINDS = {"regional", "seasonal", "gender", "cosmetic", "special"}
+KINDS = {"regional", "convergent", "seasonal", "gender", "cosmetic", "special"}
 TYPES = {"normal", "fire", "water", "electric", "grass", "ice", "fighting", "poison", "ground", "flying", "psychic", "bug", "rock", "ghost", "dragon", "dark", "steel", "fairy"}
 STAT_KEYS = {"hp", "attack", "defense", "sp_attack", "sp_defense", "speed"}
 
@@ -48,11 +48,11 @@ def validate_catalog(data: Any) -> list[str]:
         if not isinstance(kind, str) or kind not in KINDS:
             errors.append(f"{p}.form_kind is invalid")
         region = form["region_key"]
-        if kind == "regional" and (
+        if kind in {"regional", "convergent"} and (
             not isinstance(region, str) or not IDENTIFIER.fullmatch(region)
         ):
-            errors.append(f"{p}.region_key is required for regional forms")
-        elif kind in KINDS - {"regional"} and region is not None:
+            errors.append(f"{p}.region_key is required for regional and convergent forms")
+        elif kind not in {"regional", "convergent"} and region is not None:
             errors.append(f"{p}.region_key must be null for non-regional forms")
         if form.get("form_kind") == "special" and form.get("awakening_item_id"):
             required_awakening = {"types", "base_stats", "ability_id", "signature_move_id", "boss_activation", "visual_asset_key", "animation_set_key"}
