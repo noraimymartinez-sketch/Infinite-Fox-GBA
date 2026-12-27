@@ -73,6 +73,13 @@ def collect_assets(spec, root=ROOT):
         for key in ("front_sprite", "back_sprite"):
             if key in item:
                 assets.append((item[key]["path"], spec["asset_profiles"]["pokemon_sprite"]))
+    expansion_manifest = root / "data/visuals/regional-mega-assets.json"
+    if expansion_manifest.exists():
+        manifest = json.loads(expansion_manifest.read_text(encoding="utf-8"))
+        for item in manifest.get("assets", []):
+            for key in ("front_sprite", "back_sprite"):
+                if key in item:
+                    assets.append((item[key]["path"], spec["asset_profiles"]["pokemon_sprite"]))
     awakening_manifest = root / "data/visuals/legendary-awakening-assets.json"
     if awakening_manifest.exists():
         manifest = json.loads(awakening_manifest.read_text(encoding="utf-8"))
