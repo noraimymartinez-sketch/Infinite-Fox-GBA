@@ -23,8 +23,10 @@ class FormEngineReadinessTests(unittest.TestCase):
             ]},
         )
         blockers = report["blockers"]
-        self.assertEqual(blockers["regional_forms_missing_base_stats"], ["regional_one"])
-        self.assertEqual(blockers["regional_forms_missing_ability"], ["regional_one"])
+        self.assertEqual(blockers["regional_forms_missing_base_stats_or_copy_policy"], ["regional_one"])
+        self.assertEqual(blockers["regional_forms_missing_ability_or_copy_policy"], ["regional_one"])
+        self.assertEqual(blockers["regional_forms_missing_types_or_copy_policy"], ["regional_one"])
+        self.assertEqual(blockers["regional_forms_missing_design_status"], [])
         self.assertEqual(blockers["convergent_forms_missing_species_record"], [])
         self.assertEqual(blockers["convergent_forms_missing_base_stats"], [])
         self.assertEqual(blockers["convergent_forms_missing_abilities"], [])
