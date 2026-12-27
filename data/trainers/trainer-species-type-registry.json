@@ -1,0 +1,877 @@
+{
+  "schema_version": 1,
+  "audit_id": "trainer-species-type-registry",
+  "status": "source_resolved_static_species_types_not_battle_simulation",
+  "upstream": {
+    "repository": "rh-hideout/pokeemerald-expansion",
+    "ref": "master",
+    "commit_pinned": false,
+    "files": [
+      {
+        "path": "src/data/pokemon/species_info/gen_1_families.h",
+        "blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1"
+      },
+      {
+        "path": "src/data/pokemon/species_info/gen_2_families.h",
+        "blob_sha": "4d0d398eb2cadbcb484f556f7bcd7c2c65dc2eaa"
+      },
+      {
+        "path": "src/data/pokemon/species_info/gen_3_families.h",
+        "blob_sha": "9dfa3df00cad00bd6712c8f64b28f4f6e96ce9fd"
+      },
+      {
+        "path": "src/data/pokemon/species_info/gen_4_families.h",
+        "blob_sha": "d8997a2ce5c7dddbc4246084e4781b28f5ff0159"
+      },
+      {
+        "path": "src/data/pokemon/species_info/gen_5_families.h",
+        "blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f"
+      },
+      {
+        "path": "src/data/pokemon/species_info/gen_6_families.h",
+        "blob_sha": "14a9a7cf20452ecf51d9b438cfbe2d25329bbbc2"
+      },
+      {
+        "path": "src/data/pokemon/species_info/gen_7_families.h",
+        "blob_sha": "376dfab3bdc10b2c90fdb32cc4e0f75392bd392f"
+      },
+      {
+        "path": "src/data/pokemon/species_info/gen_8_families.h",
+        "blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7"
+      },
+      {
+        "path": "src/data/pokemon/species_info/gen_9_families.h",
+        "blob_sha": "a5534862799864c6d88c74c2bd0167b4443b7a50"
+      }
+    ],
+    "type_chart_file": "src/data/types_info.h",
+    "type_chart_blob_sha": "92e1477e51bf08dd47fd8039d6fbfab6fc5c448f"
+  },
+  "summary": {
+    "species_count": 69,
+    "direct_species_info": 66,
+    "family_type_macro_resolved": 3,
+    "unresolved": 0
+  },
+  "species": [
+    {
+      "species_key": "aerodactyl",
+      "species_symbol": "SPECIES_AERODACTYL",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_ROCK, TYPE_FLYING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "amoonguss",
+      "species_symbol": "SPECIES_AMOONGUSS",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_5_families.h",
+      "source_blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f",
+      "source_expression": "MON_TYPES(TYPE_GRASS, TYPE_POISON)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "arcanine_hisui",
+      "species_symbol": "SPECIES_ARCANINE_HISUI",
+      "types": [
+        "fire",
+        "rock"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_FIRE, TYPE_ROCK)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "arctozolt",
+      "species_symbol": "SPECIES_ARCTOZOLT",
+      "types": [
+        "electric",
+        "ice"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_8_families.h",
+      "source_blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7",
+      "source_expression": "MON_TYPES(TYPE_ELECTRIC, TYPE_ICE)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "barraskewda",
+      "species_symbol": "SPECIES_BARRASKEWDA",
+      "types": [
+        "water"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_8_families.h",
+      "source_blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7",
+      "source_expression": "MON_TYPES(TYPE_WATER)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "baxcalibur",
+      "species_symbol": "SPECIES_BAXCALIBUR",
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_9_families.h",
+      "source_blob_sha": "a5534862799864c6d88c74c2bd0167b4443b7a50",
+      "source_expression": "MON_TYPES(TYPE_DRAGON, TYPE_ICE)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "cetitan",
+      "species_symbol": "SPECIES_CETITAN",
+      "types": [
+        "ice"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_9_families.h",
+      "source_blob_sha": "a5534862799864c6d88c74c2bd0167b4443b7a50",
+      "source_expression": "MON_TYPES(TYPE_ICE)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "charizard",
+      "species_symbol": "SPECIES_CHARIZARD",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_FIRE, TYPE_FLYING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "clefable",
+      "species_symbol": "SPECIES_CLEFABLE",
+      "types": [
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "CLEFAIRY_FAMILY_TYPES",
+      "resolution": "family_type_macro_resolved_for_modern_types"
+    },
+    {
+      "species_key": "clodsire",
+      "species_symbol": "SPECIES_CLODSIRE",
+      "types": [
+        "poison",
+        "ground"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_2_families.h",
+      "source_blob_sha": "4d0d398eb2cadbcb484f556f7bcd7c2c65dc2eaa",
+      "source_expression": "MON_TYPES(TYPE_POISON, TYPE_GROUND)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "corviknight",
+      "species_symbol": "SPECIES_CORVIKNIGHT",
+      "types": [
+        "flying",
+        "steel"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_8_families.h",
+      "source_blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7",
+      "source_expression": "MON_TYPES(TYPE_FLYING, TYPE_STEEL)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "cresselia",
+      "species_symbol": "SPECIES_CRESSELIA",
+      "types": [
+        "psychic"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_4_families.h",
+      "source_blob_sha": "d8997a2ce5c7dddbc4246084e4781b28f5ff0159",
+      "source_expression": "MON_TYPES(TYPE_PSYCHIC)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "decidueye",
+      "species_symbol": "SPECIES_DECIDUEYE",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_7_families.h",
+      "source_blob_sha": "376dfab3bdc10b2c90fdb32cc4e0f75392bd392f",
+      "source_expression": "MON_TYPES(TYPE_GRASS, TYPE_GHOST)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "diancie",
+      "species_symbol": "SPECIES_DIANCIE",
+      "types": [
+        "rock",
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_6_families.h",
+      "source_blob_sha": "14a9a7cf20452ecf51d9b438cfbe2d25329bbbc2",
+      "source_expression": "MON_TYPES(TYPE_ROCK, TYPE_FAIRY)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "dragapult",
+      "species_symbol": "SPECIES_DRAGAPULT",
+      "types": [
+        "dragon",
+        "ghost"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_8_families.h",
+      "source_blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7",
+      "source_expression": "MON_TYPES(TYPE_DRAGON, TYPE_GHOST)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "dragonite",
+      "species_symbol": "SPECIES_DRAGONITE",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_DRAGON, TYPE_FLYING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "excadrill",
+      "species_symbol": "SPECIES_EXCADRILL",
+      "types": [
+        "ground",
+        "steel"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_5_families.h",
+      "source_blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f",
+      "source_expression": "MON_TYPES(TYPE_GROUND, TYPE_STEEL)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "farigiraf",
+      "species_symbol": "SPECIES_FARIGIRAF",
+      "types": [
+        "normal",
+        "psychic"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_2_families.h",
+      "source_blob_sha": "4d0d398eb2cadbcb484f556f7bcd7c2c65dc2eaa",
+      "source_expression": "MON_TYPES(TYPE_NORMAL, TYPE_PSYCHIC)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "ferrothorn",
+      "species_symbol": "SPECIES_FERROTHORN",
+      "types": [
+        "grass",
+        "steel"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_5_families.h",
+      "source_blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f",
+      "source_expression": "MON_TYPES(TYPE_GRASS, TYPE_STEEL)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "garchomp",
+      "species_symbol": "SPECIES_GARCHOMP",
+      "types": [
+        "dragon",
+        "ground"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_4_families.h",
+      "source_blob_sha": "d8997a2ce5c7dddbc4246084e4781b28f5ff0159",
+      "source_expression": "MON_TYPES(TYPE_DRAGON, TYPE_GROUND)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "gardevoir",
+      "species_symbol": "SPECIES_GARDEVOIR",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_3_families.h",
+      "source_blob_sha": "9dfa3df00cad00bd6712c8f64b28f4f6e96ce9fd",
+      "source_expression": "MON_TYPES(TYPE_PSYCHIC, RALTS_FAMILY_TYPE2)",
+      "resolution": "family_type_macro_resolved_for_modern_types"
+    },
+    {
+      "species_key": "garganacl",
+      "species_symbol": "SPECIES_GARGANACL",
+      "types": [
+        "rock"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_9_families.h",
+      "source_blob_sha": "a5534862799864c6d88c74c2bd0167b4443b7a50",
+      "source_expression": "MON_TYPES(TYPE_ROCK)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "gengar",
+      "species_symbol": "SPECIES_GENGAR",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_GHOST, TYPE_POISON)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "gholdengo",
+      "species_symbol": "SPECIES_GHOLDENGO",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_9_families.h",
+      "source_blob_sha": "a5534862799864c6d88c74c2bd0167b4443b7a50",
+      "source_expression": "MON_TYPES(TYPE_STEEL, TYPE_GHOST)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "glimmora",
+      "species_symbol": "SPECIES_GLIMMORA",
+      "types": [
+        "rock",
+        "poison"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_9_families.h",
+      "source_blob_sha": "a5534862799864c6d88c74c2bd0167b4443b7a50",
+      "source_expression": "MON_TYPES(TYPE_ROCK, TYPE_POISON)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "gliscor",
+      "species_symbol": "SPECIES_GLISCOR",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_2_families.h",
+      "source_blob_sha": "4d0d398eb2cadbcb484f556f7bcd7c2c65dc2eaa",
+      "source_expression": "MON_TYPES(TYPE_GROUND, TYPE_FLYING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "great_tusk",
+      "species_symbol": "SPECIES_GREAT_TUSK",
+      "types": [
+        "ground",
+        "fighting"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_9_families.h",
+      "source_blob_sha": "a5534862799864c6d88c74c2bd0167b4443b7a50",
+      "source_expression": "MON_TYPES(TYPE_GROUND, TYPE_FIGHTING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "grimmsnarl",
+      "species_symbol": "SPECIES_GRIMMSNARL",
+      "types": [
+        "dark",
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_8_families.h",
+      "source_blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7",
+      "source_expression": "MON_TYPES(TYPE_DARK, TYPE_FAIRY)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "hatterene",
+      "species_symbol": "SPECIES_HATTERENE",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_8_families.h",
+      "source_blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7",
+      "source_expression": "MON_TYPES(TYPE_PSYCHIC, TYPE_FAIRY)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "heatran",
+      "species_symbol": "SPECIES_HEATRAN",
+      "types": [
+        "fire",
+        "steel"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_4_families.h",
+      "source_blob_sha": "d8997a2ce5c7dddbc4246084e4781b28f5ff0159",
+      "source_expression": "MON_TYPES(TYPE_FIRE, TYPE_STEEL)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "hydreigon",
+      "species_symbol": "SPECIES_HYDREIGON",
+      "types": [
+        "dark",
+        "dragon"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_5_families.h",
+      "source_blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f",
+      "source_expression": "MON_TYPES(TYPE_DARK, TYPE_DRAGON)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "incineroar",
+      "species_symbol": "SPECIES_INCINEROAR",
+      "types": [
+        "fire",
+        "dark"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_7_families.h",
+      "source_blob_sha": "376dfab3bdc10b2c90fdb32cc4e0f75392bd392f",
+      "source_expression": "MON_TYPES(TYPE_FIRE, TYPE_DARK)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "indeedee_f",
+      "species_symbol": "SPECIES_INDEEDEE_F",
+      "types": [
+        "psychic",
+        "normal"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_8_families.h",
+      "source_blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7",
+      "source_expression": "MON_TYPES(TYPE_PSYCHIC, TYPE_NORMAL)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "iron_hands",
+      "species_symbol": "SPECIES_IRON_HANDS",
+      "types": [
+        "fighting",
+        "electric"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_9_families.h",
+      "source_blob_sha": "a5534862799864c6d88c74c2bd0167b4443b7a50",
+      "source_expression": "MON_TYPES(TYPE_FIGHTING, TYPE_ELECTRIC)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "iron_valiant",
+      "species_symbol": "SPECIES_IRON_VALIANT",
+      "types": [
+        "fairy",
+        "fighting"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_9_families.h",
+      "source_blob_sha": "a5534862799864c6d88c74c2bd0167b4443b7a50",
+      "source_expression": "MON_TYPES(TYPE_FAIRY, TYPE_FIGHTING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "kingambit",
+      "species_symbol": "SPECIES_KINGAMBIT",
+      "types": [
+        "dark",
+        "steel"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_5_families.h",
+      "source_blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f",
+      "source_expression": "MON_TYPES(TYPE_DARK, TYPE_STEEL)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "kingdra",
+      "species_symbol": "SPECIES_KINGDRA",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_WATER, TYPE_DRAGON)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "klefki",
+      "species_symbol": "SPECIES_KLEFKI",
+      "types": [
+        "steel",
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_6_families.h",
+      "source_blob_sha": "14a9a7cf20452ecf51d9b438cfbe2d25329bbbc2",
+      "source_expression": "MON_TYPES(TYPE_STEEL, TYPE_FAIRY)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "kommo_o",
+      "species_symbol": "SPECIES_KOMMO_O",
+      "types": [
+        "dragon",
+        "fighting"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_7_families.h",
+      "source_blob_sha": "376dfab3bdc10b2c90fdb32cc4e0f75392bd392f",
+      "source_expression": "MON_TYPES(TYPE_DRAGON, TYPE_FIGHTING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "landorus_therian",
+      "species_symbol": "SPECIES_LANDORUS_THERIAN",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_5_families.h",
+      "source_blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f",
+      "source_expression": "MON_TYPES(TYPE_GROUND, TYPE_FLYING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "lilligant_hisui",
+      "species_symbol": "SPECIES_LILLIGANT_HISUI",
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_5_families.h",
+      "source_blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f",
+      "source_expression": "MON_TYPES(TYPE_GRASS, TYPE_FIGHTING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "lucario",
+      "species_symbol": "SPECIES_LUCARIO",
+      "types": [
+        "fighting",
+        "steel"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_4_families.h",
+      "source_blob_sha": "d8997a2ce5c7dddbc4246084e4781b28f5ff0159",
+      "source_expression": "MON_TYPES(TYPE_FIGHTING, TYPE_STEEL)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "lycanroc_dusk",
+      "species_symbol": "SPECIES_LYCANROC_DUSK",
+      "types": [
+        "rock"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_7_families.h",
+      "source_blob_sha": "376dfab3bdc10b2c90fdb32cc4e0f75392bd392f",
+      "source_expression": "MON_TYPES(TYPE_ROCK)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "metagross",
+      "species_symbol": "SPECIES_METAGROSS",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_3_families.h",
+      "source_blob_sha": "9dfa3df00cad00bd6712c8f64b28f4f6e96ce9fd",
+      "source_expression": "MON_TYPES(TYPE_STEEL, TYPE_PSYCHIC)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "mimikyu",
+      "species_symbol": "SPECIES_MIMIKYU_DISGUISED",
+      "types": [
+        "ghost",
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_7_families.h",
+      "source_blob_sha": "376dfab3bdc10b2c90fdb32cc4e0f75392bd392f",
+      "source_expression": "MON_TYPES(TYPE_GHOST, TYPE_FAIRY)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "ninetales_alola",
+      "species_symbol": "SPECIES_NINETALES_ALOLA",
+      "types": [
+        "ice",
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_ICE, TYPE_FAIRY)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "pelipper",
+      "species_symbol": "SPECIES_PELIPPER",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_3_families.h",
+      "source_blob_sha": "9dfa3df00cad00bd6712c8f64b28f4f6e96ce9fd",
+      "source_expression": "MON_TYPES(TYPE_WATER, TYPE_FLYING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "pincurchin",
+      "species_symbol": "SPECIES_PINCURCHIN",
+      "types": [
+        "electric"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_8_families.h",
+      "source_blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7",
+      "source_expression": "MON_TYPES(TYPE_ELECTRIC)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "primarina",
+      "species_symbol": "SPECIES_PRIMARINA",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_7_families.h",
+      "source_blob_sha": "376dfab3bdc10b2c90fdb32cc4e0f75392bd392f",
+      "source_expression": "MON_TYPES(TYPE_WATER, TYPE_FAIRY)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "raichu_alola",
+      "species_symbol": "SPECIES_RAICHU_ALOLA",
+      "types": [
+        "electric",
+        "psychic"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_ELECTRIC, TYPE_PSYCHIC)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "rillaboom",
+      "species_symbol": "SPECIES_RILLABOOM",
+      "types": [
+        "grass"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_8_families.h",
+      "source_blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7",
+      "source_expression": "MON_TYPES(TYPE_GRASS)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "rotom_wash",
+      "species_symbol": "SPECIES_ROTOM_WASH",
+      "types": [
+        "electric",
+        "water"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_4_families.h",
+      "source_blob_sha": "d8997a2ce5c7dddbc4246084e4781b28f5ff0159",
+      "source_expression": "MON_TYPES(TYPE_ELECTRIC, TYPE_WATER)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "sableye",
+      "species_symbol": "SPECIES_SABLEYE",
+      "types": [
+        "dark",
+        "ghost"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_3_families.h",
+      "source_blob_sha": "9dfa3df00cad00bd6712c8f64b28f4f6e96ce9fd",
+      "source_expression": "MON_TYPES(TYPE_DARK, TYPE_GHOST)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "scizor",
+      "species_symbol": "SPECIES_SCIZOR",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_BUG, TYPE_STEEL)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "seismitoad",
+      "species_symbol": "SPECIES_SEISMITOAD",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_5_families.h",
+      "source_blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f",
+      "source_expression": "MON_TYPES(TYPE_WATER, TYPE_GROUND)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "skarmory",
+      "species_symbol": "SPECIES_SKARMORY",
+      "types": [
+        "steel",
+        "flying"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_2_families.h",
+      "source_blob_sha": "4d0d398eb2cadbcb484f556f7bcd7c2c65dc2eaa",
+      "source_expression": "MON_TYPES(TYPE_STEEL, TYPE_FLYING)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "slowking_galar",
+      "species_symbol": "SPECIES_SLOWKING_GALAR",
+      "types": [
+        "poison",
+        "psychic"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_POISON, TYPE_PSYCHIC)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "tapu_koko",
+      "species_symbol": "SPECIES_TAPU_KOKO",
+      "types": [
+        "electric",
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_7_families.h",
+      "source_blob_sha": "376dfab3bdc10b2c90fdb32cc4e0f75392bd392f",
+      "source_expression": "MON_TYPES(TYPE_ELECTRIC, TYPE_FAIRY)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "torkoal",
+      "species_symbol": "SPECIES_TORKOAL",
+      "types": [
+        "fire"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_3_families.h",
+      "source_blob_sha": "9dfa3df00cad00bd6712c8f64b28f4f6e96ce9fd",
+      "source_expression": "MON_TYPES(TYPE_FIRE)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "toxapex",
+      "species_symbol": "SPECIES_TOXAPEX",
+      "types": [
+        "poison",
+        "water"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_7_families.h",
+      "source_blob_sha": "376dfab3bdc10b2c90fdb32cc4e0f75392bd392f",
+      "source_expression": "MON_TYPES(TYPE_POISON, TYPE_WATER)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "tyranitar",
+      "species_symbol": "SPECIES_TYRANITAR",
+      "types": [
+        "rock",
+        "dark"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_2_families.h",
+      "source_blob_sha": "4d0d398eb2cadbcb484f556f7bcd7c2c65dc2eaa",
+      "source_expression": "MON_TYPES(TYPE_ROCK, TYPE_DARK)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "ursaluna",
+      "species_symbol": "SPECIES_URSALUNA",
+      "types": [
+        "ground",
+        "normal"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_2_families.h",
+      "source_blob_sha": "4d0d398eb2cadbcb484f556f7bcd7c2c65dc2eaa",
+      "source_expression": "MON_TYPES(TYPE_GROUND, TYPE_NORMAL)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "urshifu_rapid_strike",
+      "species_symbol": "SPECIES_URSHIFU_RAPID_STRIKE",
+      "types": [
+        "fighting",
+        "water"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_8_families.h",
+      "source_blob_sha": "70cdecbf737f0b4b20b2be3fb10842c204fff9d7",
+      "source_expression": "MON_TYPES(TYPE_FIGHTING, TYPE_WATER)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "venusaur",
+      "species_symbol": "SPECIES_VENUSAUR",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_GRASS, TYPE_POISON)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "volcarona",
+      "species_symbol": "SPECIES_VOLCARONA",
+      "types": [
+        "bug",
+        "fire"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_5_families.h",
+      "source_blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f",
+      "source_expression": "MON_TYPES(TYPE_BUG, TYPE_FIRE)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "walking_wake",
+      "species_symbol": "SPECIES_WALKING_WAKE",
+      "types": [
+        "water",
+        "dragon"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_9_families.h",
+      "source_blob_sha": "a5534862799864c6d88c74c2bd0167b4443b7a50",
+      "source_expression": "MON_TYPES(TYPE_WATER, TYPE_DRAGON)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "weavile",
+      "species_symbol": "SPECIES_WEAVILE",
+      "types": [
+        "dark",
+        "ice"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_2_families.h",
+      "source_blob_sha": "4d0d398eb2cadbcb484f556f7bcd7c2c65dc2eaa",
+      "source_expression": "MON_TYPES(TYPE_DARK, TYPE_ICE)",
+      "resolution": "direct_species_info"
+    },
+    {
+      "species_key": "whimsicott",
+      "species_symbol": "SPECIES_WHIMSICOTT",
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_5_families.h",
+      "source_blob_sha": "6588aedeba5b03b8006d809355b6591812cdf45f",
+      "source_expression": "MON_TYPES(TYPE_GRASS, COTTONEE_FAMILY_TYPE2)",
+      "resolution": "family_type_macro_resolved_for_modern_types"
+    },
+    {
+      "species_key": "zapdos",
+      "species_symbol": "SPECIES_ZAPDOS",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "source_file": "src/data/pokemon/species_info/gen_1_families.h",
+      "source_blob_sha": "24f8a5b37bd67f8f734d973e5c487b987dbfe0a1",
+      "source_expression": "MON_TYPES(TYPE_ELECTRIC, TYPE_FLYING)",
+      "resolution": "direct_species_info"
+    }
+  ]
+}
