@@ -1,6 +1,6 @@
 import unittest
 
-from validate_kanto_route_plan import load_plan, validate
+from tools.validate_kanto_route_plan import load_plan, validate
 
 
 class KantoRoutePlanTests(unittest.TestCase):
