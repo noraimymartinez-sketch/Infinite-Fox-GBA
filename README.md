@@ -60,6 +60,7 @@ El mapa `data/project/engine-integration-map.json` registra los puntos de extens
 - [Resolución de símbolos contra pokeemerald-expansion](docs/UPSTREAM-SPECIES-RESOLUTION.md)
 - [Propuesta de asignación de 131 IDs personalizados](docs/CUSTOM-SPECIES-ID-ALLOCATION.md)
 - [Esquema C de integración de especies y formas](docs/SPECIES-C-INTEGRATION-SCHEMA.md)
+- [Fragmento C propuesto para los IDs personalizados](docs/CUSTOM-SPECIES-C-ENUM-PROPOSAL.md)
 - [Manifiesto de asignación](data/project/custom-species-id-allocation.json)
 
 Estos IDs son una propuesta de planificación; aún no están registrados en el motor C ni forman parte de una ROM compilada.
