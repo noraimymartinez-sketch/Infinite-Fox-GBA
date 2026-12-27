@@ -54,6 +54,10 @@ jobs:
         run: python tools/validate_progression_plan.py
       - name: Validate detailed Kanto route plan
         run: python tools/validate_kanto_route_plan.py
+      - name: Validate detailed Johto route plan
+        run: python tools/validate_johto_route_plan.py
+      - name: Validate detailed Hoenn route plan
+        run: python tools/validate_hoenn_route_plan.py
       - name: Validate regional progression JSON
         run: python -m json.tool data/regions/progression-plan.json > /dev/null
       - name: Validate cross-catalog references
