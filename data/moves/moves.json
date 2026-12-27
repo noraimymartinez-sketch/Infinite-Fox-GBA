@@ -1,4 +1,89 @@
 {
   "schema_version": 1,
-  "moves": []
+  "moves": [
+    {
+      "move_id": "golpe_tectonico",
+      "name_es": "Golpe Tectónico",
+      "type": "ground",
+      "category": "physical",
+      "power": 110,
+      "accuracy": 90,
+      "pp": 5,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "lanza_del_zenit",
+      "name_es": "Lanza del Cenit",
+      "type": "steel",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 90,
+      "pp": 5,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "marea_del_eclipse",
+      "name_es": "Marea del Eclipse",
+      "type": "ghost",
+      "category": "special",
+      "power": 120,
+      "accuracy": 90,
+      "pp": 5,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "pulso_de_la_vida",
+      "name_es": "Pulso de la Vida",
+      "type": "fairy",
+      "category": "special",
+      "power": 110,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "ala_del_ocaso",
+      "name_es": "Ala del Ocaso",
+      "type": "dark",
+      "category": "special",
+      "power": 115,
+      "accuracy": 95,
+      "pp": 5,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "sueno_de_luz_estelar",
+      "name_es": "Sueño de Luz Estelar",
+      "type": "psychic",
+      "category": "special",
+      "power": 95,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "convergencia_draconica",
+      "name_es": "Convergencia Dracónica",
+      "type": "dragon",
+      "category": "special",
+      "power": 130,
+      "accuracy": 85,
+      "pp": 5,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    }
+  ]
 }
