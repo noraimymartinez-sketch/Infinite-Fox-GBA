@@ -106,3 +106,10 @@ Se añadió `tools/audit_iv_ev_writers.py` para inventariar sitios probables de 
 ## CI de contenido y auditorías más reciente (2026-12-27)
 
 La ejecución `52056140272` terminó correctamente con **151 pruebas automatizadas**. El log confirma la validación del contenido de Pueblo Paleta y la simulación del estado regional. El workflow de auditoría/compilación upstream `52056087133` está pendiente de ejecución en la cola de GitHub Actions; la ejecución anterior `52056071674` corresponde a un commit intermedio que añadió el paso antes de que el script de auditoría estuviera presente, por lo que falló por archivo ausente. No se considera una validación del inventario nuevo.
+
+
+## Segunda localidad Kanto: Ruta 1 (2026-12-27)
+
+Se añadió `data/regions/kanto-route-1-scene.json` con diálogo original en español, personajes propios, requisitos de entrada desde Pueblo Paleta y conexión de diseño hacia Ciudad Verde. Se documentaron las zonas de hierba y el rango de niveles previsto, pero la lista de especies y el equipo del entrenador permanecen pendientes hasta que exista un catálogo validado.
+
+El validador `tools/validate_kanto_route1_scene.py` y seis pruebas unitarias comprueban identidad, prerrequisito, conexiones, diálogos y que el contenido siga marcado como `design_only`. El workflow de datos incorpora esta comprobación. No se han creado mapas compilables, encuentros, entrenadores ni scripts de combate dentro del motor.
