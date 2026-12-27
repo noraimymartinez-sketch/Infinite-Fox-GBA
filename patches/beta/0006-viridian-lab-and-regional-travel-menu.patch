@@ -97,7 +97,7 @@ diff --git a/data/maps/Route1_InfiniteRegions/map.json b/data/maps/Route1_Infini
 diff --git a/data/maps/PalletTown_InfiniteRegions/scripts.inc b/data/maps/PalletTown_InfiniteRegions/scripts.inc
 --- a/data/maps/PalletTown_InfiniteRegions/scripts.inc
 +++ b/data/maps/PalletTown_InfiniteRegions/scripts.inc
-@@ -10,3 +10,14 @@
+@@ -10,3 +10,15 @@
  PalletTown_InfiniteRegions_EventScript_RegionGuide::
 -	msgbox PalletTown_InfiniteRegions_Text_RegionGuide, MSGBOX_NPC
 -	end
@@ -113,6 +113,7 @@ diff --git a/data/maps/PalletTown_InfiniteRegions/scripts.inc b/data/maps/Pallet
 +	setvar VAR_0x8004, 0
 +	special Special_InfiniteRegionsTravel
 +	waitstate
++	releaseall
 +	end
 @@ -27,4 +40,9 @@
  PalletTown_InfiniteRegions_Text_RegionGuide:
@@ -183,7 +184,7 @@ diff --git a/data/maps/ViridianCity_InfiniteRegions/scripts.inc b/data/maps/Viri
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/ViridianCity_InfiniteRegions/scripts.inc
-@@ -0,0 +1,32 @@
+@@ -0,0 +1,33 @@
 +ViridianCity_InfiniteRegions_MapScripts::
 +	.byte 0
 +
@@ -200,6 +201,7 @@ new file mode 100644
 +	setvar VAR_0x8004, 0
 +	special Special_InfiniteRegionsTravel
 +	waitstate
++	releaseall
 +	end
 +
 +ViridianCity_InfiniteRegions_EventScript_Sign::
