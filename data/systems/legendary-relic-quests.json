@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "system_id": "legendary_relic_quests",
+  "display_name_es": "Reliquias legendarias adicionales",
+  "implementation_status": "design_only",
+  "rules": {
+    "boss_activation": "automatic_on_boss_intro",
+    "duration": "entire_boss_battle",
+    "player_reward": "matching_legendary_or_fusion_holding_same_relic",
+    "fusion_choice": false
+  },
+  "items": [
+    {
+      "quest_id": "side_legendary_dracosmico",
+      "species": "dracosmico",
+      "species_name_es": "El dragón supremo: la tríada original",
+      "item_id": "NUCLEO_DRACONICO",
+      "item_name_es": "Núcleo Dracónico",
+      "awakening_form_id": "awakening_dracosmico",
+      "awakening_form_name_es": "Forma Dragón Supremo",
+      "theme_es": "Verdad, ideales y vacío",
+      "description_es": "Reúne las reliquias de la verdad, los ideales y el vacío. Supera las pruebas de Reshiram, Zekrom y Kyurem; en el altar final, Kyurem absorberá simultáneamente la energía de ambos dragones y dará origen a Dracósmico.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_dracosmico",
+        "form_id": "legendary_dracosmico",
+        "held_item_id": "NUCLEO_DRACONICO",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_regigigas",
+      "species": "regigigas",
+      "species_name_es": "La reliquia de Regigigas",
+      "item_id": "RELIQUIA_COLOSO",
+      "item_name_es": "Reliquia del Coloso",
+      "awakening_form_id": "awakening_regigigas",
+      "awakening_form_name_es": "Forma Titánica",
+      "theme_es": "Continentes y fuerza primordial",
+      "description_es": "Restaura los seis mecanismos del templo y demuestra que puedes soportar el despertar del titán que movió los continentes.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_regigigas",
+        "form_id": "legendary_regigigas",
+        "held_item_id": "RELIQUIA_COLOSO",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_solgaleo",
+      "species": "solgaleo",
+      "species_name_es": "La reliquia de Solgaleo",
+      "item_id": "RELIQUIA_SOLAR",
+      "item_name_es": "Reliquia Solar",
+      "awakening_form_id": "awakening_solgaleo",
+      "awakening_form_name_es": "Forma Corona Solar",
+      "theme_es": "Sol y energía cósmica",
+      "description_es": "Sigue la luz que atraviesa el Ultraumbral y recupera la reliquia solar que permite a Solgaleo liberar su energía ancestral.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_solgaleo",
+        "form_id": "legendary_solgaleo",
+        "held_item_id": "RELIQUIA_SOLAR",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_lunala",
+      "species": "lunala",
+      "species_name_es": "La reliquia de Lunala",
+      "item_id": "RELIQUIA_LUNAR",
+      "item_name_es": "Reliquia Lunar",
+      "awakening_form_id": "awakening_lunala",
+      "awakening_form_name_es": "Forma Eclipse Lunar",
+      "theme_es": "Luna y dimensión",
+      "description_es": "Sigue el rastro nocturno del Ultraumbral y recupera la reliquia lunar que permite a Lunala liberar su energía ancestral.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_lunala",
+        "form_id": "legendary_lunala",
+        "held_item_id": "RELIQUIA_LUNAR",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_xerneas",
+      "species": "xerneas",
+      "species_name_es": "La reliquia de Xerneas",
+      "item_id": "RELIQUIA_VITAL",
+      "item_name_es": "Reliquia Vital",
+      "awakening_form_id": "awakening_xerneas",
+      "awakening_form_name_es": "Forma Árbol de Vida",
+      "theme_es": "Vida y naturaleza",
+      "description_es": "Reúne los brotes de energía vital y restaura el santuario del bosque para que Xerneas manifieste el poder de su reliquia.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_xerneas",
+        "form_id": "legendary_xerneas",
+        "held_item_id": "RELIQUIA_VITAL",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_yveltal",
+      "species": "yveltal",
+      "species_name_es": "La reliquia de Yveltal",
+      "item_id": "RELIQUIA_CREpusCULAR",
+      "item_name_es": "Reliquia Crepuscular",
+      "awakening_form_id": "awakening_yveltal",
+      "awakening_form_name_es": "Forma Ala del Ocaso",
+      "theme_es": "Ocaso y energía vital",
+      "description_es": "Estabiliza el cráter donde se acumula la energía del ocaso y demuestra que puedes acercarte a Yveltal sin romper el equilibrio natural.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_yveltal",
+        "form_id": "legendary_yveltal",
+        "held_item_id": "RELIQUIA_CREpusCULAR",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_cresselia",
+      "species": "cresselia",
+      "species_name_es": "La reliquia de Cresselia",
+      "item_id": "RELIQUIA_ONIRICA",
+      "item_name_es": "Reliquia Onírica",
+      "awakening_form_id": "awakening_cresselia",
+      "awakening_form_name_es": "Forma Sueño Astral",
+      "theme_es": "Sueños y luz lunar",
+      "description_es": "Sigue el rastro de luz de la isla creciente y recupera la reliquia que permite a Cresselia desplegar su poder onírico ancestral.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_cresselia",
+        "form_id": "legendary_cresselia",
+        "held_item_id": "RELIQUIA_ONIRICA",
+        "exclusive_to_side_quest": true
+      }
+    }
+  ]
+}
