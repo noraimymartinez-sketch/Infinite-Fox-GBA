@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "region": "kanto",
+  "location_id": "route_1",
+  "implementation_status": "design_only",
+  "encounter_method": "grass",
+  "encounters": [
+    {"species": "PIDGEY", "min_level": 2, "max_level": 4, "weight": 35},
+    {"species": "RATTATA", "min_level": 2, "max_level": 4, "weight": 35},
+    {"species": "CATERPIE", "min_level": 3, "max_level": 4, "weight": 15},
+    {"species": "WEEDLE", "min_level": 3, "max_level": 4, "weight": 10},
+    {"species": "PIKACHU", "min_level": 4, "max_level": 5, "weight": 5}
+  ],
+  "design_rules": {
+    "weights_total": 100,
+    "minimum_level": 2,
+    "maximum_level": 5,
+    "starter_level_reference": 5,
+    "notes_es": [
+      "Tabla original de diseño para los primeros encuentros de la aventura.",
+      "Las probabilidades son pesos relativos y deben convertirse al formato del motor al integrar los encuentros.",
+      "No se asigna todavía un identificador de mapa ni una tabla binaria del motor.",
+      "Los identificadores de especies deben existir en el catálogo final antes de compilar."
+    ]
+  }
+}
