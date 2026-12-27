@@ -35,30 +35,36 @@ def png_info(path: Path):
         raise ValueError("missing IHDR")
     return info
 
+def _label(path: Path):
+    try:
+        return str(path.relative_to(ROOT))
+    except ValueError:
+        return path.name
+
 def validate_asset(path: Path, profile: dict):
     errors = []
     try:
         info = png_info(path)
     except (OSError, ValueError, struct.error) as exc:
-        return [f"{path.relative_to(ROOT)}: {exc}"]
+        return [f"{_label(path)}: {exc}"]
     if info["color_type"] != 3:
-        errors.append(f"{path.relative_to(ROOT)}: PNG must use indexed color (color type 3)")
+        errors.append(f"{_label(path)}: PNG must use indexed color (color type 3)")
     if info["bit_depth"] not in profile["bit_depth"]:
-        errors.append(f"{path.relative_to(ROOT)}: unsupported indexed bit depth {info['bit_depth']}")
+        errors.append(f"{_label(path)}: unsupported indexed bit depth {info['bit_depth']}")
     if "width" in profile and info["width"] != profile["width"]:
-        errors.append(f"{path.relative_to(ROOT)}: width must be {profile['width']}, got {info['width']}")
+        errors.append(f"{_label(path)}: width must be {profile['width']}, got {info['width']}")
     if "height" in profile and info["height"] != profile["height"]:
-        errors.append(f"{path.relative_to(ROOT)}: height must be {profile['height']}, got {info['height']}")
+        errors.append(f"{_label(path)}: height must be {profile['height']}, got {info['height']}")
     if "dimensions_multiple_of" in profile:
         n = profile["dimensions_multiple_of"]
         if info["width"] % n or info["height"] % n:
-            errors.append(f"{path.relative_to(ROOT)}: dimensions must be multiples of {n}")
+            errors.append(f"{_label(path)}: dimensions must be multiples of {n}")
     maximum = profile.get("palette_colors_max")
     if maximum and info.get("palette_colors", 0) > maximum:
-        errors.append(f"{path.relative_to(ROOT)}: palette has {info['palette_colors']} colors; maximum is {maximum}")
+        errors.append(f"{_label(path)}: palette has {info['palette_colors']} colors; maximum is {maximum}")
     exact = profile.get("palette_colors")
     if exact and info.get("palette_colors", 0) > exact:
-        errors.append(f"{path.relative_to(ROOT)}: palette exceeds {exact} colors")
+        errors.append(f"{_label(path)}: palette exceeds {exact} colors")
     return errors
 
 def collect_assets(spec):
@@ -67,6 +73,13 @@ def collect_assets(spec):
         for key in ("front_sprite", "back_sprite"):
             if key in item:
                 assets.append((item[key]["path"], spec["asset_profiles"]["pokemon_sprite"]))
+    awakening_manifest = root / "data/visuals/legendary-awakening-assets.json"
+    if awakening_manifest.exists():
+        manifest = json.loads(awakening_manifest.read_text(encoding="utf-8"))
+        for item in manifest.get("assets", []):
+            for key in ("front_sprite", "back_sprite"):
+                if key in item:
+                    assets.append((item[key]["path"], spec["asset_profiles"]["pokemon_sprite"]))
     for group in spec.get("environment_assets", []):
         assets.append((group["path"], spec["asset_profiles"][group["profile"]]))
     return assets
