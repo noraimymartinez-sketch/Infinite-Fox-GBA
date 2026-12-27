@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "display_name_es": "Inventario de producción de gráficos de entrenadores y personajes",
+  "status": "production_specification_only",
+  "gba_profile": {
+    "overworld_tile_px": [
+      16,
+      16
+    ],
+    "trainer_battle_canvas_px": [
+      64,
+      64
+    ],
+    "color_depth": "4bpp_indexed",
+    "palette_entries_including_transparency": 16,
+    "transparent_index": 0,
+    "alignment_px": 8
+  },
+  "required_categories": [
+    {
+      "key": "player_characters",
+      "display_name_es": "Protagonistas",
+      "assets": [
+        "masculino_frente",
+        "masculino_espalda",
+        "masculino_caminar_4_direcciones",
+        "femenino_frente",
+        "femenino_espalda",
+        "femenino_caminar_4_direcciones"
+      ]
+    },
+    {
+      "key": "trainer_classes",
+      "display_name_es": "Clases de entrenadores",
+      "assets": [
+        "sprite_de_combate_frontal",
+        "sprite_de_mapa",
+        "animacion_de_victoria",
+        "animacion_de_derrota"
+      ]
+    },
+    {
+      "key": "named_npcs",
+      "display_name_es": "Personajes importantes",
+      "assets": [
+        "sprite_de_mapa",
+        "retrato_dialogo_opcional",
+        "animacion_de_evento_opcional"
+      ]
+    },
+    {
+      "key": "overworld_interactives",
+      "display_name_es": "Personajes y criaturas del mapa",
+      "assets": [
+        "idle_4_direcciones",
+        "caminar_4_direcciones",
+        "variantes_de_interaccion"
+      ]
+    },
+    {
+      "key": "battle_ui",
+      "display_name_es": "Elementos visuales de combate",
+      "assets": [
+        "iconos_de_estado",
+        "iconos_de_objeto",
+        "iconos_de_tipos",
+        "marcos_de_dialogo",
+        "efectos_de_movimientos",
+        "efectos_mega_z",
+        "dinamax_gigamax_y_tera"
+      ]
+    }
+  ],
+  "production_rules_es": [
+    "La silueta de cada clase de entrenador debe distinguirse a tamaño real y coincidir con su rol y región.",
+    "Los personajes nombrados deben conservar vestimenta, cabello, accesorios y paleta entre mapa, retrato y combate.",
+    "Los sprites de mapa deben respetar la cuadrícula y el tamaño de tile que confirme el motor; los valores aquí son objetivos iniciales, no un reemplazo de la auditoría del motor.",
+    "Los efectos de combate deben mantenerse separados del sprite de la criatura siempre que el motor lo permita.",
+    "No reutilizar retratos o sprites de personajes protegidos; crear diseños originales."
+  ],
+  "quality_gates": [
+    "inventario_completo",
+    "paleta_y_transparencia_validas",
+    "consistencia_entre_vistas",
+    "legibilidad_en_tamano_real",
+    "prueba_en_mapa_o_batalla",
+    "conversion_al_formato_del_motor"
+  ],
+  "note_es": "Este inventario define trabajo pendiente. No afirma que existan gráficos de entrenadores ni que los tamaños se hayan confirmado en el motor."
+}
