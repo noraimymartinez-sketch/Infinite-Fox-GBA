@@ -361,3 +361,12 @@ En STAB, 1.309 de 1.335 apariciones de miembros tienen al menos un movimiento da
 Se añadieron validador, pruebas y pasos de CI. La fuente de `types_info.h`, `moves_info.h` y `battle.h` se obtuvo de `master` de pokeemerald-expansion, con sus blob SHA registrados; no se afirma que esos archivos estén verificados contra el commit base fijado.
 
 **Límites:** revisión estática, no simulación de combates. No se calculan daño, STAB como multiplicador de daño, precisión efectiva, habilidades, objetos, clima, terreno, prioridad, efectos, cambios de forma ni cobertura defensiva completa. Las 26 apariciones sin STAB y las variantes de baja cobertura quedan como candidatos para revisión manual, no como errores automáticos. No se ha integrado este análisis al motor C ni compilado una ROM modificada.
+
+
+## Preparación del flujo de beta BPS (2026-12-27)
+
+Se añadieron `tools/build_beta_bps.sh`, `patches/beta/series`, `docs/BETA-BPS-WORKFLOW.md` y el workflow manual/automático `.github/workflows/beta-bps-readiness.yml`. El constructor local exige una ROM base proporcionada por el usuario, SHA-256 de una referencia fiable, checkout upstream fijado, al menos un parche C propio enumerado, compilación y verificación BPS de ida y vuelta. Produce también un manifiesto con SHA-256 y tamaños. No descarga ni publica ROMs.
+
+La serie de parches está vacía deliberadamente porque aún no hay una modificación C funcional de Infinite Regions que pueda formar una beta auténtica. El constructor rechaza crear un parche del motor vanilla y etiquetarlo como Infinite Regions. El nuevo workflow comprueba la toolchain, las pruebas BPS y la compilación limpia del upstream, pero no genera una beta ni sube una ROM.
+
+Ejecuciones iniciales tras añadir el flujo: Beta BPS readiness #1 (52173053544) y Project data checks #511 (52173041741), ambas en cola al actualizar este documento. La compilación limpia upstream no resuelve el bloqueo de variables híbridas FRLG: el primer alcance de beta debe introducir cambios propios pequeños sobre Emerald, sin importar masivamente scripts FRLG.
