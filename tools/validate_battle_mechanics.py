@@ -50,6 +50,16 @@ def validate(data: Any) -> list[str]:
                 errors.append("Every registry entry must be a mega form")
             elif bool(form.get("species_id")) == bool(form.get("project_species_id")):
                 errors.append(f"{form.get('form_id')}: set exactly one species reference")
+    project_originals = [f for f in forms if isinstance(f, dict) and f.get("canon_status") == "project_original"]
+    wave3 = [f for f in project_originals if f.get("content_pack") == "original_mega_wave_3"]
+    if len(wave3) != 30:
+        errors.append("Third original Mega wave must contain exactly 30 forms")
+    for form in wave3:
+        delta = form.get("base_stat_delta")
+        if not isinstance(delta, dict) or set(delta) != {"hp", "attack", "defense", "sp_attack", "sp_defense", "speed"} or any(type(v) is not int or v < 0 for v in delta.values()) or sum(delta.values()) != 100:
+            errors.append(f"{form.get('form_id')}: base_stat_delta must distribute exactly 100 points")
+        if not form.get("ability_id") or not form.get("mega_stone") or not form.get("types"):
+            errors.append(f"{form.get('form_id')}: original Mega needs types, ability and stone")
     metadata = data.get("mega_registry_metadata", {})
     if metadata.get("official_legends_za_base_forms") != 26:
         errors.append("Expected all 26 official base-game Legends: Z-A Mega Evolutions")
