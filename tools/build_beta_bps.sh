@@ -13,7 +13,7 @@ Usage:
   tools/build_beta_bps.sh --base-rom /path/to/emerald.gba --base-sha256 <SHA256> [--output file.bps]
 The SHA-256 must come from a trusted compatibility reference.
 The script applies only patches listed in patches/beta/series.
-It refuses to create a misleading vanilla-only BPS when no project engine patches are listed.
+It refuses to create a misleading vanilla-only BPS when no project engine patches are listed. The upstream source archive must carry the exact pinned revision marker.
 EOF
 }
 while (($#)); do
@@ -32,17 +32,17 @@ mapfile -t PATCHES < <(grep -Ev '^[[:space:]]*(#|$)' "$PATCH_SERIES")
 (("${#PATCHES[@]}" > 0)) || { echo "ERROR: No project engine patches yet; refusing to package vanilla as Infinite Regions." >&2; exit 1; }
 python3 "$ROOT/tools/verify_base_rom.py" "$BASE_ROM" --sha256 "$BASE_SHA256"
 EXPECTED="2821e2c716f1052d1b58e3e8180cd43a30b8b103"
-[[ -d "$UPSTREAM_DIR/.git" ]] || { echo "ERROR: Prepare upstream first with bash tools/prepare_upstream.sh." >&2; exit 1; }
-ACTUAL="$(git -C "$UPSTREAM_DIR" rev-parse HEAD)"
-[[ "$ACTUAL" == "$EXPECTED" ]] || { echo "ERROR: Wrong upstream commit: $ACTUAL" >&2; exit 1; }
+[[ -f "$UPSTREAM_DIR/.infinite-regions-upstream-commit" ]] || { echo "ERROR: Prepare the pinned upstream source first with bash tools/prepare_upstream.sh." >&2; exit 1; }
+ACTUAL="$(cat "$UPSTREAM_DIR/.infinite-regions-upstream-commit")"
+[[ "$ACTUAL" == "$EXPECTED" ]] || { echo "ERROR: Wrong upstream source revision marker: $ACTUAL" >&2; exit 1; }
 TMP_ROOT="$(mktemp -d)"
 WORKTREE_DIR="$TMP_ROOT/upstream"
 cleanup() {
-  git -C "$UPSTREAM_DIR" worktree remove --force "$WORKTREE_DIR" >/dev/null 2>&1 || true
   rm -rf "$TMP_ROOT"
 }
 trap cleanup EXIT
-git -C "$UPSTREAM_DIR" worktree add --detach "$WORKTREE_DIR" "$EXPECTED"
+mkdir -p "$WORKTREE_DIR"
+cp -a "$UPSTREAM_DIR/." "$WORKTREE_DIR/"
 for patch in "${PATCHES[@]}"; do
  PATCH_PATH="$ROOT/patches/beta/$patch"
  [[ -f "$PATCH_PATH" ]] || { echo "ERROR: Missing listed patch: $PATCH_PATH" >&2; exit 1; }
