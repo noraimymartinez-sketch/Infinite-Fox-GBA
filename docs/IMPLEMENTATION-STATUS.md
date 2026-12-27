@@ -164,3 +164,5 @@ Se añadieron siete formas especiales de despertar: Regigigas, Solgaleo, Lunala,
 
 
 La ejecución de GitHub Actions `52062421105` terminó correctamente el 27-12-2026: validadores de catálogos y **209 pruebas automatizadas** superados. Esta comprobación valida los datos y prototipos; no equivale a una compilación de la ROM modificada.
+
+La comprobación posterior `52062546648` también terminó correctamente con **209 pruebas automatizadas**. Incluye la comprobación cruzada de las siete formas, sus especies, habilidades, movimientos, reliquias y especificaciones visuales. No prueba todavía los recursos binarios ni el motor de batalla GBA.
