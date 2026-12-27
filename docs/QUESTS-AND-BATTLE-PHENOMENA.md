@@ -49,3 +49,18 @@ Se añaden 19 misiones secundarias específicas de las Islas Sete y 6 desafíos 
 ## Nuevas megaevoluciones originales
 
 Se añaden 12 propuestas originales: Mega Ninetales, Mega Butterfree, Mega Marowak, Mega Aerodactyl (variante de proyecto), Mega Arbok, Mega Pinsir (variante de proyecto), Mega Tauros, Mega Kingdra, Mega Flygon, Mega Milotic, Mega Vileplume y Mega Donphan. Son conceptos originales de Infinite Regions, no megaevoluciones oficiales anunciadas. Sus estadísticas, habilidades, movimientos, sprites y balance siguen pendientes.
+
+
+## Segunda expansión de misiones, formas y rivales
+
+Se incorporan 16 misiones secundarias adicionales en Kanto, Johto, Hoenn, Islas Sete y el arco interregional. Incluyen investigaciones de hábitats, conservación, desafíos de megapiedras y una prueba de Teracristalización. Todas tienen objetivos y recompensas explícitas; los Pokémon y objetos especiales son recompensas opcionales.
+
+Se añaden ocho propuestas de megaevolución originales: Mega Gardevoir (variante Infinite Regions), Mega Rapidash, Mega Umbreon, Mega Lapras, Mega Dragonite (variante del proyecto), Mega Machamp, Mega Jolteon y Mega Flygon Tormenta. Las variantes de especies que ya poseen una mega deben tener piedra, identidad visual y datos de combate separados.
+
+El catálogo suma diez formas regionales originales de Kanto, Johto, Hoenn e Islas Sete. Se incorporan ocho especies convergentes: Solbloom, Wispine, Coralisk, Tideclaw, Lunale, BrasaTopo, Nubarraya y Mossling. Sus datos son una primera propuesta y requieren equilibrio, movimientos, habilidades y recursos gráficos.
+
+### Rivales y mecánicas desbloqueables
+
+El contrato rival-mechanics-progression.json establece que los rivales solo usan una mecánica después de que el jugador active su evento de desbloqueo. La Megaevolución aparece en revanchas de Kanto; los movimientos Z en Johto; Dynamax y Gigamax en arenas e investigaciones de Hoenn; y la Teracristalización en el postgame interregional. Los jefes y campeones pueden usarlas con más frecuencia que los entrenadores normales, pero todos respetan el límite de una mecánica principal por combate. La IA debe elegir el momento por estrategia, no por automatismo.
+
+Todo sigue en estado de diseño: no implica que las formas, recompensas o rivales estén activos dentro de una ROM.
