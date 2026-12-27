@@ -1,0 +1,68 @@
+#include <assert.h>
+#include <stdio.h>
+#include <string.h>
+#include "global.h"
+#include "infinite_regions/region_state.h"
+
+struct SaveBlock3 gTestSaveBlock;
+struct SaveBlock3 *gSaveBlock3Ptr = &gTestSaveBlock;
+static s8 sWarpGroup, sWarpMap, sWarpId;
+static s16 sWarpX, sWarpY;
+
+void SetWarpDestination(s8 mapGroup, s8 mapNum, s8 warpId, s16 x, s16 y)
+{
+    sWarpGroup = mapGroup;
+    sWarpMap = mapNum;
+    sWarpId = warpId;
+    sWarpX = x;
+    sWarpY = y;
+}
+
+int main(void)
+{
+    struct SaveBlock3 saved;
+
+    memset(&gTestSaveBlock, 0, sizeof(gTestSaveBlock));
+    gTestSaveBlock.unrelatedEmeraldField = 0xA55A1234;
+    InfiniteRegions_Init();
+    assert(gTestSaveBlock.infiniteRegionsMagic == 0x4952);
+    assert(gTestSaveBlock.infiniteRegionsVersion == 1);
+    assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_KANTO);
+    assert(InfiniteRegions_GetUnlockedRegionMask() == 1);
+    assert(gTestSaveBlock.unrelatedEmeraldField == 0xA55A1234);
+
+    assert(InfiniteRegions_UnlockRegion(INFINITE_REGIONS_REGION_JOHTO));
+    assert(InfiniteRegions_SetCurrentRegion(INFINITE_REGIONS_REGION_JOHTO));
+    assert(InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_JOHTO, 3));
+    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, 3));
+
+    /* Simulate a save, power cycle, and load into a fresh SaveBlock3 buffer. */
+    saved = gTestSaveBlock;
+    memset(&gTestSaveBlock, 0, sizeof(gTestSaveBlock));
+    gTestSaveBlock = saved;
+    InfiniteRegions_Init();
+    assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_JOHTO);
+    assert(InfiniteRegions_IsRegionUnlocked(INFINITE_REGIONS_REGION_JOHTO));
+    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, 3));
+
+    /* Invalid data is sanitized without touching unrelated Emerald fields. */
+    gTestSaveBlock.infiniteRegionsCurrent = 99;
+    gTestSaveBlock.infiniteRegionsUnlockedMask = 0xFF;
+    InfiniteRegions_Init();
+    assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_KANTO);
+    assert(InfiniteRegions_GetUnlockedRegionMask() == 0xFF);
+
+    assert(!InfiniteRegions_UnlockRegion(INFINITE_REGIONS_REGION_COUNT));
+    assert(!InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO, 8));
+    assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, 8));
+
+    assert(InfiniteRegions_UnlockRegion(INFINITE_REGIONS_REGION_HOENN));
+    assert(InfiniteRegions_PrepareTravel(INFINITE_REGIONS_REGION_HOENN, 2, 7, 0));
+    assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_HOENN);
+    assert(sWarpGroup == 2 && sWarpMap == 7 && sWarpId == 0);
+    assert(sWarpX == -1 && sWarpY == -1);
+    assert(!InfiniteRegions_PrepareTravel(INFINITE_REGIONS_REGION_ALOLA, 4, 4, 0));
+
+    puts("Infinite Regions SaveBlock3 migration/persistence/travel C harness: PASS");
+    return 0;
+}
