@@ -69,7 +69,7 @@
       "title_es": "Campeonato de Kanto",
       "description_es": "Supera el desafío de la Liga de Kanto y resuelve el conflicto principal de la región.",
       "prerequisites": [
-        "main_kanto_team_rocket"
+        "main_kanto_mewtwo_project"
       ],
       "completion_event": "kanto_league_complete"
     },
@@ -153,6 +153,84 @@
         "main_sevii_islands"
       ],
       "completion_event": "sevii_rocket_remnants_defeated"
+    },
+    {
+      "id": "main_kanto_mewtwo_project",
+      "region": "kanto",
+      "title_es": "El proyecto Mewtwo",
+      "description_es": "Investiga los archivos secretos de Isla Canela, descubre el origen de Mewtwo, detén el proyecto de clonación y afronta el encuentro decisivo. Mewtwo forma parte de la trama principal y no de una misión secundaria.",
+      "prerequisites": [
+        "main_kanto_team_rocket"
+      ],
+      "completion_event": "kanto_mewtwo_story_complete",
+      "story_feature": {
+        "legendary_species": "MEWTWO",
+        "classification": "main_story",
+        "capture_optional": true
+      }
+    },
+    {
+      "id": "main_sevii_fractured_archive",
+      "region": "sevii_islands",
+      "title_es": "El archivo de las siete islas",
+      "description_es": "Reúne los registros repartidos por el archipiélago, descubre quién financió los experimentos abandonados y protege los santuarios de las islas.",
+      "prerequisites": [
+        "main_sevii_rocket_remnants"
+      ],
+      "completion_event": "sevii_archive_story_complete"
+    },
+    {
+      "id": "main_johto_echoes",
+      "region": "johto",
+      "title_es": "Ecos que cruzan las torres",
+      "description_es": "Investiga las consecuencias de la crisis de los guardianes, restaura los caminos entre las ciudades y descubre una red de cámaras antiguas.",
+      "prerequisites": [
+        "main_johto_guardians"
+      ],
+      "completion_event": "johto_echoes_story_complete"
+    },
+    {
+      "id": "main_hoenn_primal_echoes",
+      "region": "hoenn",
+      "title_es": "Ecos del equilibrio primigenio",
+      "description_es": "Sigue las alteraciones climáticas posteriores a la crisis, estabiliza los santuarios y reconstruye los registros de la antigua energía de Hoenn.",
+      "prerequisites": [
+        "main_hoenn_crisis"
+      ],
+      "completion_event": "hoenn_primal_echoes_complete"
+    },
+    {
+      "id": "main_interregional_frontier",
+      "region": "kanto",
+      "title_es": "La frontera de las tres regiones",
+      "description_es": "Conecta las investigaciones de Kanto, Johto y Hoenn, supera las pruebas de los líderes regionales y abre el acceso a la frontera interregional.",
+      "prerequisites": [
+        "main_champions",
+        "main_sevii_fractured_archive",
+        "main_johto_echoes",
+        "main_hoenn_primal_echoes"
+      ],
+      "completion_event": "interregional_frontier_unlocked"
+    },
+    {
+      "id": "main_postgame_legendary_atlas",
+      "region": "kanto",
+      "title_es": "El atlas de los Pokémon legendarios",
+      "description_es": "Completa el atlas de avistamientos, compara las leyendas de las tres regiones y desbloquea expediciones opcionales para investigar Pokémon legendarios concretos. Estas expediciones no son obligatorias para terminar la historia.",
+      "prerequisites": [
+        "main_interregional_frontier"
+      ],
+      "completion_event": "legendary_atlas_unlocked"
+    },
+    {
+      "id": "main_postgame_champion_circuit",
+      "region": "kanto",
+      "title_es": "El circuito de campeones",
+      "description_es": "Acepta el desafío final del postgame: enfrenta equipos de campeones, rivales y especialistas que combinan las mecánicas de combate ya desbloqueadas.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "completion_event": "postgame_champion_circuit_complete"
     }
   ],
   "side_quests": [
@@ -1826,6 +1904,746 @@
         }
       ],
       "repeatable": false
+    },
+    {
+      "id": "side_legendary_articuno",
+      "title_es": "La pluma del invierno eterno",
+      "region": "kanto",
+      "location_key": "legendary_articuno_sanctum",
+      "category": "legendary",
+      "description_es": "Sigue las corrientes heladas, registra tres señales térmicas y supera la prueba del santuario glacial.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Registra el rastro de hielo."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Desactiva los sellos inestables y demuestra que puedes acercarte al guardián."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_articuno",
+          "form_id": "legendary_articuno",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "ICE_HEAL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "articuno",
+      "location_name_es": "Islas Espuma"
+    },
+    {
+      "id": "side_legendary_zapdos",
+      "title_es": "El corazón de la tormenta",
+      "region": "kanto",
+      "location_key": "legendary_zapdos_sanctum",
+      "category": "legendary",
+      "description_es": "Investiga una sobrecarga que afecta a la red eléctrica y localiza el origen de los relámpagos en la central abandonada.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Repara tres nodos eléctricos."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Supera la prueba de energía sin dañar el hábitat."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_zapdos",
+          "form_id": "legendary_zapdos",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "THUNDER_STONE",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "zapdos",
+      "location_name_es": "Central de Energía"
+    },
+    {
+      "id": "side_legendary_moltres",
+      "title_es": "La llama que no se apaga",
+      "region": "kanto",
+      "location_key": "legendary_moltres_sanctum",
+      "category": "legendary",
+      "description_es": "Sigue cenizas luminosas por las cuevas y recupera las tablillas que describen el santuario volcánico.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Recupera las tablillas antiguas."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Completa la prueba de resistencia del santuario."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_moltres",
+          "form_id": "legendary_moltres",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "FIRE_STONE",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "moltres",
+      "location_name_es": "Camino de la Victoria"
+    },
+    {
+      "id": "side_legendary_mew",
+      "title_es": "Huellas de un Pokémon imposible",
+      "region": "kanto",
+      "location_key": "legendary_mew_sanctum",
+      "category": "legendary",
+      "description_es": "Investiga testimonios contradictorios, fotografía rastros y resuelve el acertijo de una zona que aparece solo tras completar el atlas.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Contrasta cuatro testimonios."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Resuelve el acertijo y encuentra el claro secreto."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_mew",
+          "form_id": "legendary_mew",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "mew",
+      "location_name_es": "Selva Espejismo"
+    },
+    {
+      "id": "side_legendary_lugia",
+      "title_es": "La canción bajo las corrientes",
+      "region": "johto",
+      "location_key": "legendary_lugia_sanctum",
+      "category": "legendary",
+      "description_es": "Investiga una melodía submarina, activa los cuatro mecanismos de las islas y supera la prueba del guardián del mar.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Activa los cuatro mecanismos."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Completa la prueba de las corrientes."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_lugia",
+          "form_id": "legendary_lugia",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "MYSTIC_WATER",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "lugia",
+      "location_name_es": "Islas Remolino"
+    },
+    {
+      "id": "side_legendary_ho_oh",
+      "title_es": "Las cenizas de la Torre Hojalata",
+      "region": "johto",
+      "location_key": "legendary_ho_oh_sanctum",
+      "category": "legendary",
+      "description_es": "Recupera las campanas perdidas, restaura los vitrales y demuestra que comprendes la historia de las torres gemelas.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Reúne tres fragmentos de campana."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Restaura el santuario y supera su prueba."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_ho_oh",
+          "form_id": "legendary_ho_oh",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "SACRED_ASH",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "ho_oh",
+      "location_name_es": "Torre Hojalata"
+    },
+    {
+      "id": "side_legendary_raikou",
+      "title_es": "El rugido de la llanura",
+      "region": "johto",
+      "location_key": "legendary_raikou_sanctum",
+      "category": "legendary",
+      "description_es": "Sigue las tormentas móviles y registra las huellas eléctricas sin interrumpir el recorrido del Pokémon errante.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Registra tres huellas eléctricas."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Completa la prueba de velocidad del santuario."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_raikou",
+          "form_id": "legendary_raikou",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "MAGNET",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "raikou",
+      "location_name_es": "Llanuras del Trueno"
+    },
+    {
+      "id": "side_legendary_entei",
+      "title_es": "El guardián de la caldera",
+      "region": "johto",
+      "location_key": "legendary_entei_sanctum",
+      "category": "legendary",
+      "description_es": "Estabiliza las fumarolas, ayuda a evacuar a los investigadores y sigue el rastro de calor hasta la cámara volcánica.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Estabiliza tres fumarolas."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Supera la prueba de la cámara volcánica."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_entei",
+          "form_id": "legendary_entei",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "CHARCOAL",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "entei",
+      "location_name_es": "Monte Ascuas"
+    },
+    {
+      "id": "side_legendary_suicune",
+      "title_es": "El reflejo del agua pura",
+      "region": "johto",
+      "location_key": "legendary_suicune_sanctum",
+      "category": "legendary",
+      "description_es": "Limpia los puntos de agua afectados, documenta los manantiales y sigue el reflejo que conecta los lagos sagrados.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Purifica tres manantiales."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Completa la prueba del lago."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_suicune",
+          "form_id": "legendary_suicune",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "MYSTIC_WATER",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "suicune",
+      "location_name_es": "Torre Quemada y rutas lacustres"
+    },
+    {
+      "id": "side_legendary_regirock",
+      "title_es": "El sello de la roca antigua",
+      "region": "hoenn",
+      "location_key": "legendary_regirock_sanctum",
+      "category": "legendary",
+      "description_es": "Descifra las inscripciones pétreas y activa el mecanismo de la cámara sin romper los sellos de protección.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Descifra las inscripciones."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Activa el mecanismo y supera la prueba de la cámara."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_regirock",
+          "form_id": "legendary_regirock",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "HARD_STONE",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "regirock",
+      "location_name_es": "Ruinas del Desierto"
+    },
+    {
+      "id": "side_legendary_regice",
+      "title_es": "El silencio del hielo",
+      "region": "hoenn",
+      "location_key": "legendary_regice_sanctum",
+      "category": "legendary",
+      "description_es": "Localiza las marcas de temperatura, reconstruye el patrón de la cámara y completa la prueba del santuario helado.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Registra cuatro marcas térmicas."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Resuelve el patrón de la cámara."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_regice",
+          "form_id": "legendary_regice",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "NEVER_MELT_ICE",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "regice",
+      "location_name_es": "Cueva Insular"
+    },
+    {
+      "id": "side_legendary_registeel",
+      "title_es": "El pulso del metal",
+      "region": "hoenn",
+      "location_key": "legendary_registeel_sanctum",
+      "category": "legendary",
+      "description_es": "Recupera los datos de resonancia y sincroniza los tres dispositivos de la tumba antigua.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Recupera los datos de resonancia."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Sincroniza los dispositivos y supera la prueba final."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_registeel",
+          "form_id": "legendary_registeel",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "METAL_COAT",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "registeel",
+      "location_name_es": "Tumba Antigua"
+    },
+    {
+      "id": "side_legendary_latias",
+      "title_es": "El mapa de los cielos rojos",
+      "region": "hoenn",
+      "location_key": "legendary_latias_sanctum",
+      "category": "legendary",
+      "description_es": "Reúne fragmentos de un mapa aéreo, sigue las corrientes del sur y demuestra que puedes proteger a un Pokémon esquivo.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Reúne cuatro fragmentos del mapa."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Completa la prueba de navegación aérea."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_latias",
+          "form_id": "legendary_latias",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "SOOTHE_BELL",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "latias",
+      "location_name_es": "Isla del Sur"
+    },
+    {
+      "id": "side_legendary_latios",
+      "title_es": "El mapa de los cielos azules",
+      "region": "hoenn",
+      "location_key": "legendary_latios_sanctum",
+      "category": "legendary",
+      "description_es": "Compara los datos del mapa gemelo, resuelve la ruta alternativa y completa la prueba de observación.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Compara los registros gemelos."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Resuelve la ruta y completa la prueba."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_latios",
+          "form_id": "legendary_latios",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "SOOTHE_BELL",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "latios",
+      "location_name_es": "Isla del Sur"
+    },
+    {
+      "id": "side_legendary_jirachi",
+      "title_es": "El deseo escrito en las estrellas",
+      "region": "hoenn",
+      "location_key": "legendary_jirachi_sanctum",
+      "category": "legendary",
+      "description_es": "Investiga una lluvia de meteoros, reconstruye una constelación y supera una prueba opcional que solo aparece tras completar el atlas.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Registra la constelación."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Resuelve el desafío astral."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_jirachi",
+          "form_id": "legendary_jirachi",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "STAR_PIECE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "jirachi",
+      "location_name_es": "Cascada Meteoro"
+    },
+    {
+      "id": "side_legendary_deoxys",
+      "title_es": "El visitante del meteorito",
+      "region": "hoenn",
+      "location_key": "legendary_deoxys_sanctum",
+      "category": "legendary",
+      "description_es": "Analiza fragmentos extraterrestres, calibra el dispositivo de acceso y supera la prueba del cráter. El encuentro no forma parte de la historia obligatoria.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Analiza tres fragmentos."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Calibra el dispositivo y accede al cráter."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_deoxys",
+          "form_id": "legendary_deoxys",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "COMET_SHARD",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "deoxys",
+      "location_name_es": "Isla Origen"
+    },
+    {
+      "id": "side_legendary_groudon",
+      "title_es": "La cámara de la tierra profunda",
+      "region": "hoenn",
+      "location_key": "legendary_groudon_sanctum",
+      "category": "legendary",
+      "description_es": "Investiga una anomalía térmica, restaura los sellos de la cámara y afronta la prueba del titán continental.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Restaura tres sellos térmicos."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Completa la prueba de la cámara terrestre."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_groudon",
+          "form_id": "legendary_groudon",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "RED_SHARD",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "groudon",
+      "location_name_es": "Cueva Terrena"
+    },
+    {
+      "id": "side_legendary_kyogre",
+      "title_es": "La cámara del océano profundo",
+      "region": "hoenn",
+      "location_key": "legendary_kyogre_sanctum",
+      "category": "legendary",
+      "description_es": "Investiga corrientes anómalas, reactiva los mecanismos submarinos y afronta la prueba del titán oceánico.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Reactiva tres mecanismos submarinos."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Completa la prueba de la cámara oceánica."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_kyogre",
+          "form_id": "legendary_kyogre",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "BLUE_SHARD",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "kyogre",
+      "location_name_es": "Caverna Abisal"
+    },
+    {
+      "id": "side_legendary_rayquaza",
+      "title_es": "El guardián del cielo",
+      "region": "hoenn",
+      "location_key": "legendary_rayquaza_sanctum",
+      "category": "legendary",
+      "description_es": "Reúne los registros de tierra y mar, asciende al Pilar Celeste y supera la prueba que protege el equilibrio del cielo.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Entrega los registros de Groudon y Kyogre."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Supera la prueba del Pilar Celeste."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_rayquaza",
+          "form_id": "legendary_rayquaza",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "GREEN_SHARD",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "rayquaza",
+      "location_name_es": "Pilar Celeste"
+    },
+    {
+      "id": "side_legendary_celebi",
+      "title_es": "El sendero que atraviesa el tiempo",
+      "region": "johto",
+      "location_key": "legendary_celebi_sanctum",
+      "category": "legendary",
+      "description_es": "Investiga alteraciones en el bosque, restaura los antiguos altares y completa una prueba temporal opcional.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "investigation",
+          "description_es": "Restaura tres altares."
+        },
+        {
+          "id": "sanctum_trial",
+          "description_es": "Completa la prueba del bosque antiguo."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_celebi",
+          "form_id": "legendary_celebi",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "item",
+          "item_id": "MIRACLE_SEED",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "celebi",
+      "location_name_es": "Bosque Encinar"
     }
   ],
   "reward_rules": {
