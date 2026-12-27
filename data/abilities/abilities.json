@@ -1,4 +1,19 @@
 {
   "schema_version": 1,
-  "abilities": []
+  "abilities": [
+    {
+      "ability_id": "moonlight_guard",
+      "name_es": "Guardia lunar",
+      "description_es": "Refuerza la resistencia del Pokémon bajo la luz de la luna.",
+      "effect_key": "moonlight_guard",
+      "generation": 9
+    },
+    {
+      "ability_id": "wind_rider",
+      "name_es": "Jinete del viento",
+      "description_es": "Aprovecha las corrientes de aire para potenciar su movilidad.",
+      "effect_key": "wind_rider",
+      "generation": 9
+    }
+  ]
 }
