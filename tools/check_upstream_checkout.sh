@@ -11,9 +11,10 @@ if [[ "$MODE" != "--check" && "$MODE" != "--build" ]]; then
 fi
 
 fail() { echo "ERROR: $*" >&2; exit 1; }
-for command in git make; do
-  command -v "$command" >/dev/null 2>&1 || fail "No se encuentra el comando requerido: $command"
-done
+command -v git >/dev/null 2>&1 || fail "No se encuentra git."
+if [[ "$MODE" == "--build" ]]; then
+  command -v make >/dev/null 2>&1 || fail "No se encuentra make."
+fi
 
 [[ -d "$UPSTREAM_DIR/.git" ]] || fail "No existe un checkout Git en: $UPSTREAM_DIR. Ejecuta primero tools/prepare_upstream.sh."
 ACTUAL_COMMIT="$(git -C "$UPSTREAM_DIR" rev-parse HEAD)"
@@ -27,13 +28,13 @@ if [[ "$MODE" == "--check" ]]; then
   if [[ -f "$UPSTREAM_DIR/baserom.gba" ]]; then
     echo "ROM base local detectada (no se ha leído, copiado ni subido)."
   else
-    echo "ROM base local no detectada; la compilación puede requerirla."
+    echo "ROM base local no detectada; revisa los requisitos exactos de compilación del upstream."
   fi
   echo "Comprobación terminada. No se ha ejecutado make."
   exit 0
 fi
 
-[[ -f "$UPSTREAM_DIR/baserom.gba" ]] || fail "Para compilar, coloca legalmente tu propia ROM base como baserom.gba dentro del checkout local. El archivo no se subirá."
+[[ -f "$UPSTREAM_DIR/baserom.gba" ]] || fail "No se encuentra baserom.gba. Revisa INSTALL.md del upstream y usa únicamente una copia que tengas derecho a utilizar. El archivo no se subirá."
 echo "Iniciando compilación local solicitada..."
 make -C "$UPSTREAM_DIR"
-echo "Compilación finalizada. Comprueba el resultado en el directorio upstream."
+echo "Comando make finalizado. Comprueba el archivo ROM generado y los mensajes del compilador."
