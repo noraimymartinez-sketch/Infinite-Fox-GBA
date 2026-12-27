@@ -11,7 +11,7 @@ import re
 from pathlib import Path
 
 DEFINE_RE = re.compile(r"^\s*#define\s+(VAR_[A-Z0-9_]+)\s+(.+?)\s*(?://.*)?$")
-INCLUDE_RE = re.compile(r'^\s*\.include\s+"([^"]+)"')
+INCLUDE_RE = re.compile(r'^\s*\.include\s+"([^"]+)"', re.MULTILINE)
 TOKEN_RE = re.compile(r"\bVAR_[A-Z0-9_]+\b")
 
 
