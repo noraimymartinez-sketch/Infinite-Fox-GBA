@@ -386,11 +386,11 @@ Se añadió el parche patches/beta/0001-region-state-foundation.patch y se incor
 
 ## Beta regional Kanto: persistencia, viajes y primeros entrenadores (2026-12-27)
 
-Se añadieron los parches beta 0002-persistent-regional-progress.patch y 0003-kanto-trainer-parties.patch, junto con data/regions/kanto/first-beta-content.json y su validador automatizado.
+Se añadieron los parches beta 0002-persistent-regional-progression.patch y 0003-kanto-trainer-parties.patch, junto con data/regions/kanto/first-beta-content.json y su validador automatizado.
 
 - **Guardado regional:** el parche amplía SaveBlock3 con marca, versión, región actual y máscara de regiones desbloqueadas. El estado queda dentro del bloque que Emerald guarda normalmente. Kanto se fuerza como región inicial y se repara un estado inválido al inicializar.
 - **Viajes:** InfiniteRegions_PrepareTravel rechaza regiones bloqueadas, actualiza la región actual y prepara el destino de warp estándar de Emerald. El script de campo que lo invoque todavía debe ejecutar la transición normal.
-- **Pueblo Paleta:** se definió el contrato de apertura con la madre, Profesor Oak, elección del inicial, Pokédex, guía regional y letreros. El parche 0004 añade dos mapas al grupo propio de Kanto, usa los layouts Pallet Town/Route 1 presentes en el upstream, incluye scripts originales en español y registra a Profesor Lirio, el guía regional, los letreros y los dos entrenadores de Ruta 1. La compilación debe confirmar que las referencias FRLG de layout/tileset funcionan en el objetivo Emerald.
+- **Pueblo Paleta:** se añadieron el encuentro con el profesor Lirio, el guía regional y el letrero de Pueblo Paleta. El laboratorio, la madre, la elección del inicial y el Pokédex todavía no están implementados. El parche 0004 añade dos mapas al grupo propio de Kanto, usa los layouts Pallet Town/Route 1 presentes en el upstream, incluye scripts originales en español y registra a Profesor Lirio, el guía regional, los letreros y los dos entrenadores de Ruta 1. La compilación debe confirmar que las referencias FRLG de layout/tileset funcionan en el objetivo Emerald.
 - **Entrenadores:** se añadieron al catálogo de equipos del motor Tomás (Pidgey Nv. 4) y Miguel (Rattata Nv. 4), ambos con IV 31. Sus equipos están añadidos al catálogo de entrenadores y sus objetos están definidos en el mapa Ruta 1; falta confirmar la compilación y probar los combates en emulador.
 - **Pruebas:** tools/validate_kanto_beta_content.py y tests/test_kanto_beta_content.py verifican que el contrato y la serie de parches no pierdan referencias. Esta prueba no sustituye la compilación del motor ni las pruebas de guardado/carga en emulador.
 
