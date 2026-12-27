@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repository": "rh-hideout/pokeemerald-expansion",
+    "commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103",
+    "source_path": "include/constants/abilities.h",
+    "last_upstream_ability_symbol": "ABILITY_SPECIAL_ORDER",
+    "last_upstream_ability_id": 320,
+    "upstream_count_symbol": "ABILITIES_COUNT_GEN9",
+    "first_custom_id": 321
+  },
+  "status": "review_only_enum_and_info_proposals",
+  "note": "Proposal fragments only; they are not included by C source. AI ratings are provisional. No ability handlers are implemented.",
+  "entries": [
+    {
+      "id": 321,
+      "symbol": "ABILITY_MOONLIGHT_GUARD",
+      "ability_id": "moonlight_guard",
+      "name_es": "Guardia lunar",
+      "description_es": "Refuerza la resistencia del Pokémon bajo la luz de la luna.",
+      "ai_rating_proposal": 5,
+      "holders": [
+        {
+          "species_key": "ir_convergent_moonhare",
+          "name_es": "Lunale"
+        }
+      ],
+      "effect_key": "moonlight_guard",
+      "handler_symbol": null,
+      "handler_status": "not_implemented",
+      "behavior_contract_status": "proposal_requires_design_approval"
+    },
+    {
+      "id": 322,
+      "symbol": "ABILITY_COLOSSUS_ENGINE",
+      "ability_id": "colossus_engine",
+      "name_es": "Motor del Coloso",
+      "description_es": "Al despertar, ignora la reducción de sus estadísticas y refuerza sus movimientos físicos una vez por combate.",
+      "ai_rating_proposal": 5,
+      "holders": [
+        {
+          "species_key": "pokemon_regigigas",
+          "name_es": "Regigigas"
+        }
+      ],
+      "effect_key": "colossus_engine",
+      "handler_symbol": null,
+      "handler_status": "not_implemented",
+      "behavior_contract_status": "proposal_requires_design_approval"
+    },
+    {
+      "id": 323,
+      "symbol": "ABILITY_SOLAR_LANCE",
+      "ability_id": "solar_lance",
+      "name_es": "Lanza Solar",
+      "description_es": "La luz solar fortalece sus ataques de tipo Fuego y Acero durante su despertar.",
+      "ai_rating_proposal": 5,
+      "holders": [
+        {
+          "species_key": "pokemon_solgaleo",
+          "name_es": "Solgaleo"
+        }
+      ],
+      "effect_key": "solar_lance",
+      "handler_symbol": null,
+      "handler_status": "not_implemented",
+      "behavior_contract_status": "proposal_requires_design_approval"
+    },
+    {
+      "id": 324,
+      "symbol": "ABILITY_LUNAR_ECLIPSE",
+      "ability_id": "lunar_eclipse",
+      "name_es": "Eclipse Lunar",
+      "description_es": "Bajo su despertar, los ataques especiales ignoran parcialmente las barreras defensivas del rival.",
+      "ai_rating_proposal": 5,
+      "holders": [
+        {
+          "species_key": "pokemon_lunala",
+          "name_es": "Lunala"
+        }
+      ],
+      "effect_key": "lunar_eclipse",
+      "handler_symbol": null,
+      "handler_status": "not_implemented",
+      "behavior_contract_status": "proposal_requires_design_approval"
+    },
+    {
+      "id": 325,
+      "symbol": "ABILITY_LIFE_SANCTUARY",
+      "ability_id": "life_sanctuary",
+      "name_es": "Santuario Vital",
+      "description_es": "Al despertar, crea un campo de energía que protege al equipo de cambios de estado durante unos turnos.",
+      "ai_rating_proposal": 5,
+      "holders": [
+        {
+          "species_key": "pokemon_xerneas",
+          "name_es": "Xerneas"
+        }
+      ],
+      "effect_key": "life_sanctuary",
+      "handler_symbol": null,
+      "handler_status": "not_implemented",
+      "behavior_contract_status": "proposal_requires_design_approval"
+    },
+    {
+      "id": 326,
+      "symbol": "ABILITY_DUSK_REAPER",
+      "ability_id": "dusk_reaper",
+      "name_es": "Segador del Ocaso",
+      "description_es": "Al despertar, recupera una pequeña parte de su energía al causar daño con movimientos ofensivos.",
+      "ai_rating_proposal": 5,
+      "holders": [
+        {
+          "species_key": "pokemon_yveltal",
+          "name_es": "Yveltal"
+        }
+      ],
+      "effect_key": "dusk_reaper",
+      "handler_symbol": null,
+      "handler_status": "not_implemented",
+      "behavior_contract_status": "proposal_requires_design_approval"
+    },
+    {
+      "id": 327,
+      "symbol": "ABILITY_ASTRAL_DREAM",
+      "ability_id": "astral_dream",
+      "name_es": "Sueño Astral",
+      "description_es": "Su despertar refuerza sus defensas especiales y facilita la recuperación al final del turno.",
+      "ai_rating_proposal": 5,
+      "holders": [
+        {
+          "species_key": "pokemon_cresselia",
+          "name_es": "Cresselia"
+        }
+      ],
+      "effect_key": "astral_dream",
+      "handler_symbol": null,
+      "handler_status": "not_implemented",
+      "behavior_contract_status": "proposal_requires_design_approval"
+    }
+  ]
+}
