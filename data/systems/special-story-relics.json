@@ -241,7 +241,8 @@
         "awakening_form_id": "awakening_eevee_primordial",
         "held_item_id": "PRISMA_EEVEE_PRIMORDIAL",
         "exclusive_to_side_quest": true
-      }
+      },
+      "species_name_es": "Eevee"
     }
   ]
 }
