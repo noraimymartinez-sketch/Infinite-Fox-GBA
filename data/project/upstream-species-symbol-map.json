@@ -17,7 +17,10 @@
     "regional_base_symbols_resolved": 30,
     "mega_base_symbols_resolved": 99,
     "official_mega_targets_resolved": 48,
-    "custom_mega_targets_required": 53
+    "custom_mega_targets_required": 53,
+    "special_base_species_resolved_upstream": 15,
+    "special_base_species_resolved_in_project": 17,
+    "mega_project_species_references_missing": 1
   },
   "regional_forms": [
     {
@@ -408,103 +411,154 @@
       "form_key": "awakening_regigigas",
       "species_key": "pokemon_regigigas",
       "base_species_symbol": "SPECIES_REGIGIGAS",
-      "base_species_id": 486
+      "base_species_id": 486,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_solgaleo",
       "species_key": "pokemon_solgaleo",
       "base_species_symbol": "SPECIES_SOLGALEO",
-      "base_species_id": 791
+      "base_species_id": 791,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_lunala",
       "species_key": "pokemon_lunala",
       "base_species_symbol": "SPECIES_LUNALA",
-      "base_species_id": 792
+      "base_species_id": 792,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_xerneas",
       "species_key": "pokemon_xerneas",
       "base_species_symbol": "SPECIES_XERNEAS",
-      "base_species_id": 716
+      "base_species_id": 716,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_yveltal",
       "species_key": "pokemon_yveltal",
       "base_species_symbol": "SPECIES_YVELTAL",
-      "base_species_id": 717
+      "base_species_id": 717,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_cresselia",
       "species_key": "pokemon_cresselia",
       "base_species_symbol": "SPECIES_CRESSELIA",
-      "base_species_id": 488
+      "base_species_id": 488,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_dracosmico",
       "species_key": "pokemon_dracosmico",
       "base_species_symbol": "SPECIES_DRACOSMICO",
-      "base_species_id": null
+      "base_species_id": null,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": "SPECIES_DRACOSMICO"
     },
     {
       "form_key": "awakening_uxie",
       "species_key": "pokemon_uxie",
       "base_species_symbol": "SPECIES_UXIE",
-      "base_species_id": 480
+      "base_species_id": 480,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_mesprit",
       "species_key": "pokemon_mesprit",
       "base_species_symbol": "SPECIES_MESPRIT",
-      "base_species_id": 481
+      "base_species_id": 481,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_azelf",
       "species_key": "pokemon_azelf",
       "base_species_symbol": "SPECIES_AZELF",
-      "base_species_id": 482
+      "base_species_id": 482,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_arceus",
       "species_key": "pokemon_arceus",
       "base_species_symbol": "SPECIES_ARCEUS",
-      "base_species_id": 493
+      "base_species_id": 493,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_marshadow",
       "species_key": "pokemon_marshadow",
       "base_species_symbol": "SPECIES_MARSHADOW",
-      "base_species_id": 802
+      "base_species_id": 802,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_dragonite",
       "species_key": "pokemon_dragonite",
       "base_species_symbol": "SPECIES_DRAGONITE",
-      "base_species_id": 149
+      "base_species_id": 149,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_tyranitar",
       "species_key": "pokemon_tyranitar",
       "base_species_symbol": "SPECIES_TYRANITAR",
-      "base_species_id": 248
+      "base_species_id": 248,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_gardevoir",
       "species_key": "pokemon_gardevoir",
       "base_species_symbol": "SPECIES_GARDEVOIR",
-      "base_species_id": 282
+      "base_species_id": 282,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     },
     {
       "form_key": "awakening_pikachu_legendary",
       "species_key": "pokemon_pikachu_legendary",
       "base_species_symbol": "SPECIES_PIKACHU_LEGENDARY",
-      "base_species_id": null
+      "base_species_id": null,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": "SPECIES_PIKACHU_LEGENDARY"
     },
     {
       "form_key": "awakening_eevee",
       "species_key": "pokemon_eevee",
       "base_species_symbol": "SPECIES_EEVEE",
-      "base_species_id": 133
+      "base_species_id": 133,
+      "project_species_record_exists": true,
+      "requires_custom_species_registration": false,
+      "proposed_custom_species_symbol": null
     }
   ],
   "mega_forms": [
@@ -522,7 +576,9 @@
         1524
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_victreebel",
@@ -538,7 +594,9 @@
         1525
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_starmie",
@@ -554,7 +612,9 @@
         1526
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_dragonite",
@@ -570,7 +630,9 @@
         1527
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_meganium",
@@ -586,7 +648,9 @@
         1528
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_feraligatr",
@@ -602,7 +666,9 @@
         1529
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_skarmory",
@@ -618,7 +684,9 @@
         1530
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_froslass",
@@ -634,7 +702,9 @@
         1531
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_emboar",
@@ -650,7 +720,9 @@
         1532
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_excadrill",
@@ -666,7 +738,9 @@
         1533
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_scolipede",
@@ -682,7 +756,9 @@
         1534
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_scrafty",
@@ -698,7 +774,9 @@
         1535
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_eelektross",
@@ -714,7 +792,9 @@
         1536
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_chandelure",
@@ -730,7 +810,9 @@
         1537
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_chesnaught",
@@ -746,7 +828,9 @@
         1538
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_delphox",
@@ -762,7 +846,9 @@
         1539
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_greninja",
@@ -778,7 +864,9 @@
         1540
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_pyroar",
@@ -794,7 +882,9 @@
         1541
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_floette",
@@ -810,7 +900,9 @@
         1545
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_malamar",
@@ -826,7 +918,9 @@
         1542
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_barbaracle",
@@ -842,7 +936,9 @@
         1546
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_dragalge",
@@ -858,7 +954,9 @@
         1543
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_hawlucha",
@@ -874,7 +972,9 @@
         1544
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_zygarde",
@@ -890,7 +990,9 @@
         1547
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_drampa",
@@ -906,7 +1008,9 @@
         1548
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_falinks",
@@ -922,7 +1026,9 @@
         1549
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_raichu_x",
@@ -938,7 +1044,9 @@
         1553
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_raichu_y",
@@ -954,7 +1062,9 @@
         1554
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_chimecho",
@@ -970,7 +1080,9 @@
         1555
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_absol_z",
@@ -986,7 +1098,9 @@
         1556
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_staraptor",
@@ -1002,7 +1116,9 @@
         1557
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_garchomp_z",
@@ -1018,7 +1134,9 @@
         1558
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_lucario_z",
@@ -1034,7 +1152,9 @@
         1559
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_heatran",
@@ -1050,7 +1170,9 @@
         1550
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_darkrai",
@@ -1066,7 +1188,9 @@
         1551
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_golurk",
@@ -1082,7 +1206,9 @@
         1560
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_meowstic",
@@ -1100,7 +1226,9 @@
         1562
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_crabominable",
@@ -1116,7 +1244,9 @@
         1563
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_magearna",
@@ -1132,7 +1262,9 @@
         1565
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_zeraora",
@@ -1148,7 +1280,9 @@
         1552
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_scovillain",
@@ -1164,7 +1298,9 @@
         1567
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_glimmora",
@@ -1180,7 +1316,9 @@
         1572
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_tatsugiri_curly",
@@ -1196,7 +1334,9 @@
         1569
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_baxcalibur",
@@ -1212,7 +1352,9 @@
         1568
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_venusaur_returning",
@@ -1228,7 +1370,9 @@
         906
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_noctowl_ir",
@@ -1240,7 +1384,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_mossling_ir",
@@ -1252,7 +1398,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": true,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": true,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_horizon_wyrm_ir",
@@ -1264,7 +1412,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": true,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": false,
+      "missing_project_species_record": true
     },
     {
       "form_id": "mega_magearna_original_color",
@@ -1280,7 +1430,9 @@
         1566
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_tatsugiri_droopy",
@@ -1296,7 +1448,9 @@
         1570
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_tatsugiri_stretchy",
@@ -1312,7 +1466,9 @@
         1571
       ],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": false
+      "requires_custom_mega_species": false,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_ninetales_ir",
@@ -1324,7 +1480,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_butterfree_ir",
@@ -1336,7 +1494,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_marowak_ir",
@@ -1348,7 +1508,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_aerodactyl_ir",
@@ -1360,7 +1522,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_arbok_ir",
@@ -1372,7 +1536,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_pinsir_ir",
@@ -1384,7 +1550,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_tauros_ir",
@@ -1396,7 +1564,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_kingdra_ir",
@@ -1408,7 +1578,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_flygon_ir",
@@ -1420,7 +1592,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_milotic_ir",
@@ -1432,7 +1606,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_vileplume_ir",
@@ -1444,7 +1620,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_donphan_ir",
@@ -1456,7 +1634,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_gardevoir_ir",
@@ -1468,7 +1648,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_rapidash_ir",
@@ -1480,7 +1662,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_umbreon_ir",
@@ -1492,7 +1676,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_lapras_ir",
@@ -1504,7 +1690,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_dragonite_ir",
@@ -1516,7 +1704,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_machamp_ir",
@@ -1528,7 +1718,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_jolteon_ir",
@@ -1540,7 +1732,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_flygon_storm_ir",
@@ -1552,7 +1746,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_sandslash_ir2",
@@ -1564,7 +1760,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_golduck_ir2",
@@ -1576,7 +1774,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_arcanine_ir2",
@@ -1588,7 +1788,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_slowking_ir2",
@@ -1600,7 +1802,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_xatu_ir2",
@@ -1612,7 +1816,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_jumpluff_ir2",
@@ -1624,7 +1830,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_mightyena_ir2",
@@ -1636,7 +1844,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_ludicolo_ir2",
@@ -1648,7 +1858,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_shiftry_ir2",
@@ -1660,7 +1872,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_torkoal_ir2",
@@ -1672,7 +1886,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_luxray_ir2",
@@ -1684,7 +1900,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_roserade_ir2",
@@ -1696,7 +1914,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_floatzel_ir2",
@@ -1708,7 +1928,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_mismagius_ir2",
@@ -1720,7 +1942,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_krookodile_ir2",
@@ -1732,7 +1956,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_zoroark_ir2",
@@ -1744,7 +1970,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_haxorus_ir2",
@@ -1756,7 +1984,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_golurk_ir2",
@@ -1768,7 +1998,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_talonflame_ir2",
@@ -1780,7 +2012,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_aegislash_ir2",
@@ -1792,7 +2026,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_goodra_ir2",
@@ -1804,7 +2040,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_pangoro_ir2",
@@ -1816,7 +2054,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_decidueye_ir2",
@@ -1828,7 +2068,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_vikavolt_ir2",
@@ -1840,7 +2082,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_mimikyu_ir2",
@@ -1852,7 +2096,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_tsareena_ir2",
@@ -1864,7 +2110,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_mudsdale_ir2",
@@ -1876,7 +2124,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_cacturne_ir2",
@@ -1888,7 +2138,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_walrein_ir2",
@@ -1900,7 +2152,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     },
     {
       "form_id": "mega_braviary_ir2",
@@ -1912,7 +2166,9 @@
       "upstream_mega_species_symbols": [],
       "upstream_mega_species_ids": [],
       "requires_custom_base_species": false,
-      "requires_custom_mega_species": true
+      "requires_custom_mega_species": true,
+      "project_species_record_exists": null,
+      "missing_project_species_record": false
     }
   ],
   "project_species": [
