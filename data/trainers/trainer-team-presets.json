@@ -126,12 +126,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -243,12 +243,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -402,12 +402,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -429,12 +429,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -519,12 +519,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -785,12 +785,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -848,12 +848,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -902,12 +902,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -1470,12 +1470,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -1533,12 +1533,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -1587,12 +1587,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -1614,12 +1614,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -1773,12 +1773,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -1827,12 +1827,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -1890,12 +1890,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -2129,12 +2129,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -2210,12 +2210,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -2273,12 +2273,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -2327,12 +2327,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -2485,12 +2485,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -2539,12 +2539,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -2602,12 +2602,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -2921,12 +2921,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -2948,12 +2948,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -3011,12 +3011,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -3038,12 +3038,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -3092,12 +3092,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -3357,12 +3357,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -3411,12 +3411,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -3528,12 +3528,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -4309,12 +4309,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -4336,12 +4336,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -4417,12 +4417,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -4534,12 +4534,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -4615,12 +4615,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -4772,12 +4772,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -4799,12 +4799,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -4826,12 +4826,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -4916,12 +4916,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -5024,12 +5024,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -5316,12 +5316,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -5406,12 +5406,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -5725,12 +5725,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -5815,12 +5815,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -5869,12 +5869,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6080,12 +6080,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6107,12 +6107,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6188,12 +6188,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6278,12 +6278,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6359,12 +6359,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6516,12 +6516,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6597,12 +6597,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6624,12 +6624,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6687,12 +6687,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6714,12 +6714,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6741,12 +6741,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -6952,12 +6952,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -7204,12 +7204,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -7389,12 +7389,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -7622,12 +7622,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -8269,12 +8269,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -8521,12 +8521,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -8705,12 +8705,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -9143,12 +9143,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -9170,12 +9170,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -9197,12 +9197,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -9287,12 +9287,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -9368,12 +9368,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -9633,12 +9633,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -9723,12 +9723,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -9804,12 +9804,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -9858,12 +9858,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -9963,12 +9963,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -10017,12 +10017,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -10053,12 +10053,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -10134,12 +10134,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -10265,12 +10265,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -10319,12 +10319,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -10346,12 +10346,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -10382,12 +10382,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -10409,12 +10409,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -10623,12 +10623,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -11362,12 +11362,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -11416,12 +11416,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -11479,12 +11479,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -12155,12 +12155,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "relaxed",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 252,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 0
               },
@@ -12245,12 +12245,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "quiet",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 252,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 0
               },
@@ -12353,12 +12353,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "bold",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 252,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 0
               },
@@ -12761,12 +12761,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -12986,12 +12986,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -13117,12 +13117,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -13171,12 +13171,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -13234,12 +13234,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -13288,12 +13288,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -13644,12 +13644,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -13856,12 +13856,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -14319,12 +14319,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -14409,12 +14409,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -14436,12 +14436,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -14490,12 +14490,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -14978,12 +14978,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -15032,12 +15032,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -15095,12 +15095,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -15440,12 +15440,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -15467,12 +15467,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -15521,12 +15521,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -15557,12 +15557,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -15584,12 +15584,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -15638,12 +15638,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -16854,12 +16854,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -16989,12 +16989,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -17106,12 +17106,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -17160,12 +17160,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -17343,12 +17343,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -17424,12 +17424,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -17541,12 +17541,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -17622,12 +17622,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -17649,12 +17649,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -17887,12 +17887,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -17977,12 +17977,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -18031,12 +18031,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -18058,12 +18058,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -18085,12 +18085,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -19142,12 +19142,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -19205,12 +19205,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -19259,12 +19259,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -19524,12 +19524,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -19614,12 +19614,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -19961,12 +19961,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -20015,12 +20015,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -20051,12 +20051,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -20105,12 +20105,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -20397,12 +20397,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -20424,12 +20424,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -20451,12 +20451,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -20487,12 +20487,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -20514,12 +20514,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -20541,12 +20541,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -20622,12 +20622,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21110,12 +21110,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21164,12 +21164,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21227,12 +21227,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21281,12 +21281,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21546,12 +21546,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21573,12 +21573,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21600,12 +21600,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21636,12 +21636,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21663,12 +21663,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21690,12 +21690,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21771,12 +21771,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21902,12 +21902,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -21929,12 +21929,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -22073,12 +22073,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -22720,12 +22720,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -23301,12 +23301,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -23355,12 +23355,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -23512,12 +23512,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -23539,12 +23539,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -23764,12 +23764,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -24002,12 +24002,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -24029,12 +24029,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -24056,12 +24056,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -24092,12 +24092,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -24119,12 +24119,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -24146,12 +24146,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -24227,12 +24227,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -24385,12 +24385,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -24529,12 +24529,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -24556,12 +24556,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -24583,12 +24583,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -25202,12 +25202,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -25283,12 +25283,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -25310,12 +25310,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -25400,12 +25400,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -25427,12 +25427,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -25481,12 +25481,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -25693,12 +25693,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -25756,12 +25756,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -25995,12 +25995,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -26076,12 +26076,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -26139,12 +26139,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -26166,12 +26166,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -26193,12 +26193,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -26905,12 +26905,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -27170,12 +27170,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -27260,12 +27260,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -27909,12 +27909,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -27999,12 +27999,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -28211,12 +28211,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -28409,12 +28409,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -28593,12 +28593,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -28845,12 +28845,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -29030,12 +29030,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -29057,12 +29057,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -29120,12 +29120,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -29174,12 +29174,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -29412,12 +29412,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -29637,12 +29637,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -29664,12 +29664,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -29821,12 +29821,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -29902,12 +29902,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -29992,12 +29992,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -30073,12 +30073,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -30257,12 +30257,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -30311,12 +30311,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -30401,12 +30401,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -30536,12 +30536,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -30773,12 +30773,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -30827,12 +30827,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -30854,12 +30854,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -30890,12 +30890,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -30944,12 +30944,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -30971,12 +30971,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -31697,12 +31697,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -31976,12 +31976,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -32267,12 +32267,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -32321,12 +32321,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -32384,12 +32384,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -32438,12 +32438,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -33112,12 +33112,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -33139,12 +33139,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -33166,12 +33166,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -33229,12 +33229,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -33256,12 +33256,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -33364,12 +33364,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -33548,12 +33548,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -33983,12 +33983,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "quiet",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 252,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 0
               },
@@ -34091,12 +34091,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "bold",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 252,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 0
               },
@@ -34208,12 +34208,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "relaxed",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 252,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 0
               },
@@ -34974,12 +34974,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -35185,12 +35185,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -35410,12 +35410,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -35622,12 +35622,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -35676,12 +35676,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -35766,12 +35766,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -36203,12 +36203,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -36532,12 +36532,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -36586,12 +36586,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 252,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 4,
                 "speed": 0
               },
@@ -36743,12 +36743,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -36797,12 +36797,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -36851,12 +36851,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -36887,12 +36887,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -36941,12 +36941,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -37022,12 +37022,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
-                "attack": 0,
+                "attack": 4,
                 "defense": 0,
-                "sp_attack": 4,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -37179,12 +37179,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "naive",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -37206,12 +37206,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -37287,12 +37287,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -37377,12 +37377,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -37458,12 +37458,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "adamant",
+              "nature": "modest",
               "ev_spread": {
                 "hp": 4,
-                "attack": 252,
+                "attack": 0,
                 "defense": 0,
-                "sp_attack": 0,
+                "sp_attack": 252,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -37945,12 +37945,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -38026,12 +38026,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -38089,12 +38089,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -38143,12 +38143,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "hasty",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -38435,12 +38435,12 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
@@ -38525,12 +38525,12 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
-                "attack": 0,
+                "attack": 252,
                 "defense": 0,
-                "sp_attack": 252,
+                "sp_attack": 0,
                 "sp_defense": 0,
                 "speed": 252
               },
