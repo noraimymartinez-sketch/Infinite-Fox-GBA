@@ -126,7 +126,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "calm",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -216,7 +216,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "calm",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -297,7 +297,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "calm",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -429,7 +429,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -519,7 +519,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -731,7 +731,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -848,7 +848,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -929,7 +929,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -1114,7 +1114,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -1231,7 +1231,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -1470,7 +1470,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -1587,7 +1587,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -1773,7 +1773,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -1854,7 +1854,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -1890,7 +1890,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -1971,7 +1971,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -2129,7 +2129,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -2210,7 +2210,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -2246,7 +2246,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -2327,7 +2327,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -2485,7 +2485,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -2512,7 +2512,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -2566,7 +2566,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -2602,7 +2602,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -2629,7 +2629,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -2683,7 +2683,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -2710,7 +2710,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -2894,7 +2894,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -2975,7 +2975,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -3038,7 +3038,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -3119,7 +3119,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -3357,7 +3357,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -3438,7 +3438,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -3528,7 +3528,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -3609,7 +3609,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -4336,7 +4336,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -4417,7 +4417,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -4507,7 +4507,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -4588,7 +4588,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -4826,7 +4826,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -4970,7 +4970,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -5051,7 +5051,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -5644,7 +5644,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -5671,7 +5671,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -5725,7 +5725,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -5752,7 +5752,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -5788,7 +5788,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -5815,7 +5815,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -5869,7 +5869,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -5896,7 +5896,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -6107,7 +6107,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -6188,7 +6188,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -6251,7 +6251,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -6332,7 +6332,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -6543,7 +6543,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -6624,7 +6624,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -6687,7 +6687,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -6768,7 +6768,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -6952,7 +6952,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -7033,7 +7033,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -7096,7 +7096,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -7177,7 +7177,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -7389,7 +7389,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -7447,7 +7447,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -7474,7 +7474,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -7537,7 +7537,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -7595,7 +7595,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -7622,7 +7622,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -7676,7 +7676,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "modest",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -8323,7 +8323,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -8467,7 +8467,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -8548,7 +8548,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -8705,7 +8705,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -8787,7 +8787,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -8850,7 +8850,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -8932,7 +8932,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -9197,7 +9197,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -9341,7 +9341,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -9422,7 +9422,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -9606,7 +9606,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -9687,7 +9687,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -9750,7 +9750,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -9831,7 +9831,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -9990,7 +9990,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -10080,7 +10080,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -10265,7 +10265,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -10346,7 +10346,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -10382,7 +10382,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -10463,7 +10463,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -10623,7 +10623,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -10713,7 +10713,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -10978,7 +10978,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -11122,7 +11122,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -11203,7 +11203,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -11335,7 +11335,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -11416,7 +11416,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -11452,7 +11452,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -11533,7 +11533,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -12128,7 +12128,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "brave",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -12272,7 +12272,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "brave",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -12353,7 +12353,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "brave",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -12788,7 +12788,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -12815,7 +12815,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -12905,7 +12905,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -12932,7 +12932,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -12986,7 +12986,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -13117,7 +13117,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -13171,7 +13171,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -13198,7 +13198,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -13234,7 +13234,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -13288,7 +13288,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -13315,7 +13315,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -13500,7 +13500,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "calm",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -13617,7 +13617,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "calm",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -13698,7 +13698,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "calm",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -13829,7 +13829,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -13910,7 +13910,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -13946,7 +13946,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -14027,7 +14027,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -14211,7 +14211,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -14292,7 +14292,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -14355,7 +14355,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -14436,7 +14436,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -14978,7 +14978,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -15059,7 +15059,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -15095,7 +15095,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -15176,7 +15176,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -15413,7 +15413,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -15494,7 +15494,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -15584,7 +15584,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -15665,7 +15665,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -15902,7 +15902,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -15983,7 +15983,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -16073,7 +16073,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -16154,7 +16154,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -16881,7 +16881,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -16962,7 +16962,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -17052,7 +17052,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -17133,7 +17133,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -17343,7 +17343,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -17424,7 +17424,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -17514,7 +17514,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -17595,7 +17595,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -17860,7 +17860,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -18004,7 +18004,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -18085,7 +18085,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -18705,7 +18705,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -18786,7 +18786,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -18849,7 +18849,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -18930,7 +18930,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -19115,7 +19115,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -19142,7 +19142,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -19232,7 +19232,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -19259,7 +19259,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -19313,7 +19313,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -19961,7 +19961,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -20105,7 +20105,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -20186,7 +20186,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -20370,7 +20370,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -20451,7 +20451,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -20514,7 +20514,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -20595,7 +20595,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -21110,7 +21110,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -21164,7 +21164,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -21191,7 +21191,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -21227,7 +21227,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -21281,7 +21281,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -21308,7 +21308,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -21546,7 +21546,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -21690,7 +21690,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -21771,7 +21771,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -21902,7 +21902,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -21983,7 +21983,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -22019,7 +22019,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -22100,7 +22100,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -22720,7 +22720,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -22801,7 +22801,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -22864,7 +22864,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -22945,7 +22945,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -23130,7 +23130,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -23211,7 +23211,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -23247,7 +23247,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -23328,7 +23328,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -23539,7 +23539,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -23620,7 +23620,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -23683,7 +23683,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -23764,7 +23764,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -24002,7 +24002,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -24146,7 +24146,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -24227,7 +24227,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -24412,7 +24412,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -24529,7 +24529,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -25202,7 +25202,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -25256,7 +25256,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -25283,7 +25283,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -25337,7 +25337,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -25373,7 +25373,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -25427,7 +25427,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -25454,7 +25454,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -25508,7 +25508,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -25995,7 +25995,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -26076,7 +26076,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -26112,7 +26112,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -26193,7 +26193,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -26761,7 +26761,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -26878,7 +26878,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -27116,7 +27116,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -27197,7 +27197,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -27260,7 +27260,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -27341,7 +27341,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -28265,7 +28265,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -28382,7 +28382,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -28620,7 +28620,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -28647,7 +28647,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -28701,7 +28701,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -28764,7 +28764,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -28791,7 +28791,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -28845,7 +28845,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -28872,7 +28872,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -29057,7 +29057,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -29174,7 +29174,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -29439,7 +29439,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -29583,7 +29583,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -29664,7 +29664,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -29875,7 +29875,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -30019,7 +30019,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -30100,7 +30100,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -30311,7 +30311,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -30455,7 +30455,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -30536,7 +30536,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -30746,7 +30746,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -30827,7 +30827,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -30917,7 +30917,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -30998,7 +30998,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -31724,7 +31724,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -31805,7 +31805,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -31895,7 +31895,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -31976,7 +31976,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -32186,7 +32186,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -32213,7 +32213,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -32267,7 +32267,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -32294,7 +32294,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -32357,7 +32357,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -32384,7 +32384,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -32438,7 +32438,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -32465,7 +32465,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -33112,7 +33112,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -33193,7 +33193,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -33256,7 +33256,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -33337,7 +33337,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -34010,7 +34010,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "brave",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -34091,7 +34091,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "brave",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -34181,7 +34181,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "brave",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -34262,7 +34262,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "brave",
+              "nature": "bold",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -34830,7 +34830,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -34947,7 +34947,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -35185,7 +35185,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "calm",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -35266,7 +35266,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "calm",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -35329,7 +35329,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "calm",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -35410,7 +35410,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "calm",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -35622,7 +35622,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -35703,7 +35703,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -35766,7 +35766,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -35847,7 +35847,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -36059,7 +36059,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -36176,7 +36176,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -36415,7 +36415,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -36532,7 +36532,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "impish",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 252,
                 "attack": 252,
@@ -36743,7 +36743,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -36770,7 +36770,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -36824,7 +36824,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -36851,7 +36851,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -36887,7 +36887,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -36914,7 +36914,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -36968,7 +36968,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "careful",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -36995,7 +36995,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 252,
                 "attack": 0,
@@ -37233,7 +37233,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -37377,7 +37377,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -37458,7 +37458,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "timid",
+              "nature": "adamant",
               "ev_spread": {
                 "hp": 4,
                 "attack": 252,
@@ -37945,7 +37945,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -38026,7 +38026,7 @@
                 "switchable": 2,
                 "innate": 1
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -38062,7 +38062,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
@@ -38143,7 +38143,7 @@
                 "switchable": 3,
                 "innate": 3
               },
-              "nature": "jolly",
+              "nature": "hasty",
               "ev_spread": {
                 "hp": 4,
                 "attack": 0,
