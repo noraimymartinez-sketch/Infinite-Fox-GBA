@@ -38,3 +38,5 @@ La compilación híbrida `52052171214` ya completó la instalación, clonación 
 ## Herramienta de generación BPS preparada (2026-12-27)
 
 Se añadió `tools/create_bps_patch.py`, un generador BPS1 determinista con acciones SourceRead/TargetRead y CRC32 de origen, destino y parche. Se añadieron pruebas de ida y vuelta con un decodificador de prueba y comprobaciones de codificación variable; las comprobaciones sintéticas locales pasaron. El workflow de validación ahora comprueba también la CLI del generador. Esto prepara el último paso de empaquetado, pero no crea todavía el parche del juego: faltan la ROM objetivo modificada, la base compatible verificada y la prueba de aplicación byte por byte. Ver `docs/BPS-PATCH-GENERATION.md`.
+
+La ejecución de CI `52052714510` terminó correctamente: validadores, CLI del generador BPS y **96 pruebas automatizadas** finalizaron sin errores. Esto incluye cinco pruebas nuevas del generador BPS. La compilación híbrida continúa separada y pendiente de completar.
