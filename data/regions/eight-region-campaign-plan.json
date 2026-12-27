@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "campaign_id": "infinite_regions_eight_region_campaign",
+  "status": "design_only_not_engine_implementation",
+  "language": "es",
+  "campaign_goal_es": "Una sola aventura continua que conecta Kanto, Johto, Hoenn, Islas Sete, Sinnoh, Teselia, Kalos y Alola, conservando el progreso del jugador al viajar entre regiones.",
+  "design_rules": {
+    "one_continuous_save": true,
+    "regional_progress_is_persistent": true,
+    "regional_campaigns_have_distinct_identity": true,
+    "side_quests_are_optional_and_rewarded": true,
+    "region_maps_events_and_scripts_require_engine_integration": true,
+    "rivals_unlock_battle_phenomena_only_after_player_unlocks_them": true,
+    "avoid_requiring_completion_of_every_side_quest_to_advance": true
+  },
+  "regions": [
+    {
+      "key": "kanto",
+      "name_es": "Kanto",
+      "order": 1,
+      "role": "main_campaign",
+      "entry": "new_game",
+      "campaign_structure": "8 gimnasios, Equipo Rocket, Liga y arco Mewtwo",
+      "signature_content_es": [
+        "Pueblo Paleta y Ruta 1 originales",
+        "misiones de investigación y megas",
+        "Liga de Kanto"
+      ]
+    },
+    {
+      "key": "sevii_islands",
+      "name_es": "Islas Sete",
+      "order": 2,
+      "role": "parallel_postgame",
+      "entry": "kanto_league_complete",
+      "campaign_structure": "7 islas, exploración, restos del Team Rocket y santuarios",
+      "signature_content_es": [
+        "19+ misiones secundarias del archipiélago",
+        "formas regionales y convergentes isleñas",
+        "expediciones legendarias opcionales"
+      ]
+    },
+    {
+      "key": "johto",
+      "name_es": "Johto",
+      "order": 3,
+      "role": "postgame_campaign",
+      "entry": "kanto_league_complete",
+      "campaign_structure": "8 gimnasios, guardianes, torres y Liga",
+      "signature_content_es": [
+        "misterios de las torres",
+        "guardianes legendarios",
+        "pruebas Z desbloqueadas por historia"
+      ]
+    },
+    {
+      "key": "hoenn",
+      "name_es": "Hoenn",
+      "order": 4,
+      "role": "postgame_campaign",
+      "entry": "kanto_league_complete",
+      "campaign_structure": "8 gimnasios, crisis del equilibrio y Liga",
+      "signature_content_es": [
+        "rutas marítimas y volcánicas",
+        "Dynamax en estadios habilitados",
+        "investigación Gigamax"
+      ]
+    },
+    {
+      "key": "sinnoh",
+      "name_es": "Sinnoh",
+      "order": 5,
+      "role": "expansion_campaign",
+      "entry": "johto_and_hoenn_campaigns_complete",
+      "campaign_structure": "8 gimnasios, Liga y arco del equilibrio espacio-temporal",
+      "signature_content_es": [
+        "misiones de Uxie, Mesprit y Azelf",
+        "santuarios y rutas nevadas",
+        "investigación del mito de Arceus"
+      ]
+    },
+    {
+      "key": "unova",
+      "name_es": "Teselia",
+      "order": 6,
+      "role": "expansion_campaign",
+      "entry": "sinnoh_league_complete",
+      "campaign_structure": "8 gimnasios, Liga y conflicto original sobre ideales y verdad",
+      "signature_content_es": [
+        "arco de dragones legendarios",
+        "ciudades urbanas y rutas naturales",
+        "misiones de fusión y reliquias originales"
+      ]
+    },
+    {
+      "key": "kalos",
+      "name_es": "Kalos",
+      "order": 7,
+      "role": "expansion_campaign",
+      "entry": "unova_league_complete",
+      "campaign_structure": "8 gimnasios, Liga y misterio de los megalitos",
+      "signature_content_es": [
+        "investigación de megaevolución",
+        "misiones de mega piedras",
+        "desafíos de belleza, tecnología y naturaleza"
+      ]
+    },
+    {
+      "key": "alola",
+      "name_es": "Alola",
+      "order": 8,
+      "role": "final_postgame_campaign",
+      "entry": "kalos_league_complete",
+      "campaign_structure": "4 islas, pruebas, Kahunas, Gran Prueba y torneo final",
+      "signature_content_es": [
+        "pruebas insulares en lugar de gimnasios tradicionales",
+        "Ultraumbrales y Pokémon especiales",
+        "Teracristalización y torneo de campeones"
+      ]
+    }
+  ],
+  "final_challenge": {
+    "id": "eight_region_champions_circuit",
+    "unlock": "all_seven_regional_campaigns_complete",
+    "description_es": "Torneo opcional con campeones y rivales destacados de todas las regiones."
+  },
+  "rival_mechanics_policy": {
+    "rule": "Un rival nunca utiliza una mecánica antes de que el jugador haya completado su evento de desbloqueo.",
+    "mechanics_file": "data/systems/rival-mechanics-progression.json",
+    "mechanics": [
+      "mega_evolution",
+      "z_moves",
+      "dynamax",
+      "gigantamax",
+      "terastallization"
+    ],
+    "team_update": "Las revanchas incorporan equipos, objetos y mecánicas compatibles con el progreso real del jugador."
+  },
+  "implementation_gates": [
+    "Resolver la arquitectura de mapas y variables híbridas antes de importar mapas FRLG u otros mapas regionales.",
+    "Crear y conectar mapas, ciudades, rutas, interiores, warps y puntos de viaje de cada región.",
+    "Integrar scripts, NPC, entrenadores, medallas, pruebas insulares y banderas de historia.",
+    "Conectar las campañas y recompensas con el diario de misiones y el guardado persistente.",
+    "Implementar equipos rivales por hitos y probar que no usen mecánicas bloqueadas.",
+    "Compilar la ROM modificada, probar las ocho campañas en emulador y generar el BPS solo después de superar las pruebas."
+  ]
+}
