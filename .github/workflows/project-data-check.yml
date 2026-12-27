@@ -113,6 +113,10 @@ jobs:
         run: python tools/validate_trainer_species_type_registry.py
       - name: Test upstream-derived trainer species types
         run: python -m unittest discover -s tests -p 'test_trainer_species_type_registry.py' -v
+      - name: Validate trainer type effectiveness coverage
+        run: python tools/validate_trainer_type_effectiveness_coverage.py
+      - name: Test trainer type effectiveness coverage
+        run: python -m unittest discover -s tests -p 'test_trainer_type_effectiveness_coverage.py' -v
       - name: Audit trainer species, ability and held-item compatibility
         run: python tools/validate_trainer_compatibility.py
       - name: Validate trainer nature and EV alignment
