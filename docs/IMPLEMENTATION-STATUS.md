@@ -212,3 +212,10 @@ Se creó `data/project/species-engine-metadata.json` con las 31 especies asignad
 Se añadió el esquema JSON, la guía `docs/SPECIES-ENGINE-METADATA.md`, el auditor `tools/audit_species_engine_metadata.py` y tres pruebas. El auditor compara las 31 fichas con la asignación de IDs y el catálogo Pokédex, y tiene un modo `--require-complete` que falla mientras haya campos pendientes. El workflow de datos ahora ejecuta el auditor y sus pruebas.
 
 **Límite:** son fichas de preparación, no inicializadores C. No se han añadido entradas a `gSpeciesInfo`, no se han integrado habilidades ni gráficos, y no se ha compilado una ROM modificada.
+
+
+## Contratos de habilidades personalizadas (2026-12-27)
+
+Se añadieron contratos de diseño para las siete habilidades que aparecen en el catálogo de especies pero no existen en el enum upstream fijado: Guardia lunar, Motor del Coloso, Lanza Solar, Eclipse Lunar, Santuario Vital, Segador del Ocaso y Sueño Astral. Cada contrato identifica sus especies usuarias y propone disparador, efecto, duración y límites. Los valores numéricos y condiciones son propuestas pendientes de aprobación; no son comportamiento implementado. Se agregó validador, prueba y paso de CI.
+
+**Límite:** no se modificó el enum de habilidades ni se escribieron handlers C. Antes de implementarlos hay que aprobar el balance y verificar que los hooks del motor soporten cada efecto.
