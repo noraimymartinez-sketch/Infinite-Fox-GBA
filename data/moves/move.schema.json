@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pokémon Infinite Regions move catalog",
+  "type": "object",
+  "required": ["schema_version", "moves"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "moves": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["move_id", "name_es", "type", "category", "power", "accuracy", "pp", "priority", "target", "effect_key"],
+        "properties": {
+          "move_id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+          "name_es": {"type": "string", "minLength": 1},
+          "type": {"enum": ["normal", "fire", "water", "electric", "grass", "ice", "fighting", "poison", "ground", "flying", "psychic", "bug", "rock", "ghost", "dragon", "dark", "steel", "fairy"]},
+          "category": {"enum": ["physical", "special", "status"]},
+          "power": {"type": "integer", "minimum": 0, "maximum": 250},
+          "accuracy": {"oneOf": [{"type": "integer", "minimum": 0, "maximum": 100}, {"type": "null"}]},
+          "pp": {"type": "integer", "minimum": 1, "maximum": 64},
+          "priority": {"type": "integer", "minimum": -7, "maximum": 7},
+          "target": {"enum": ["single_opponent", "all_opponents", "all_adjacent", "self", "ally", "all_adjacent_except_user", "field"]},
+          "effect_key": {"type": "string", "pattern": "^[a-z0-9_]+$"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
