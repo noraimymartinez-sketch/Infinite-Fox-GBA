@@ -10,8 +10,8 @@ SPEC.loader.exec_module(MODULE)
 
 REGIONS = ["kanto","johto","hoenn","sevii_islands","sinnoh","unova","kalos","alola"]
 VALID = {"schema_version":1,"status":"design_only_not_engine_integrated","archetypes":[
- {"id":f"trainer_{r}","region":r,"name_es":f"Especialista {r}","identity_es":"Identidad propia","battle_role":"support","difficulty_tier":"mid_game","unlock_gate":"after_region_access","signature_props":["objeto_a"],"ai_plan_es":"Plan táctico","team_rules":{"battle_phenomenon":"only_if_unlocked_by_player_and_compatible"}}
- for r in REGIONS for _ in range(3)
+ {"id":f"trainer_{r}_{i}","region":r,"name_es":f"Especialista {r} {i}","identity_es":"Identidad propia","battle_role":"support","difficulty_tier":"mid_game","unlock_gate":"after_region_access","signature_props":["objeto_a"],"ai_plan_es":"Plan táctico","team_rules":{"battle_phenomenon":"only_if_unlocked_by_player_and_compatible"}}
+ for r in REGIONS for i in range(3)
 ]}
 
 class TrainerArchetypeTests(unittest.TestCase):
