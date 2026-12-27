@@ -12,7 +12,7 @@ Conservar Pokémon Emerald como objetivo principal y añadir progresivamente Kan
 - El inventario no mostró mapas de Johto.
 - Por eso no es suficiente cambiar la región inicial o el orden de las ciudades.
 
-## Secuencia de integración propuesta
+## Auditoría reproducible de activos\n\nSe añadió `tools/audit_hybrid_map_assets.py`, una herramienta de solo lectura que inspecciona el checkout fijado. Comprueba los archivos `map.json`, las referencias a layouts, los archivos binarios de layout y los destinos de conexiones/warps. El flujo de GitHub Actions ejecuta esta auditoría antes de compilar el upstream. El informe es una comprobación estática: incluso si todos los destinos existen, no demuestra que los scripts, gráficos, constantes o el generador sean compatibles con el modo híbrido.\n\n## Secuencia de integración propuesta
 
 ### Fase A: prueba mínima de Kanto
 
