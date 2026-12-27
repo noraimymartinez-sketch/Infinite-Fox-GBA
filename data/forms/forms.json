@@ -765,7 +765,7 @@
     },
     {
       "form_key": "sandshrew_kanto_convergent_ir",
-      "species_key": "sandshrew",
+      "species_key": "pokemon_terrashrew",
       "form_kind": "convergent",
       "region_key": "kanto",
       "convergent_species_key": "pokemon_terrashrew",
@@ -777,11 +777,12 @@
       "habitat_key": "kanto_sandshrew_convergent_habitat",
       "design_note_es": "Convergente excavador de llanuras de grava; no es pariente de Sandshrew.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "sandshrew"
     },
     {
       "form_key": "oddish_kanto_convergent_ir",
-      "species_key": "oddish",
+      "species_key": "pokemon_luminish",
       "form_kind": "convergent",
       "region_key": "kanto",
       "convergent_species_key": "pokemon_luminish",
@@ -793,11 +794,12 @@
       "habitat_key": "kanto_oddish_convergent_habitat",
       "design_note_es": "Organismo fotosintético que emite destellos; evolución convergente.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "oddish"
     },
     {
       "form_key": "geodude_kanto_convergent_ir",
-      "species_key": "geodude",
+      "species_key": "pokemon_pyrodude",
       "form_kind": "convergent",
       "region_key": "kanto",
       "convergent_species_key": "pokemon_pyrodude",
@@ -809,11 +811,12 @@
       "habitat_key": "kanto_geodude_convergent_habitat",
       "design_note_es": "Nódulo volcánico animado por calor interno; linaje independiente.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "geodude"
     },
     {
       "form_key": "hoothoot_johto_convergent_ir",
-      "species_key": "hoothoot",
+      "species_key": "pokemon_chronhoot",
       "form_kind": "convergent",
       "region_key": "johto",
       "convergent_species_key": "pokemon_chronhoot",
@@ -825,11 +828,12 @@
       "habitat_key": "johto_hoothoot_convergent_habitat",
       "design_note_es": "Ave nocturna que percibe ritmos temporales; especie independiente.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "hoothoot"
     },
     {
       "form_key": "slugma_johto_convergent_ir",
-      "species_key": "slugma",
+      "species_key": "pokemon_cryslug",
       "form_kind": "convergent",
       "region_key": "johto",
       "convergent_species_key": "pokemon_cryslug",
@@ -841,11 +845,12 @@
       "habitat_key": "johto_slugma_convergent_habitat",
       "design_note_es": "Molusco criogénico que produce una baba refrigerante.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "slugma"
     },
     {
       "form_key": "sudowoodo_johto_convergent_ir",
-      "species_key": "sudowoodo",
+      "species_key": "pokemon_coralwood",
       "form_kind": "convergent",
       "region_key": "johto",
       "convergent_species_key": "pokemon_coralwood",
@@ -857,11 +862,12 @@
       "habitat_key": "johto_sudowoodo_convergent_habitat",
       "design_note_es": "Organismo coralino que imita árboles costeros.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "sudowoodo"
     },
     {
       "form_key": "lotad_hoenn_convergent_ir",
-      "species_key": "lotad",
+      "species_key": "pokemon_mosslot",
       "form_kind": "convergent",
       "region_key": "hoenn",
       "convergent_species_key": "pokemon_mosslot",
@@ -873,11 +879,12 @@
       "habitat_key": "hoenn_lotad_convergent_habitat",
       "design_note_es": "Plataforma vegetal flotante de lagunas de montaña.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "lotad"
     },
     {
       "form_key": "aron_hoenn_convergent_ir",
-      "species_key": "aron",
+      "species_key": "pokemon_ferron",
       "form_kind": "convergent",
       "region_key": "hoenn",
       "convergent_species_key": "pokemon_ferron",
@@ -889,11 +896,12 @@
       "habitat_key": "hoenn_aron_convergent_habitat",
       "design_note_es": "Insecto acorazado que imita minerales de hierro.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "aron"
     },
     {
       "form_key": "tropius_hoenn_convergent_ir",
-      "species_key": "tropius",
+      "species_key": "pokemon_canopius",
       "form_kind": "convergent",
       "region_key": "hoenn",
       "convergent_species_key": "pokemon_canopius",
@@ -905,11 +913,12 @@
       "habitat_key": "hoenn_tropius_convergent_habitat",
       "design_note_es": "Reptil planeador con hojas en forma de vela.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "tropius"
     },
     {
       "form_key": "corsola_sevii_islands_convergent_ir",
-      "species_key": "corsola",
+      "species_key": "pokemon_reefola",
       "form_kind": "convergent",
       "region_key": "sevii_islands",
       "convergent_species_key": "pokemon_reefola",
@@ -921,11 +930,12 @@
       "habitat_key": "sevii_islands_corsola_convergent_habitat",
       "design_note_es": "Colonia marina luminiscente sin parentesco con Corsola.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "corsola"
     },
     {
       "form_key": "krabby_sevii_islands_convergent_ir",
-      "species_key": "krabby",
+      "species_key": "pokemon_shellbyte",
       "form_kind": "convergent",
       "region_key": "sevii_islands",
       "convergent_species_key": "pokemon_shellbyte",
@@ -937,11 +947,12 @@
       "habitat_key": "sevii_islands_krabby_convergent_habitat",
       "design_note_es": "Crustáceo de arrecife que descarga electricidad.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "krabby"
     },
     {
       "form_key": "snover_sinnoh_convergent_ir",
-      "species_key": "snover",
+      "species_key": "pokemon_frostfern",
       "form_kind": "convergent",
       "region_key": "sinnoh",
       "convergent_species_key": "pokemon_frostfern",
@@ -953,11 +964,12 @@
       "habitat_key": "sinnoh_snover_convergent_habitat",
       "design_note_es": "Helecho móvil que prospera bajo nieve perpetua.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "snover"
     },
     {
       "form_key": "buneary_sinnoh_convergent_ir",
-      "species_key": "buneary",
+      "species_key": "pokemon_thumpup",
       "form_kind": "convergent",
       "region_key": "sinnoh",
       "convergent_species_key": "pokemon_thumpup",
@@ -969,11 +981,12 @@
       "habitat_key": "sinnoh_buneary_convergent_habitat",
       "design_note_es": "Mamífero saltador de praderas, linaje distinto.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "buneary"
     },
     {
       "form_key": "skorupi_sinnoh_convergent_ir",
-      "species_key": "skorupi",
+      "species_key": "pokemon_glasscorp",
       "form_kind": "convergent",
       "region_key": "sinnoh",
       "convergent_species_key": "pokemon_glasscorp",
@@ -985,11 +998,12 @@
       "habitat_key": "sinnoh_skorupi_convergent_habitat",
       "design_note_es": "Artrópodo de cristal que vive en desiertos fríos.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "skorupi"
     },
     {
       "form_key": "deerling_unova_convergent_ir",
-      "species_key": "deerling",
+      "species_key": "pokemon_mossbuck",
       "form_kind": "convergent",
       "region_key": "unova",
       "convergent_species_key": "pokemon_mossbuck",
@@ -1001,11 +1015,12 @@
       "habitat_key": "unova_deerling_convergent_habitat",
       "design_note_es": "Herbívoro de humedales que cambia su camuflaje con el barro.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "deerling"
     },
     {
       "form_key": "joltik_unova_convergent_ir",
-      "species_key": "joltik",
+      "species_key": "pokemon_voltick",
       "form_kind": "convergent",
       "region_key": "unova",
       "convergent_species_key": "pokemon_voltick",
@@ -1017,11 +1032,12 @@
       "habitat_key": "unova_joltik_convergent_habitat",
       "design_note_es": "Ácaro eléctrico de tamaño diminuto, especie independiente.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "joltik"
     },
     {
       "form_key": "espurr_kalos_convergent_ir",
-      "species_key": "espurr",
+      "species_key": "pokemon_psylynx",
       "form_kind": "convergent",
       "region_key": "kalos",
       "convergent_species_key": "pokemon_psylynx",
@@ -1033,11 +1049,12 @@
       "habitat_key": "kalos_espurr_convergent_habitat",
       "design_note_es": "Felino de bosque que regula su energía psíquica.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "espurr"
     },
     {
       "form_key": "honedge_kalos_convergent_ir",
-      "species_key": "honedge",
+      "species_key": "pokemon_relicedge",
       "form_kind": "convergent",
       "region_key": "kalos",
       "convergent_species_key": "pokemon_relicedge",
@@ -1049,11 +1066,12 @@
       "habitat_key": "kalos_honedge_convergent_habitat",
       "design_note_es": "Entidad mineral con forma de espada, no relacionada con Honedge.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "honedge"
     },
     {
       "form_key": "cutiefly_alola_convergent_ir",
-      "species_key": "cutiefly",
+      "species_key": "pokemon_bloomidge",
       "form_kind": "convergent",
       "region_key": "alola",
       "convergent_species_key": "pokemon_bloomidge",
@@ -1065,11 +1083,12 @@
       "habitat_key": "alola_cutiefly_convergent_habitat",
       "design_note_es": "Polinizador de flores tropicales con alas iridiscentes.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "cutiefly"
     },
     {
       "form_key": "rockruff_alola_convergent_ir",
-      "species_key": "rockruff",
+      "species_key": "pokemon_basalup",
       "form_kind": "convergent",
       "region_key": "alola",
       "convergent_species_key": "pokemon_basalup",
@@ -1081,7 +1100,8 @@
       "habitat_key": "alola_rockruff_convergent_habitat",
       "design_note_es": "Cánido de roca volcánica que almacena calor en su pelaje.",
       "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "inspired_by_species_key": "rockruff"
     }
   ]
 }
