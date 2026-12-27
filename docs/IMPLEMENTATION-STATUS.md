@@ -47,3 +47,12 @@ La ejecución de CI `52052714510` terminó correctamente: validadores, CLI del g
 Se añadieron planes de ruta separados para Johto y Hoenn, cada uno con entrada postgame condicionada a completar la Liga de Kanto, ocho gimnasios en orden y una Liga regional. Se añadieron validadores y pruebas unitarias para detectar órdenes incorrectos, requisitos de entrada inválidos y accesos prematuros a la Liga. El workflow de datos ejecuta ahora los validadores de Kanto, Johto y Hoenn.
 
 Estos documentos son diseño de progresión, no contenido jugable: todavía no crean mapas, NPC, entrenadores, eventos, scripts, medallas ni viajes dentro de la ROM. La compatibilidad de las regiones y la secuencia de juego requieren integración real en el motor y pruebas en emulador.
+
+
+## Bloqueador de variables FRLG en compilación híbrida (2026-12-27)
+
+La ejecución experimental 52053047545 terminó fallando en el enlazador. Los scripts y las tablas de mapas FRLG ya se compilan, pero sus eventos hacen referencia a variables de historia que el conjunto de variables Emerald no declara (VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR, VAR_MAP_SCENE_PEWTER_CITY, VAR_MAP_SCENE_CERULEAN_CITY_RIVAL, entre otras).
+
+La causa es la selección condicional de include/constants/vars.h: Emerald y FRLG cargan conjuntos de variables distintos. No se debe incluir el conjunto FRLG sin auditar colisiones de IDs, capacidad del guardado y semántica de cada escena. El próximo paso es diseñar un espacio híbrido no solapado o reducir el prototipo a una localidad con eventos propios. Ver docs/HYBRID-VARIABLE-ARCHITECTURE.md.
+
+La validación de datos más reciente, ejecución 52053781650, terminó correctamente con 107 pruebas automatizadas. Los validadores específicos de Kanto, Johto y Hoenn se ejecutaron satisfactoriamente. Esto valida documentos y herramientas, no el contenido jugable.
