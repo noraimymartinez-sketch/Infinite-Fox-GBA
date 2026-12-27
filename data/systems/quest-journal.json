@@ -6166,9 +6166,9 @@
     {
       "id": "side_legendary_eevee",
       "title_es": "El despertar de Eevee",
-      "region": "sevii_islands",
-      "location_key": "sevii_moon_garden",
-      "location_name_es": "Jardín de las Mareas",
+      "region": "alola",
+      "location_key": "alola_mist_garden",
+      "location_name_es": "Jardín de la Niebla",
       "category": "legendary",
       "description_es": "Sigue las huellas de las ocho evoluciones y restaura un jardín que refleja todas sus afinidades. El prisma permite a Eevee despertar una forma primordial adaptable, sin obligarlo a evolucionar a una de sus evoluciones habituales.",
       "prerequisites": [
@@ -6232,7 +6232,7 @@
         ],
         "activation_event": "accept_side_legendary_eevee",
         "activation_type": "legendary_board_or_sanctum_interaction",
-        "start_location_key": "sevii_moon_garden",
+        "start_location_key": "alola_mist_garden",
         "start_interaction": "inspect_legendary_clue_or_sanctum",
         "availability_state": "available",
         "objectives_start_policy": "activate_first_objective_on_acceptance",
