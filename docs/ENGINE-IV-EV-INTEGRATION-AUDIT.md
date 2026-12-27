@@ -55,3 +55,21 @@ Los equipos rivales también deben validarse. No basta con cambiar el equipo del
 El código anterior es un análisis de la referencia upstream. No se ha aplicado todavía ningún cambio a `src/pokemon.c`, ni se ha integrado una rutina de IV/EV en la ROM. El siguiente paso seguro es completar el inventario de escritores y rutas de generación, preparar pruebas unitarias del parche y probarlo en una compilación limpia del checkout temporal.
 
 La compilación híbrida Kanto/Hoenn sigue siendo una puerta independiente: que el código de IV/EV compile no demostraría que los mapas funcionan, y viceversa.
+
+
+## Diagnóstico de la primera compilación híbrida
+
+La ejecución `52051143634` llegó al enlazado y falló por referencias indefinidas a símbolos `*_MapScripts` de mapas FRLG. La auditoría de la fuente confirmó que:
+
+- `data/maps.s` enlaza cabeceras y eventos de mapa.
+- Los scripts de mapa se incluyen por separado desde `data/event_scripts.s`.
+- El bloque de inclusiones FRLG está condicionado por `.if IS_FRLG`, por lo que no se activa en el build Emerald aunque el generador híbrido ya cree las cabeceras Kanto.
+- El archivo `map_data_rules.mk` también genera los fragmentos de mapas usando el modo Emerald, lo cual no activa por sí solo las inclusiones de scripts FRLG.
+
+Corrección experimental añadida al repositorio:
+
+- `tools/prepare_hybrid_script_includes.py` modifica únicamente el checkout externo fijado: cambia la condición a `.if IS_FRLG || HYBRID` y define `HYBRID=1` en `ASFLAGS` cuando `MAP_VERSION=hybrid`.
+- `tests/test_hybrid_script_includes.py` verifica los anclajes, la idempotencia y la aplicación a un checkout temporal.
+- El workflow híbrido aplica el parche después del parche de mapjson y antes de compilar.
+
+Esta es una corrección basada en el error real del enlazador; todavía necesita confirmación en una nueva compilación. La inclusión de scripts no garantiza que todos los scripts FRLG sean semánticamente compatibles con Emerald ni que el juego sea jugable.
