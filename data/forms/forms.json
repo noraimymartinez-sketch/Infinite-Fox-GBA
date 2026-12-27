@@ -1,4 +1,75 @@
 {
   "schema_version": 1,
-  "forms": []
+  "forms": [
+    {
+      "form_key": "raichu_kanto_storm",
+      "species_key": "raichu",
+      "form_kind": "regional",
+      "region_key": "kanto",
+      "name_es": "Raichu de Kanto"
+    },
+    {
+      "form_key": "growlithe_johto_ash",
+      "species_key": "growlithe",
+      "form_kind": "regional",
+      "region_key": "johto",
+      "name_es": "Growlithe de Johto"
+    },
+    {
+      "form_key": "vulpix_hoenn_rainforest",
+      "species_key": "vulpix",
+      "form_kind": "regional",
+      "region_key": "hoenn",
+      "name_es": "Vulpix de Hoenn"
+    },
+    {
+      "form_key": "corsola_sevii_sunlit",
+      "species_key": "corsola",
+      "form_kind": "regional",
+      "region_key": "sevii_islands",
+      "name_es": "Corsola de las Islas Sete"
+    },
+    {
+      "form_key": "magnemite_kanto_industrial",
+      "species_key": "magnemite",
+      "form_kind": "regional",
+      "region_key": "kanto",
+      "name_es": "Magnemite industrial de Kanto"
+    },
+    {
+      "form_key": "phanpy_johto_highland",
+      "species_key": "phanpy",
+      "form_kind": "regional",
+      "region_key": "johto",
+      "name_es": "Phanpy de las tierras altas de Johto"
+    },
+    {
+      "form_key": "slugma_hoenn_volcanic",
+      "species_key": "slugma",
+      "form_kind": "regional",
+      "region_key": "hoenn",
+      "name_es": "Slugma volcánico de Hoenn"
+    },
+    {
+      "form_key": "noctowl_johto_dusk",
+      "species_key": "noctowl",
+      "form_kind": "regional",
+      "region_key": "johto",
+      "name_es": "Noctowl crepuscular de Johto"
+    },
+    {
+      "form_key": "shinx_sevii_tropic",
+      "species_key": "shinx",
+      "form_kind": "regional",
+      "region_key": "sevii_islands",
+      "name_es": "Shinx tropical de las Islas Sete"
+    },
+    {
+      "form_key": "lapras_sevii_glacier",
+      "species_key": "lapras",
+      "form_kind": "regional",
+      "region_key": "sevii_islands",
+      "name_es": "Lapras glaciar de las Islas Sete"
+    }
+  ]
 }
