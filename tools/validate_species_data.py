@@ -36,7 +36,7 @@ def validate_catalog(data: Any) -> list[str]:
         if not isinstance(entry, dict):
             errors.append(f"{prefix} must be an object")
             continue
-        required = {"dex_id", "species_key", "name_es", "types", "base_stats", "abilities"}
+        required = {"dex_id", "species_key", "name_es", "description_es", "types", "base_stats", "abilities"}
         missing = sorted(required - entry.keys())
         if missing:
             errors.append(f"{prefix} missing: {', '.join(missing)}")
@@ -60,6 +60,10 @@ def validate_catalog(data: Any) -> list[str]:
 
         if not isinstance(entry["name_es"], str) or not entry["name_es"].strip():
             errors.append(f"{prefix}.name_es must be a non-empty string")
+
+        description = entry["description_es"]
+        if not isinstance(description, str) or len(description.strip()) < 20:
+            errors.append(f"{prefix}.description_es must contain at least 20 characters")
 
         types = entry["types"]
         if (not isinstance(types, list) or not 1 <= len(types) <= 2
