@@ -203,3 +203,12 @@ Se corrigió la normalización de símbolos de formas para evitar sufijos repeti
 Se examinó el esquema C de `SpeciesInfo` y se cruzó con los catálogos de especies, habilidades y movimientos. El catálogo tiene 49 especies con identidad, tipos, habilidades y seis estadísticas completas; no hay IDs de Pokédex repetidos ni estadísticas incompletas. El proyecto tiene 59 habilidades y 17 movimientos. Se identificaron siete habilidades usadas que no existen en el enum upstream y 14 descripciones de Pokédex ausentes. También faltan metadatos de compilación uniformes, learnsets por especie, referencias de gráficos finales y los comportamientos C de las habilidades nuevas. El informe `docs/SPECIES-C-READINESS-AUDIT.md` detalla los bloqueos y el orden recomendado.
 
 **Límite:** no se generaron inicializadores `SpeciesInfo` porque faltan datos obligatorios; no se añadió código de motor ni se compiló una ROM modificada.
+
+
+## Fichas técnicas de especies para SpeciesInfo (2026-12-27)
+
+Se creó `data/project/species-engine-metadata.json` con las 31 especies asignadas como `custom_base_species`. Cada ficha conserva ID/símbolo propuesto, identidad, tipos, estadísticas y habilidades desde los catálogos; incluye 30 campos técnicos que aún requieren resolución, como captura, experiencia, EV, género, crecimiento, grupos huevo, dimensiones, cry, gráficos, animaciones y learnsets. Los campos no verificados se dejan en `null`.
+
+Se añadió el esquema JSON, la guía `docs/SPECIES-ENGINE-METADATA.md`, el auditor `tools/audit_species_engine_metadata.py` y tres pruebas. El auditor compara las 31 fichas con la asignación de IDs y el catálogo Pokédex, y tiene un modo `--require-complete` que falla mientras haya campos pendientes. El workflow de datos ahora ejecuta el auditor y sus pruebas.
+
+**Límite:** son fichas de preparación, no inicializadores C. No se han añadido entradas a `gSpeciesInfo`, no se han integrado habilidades ni gráficos, y no se ha compilado una ROM modificada.
