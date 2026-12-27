@@ -305,7 +305,7 @@ diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/Pa
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
-@@ -0,1 +1,72 @@
+@@ -0,0 +1,71 @@
 +PalletTown_Lab_InfiniteRegions_MapScripts::
 +	.byte 0
 +
