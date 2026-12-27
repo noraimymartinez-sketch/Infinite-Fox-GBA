@@ -8,7 +8,7 @@ Este archivo diferencia lo que está realmente guardado en el repositorio de lo 
 | Reglas EV | Prototipo Python independiente | `tools/ev_rules.py`; falta integrar con datos de Pokémon, guardado y combate |
 | Auditoría IV/EV del motor | Puntos de creación y estructura de datos inspeccionados en el upstream fijado | `docs/ENGINE-IV-EV-INTEGRATION-AUDIT.md`; se identificaron rutas adicionales que sobrescriben IV después de la creación; no hay parche de motor aplicado |
 | IV perfectos | Especificación | Falta implementar inicialización en todos los generadores |
-| Catálogos Pokémon/movimientos/habilidades/formas | Esquemas y catálogos vacíos | Poblar y validar con fuentes y permisos adecuados |
+| Catálogos Pokémon/movimientos/habilidades/formas | Catálogos de proyecto ampliados y validados como datos; incluye especies legendarias nuevas, habilidades, movimientos y formas especiales | `data/pokedex/species.json`, `data/abilities/abilities.json`, `data/moves/moves.json`, `data/forms/forms.json`; falta integrar los registros en las tablas C del motor, asignar índices internos y probar encuentros/combates |
 | Regiones Kanto/Johto/Hoenn | Configuración y validador | Falta integrar progresión al motor |
 | Progresión regional | Rutas de diseño para los ocho gimnasios de Kanto, Johto y Hoenn; validadores automáticos y pruebas de progresión añadidos | `data/regions/*-route-plan.json`, `tools/validate_*_route_plan.py`; los workflows comprueban los tres planes. Falta integrar mapas, conexiones, eventos, equipos y pruebas dentro del juego |
 | Mapas Kanto upstream | Auditor estático y prototipo de modo híbrido añadidos | `tools/audit_hybrid_map_assets.py` revisa mapas/layouts/conexiones/warps; `tools/prepare_hybrid_mapjson.py` parchea el generador solo en el checkout externo; compilación experimental pendiente |
@@ -182,3 +182,10 @@ Se añadió `data/visuals/gba-art-direction.json` y la guía `docs/MODERN-GBA-VI
 Se añadió `tools/validate_gba_visual_assets.py` y pruebas automáticas para inspeccionar PNG indexados, profundidad, dimensiones y tamaño de paleta. El validador incluye el manifiesto de despertares legendarios. El workflow de datos ejecuta el chequeo y sus pruebas.
 
 **Pendiente:** todavía no se han producido sprites PNG, tilesets, retratos, iconos ni animaciones listos para el motor. Tampoco se han convertido a los formatos binarios de pokeemerald-expansion ni se han probado en emulador. La dirección artística y el validador no equivalen a gráficos integrados.
+
+
+## Expansión de regiones, formas y relatos legendarios (2026-12-27)
+
+Se añadieron 24 zonas de exploración conceptuales (tres por cada una de Kanto, Johto, Hoenn, Islas Sete, Sinnoh, Teselia, Kalos y Alola), 16 conceptos de formas regionales/convergentes y diez relatos opcionales adicionales: Uxie, Mesprit, Azelf, Arceus, Marshadow, Dragonite Eón, Tyranitar Colosal, Gardevoir Astral, Pikachu Legendario y Eevee Primordial. Los diez relatos incluyen objetivos, ubicación, reliquia y recompensa descritos en los catálogos del proyecto. También se incorporaron sus especies, habilidades, movimientos y diez formas especiales al registro de datos.
+
+Los nombres y enlaces de catálogo se validan mediante GitHub Actions. Estos elementos siguen siendo datos y diseño: las zonas no tienen mapas compilados; las formas no tienen sprites/animaciones creados; las misiones no están conectadas a NPC, scripts ni eventos reales; y las especies/movimientos/habilidades todavía no están integrados en las tablas y rutinas C de Emerald. El catálogo por sí solo no produce una ROM jugable ni un parche BPS.
