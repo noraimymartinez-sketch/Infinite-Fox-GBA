@@ -11,7 +11,7 @@ diff --git a/include/global.h b/include/global.h
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
-@@ -1,25 +1,36 @@
+@@ -1,5 +1,7 @@
  #ifndef GUARD_INFINITE_REGIONS_REGION_STATE_H
  #define GUARD_INFINITE_REGIONS_REGION_STATE_H
  
@@ -19,7 +19,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +
  enum InfiniteRegionsRegion
  {
-@@ -17,9 +19,20 @@
+@@ -17,6 +19,9 @@
  bool8 InfiniteRegions_UnlockRegion(u8 region);
  bool8 InfiniteRegions_SetCurrentRegion(u8 region);
 +bool8 InfiniteRegions_TravelToRegion(u8 region, s8 mapGroup, s8 mapNum, s8 warpId);
@@ -32,7 +32,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
-@@ -1,67 +1,101 @@
+@@ -1,20 +1,31 @@
  #include "global.h"
  #include "infinite_regions/region_state.h"
 +#include "overworld.h"
@@ -73,7 +73,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
  }
  
  bool8 InfiniteRegions_IsRegionValid(u8 region)
-@@ -30,43 +64,69 @@
+@@ -30,43 +41,78 @@
  bool8 InfiniteRegions_IsRegionUnlocked(u8 region)
  {
      InfiniteRegions_Init();
