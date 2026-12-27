@@ -6106,7 +6106,7 @@
       "rewards": [
         {
           "kind": "pokemon",
-          "project_species_id": "pokemon_pikachu",
+          "project_species_id": "pokemon_pikachu_legendary",
           "form_id": "awakening_pikachu_legendary",
           "exclusive_to_side_quest": true,
           "held_item_id": "INSIGNIA_TRUENO_ETERNAL",
@@ -6195,10 +6195,10 @@
         {
           "kind": "pokemon",
           "project_species_id": "pokemon_eevee",
-          "form_id": "awakening_eevee_primordial",
+          "form_id": "awakening_eevee",
           "exclusive_to_side_quest": true,
           "held_item_id": "PRISMA_EEVEE_PRIMORDIAL",
-          "awakening_form_id": "awakening_eevee_primordial"
+          "awakening_form_id": "awakening_eevee"
         },
         {
           "kind": "item",
@@ -6212,7 +6212,7 @@
       "legendary_target": "eevee",
       "story_evolution_arc": false,
       "awakening_contract": {
-        "awakening_form_id": "awakening_eevee_primordial",
+        "awakening_form_id": "awakening_eevee",
         "awakening_item_id": "PRISMA_EEVEE_PRIMORDIAL",
         "activation": "boss_intro_and_story_resolution",
         "duration": "entire_boss_battle",
@@ -6220,7 +6220,7 @@
       },
       "boss_power_up": {
         "awakening_item_id": "PRISMA_EEVEE_PRIMORDIAL",
-        "awakening_form_id": "awakening_eevee_primordial",
+        "awakening_form_id": "awakening_eevee",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
       },
