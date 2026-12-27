@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "system_id": "infinite_regions_rival_battle_phenomena",
+  "implementation_status": "design_only",
+  "purpose_es": "Los rivales, líderes, campeones y jefes incorporan las mecánicas solo después de que el jugador desbloquee cada una.",
+  "global_rules": {
+    "rival_never_uses_locked_mechanics": true,
+    "unlock_event_must_be_completed_by_player": true,
+    "one_major_phenomenon_per_trainer_battle": true,
+    "one_activation_per_trainer_battle": true,
+    "no_mechanic_stacking_on_same_pokemon": true,
+    "regular_trainers_use_mechanics_rarely": true,
+    "bosses_use_mechanics_more_consistently": true,
+    "never_give_rival_unavailable_items_or_species": true,
+    "post_unlock_rematches_may_update_teams": true
+  },
+  "progression": [
+    {
+      "mechanic": "mega_evolution",
+      "unlock_event": "kanto_mega_lab_unlocked",
+      "first_region": "kanto",
+      "first_user_facing_rival": "Nilo",
+      "first_use_context": "Revanchas tras el laboratorio; solo con piedra y especie compatible.",
+      "trainer_tiers": [
+        "rival_rematch",
+        "gym_leader_rematch",
+        "elite_four_rematch",
+        "champion"
+      ],
+      "frequency": "boss_only_until_postgame"
+    },
+    {
+      "mechanic": "z_moves",
+      "unlock_event": "johto_z_trial_complete",
+      "first_region": "johto",
+      "first_user_facing_rival": "Nilo",
+      "first_use_context": "Combate posterior a la prueba Z; un movimiento Z por combate.",
+      "trainer_tiers": [
+        "rival_rematch",
+        "trial_captain",
+        "gym_leader_rematch",
+        "champion"
+      ],
+      "frequency": "specialists_and_bosses"
+    },
+    {
+      "mechanic": "dynamax",
+      "unlock_event": "hoenn_power_spot_unlocked",
+      "first_region": "hoenn",
+      "first_user_facing_rival": "Rivales de Hoenn",
+      "first_use_context": "Solo en arenas habilitadas; tres turnos.",
+      "trainer_tiers": [
+        "arena_challenger",
+        "gym_leader",
+        "rival_rematch",
+        "champion"
+      ],
+      "frequency": "arena_battles_only"
+    },
+    {
+      "mechanic": "gigantamax",
+      "unlock_event": "hoenn_gigantamax_research_complete",
+      "first_region": "hoenn",
+      "first_user_facing_rival": "Rivales de Hoenn",
+      "first_use_context": "Solo con Factor Gigamax y especie compatible; tres turnos.",
+      "trainer_tiers": [
+        "research_boss",
+        "gym_leader_rematch",
+        "champion"
+      ],
+      "frequency": "rare_boss_only"
+    },
+    {
+      "mechanic": "terastallization",
+      "unlock_event": "interregional_tera_research_complete",
+      "first_region": "postgame",
+      "first_user_facing_rival": "Nilo y campeones interregionales",
+      "first_use_context": "El rival revela el tipo Tera y puede teracristalizar una vez por combate.",
+      "trainer_tiers": [
+        "rival_rematch",
+        "regional_champion",
+        "interregional_champion",
+        "postgame_tower"
+      ],
+      "frequency": "bosses_and_final_tournaments"
+    }
+  ],
+  "ai_policy": {
+    "selection": "Usar la mecánica solo cuando mejore la estrategia; no activarla automáticamente al inicio.",
+    "mega": "Priorizar un Pokémon compatible con piedra asignada.",
+    "z_move": "Elegir un objetivo estratégico y evitar gastar el Z-Move en un rival que caería con daño normal.",
+    "dynamax": "Activar en arenas habilitadas cuando ayude al plan del equipo.",
+    "gigantamax": "Respetar especie y Factor Gigamax.",
+    "tera": "Cambiar tipo para reforzar una estrategia o cubrir una debilidad; sin conocer acciones futuras del jugador."
+  },
+  "difficulty_scaling_es": "Entrenadores normales usan mecánicas rara vez; revanchas y campeones con mayor frecuencia. Todos respetan el límite de una mecánica principal por combate."
+}
