@@ -97,8 +97,8 @@
         "item_family": "Z_CRYSTAL",
         "catalog_scope": "18 type crystals plus species-specific signature crystals",
         "initial_grant": "two common crystals chosen to support the player's team",
-        "full_type_access": "earned gradually from regional shrines, type-specialist quests and postgame rematches",
-        "signature_crystals": "optional late-game quests or expert trials; never required for story"
+        "full_type_access": "Los 18 cristales de tipo se pueden conseguir mediante santuarios y misiones de investigación repartidos por Kanto, Johto y Hoenn; el intercambio final cubre los tipos que falten.",
+        "signature_crystals": "Los cristales Z exclusivos de especies se obtienen mediante misiones opcionales y pruebas expertas; cada uno tiene una ubicación/recompensa garantizada y no se exige para la historia."
       },
       "balance": {
         "max_new_crystals_per_story_milestone": 3,
@@ -119,12 +119,13 @@
         "item_family": "MEGA_STONE",
         "catalog_scope": "species-specific stones for compatible official and project forms",
         "initial_grant": "one guaranteed stone for a compatible Pokémon obtainable by this point",
-        "full_registry_access": "stones distributed across Kanto, Johto, Hoenn and interregional optional content",
-        "rare_forms": "Z and alternate-form stones reserved for late optional trials"
+        "full_registry_access": "Las 47 formas oficiales registradas de Legends: Z-A (26 base y 21 de Mega Dimension), más las megas originales del proyecto, tendrán una fuente de obtención definida; las piedras restantes se desbloquean en el intercambio de investigación tras completar el arco de campeones.",
+        "rare_forms": "Z and alternate-form stones reserved for late optional trials",
+        "endgame_completion": "El intercambio de investigación permite obtener, una sola vez por partida, cualquier megapiedra registrada que aún falte; las piedras de formas Z y variantes se mantienen detrás de pruebas opcionales de nivel experto."
       },
       "balance": {
         "max_guaranteed_stones_per_major_region": 4,
-        "additional_stones": "optional side quests, hidden caches and trainer challenge milestones",
+        "additional_stones": "Misiones secundarias, escondites fijos, desafíos de entrenadores y, al final, intercambio de investigación que cubre todas las piedras aún no obtenidas.",
         "duplicate_policy": "no duplicate unique stones; duplicates convert to research tokens",
         "shop_policy": "postgame research exchange only"
       }
@@ -263,6 +264,10 @@
     {
       "source": "shops",
       "guarantee": "only previously discovered item families; limited stock; no early access to late-game items"
+    },
+    {
+      "source": "endgame_research_exchange",
+      "guarantee": "permite completar colecciones de megapiedras y cristales Z ya descubiertos o registrados; cada objeto único se entrega una sola vez y exige completar el arco de campeones"
     }
   ],
   "integration_notes_es": [
