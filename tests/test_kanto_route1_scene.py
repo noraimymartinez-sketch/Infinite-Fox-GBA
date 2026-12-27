@@ -31,6 +31,15 @@ class Route1SceneTests(unittest.TestCase):
         data["trainer_battle"]["party_status"] = "implemented"
         self.assertTrue(any("pending" in error for error in validate(data)))
 
+    def test_route_has_two_separated_trainer_battles(self):
+        self.assertEqual(len([x for x in SCENE["characters"] if x.get("role") == "trainer"]), 2)
+        self.assertEqual(len(SCENE["additional_trainer_battles"]), 1)
+
+    def test_every_trainer_has_a_battle_record(self):
+        data = copy.deepcopy(SCENE)
+        data["additional_trainer_battles"] = []
+        self.assertTrue(any("exactly one distinct battle" in error for error in validate(data)))
+
     def test_rejects_false_engine_claim(self):
         data = copy.deepcopy(SCENE)
         data["implementation_status"] = "implemented"
