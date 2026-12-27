@@ -77,7 +77,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
  }
  
  bool8 InfiniteRegions_IsRegionValid(u8 region)
-@@ -25,43 +39,78 @@
+@@ -25,43 +39,73 @@
  bool8 InfiniteRegions_IsRegionUnlocked(u8 region)
  {
      InfiniteRegions_Init();
