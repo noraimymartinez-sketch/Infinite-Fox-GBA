@@ -1,4 +1,181 @@
 {
   "schema_version": 1,
-  "species": []
+  "species": [
+    {
+      "dex_id": 9001,
+      "species_key": "ir_convergent_solbloom",
+      "name_es": "Solbloom",
+      "generation": 9,
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "base_stats": {
+        "hp": 72,
+        "attack": 48,
+        "defense": 60,
+        "sp_attack": 95,
+        "sp_defense": 85,
+        "speed": 70
+      },
+      "abilities": [
+        "chlorophyll",
+        "flower_veil"
+      ]
+    },
+    {
+      "dex_id": 9002,
+      "species_key": "ir_convergent_wispine",
+      "name_es": "Wispine",
+      "generation": 9,
+      "types": [
+        "ghost",
+        "grass"
+      ],
+      "base_stats": {
+        "hp": 55,
+        "attack": 65,
+        "defense": 60,
+        "sp_attack": 105,
+        "sp_defense": 85,
+        "speed": 90
+      },
+      "abilities": [
+        "levitate",
+        "infiltrator"
+      ]
+    },
+    {
+      "dex_id": 9003,
+      "species_key": "ir_convergent_coralisk",
+      "name_es": "Coralisk",
+      "generation": 9,
+      "types": [
+        "water",
+        "rock"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 75,
+        "defense": 110,
+        "sp_attack": 70,
+        "sp_defense": 95,
+        "speed": 35
+      },
+      "abilities": [
+        "solid_rock",
+        "regenerator"
+      ]
+    },
+    {
+      "dex_id": 9004,
+      "species_key": "ir_convergent_tideclaw",
+      "name_es": "Tideclaw",
+      "generation": 9,
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "base_stats": {
+        "hp": 75,
+        "attack": 105,
+        "defense": 90,
+        "sp_attack": 55,
+        "sp_defense": 70,
+        "speed": 80
+      },
+      "abilities": [
+        "tough_claws",
+        "swift_swim"
+      ]
+    },
+    {
+      "dex_id": 9005,
+      "species_key": "ir_convergent_moonhare",
+      "name_es": "Lunale",
+      "generation": 9,
+      "types": [
+        "fairy",
+        "dark"
+      ],
+      "base_stats": {
+        "hp": 68,
+        "attack": 55,
+        "defense": 60,
+        "sp_attack": 90,
+        "sp_defense": 95,
+        "speed": 112
+      },
+      "abilities": [
+        "prankster",
+        "moonlight_guard"
+      ]
+    },
+    {
+      "dex_id": 9006,
+      "species_key": "ir_convergent_embermole",
+      "name_es": "BrasaTopo",
+      "generation": 9,
+      "types": [
+        "fire",
+        "ground"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 100,
+        "defense": 85,
+        "sp_attack": 55,
+        "sp_defense": 70,
+        "speed": 45
+      },
+      "abilities": [
+        "flame_body",
+        "sand_force"
+      ]
+    },
+    {
+      "dex_id": 9007,
+      "species_key": "ir_convergent_skyray",
+      "name_es": "Nubarraya",
+      "generation": 9,
+      "types": [
+        "flying",
+        "electric"
+      ],
+      "base_stats": {
+        "hp": 65,
+        "attack": 70,
+        "defense": 65,
+        "sp_attack": 100,
+        "sp_defense": 75,
+        "speed": 115
+      },
+      "abilities": [
+        "wind_rider",
+        "lightning_rod"
+      ]
+    },
+    {
+      "dex_id": 9008,
+      "species_key": "ir_convergent_mossling",
+      "name_es": "Mossling",
+      "generation": 9,
+      "types": [
+        "grass",
+        "rock"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 85,
+        "defense": 105,
+        "sp_attack": 45,
+        "sp_defense": 85,
+        "speed": 40
+      },
+      "abilities": [
+        "sturdy",
+        "overgrow"
+      ]
+    }
+  ]
 }
