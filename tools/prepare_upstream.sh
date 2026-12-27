@@ -21,7 +21,14 @@ if [ ! -d "$DESTINATION/.git" ]; then
 fi
 
 git -C "$DESTINATION" fetch --filter=blob:none origin master
-git -C "$DESTINATION" checkout --detach "$PINNED_COMMIT"
+ACTUAL="$(git -C "$DESTINATION" rev-parse HEAD)"
+if [ "$ACTUAL" != "$PINNED_COMMIT" ]; then
+  echo "ERROR: The cloned upstream branch is not at the pinned commit."
+  echo "Expected: $PINNED_COMMIT"
+  echo "Actual:   $ACTUAL"
+  echo "Refusing to switch to an unavailable or incomplete commit object."
+  exit 1
+fi
 
 ACTUAL="$(git -C "$DESTINATION" rev-parse HEAD)"
 if [ "$ACTUAL" != "$PINNED_COMMIT" ]; then
