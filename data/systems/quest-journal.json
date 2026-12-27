@@ -1911,7 +1911,7 @@
       "region": "kanto",
       "location_key": "legendary_articuno_sanctum",
       "category": "legendary",
-      "description_es": "Sigue las corrientes heladas, registra tres señales térmicas y supera la prueba del santuario glacial.",
+      "description_es": "Sigue las corrientes heladas, registra tres señales térmicas y supera la prueba del santuario glacial. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -1922,7 +1922,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Desactiva los sellos inestables y demuestra que puedes acercarte al guardián."
+          "description_es": "Desactiva los sellos inestables y demuestra que puedes acercarte al guardián. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -1963,7 +1963,7 @@
       "region": "kanto",
       "location_key": "legendary_zapdos_sanctum",
       "category": "legendary",
-      "description_es": "Investiga una sobrecarga que afecta a la red eléctrica y localiza el origen de los relámpagos en la central abandonada.",
+      "description_es": "Investiga una sobrecarga que afecta a la red eléctrica y localiza el origen de los relámpagos en la central abandonada. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -1974,7 +1974,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Supera la prueba de energía sin dañar el hábitat."
+          "description_es": "Supera la prueba de energía sin dañar el hábitat. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2015,7 +2015,7 @@
       "region": "kanto",
       "location_key": "legendary_moltres_sanctum",
       "category": "legendary",
-      "description_es": "Sigue cenizas luminosas por las cuevas y recupera las tablillas que describen el santuario volcánico.",
+      "description_es": "Sigue cenizas luminosas por las cuevas y recupera las tablillas que describen el santuario volcánico. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2026,7 +2026,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba de resistencia del santuario."
+          "description_es": "Completa la prueba de resistencia del santuario. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2067,7 +2067,7 @@
       "region": "kanto",
       "location_key": "legendary_mew_sanctum",
       "category": "legendary",
-      "description_es": "Investiga testimonios contradictorios, fotografía rastros y resuelve el acertijo de una zona que aparece solo tras completar el atlas.",
+      "description_es": "Investiga testimonios contradictorios, fotografía rastros y resuelve el acertijo de una zona que aparece solo tras completar el atlas. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2078,7 +2078,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Resuelve el acertijo y encuentra el claro secreto."
+          "description_es": "Resuelve el acertijo y encuentra el claro secreto. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2119,7 +2119,7 @@
       "region": "johto",
       "location_key": "legendary_lugia_sanctum",
       "category": "legendary",
-      "description_es": "Investiga una melodía submarina, activa los cuatro mecanismos de las islas y supera la prueba del guardián del mar.",
+      "description_es": "Investiga una melodía submarina, activa los cuatro mecanismos de las islas y supera la prueba del guardián del mar. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2130,7 +2130,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba de las corrientes."
+          "description_es": "Completa la prueba de las corrientes. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2171,7 +2171,7 @@
       "region": "johto",
       "location_key": "legendary_ho_oh_sanctum",
       "category": "legendary",
-      "description_es": "Recupera las campanas perdidas, restaura los vitrales y demuestra que comprendes la historia de las torres gemelas.",
+      "description_es": "Recupera las campanas perdidas, restaura los vitrales y demuestra que comprendes la historia de las torres gemelas. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2182,7 +2182,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Restaura el santuario y supera su prueba."
+          "description_es": "Restaura el santuario y supera su prueba. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2223,7 +2223,7 @@
       "region": "johto",
       "location_key": "legendary_raikou_sanctum",
       "category": "legendary",
-      "description_es": "Sigue las tormentas móviles y registra las huellas eléctricas sin interrumpir el recorrido del Pokémon errante.",
+      "description_es": "Sigue las tormentas móviles y registra las huellas eléctricas sin interrumpir el recorrido del Pokémon errante. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2234,7 +2234,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba de velocidad del santuario."
+          "description_es": "Completa la prueba de velocidad del santuario. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2275,7 +2275,7 @@
       "region": "johto",
       "location_key": "legendary_entei_sanctum",
       "category": "legendary",
-      "description_es": "Estabiliza las fumarolas, ayuda a evacuar a los investigadores y sigue el rastro de calor hasta la cámara volcánica.",
+      "description_es": "Estabiliza las fumarolas, ayuda a evacuar a los investigadores y sigue el rastro de calor hasta la cámara volcánica. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2286,7 +2286,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Supera la prueba de la cámara volcánica."
+          "description_es": "Supera la prueba de la cámara volcánica. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2327,7 +2327,7 @@
       "region": "johto",
       "location_key": "legendary_suicune_sanctum",
       "category": "legendary",
-      "description_es": "Limpia los puntos de agua afectados, documenta los manantiales y sigue el reflejo que conecta los lagos sagrados.",
+      "description_es": "Limpia los puntos de agua afectados, documenta los manantiales y sigue el reflejo que conecta los lagos sagrados. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2338,7 +2338,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba del lago."
+          "description_es": "Completa la prueba del lago. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2379,7 +2379,7 @@
       "region": "hoenn",
       "location_key": "legendary_regirock_sanctum",
       "category": "legendary",
-      "description_es": "Descifra las inscripciones pétreas y activa el mecanismo de la cámara sin romper los sellos de protección.",
+      "description_es": "Descifra las inscripciones pétreas y activa el mecanismo de la cámara sin romper los sellos de protección. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2390,7 +2390,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Activa el mecanismo y supera la prueba de la cámara."
+          "description_es": "Activa el mecanismo y supera la prueba de la cámara. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2431,7 +2431,7 @@
       "region": "hoenn",
       "location_key": "legendary_regice_sanctum",
       "category": "legendary",
-      "description_es": "Localiza las marcas de temperatura, reconstruye el patrón de la cámara y completa la prueba del santuario helado.",
+      "description_es": "Localiza las marcas de temperatura, reconstruye el patrón de la cámara y completa la prueba del santuario helado. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2442,7 +2442,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Resuelve el patrón de la cámara."
+          "description_es": "Resuelve el patrón de la cámara. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2483,7 +2483,7 @@
       "region": "hoenn",
       "location_key": "legendary_registeel_sanctum",
       "category": "legendary",
-      "description_es": "Recupera los datos de resonancia y sincroniza los tres dispositivos de la tumba antigua.",
+      "description_es": "Recupera los datos de resonancia y sincroniza los tres dispositivos de la tumba antigua. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2494,7 +2494,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Sincroniza los dispositivos y supera la prueba final."
+          "description_es": "Sincroniza los dispositivos y supera la prueba final. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2609,7 +2609,7 @@
       "region": "hoenn",
       "location_key": "legendary_jirachi_sanctum",
       "category": "legendary",
-      "description_es": "Investiga una lluvia de meteoros, reconstruye una constelación y supera una prueba opcional que solo aparece tras completar el atlas.",
+      "description_es": "Investiga una lluvia de meteoros, reconstruye una constelación y supera una prueba opcional que solo aparece tras completar el atlas. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2620,7 +2620,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Resuelve el desafío astral."
+          "description_es": "Resuelve el desafío astral. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2661,7 +2661,7 @@
       "region": "hoenn",
       "location_key": "legendary_deoxys_sanctum",
       "category": "legendary",
-      "description_es": "Analiza fragmentos extraterrestres, calibra el dispositivo de acceso y supera la prueba del cráter. El encuentro no forma parte de la historia obligatoria.",
+      "description_es": "Analiza fragmentos extraterrestres, calibra el dispositivo de acceso y supera la prueba del cráter. El encuentro no forma parte de la historia obligatoria. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2672,7 +2672,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Calibra el dispositivo y accede al cráter."
+          "description_es": "Calibra el dispositivo y accede al cráter. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
@@ -2824,7 +2824,7 @@
       "region": "johto",
       "location_key": "legendary_celebi_sanctum",
       "category": "legendary",
-      "description_es": "Investiga alteraciones en el bosque, restaura los antiguos altares y completa una prueba temporal opcional.",
+      "description_es": "Investiga alteraciones en el bosque, restaura los antiguos altares y completa una prueba temporal opcional. Durante el combate del santuario, el legendario activa su despertar ancestral mediante una reliquia única. Al completar la misión recibirás ese mismo Pokémon llevando equipada la reliquia.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2835,7 +2835,7 @@
         },
         {
           "id": "sanctum_trial",
-          "description_es": "Completa la prueba del bosque antiguo."
+          "description_es": "Completa la prueba del bosque antiguo. Prepárate para enfrentarte a su forma de despertar ancestral."
         }
       ],
       "rewards": [
