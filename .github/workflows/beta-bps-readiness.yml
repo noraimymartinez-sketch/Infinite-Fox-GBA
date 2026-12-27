@@ -48,7 +48,7 @@ jobs:
           test "$ACTUAL" = "$UPSTREAM_COMMIT"
           printf '%s\n' "$UPSTREAM_COMMIT" > upstream/.infinite-regions-upstream-commit
           while IFS= read -r patch; do
-            case "$patch" in ""|\\#*) continue ;; esac
+            case "$patch" in ""|"#"*) continue ;; esac
             echo "Checking beta patch: $patch"
             git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
             git -C upstream apply --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
