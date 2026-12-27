@@ -130,7 +130,7 @@ def main():
             image,palette=draw_sprite(key,species,types,side)
             target=out/relative
             target.parent.mkdir(parents=True,exist_ok=True)
-            image.save(target,optimize=False)
+            image.save(target,optimize=False,transparency=0)
         palpath=out/paths[2]; palpath.parent.mkdir(parents=True,exist_ok=True)
         palpath.write_bytes(b"".join(rgb555(c) for c in palette))
         index.append({"key":key,"name":item.get("name_es",item.get("display_name",key)),
