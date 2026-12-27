@@ -117,15 +117,12 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
  
 +bool8 InfiniteRegions_PrepareTravel(u8 region, s8 mapGroup, s8 mapNum, s8 warpId)
 +{
-+    if (!InfiniteRegions_IsRegionUnlocked(region))
-+        return FALSE;
-+
-+    // Destination map IDs are supplied by the caller so each region can be
-+    // wired to its own compiled map table without hard-coded cross-region IDs.
-+    SetWarpDestination(mapGroup, mapNum, warpId, -1, -1);
++    // Changing region is allowed only after the destination is unlocked.
 +    if (!InfiniteRegions_SetCurrentRegion(region))
 +        return FALSE;
-+    WarpIntoMap();
++
++    // The caller supplies map IDs; its field script performs the actual warp.
++    SetWarpDestination(mapGroup, mapNum, warpId, -1, -1);
 +    return TRUE;
 +}
 +
