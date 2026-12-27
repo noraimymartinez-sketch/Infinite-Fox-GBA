@@ -1,4 +1,4 @@
-"""Reference rules for teaching legal, unlocked moves from the party menu."""
+"""Reference rules for party-menu move teaching and HM field access."""
 
 def teach_move(pokemon, move, eligible_moves, *, in_battle=False, forget_slot=None, confirmed=False):
     if in_battle:
@@ -21,3 +21,21 @@ def teach_move(pokemon, move, eligible_moves, *, in_battle=False, forget_slot=No
     result = dict(pokemon)
     result["moves"] = current
     return result
+
+
+def forget_move(pokemon, slot, *, in_battle=False):
+    """Forget any known move, including an HM, without a Move Deleter."""
+    if in_battle:
+        raise ValueError("moves can only be forgotten outside battle")
+    current = list(pokemon.get("moves", []))
+    if not 0 <= slot < len(current):
+        raise ValueError("invalid move slot")
+    forgotten = current.pop(slot)
+    result = dict(pokemon)
+    result["moves"] = current
+    return result, forgotten
+
+
+def can_use_hm_field_action(hm_id, obtained_hms):
+    """Field access depends only on the persistent obtained-HM flag."""
+    return hm_id in set(obtained_hms)
