@@ -808,7 +808,7 @@
       "quest_id": "side_legendary_yveltal",
       "species": "yveltal",
       "species_name_es": "La reliquia de Yveltal",
-      "item_id": "RELIQUIA_CREpusCULAR",
+      "item_id": "RELIQUIA_CREPUSCULAR",
       "item_name_es": "Reliquia Crepuscular",
       "awakening_form_id": "awakening_yveltal",
       "awakening_form_name_es": "Forma Ala del Ocaso",
@@ -827,7 +827,7 @@
         "kind": "pokemon",
         "project_species_id": "pokemon_yveltal",
         "form_id": "legendary_yveltal",
-        "held_item_id": "RELIQUIA_CREpusCULAR",
+        "held_item_id": "RELIQUIA_CREPUSCULAR",
         "exclusive_to_side_quest": true
       }
     },
