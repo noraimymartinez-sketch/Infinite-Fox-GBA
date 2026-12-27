@@ -33,7 +33,7 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("infiniteRegionsMagic", "infiniteRegionsUnlockedMask", "InfiniteRegions_PrepareTravel", "SetWarpDestination", "InfiniteRegions_SetEventFlag"):
         if token not in persistent:
             errors.append(f"Persistent regional patch is missing {token}.")
-    for token in ("MAP_INFINITE_REGIONS_PALLET_TOWN", "MAP_INFINITE_REGIONS_ROUTE1", "ProfessorLirio", "trainerbattle_single", "TRAINER_TOMAS_KANTO_ROUTE1", "TRAINER_MIGUEL_KANTO_ROUTE1"):
+    for token in ("MAP_INFINITE_REGIONS_PALLET_TOWN", "MAP_INFINITE_REGIONS_ROUTE1", "WarpToTruck", "InfiniteRegions_Init", "ProfessorLirio", "trainerbattle_single", "TRAINER_TOMAS_KANTO_ROUTE1", "TRAINER_MIGUEL_KANTO_ROUTE1"):
         if token not in map_patch:
             errors.append(f"Kanto map patch is missing {token}.")
     for token in ('region == "REGION_KANTO"', 'map_name.find("_InfiniteRegions")', "LAYOUT_LITTLEROOT_TOWN", "LAYOUT_ROUTE104"):
