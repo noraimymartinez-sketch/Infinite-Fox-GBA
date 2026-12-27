@@ -9,7 +9,9 @@
     "postgame_unlock_objective": "main_postgame_legendary_atlas",
     "legendary_capture_is_optional": true,
     "unique_encounters_once": true,
-    "quests_are_not_required_for_main_ending": true
+    "quests_are_not_required_for_main_ending": true,
+    "legendary_boss_awakening": "All legendary side-quest bosses without an existing Mega Evolution or Primal Reversion receive a unique awakening item and an empowered encounter form.",
+    "awakening_reward_policy": "Each completed quest grants its specific legendary specimen holding the same unique awakening item; the item is also recorded as a unique quest reward."
   },
   "main_story_mewtwo": {
     "objective_id": "main_kanto_mewtwo_project",
@@ -205,5 +207,412 @@
     "Las expediciones se desbloquean tras completar el atlas postgame, no antes.",
     "Mewtwo no aparece como misión secundaria: su arco pertenece a la historia principal.",
     "Los encuentros, santuarios, mapas, diálogos, recompensas y condiciones son diseño y requieren integración en el motor."
+  ],
+  "battle_powerups": [
+    {
+      "species_id": "ARTICUNO",
+      "species_name_es": "Articuno",
+      "quest_id": "side_legendary_articuno",
+      "item_id": "NUCLEO_GLACIAR",
+      "item_name_es": "Glacial Core",
+      "awakening_form_id": "awakening_articuno",
+      "awakening_form_name_es": "Forma Glacial Primigenia",
+      "theme_es": "Hielo y Viento",
+      "description_es": "Un núcleo cristalizado en el santuario polar libera el poder ancestral de Articuno.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_articuno",
+        "form_id": "legendary_articuno",
+        "held_item_id": "NUCLEO_GLACIAR",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "ZAPDOS",
+      "species_name_es": "Zapdos",
+      "quest_id": "side_legendary_zapdos",
+      "item_id": "NUCLEO_TORMENTA",
+      "item_name_es": "Storm Core",
+      "awakening_form_id": "awakening_zapdos",
+      "awakening_form_name_es": "Forma Tormenta Ancestral",
+      "theme_es": "Relámpago y Plasma",
+      "description_es": "Un núcleo de tormenta concentra la energía atmosférica de Zapdos.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_zapdos",
+        "form_id": "legendary_zapdos",
+        "held_item_id": "NUCLEO_TORMENTA",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "MOLTRES",
+      "species_name_es": "Moltres",
+      "quest_id": "side_legendary_moltres",
+      "item_id": "NUCLEO_SOLAR",
+      "item_name_es": "Solar Core",
+      "awakening_form_id": "awakening_moltres",
+      "awakening_form_name_es": "Forma Solar Ancestral",
+      "theme_es": "Fuego y Luz",
+      "description_es": "Un núcleo solar despierta la llama original de Moltres.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_moltres",
+        "form_id": "legendary_moltres",
+        "held_item_id": "NUCLEO_SOLAR",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "MEW",
+      "species_name_es": "Mew",
+      "quest_id": "side_legendary_mew",
+      "item_id": "PRISMA_ORIGEN",
+      "item_name_es": "Origin Prism",
+      "awakening_form_id": "awakening_mew",
+      "awakening_form_name_es": "Forma Origen",
+      "theme_es": "Psíquico y Aura",
+      "description_es": "Un prisma antiguo armoniza la energía genética cambiante de Mew.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_mew",
+        "form_id": "legendary_mew",
+        "held_item_id": "PRISMA_ORIGEN",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "LUGIA",
+      "species_name_es": "Lugia",
+      "quest_id": "side_legendary_lugia",
+      "item_id": "NUCLEO_ABISAL",
+      "item_name_es": "Abyssal Core",
+      "awakening_form_id": "awakening_lugia",
+      "awakening_form_name_es": "Forma Abisal",
+      "theme_es": "Mareas y Presión",
+      "description_es": "Un núcleo abisal permite a Lugia liberar su dominio sobre las corrientes profundas.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_lugia",
+        "form_id": "legendary_lugia",
+        "held_item_id": "NUCLEO_ABISAL",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "HO_OH",
+      "species_name_es": "Ho-Oh",
+      "quest_id": "side_legendary_ho_oh",
+      "item_id": "ASCua_SAGRADA",
+      "item_name_es": "Sacred Ember",
+      "awakening_form_id": "awakening_ho_oh",
+      "awakening_form_name_es": "Forma Arcoíris Ancestral",
+      "theme_es": "Arcoíris y Renacimiento",
+      "description_es": "Una brasa sagrada restaura temporalmente el fulgor ancestral de Ho-Oh.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_ho_oh",
+        "form_id": "legendary_ho_oh",
+        "held_item_id": "ASCua_SAGRADA",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "RAIKOU",
+      "species_name_es": "Raikou",
+      "quest_id": "side_legendary_raikou",
+      "item_id": "CRESTA_TRUENO",
+      "item_name_es": "Thunder Crest",
+      "awakening_form_id": "awakening_raikou",
+      "awakening_form_name_es": "Forma Trueno Ancestral",
+      "theme_es": "Trueno y Velocidad",
+      "description_es": "Una cresta electrificada canaliza la tormenta que acompaña a Raikou.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_raikou",
+        "form_id": "legendary_raikou",
+        "held_item_id": "CRESTA_TRUENO",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "ENTEI",
+      "species_name_es": "Entei",
+      "quest_id": "side_legendary_entei",
+      "item_id": "CORAZON_VOLCANICO",
+      "item_name_es": "Volcanic Heart",
+      "awakening_form_id": "awakening_entei",
+      "awakening_form_name_es": "Forma Volcánica Ancestral",
+      "theme_es": "Magma y Erupción",
+      "description_es": "Un corazón volcánico concentra la presión y el calor de Entei.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_entei",
+        "form_id": "legendary_entei",
+        "held_item_id": "CORAZON_VOLCANICO",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "SUICUNE",
+      "species_name_es": "Suicune",
+      "quest_id": "side_legendary_suicune",
+      "item_id": "CRISTAL_PUREZA",
+      "item_name_es": "Purity Crystal",
+      "awakening_form_id": "awakening_suicune",
+      "awakening_form_name_es": "Forma Aurora Ancestral",
+      "theme_es": "Agua y Aurora",
+      "description_es": "Un cristal de pureza despierta la energía purificadora de Suicune.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_suicune",
+        "form_id": "legendary_suicune",
+        "held_item_id": "CRISTAL_PUREZA",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "REGIROCK",
+      "species_name_es": "Regirock",
+      "quest_id": "side_legendary_regirock",
+      "item_id": "NUCLEO_LITICO",
+      "item_name_es": "Lithic Core",
+      "awakening_form_id": "awakening_regirock",
+      "awakening_form_name_es": "Forma Colosal",
+      "theme_es": "Roca y Gravedad",
+      "description_es": "Un núcleo lítico restaura la energía de la roca primordial de Regirock.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_regirock",
+        "form_id": "legendary_regirock",
+        "held_item_id": "NUCLEO_LITICO",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "REGICE",
+      "species_name_es": "Regice",
+      "quest_id": "side_legendary_regice",
+      "item_id": "NUCLEO_PERMAFROST",
+      "item_name_es": "Permafrost Core",
+      "awakening_form_id": "awakening_regice",
+      "awakening_form_name_es": "Forma Permafrost",
+      "theme_es": "Hielo y Cristal",
+      "description_es": "Un núcleo de permafrost libera el frío ancestral de Regice.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_regice",
+        "form_id": "legendary_regice",
+        "held_item_id": "NUCLEO_PERMAFROST",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "REGISTEEL",
+      "species_name_es": "Registeel",
+      "quest_id": "side_legendary_registeel",
+      "item_id": "NUCLEO_ALEACION",
+      "item_name_es": "Alloy Core",
+      "awakening_form_id": "awakening_registeel",
+      "awakening_form_name_es": "Forma Aleación Primordial",
+      "theme_es": "Acero y Magnetismo",
+      "description_es": "Un núcleo de aleación activa la estructura metálica ancestral de Registeel.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_registeel",
+        "form_id": "legendary_registeel",
+        "held_item_id": "NUCLEO_ALEACION",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "JIRACHI",
+      "species_name_es": "Jirachi",
+      "quest_id": "side_legendary_jirachi",
+      "item_id": "ESTRELLA_DESEO",
+      "item_name_es": "Wish Star",
+      "awakening_form_id": "awakening_jirachi",
+      "awakening_form_name_es": "Forma Estelar",
+      "theme_es": "Estrellas y Deseos",
+      "description_es": "Una estrella de deseo sincroniza la energía cósmica de Jirachi.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_jirachi",
+        "form_id": "legendary_jirachi",
+        "held_item_id": "ESTRELLA_DESEO",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "DEOXYS",
+      "species_name_es": "Deoxys",
+      "quest_id": "side_legendary_deoxys",
+      "item_id": "MATRIZ_METEORICA",
+      "item_name_es": "Meteor Matrix",
+      "awakening_form_id": "awakening_deoxys",
+      "awakening_form_name_es": "Forma Meteórica",
+      "theme_es": "Cosmos y Mutación",
+      "description_es": "Una matriz meteórica estabiliza la energía extraterrestre de Deoxys.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_deoxys",
+        "form_id": "legendary_deoxys",
+        "held_item_id": "MATRIZ_METEORICA",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "species_id": "CELEBI",
+      "species_name_es": "Celebi",
+      "quest_id": "side_legendary_celebi",
+      "item_id": "SEMILLA_CRONICA",
+      "item_name_es": "Chrono Seed",
+      "awakening_form_id": "awakening_celebi",
+      "awakening_form_name_es": "Forma Cronoguardia",
+      "theme_es": "Tiempo y Naturaleza",
+      "description_es": "Una semilla crónica conecta a Celebi con la energía vital del bosque temporal.",
+      "boss_encounter": {
+        "enabled": true,
+        "trigger": "legendary_sanctum_boss_battle",
+        "phase": "awakening_phase",
+        "activation": "automatic_on_boss_intro",
+        "duration": "entire_boss_battle",
+        "battle_power_up": "ancestral_stats_ability_and_signature_move",
+        "capture_result": "captured_legendary_returns_to_base_form_holding_awakening_item"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_celebi",
+        "form_id": "legendary_celebi",
+        "held_item_id": "SEMILLA_CRONICA",
+        "exclusive_to_side_quest": true
+      }
+    }
   ]
 }
