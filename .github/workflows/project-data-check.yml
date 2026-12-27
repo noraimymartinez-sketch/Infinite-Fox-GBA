@@ -47,6 +47,10 @@ jobs:
         run: python tools/audit_form_engine_readiness.py
       - name: Test alternate-form and Mega engine readiness audit
         run: python -m unittest discover -s tests -p 'test_form_engine_readiness.py' -v
+      - name: Validate form-to-engine binding manifest
+        run: python tools/validate_form_engine_bindings.py
+      - name: Test form-to-engine binding manifest
+        run: python -m unittest discover -s tests -p 'test_form_engine_bindings.py' -v
       - name: Validate engine integration map
         run: python tools/validate_engine_integration_map.py
       - name: Test engine integration map
