@@ -237,16 +237,21 @@ def main():
     manifest=json.loads((ROOT/"data/visuals/regional-mega-assets.json").read_text(encoding="utf-8"))
     forms=json.loads((ROOT/"data/forms/forms.json").read_text(encoding="utf-8"))["forms"]
     battle=json.loads((ROOT/"data/systems/battle_mechanics.json").read_text(encoding="utf-8"))["mega_form_registry"]
+    species=json.loads((ROOT/"data/pokedex/species.json").read_text(encoding="utf-8"))["species"]
+    speciesmap={x["species_key"]:x for x in species}
     formmap={x["form_key"]:x for x in forms}; megamap={x["form_id"]:x for x in battle}
     index=[]
     for a in manifest["assets"]:
         if a["asset_kind"]=="mega":
             item=megamap[a["form_id"]]; species=(item.get("species_id") or item.get("project_species_id") or "mossling").lower()
-            types=item.get("types") or ["normal"]; region=None; note=item.get("design_note_es","")
+            species_data=speciesmap.get(species,{})
+            types=item.get("types") or species_data.get("types") or ["normal"]; region=None; note=item.get("design_note_es","")
+            if species.startswith("ir_convergent_"): species=species.removeprefix("ir_convergent_")
+            if species.startswith("ir_legendary_"): species=species.removeprefix("ir_legendary_")
             key=a["form_id"]; name=a["display_name_es"]
         else:
             item=formmap[a["form_key"]]; species=a.get("species_key") or item.get("species_key","unknown")
-            types=item.get("types") or ["normal"]; region=item.get("region_key"); note=""
+            types=item.get("types") or speciesmap.get(species,{}).get("types") or ["normal"]; region=item.get("region_key"); note=""
             key=a["form_key"]; name=a["display_name_es"]
         paths=[a["front_sprite"]["path"],a["back_sprite"]["path"],a["palette_path"]]
         palette=None
