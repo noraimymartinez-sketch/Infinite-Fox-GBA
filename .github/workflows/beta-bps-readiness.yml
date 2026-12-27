@@ -37,13 +37,15 @@ jobs:
           UPSTREAM_COMMIT: 2821e2c716f1052d1b58e3e8180cd43a30b8b103
         run: |
           git clone https://github.com/rh-hideout/pokeemerald-expansion.git upstream
+          git -C upstream fetch --filter=blob:none origin master
+          git -C upstream checkout --detach "$UPSTREAM_COMMIT"
           test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
           while IFS= read -r patch; do
             [[ -z "$patch" || "$patch" == \#* ]] && continue
             echo "Checking beta patch: $patch"
-            git -C upstream apply --check --verbose "../patches/beta/$patch"
+            git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
             git -C upstream apply --verbose "../patches/beta/$patch"
-          done < patches/beta/series
+          done < "$GITHUB_WORKSPACE/patches/beta/series"
       - name: Validate Kanto beta content contract
         run: python -m unittest discover -s tests -p 'test_kanto_beta_content.py' -v
       - name: Compile Infinite Regions beta engine (Emerald base)
