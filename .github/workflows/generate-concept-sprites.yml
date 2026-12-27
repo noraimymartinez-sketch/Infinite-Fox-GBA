@@ -26,6 +26,9 @@ on:
       - "tools/export_engine_sprite_sources.py"
       - "tests/test_engine_sprite_export.py"
       - "docs/ENGINE-SPRITE-SOURCE-EXPORT.md"
+      - "tools/build_form_integration_readiness.py"
+      - "tests/test_form_integration_readiness.py"
+      - "docs/FORM-INTEGRATION-READINESS.md"
       - ".github/workflows/generate-concept-sprites.yml"
   workflow_dispatch:
 
@@ -72,6 +75,10 @@ jobs:
         run: python tools/export_engine_sprite_sources.py --source build/concept-sprites --output build/engine-source-drafts
       - name: Test engine source sprite exporter
         run: python -m unittest discover -s tests -p 'test_engine_sprite_export.py' -v
+      - name: Build form integration readiness audit
+        run: python tools/build_form_integration_readiness.py --output build/form-integration-readiness
+      - name: Test form integration readiness audit
+        run: python -m unittest discover -s tests -p 'test_form_integration_readiness.py' -v
       - name: Upload generated sprite pack
         uses: actions/upload-artifact@v4
         with:
@@ -108,5 +115,13 @@ jobs:
         with:
           name: infinite-regions-engine-source-drafts
           path: build/engine-source-drafts/
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload form integration readiness audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: infinite-regions-form-integration-readiness
+          path: build/form-integration-readiness/
           if-no-files-found: error
           retention-days: 30
