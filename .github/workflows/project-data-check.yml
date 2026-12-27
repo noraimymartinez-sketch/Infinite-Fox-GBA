@@ -149,6 +149,12 @@ jobs:
         run: python tools/simulate_kanto_locality.py --self-test
       - name: Validate machine-readable IV/EV policy
         run: python tools/validate_ev_iv_policy.py
+      - name: Validate free Pokémon party-menu nature editor
+        run: python tools/validate_nature_editor.py
+      - name: Test nature editor policy
+        run: python -m unittest discover -s tests -p 'test_nature_editor.py' -v
+      - name: Test nature editor rules prototype
+        run: python -m unittest discover -s tests -p 'test_nature_editor_rules.py' -v
       - name: Validate regional progression plan
         run: python tools/validate_progression_plan.py
       - name: Validate detailed Kanto route plan
