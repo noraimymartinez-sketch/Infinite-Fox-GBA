@@ -30,7 +30,9 @@
       "quest_ids": [
         "side_sevii_one_island_lighthouse",
         "side_sevii_mega_lapras",
-        "side_sevii_mega_dragonite"
+        "side_sevii_mega_dragonite",
+        "side_sevii_islands_cartas_desde_isla_prima",
+        "side_sevii_islands_el_faro_de_los_navegantes"
       ],
       "habitats": [
         "coastal",
@@ -49,7 +51,8 @@
         "sendero_del_cabo"
       ],
       "quest_ids": [
-        "side_sevii_two_island_artisan"
+        "side_sevii_two_island_artisan",
+        "side_sevii_islands_el_vivero_de_isla_tera"
       ],
       "habitats": [
         "coastal",
@@ -91,7 +94,8 @@
       ],
       "quest_ids": [
         "side_sevii_four_island_ice_cavern",
-        "side_sevii_four_island_mega_ninetales"
+        "side_sevii_four_island_mega_ninetales",
+        "side_sevii_islands_la_cueva_de_los_ecos"
       ],
       "habitats": [
         "ice_cave",
@@ -112,7 +116,8 @@
       ],
       "quest_ids": [
         "side_sevii_five_island_meadow",
-        "side_sevii_five_island_mega_butterfree"
+        "side_sevii_five_island_mega_butterfree",
+        "side_sevii_islands_la_red_de_pescadores"
       ],
       "habitats": [
         "meadow",
@@ -163,7 +168,8 @@
         "side_sevii_seven_island_mega_aerodactyl",
         "side_sevii_rocket_remnant_leader",
         "side_sevii_trainer_tower",
-        "side_sevii_legendary_shrine"
+        "side_sevii_legendary_shrine",
+        "side_sevii_islands_el_observatorio_de_mareas"
       ],
       "habitats": [
         "ancient_valley",
@@ -247,6 +253,20 @@
         "side_sevii_seven_island_rocket_cache",
         "side_sevii_rocket_remnant_leader"
       ]
+    },
+    {
+      "id": "sevii_island_communities",
+      "name_es": "Comunidades y oficios del archipiélago",
+      "objective": "main_sevii_tidal_compass",
+      "quest_count": 6,
+      "quest_ids": [
+        "side_sevii_islands_cartas_desde_isla_prima",
+        "side_sevii_islands_el_faro_de_los_navegantes",
+        "side_sevii_islands_el_vivero_de_isla_tera",
+        "side_sevii_islands_la_cueva_de_los_ecos",
+        "side_sevii_islands_la_red_de_pescadores",
+        "side_sevii_islands_el_observatorio_de_mareas"
+      ]
     }
   ],
   "integration_notes_es": [
@@ -254,5 +274,5 @@
     "Cada zona necesitará mapas, conexiones, encuentros, scripts y pruebas propias.",
     "Las misiones opcionales tienen recompensas explícitas y no bloquean la campaña principal."
   ],
-  "total_side_quests": 24
+  "total_side_quests": 30
 }
