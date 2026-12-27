@@ -1,6 +1,6 @@
 # Estado de integración del motor
 
-El mapa ejecutable `data/project/engine-integration-map.json` rastrea las 30 megaformas originales de la oleada 3 y las 40 formas regionales/convergentes nuevas. Cada una figura explícitamente como no integrada.
+El mapa ejecutable `data/project/engine-integration-map.json` rastrea las 30 megaformas originales de la oleada 3 y las 50 formas regionales/convergentes nuevas. Cada una figura explícitamente como no integrada.
 
 ## Por qué aún no se genera código C
 
@@ -12,7 +12,7 @@ El repositorio de proyecto no contiene el código fuente de pokeemerald-expansio
 2. Confirmar los puntos de extensión de Mega Evolución y cambio de formas.
 3. Asignar IDs libres de especies y objetos.
 4. Generar los registros C de especies, formas, piedras, habilidades y movimientos.
-5. Crear sprites delanteros/traseros, paletas y animaciones 4bpp.
+5. Crear sprites delanteros/traseros definitivos, paletas y animaciones 4bpp. Ya existe un primer paquete de arte conceptual generado por CI, todavía no apto para considerarse arte final ni integrado.
 6. Añadir pruebas de combate, formas, guardado y progresión.
 7. Compilar y probar una ROM de desarrollo con una base compatible propiedad del usuario.
 
@@ -25,4 +25,10 @@ El validador `tools/validate_engine_integration_map.py` evita que el catálogo d
 - **20 especies convergentes:** sus claves apuntan a registros independientes del catálogo de especies, con estadísticas y habilidades disponibles; aún requieren integración como especies y sus recursos gráficos.
 - **30 Mega Evoluciones originales:** cada entrada incluye una distribución de +100 puntos de estadísticas, habilidad y piedra conceptual; los identificadores de piedra siguen pendientes de convertirse en constantes de objeto reales.
 
-El inventario visual contiene 70 conjuntos previstos (40 formas alternativas y 30 Mega Evoluciones), pero sus sprites, paletas y animaciones siguen marcados como no creados. La auditoría se ejecuta en CI y reporta estos bloqueos sin fingir que el motor ya los soporta.
+El inventario visual contiene 80 conjuntos previstos (50 formas regionales/convergentes y 30 Mega Evoluciones). El workflow `Generate GBA concept sprites` produjo un artefacto descargable con 160 PNG indexados de 64×64 y 16 colores, además de 80 paletas RGB555. Son bocetos geométricos originales para validar formato y flujo; no son ilustraciones finales fieles a cada Pokémon, no incluyen animaciones y todavía no están instalados en `graphics/pokemon/` ni enlazados a `SpeciesInfo`.
+
+## Integración C pendiente
+
+Se inspeccionaron los puntos de extensión públicos del upstream, incluidos `include/constants/species.h`, `src/data/pokemon/species_info.h`, `src/data/pokemon/form_species_tables.h` y `src/data/pokemon/form_change_tables.h`. Sin embargo, este repositorio no contiene un checkout de trabajo del motor ni una compilación de referencia. No se han escrito ni aplicado cambios C: asignar IDs o clonar registros sin verificar cada especie, habilidad, movimiento, piedra y tabla de forma podría producir un parche que no compila o corrompa datos. La integración C sigue pendiente y debe hacerse sobre un checkout reproducible del SHA fijado, con pruebas y compilación.
+
+Artefacto de conceptos: https://github.com/noraimymartinez-sketch/Infinite-Fox-GBA/actions/runs/52112262954 (artefacto `infinite-regions-concept-sprites`, disponible durante 30 días).
