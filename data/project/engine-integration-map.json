@@ -1,0 +1,914 @@
+{
+  "schema_version": 1,
+  "system_id": "infinite_regions_engine_integration_map",
+  "title_es": "Mapa de integración de contenido en pokeemerald-expansion",
+  "upstream": {
+    "repository": "rh-hideout/pokeemerald-expansion",
+    "pinned_commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103",
+    "status": "pin_requires_local_git_verification",
+    "note_es": "El identificador configurado en los scripts del proyecto no pudo verificarse mediante el endpoint de commits durante esta revisión. No se cambia automáticamente para evitar compilar contra una revisión distinta."
+  },
+  "global_status": "planning_only_no_engine_source_in_project",
+  "integration_points": [
+    {
+      "id": "mega_action",
+      "path": "src/data/gimmicks.h",
+      "symbol": "gGimmicksInfo[GIMMICK_MEGA]",
+      "task_es": "Conectar la acción Mega existente con los datos de especies y piedras de Infinite Regions.",
+      "status": "upstream_extension_point_identified"
+    },
+    {
+      "id": "mega_eligibility",
+      "path": "src/battle_gimmick.c",
+      "symbol": "CanMegaEvolve / ActivateMegaEvolution",
+      "task_es": "Mantener los controles de desbloqueo, una activación por combate y compatibilidad de especie/piedra.",
+      "status": "upstream_extension_point_identified"
+    },
+    {
+      "id": "items_constants",
+      "path": "include/constants/items.h",
+      "symbol": "ITEM_*",
+      "task_es": "Asignar constantes reales y únicas a las piedras tras comprobar huecos disponibles.",
+      "status": "blocked_no_item_ids_assigned"
+    },
+    {
+      "id": "items_data",
+      "path": "src/data/items.h",
+      "symbol": "gItemsInfo",
+      "task_es": "Añadir nombre, descripción, icono y efecto HOLD_EFFECT_MEGA_STONE.",
+      "status": "blocked_no_item_records"
+    },
+    {
+      "id": "species_constants",
+      "path": "include/constants/species.h",
+      "symbol": "SPECIES_*_MEGA",
+      "task_es": "Asignar IDs de especie únicos a megaformas y especies convergentes.",
+      "status": "blocked_no_species_ids_assigned"
+    },
+    {
+      "id": "species_data",
+      "path": "src/data/pokemon/species_info.h",
+      "symbol": "gSpeciesInfo",
+      "task_es": "Añadir estadísticas, tipos, habilidades, entradas de dex y datos de aprendizaje.",
+      "status": "blocked_no_engine_species_records"
+    },
+    {
+      "id": "form_tables",
+      "path": "src/data/pokemon/form_change_tables.h",
+      "symbol": "FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM",
+      "task_es": "Registrar la relación forma Mega-piedra compatible.",
+      "status": "blocked_no_engine_species_ids"
+    },
+    {
+      "id": "graphics",
+      "path": "graphics/pokemon/",
+      "symbol": "front/back sprites and palettes",
+      "task_es": "Crear sprites indexados 4bpp, paletas y animaciones validadas para GBA.",
+      "status": "blocked_artwork_not_created"
+    },
+    {
+      "id": "battle_tests",
+      "path": "test/battle/form_change/mega_evolution.c",
+      "symbol": "Mega Evolution battle tests",
+      "task_es": "Añadir pruebas para cada forma, objeto, bloqueo, consumo/no consumo y final de combate.",
+      "status": "blocked_until_engine_integration"
+    },
+    {
+      "id": "save_data",
+      "path": "src/",
+      "symbol": "save block / quest flags",
+      "task_es": "Integrar desbloqueos de región e inventario sin superar límites de guardado.",
+      "status": "blocked_until_storage_design"
+    }
+  ],
+  "content_counts": {
+    "new_mega_forms": 30,
+    "regional_forms": 20,
+    "convergent_forms": 20,
+    "original_project_species": 20
+  },
+  "mega_forms": [
+    {
+      "form_id": "mega_sandslash_ir2",
+      "species_id": "SANDSLASH",
+      "stone_id": "KANTONITE",
+      "ability_id": "burrow_guard",
+      "types": [
+        "ground",
+        "steel"
+      ],
+      "stat_delta": {
+        "hp": 20,
+        "attack": 30,
+        "defense": 10,
+        "sp_attack": 10,
+        "sp_defense": 10,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_golduck_ir2",
+      "species_id": "GOLDUCK",
+      "stone_id": "GOLDUCKITE",
+      "ability_id": "tidal_focus",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "stat_delta": {
+        "hp": 15,
+        "attack": 15,
+        "defense": 15,
+        "sp_attack": 30,
+        "sp_defense": 15,
+        "speed": 10
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_arcanine_ir2",
+      "species_id": "ARCANINE",
+      "stone_id": "ARCANINITE",
+      "ability_id": "guardian_flame",
+      "types": [
+        "fire",
+        "fairy"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 20,
+        "sp_attack": 10,
+        "sp_defense": 20,
+        "speed": 15
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_slowking_ir2",
+      "species_id": "SLOWKING",
+      "stone_id": "SLOWKINGITE",
+      "ability_id": "royal_insight",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "stat_delta": {
+        "hp": 15,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 20,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_xatu_ir2",
+      "species_id": "XATU",
+      "stone_id": "XATUITE",
+      "ability_id": "future_sight",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 30,
+        "sp_defense": 15,
+        "speed": 15
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_jumpluff_ir2",
+      "species_id": "JUMPLUFF",
+      "stone_id": "JUMPLUFFITE",
+      "ability_id": "wind_courier",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 15,
+        "sp_attack": 25,
+        "sp_defense": 15,
+        "speed": 15
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_mightyena_ir2",
+      "species_id": "MIGHTYENA",
+      "stone_id": "MIGHTYENITE",
+      "ability_id": "pack_tactics",
+      "types": [
+        "dark",
+        "fighting"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 15,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_ludicolo_ir2",
+      "species_id": "LUDICOLO",
+      "stone_id": "LUDICOLOITE",
+      "ability_id": "rain_carnival",
+      "types": [
+        "water",
+        "grass"
+      ],
+      "stat_delta": {
+        "hp": 15,
+        "attack": 10,
+        "defense": 20,
+        "sp_attack": 25,
+        "sp_defense": 15,
+        "speed": 15
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_shiftry_ir2",
+      "species_id": "SHIFTRY",
+      "stone_id": "SHIFTRITE",
+      "ability_id": "gale_reaper",
+      "types": [
+        "grass",
+        "dark"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 15,
+        "sp_attack": 20,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_torkoal_ir2",
+      "species_id": "TORKOAL",
+      "stone_id": "TORKOALITE",
+      "ability_id": "caldera_core",
+      "types": [
+        "fire",
+        "rock"
+      ],
+      "stat_delta": {
+        "hp": 15,
+        "attack": 20,
+        "defense": 20,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 15
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_luxray_ir2",
+      "species_id": "LUXRAY",
+      "stone_id": "LUXRAYITE",
+      "ability_id": "prism_gaze",
+      "types": [
+        "electric",
+        "dark"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 10,
+        "sp_attack": 20,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_roserade_ir2",
+      "species_id": "ROSERADE",
+      "stone_id": "ROSERADITE",
+      "ability_id": "thorn_ballet",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 10,
+        "defense": 15,
+        "sp_attack": 30,
+        "sp_defense": 20,
+        "speed": 15
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_floatzel_ir2",
+      "species_id": "FLOATZEL",
+      "stone_id": "FLOATZELITE",
+      "ability_id": "rapid_current",
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 30
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_mismagius_ir2",
+      "species_id": "MISMAGIUS",
+      "stone_id": "MISMAGITE",
+      "ability_id": "witchlight",
+      "types": [
+        "ghost",
+        "fairy"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 10,
+        "defense": 20,
+        "sp_attack": 25,
+        "sp_defense": 20,
+        "speed": 15
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_krookodile_ir2",
+      "species_id": "KROOKODILE",
+      "stone_id": "KROOKODILITE",
+      "ability_id": "dune_tyrant",
+      "types": [
+        "ground",
+        "dark"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 30,
+        "defense": 15,
+        "sp_attack": 10,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_zoroark_ir2",
+      "species_id": "ZOROARK",
+      "stone_id": "ZOROARKITE",
+      "ability_id": "mirage_engine",
+      "types": [
+        "dark",
+        "fire"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 25,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_haxorus_ir2",
+      "species_id": "HAXORUS",
+      "stone_id": "HAXORITE",
+      "ability_id": "adamant_edge",
+      "types": [
+        "dragon",
+        "steel"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 30,
+        "defense": 10,
+        "sp_attack": 20,
+        "sp_defense": 10,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_golurk_ir2",
+      "species_id": "GOLURK",
+      "stone_id": "GOLURKITE",
+      "ability_id": "ancient_reactor",
+      "types": [
+        "ground",
+        "ghost"
+      ],
+      "stat_delta": {
+        "hp": 15,
+        "attack": 20,
+        "defense": 20,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 15
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_talonflame_ir2",
+      "species_id": "TALONFLAME",
+      "stone_id": "TALONFLAMITE",
+      "ability_id": "thermal_draft",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 20,
+        "sp_defense": 10,
+        "speed": 30
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_aegislash_ir2",
+      "species_id": "AEGISLASH",
+      "stone_id": "AEGISLASHITE",
+      "ability_id": "royal_bastion",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "stat_delta": {
+        "hp": 15,
+        "attack": 15,
+        "defense": 25,
+        "sp_attack": 15,
+        "sp_defense": 20,
+        "speed": 10
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_goodra_ir2",
+      "species_id": "GOODRA",
+      "stone_id": "GOODRAITE",
+      "ability_id": "mucous_bulwark",
+      "types": [
+        "dragon",
+        "water"
+      ],
+      "stat_delta": {
+        "hp": 15,
+        "attack": 10,
+        "defense": 15,
+        "sp_attack": 25,
+        "sp_defense": 20,
+        "speed": 15
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_pangoro_ir2",
+      "species_id": "PANGORO",
+      "stone_id": "PANGORITE",
+      "ability_id": "iron_resolve",
+      "types": [
+        "fighting",
+        "dark"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 15,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_decidueye_ir2",
+      "species_id": "DECIDUEYE",
+      "stone_id": "DECIDUYEITE",
+      "ability_id": "spectral_archer",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 25,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_vikavolt_ir2",
+      "species_id": "VIKAVOLT",
+      "stone_id": "VIKAVOLITE",
+      "ability_id": "capacitor_wing",
+      "types": [
+        "bug",
+        "electric"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 10,
+        "defense": 10,
+        "sp_attack": 35,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_mimikyu_ir2",
+      "species_id": "MIMIKYU",
+      "stone_id": "MIMIKYITE",
+      "ability_id": "shattered_veil",
+      "types": [
+        "ghost",
+        "fairy"
+      ],
+      "stat_delta": {
+        "hp": 15,
+        "attack": 20,
+        "defense": 15,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_tsareena_ir2",
+      "species_id": "TSAREENA",
+      "stone_id": "TSAREENITE",
+      "ability_id": "royal_heel",
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 15,
+        "sp_attack": 15,
+        "sp_defense": 20,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_mudsdale_ir2",
+      "species_id": "MUDSDALE",
+      "stone_id": "MUDSDALEITE",
+      "ability_id": "iron_hoof",
+      "types": [
+        "ground",
+        "steel"
+      ],
+      "stat_delta": {
+        "hp": 15,
+        "attack": 20,
+        "defense": 15,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_cacturne_ir2",
+      "species_id": "CACTURNE",
+      "stone_id": "CACTURNITE",
+      "ability_id": "night_harvest",
+      "types": [
+        "grass",
+        "dark"
+      ],
+      "stat_delta": {
+        "hp": 15,
+        "attack": 15,
+        "defense": 25,
+        "sp_attack": 15,
+        "sp_defense": 20,
+        "speed": 10
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_walrein_ir2",
+      "species_id": "WALREIN",
+      "stone_id": "WALREINITE",
+      "ability_id": "glacial_armor",
+      "types": [
+        "ice",
+        "water"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 15,
+        "sp_attack": 10,
+        "sp_defense": 20,
+        "speed": 20
+      },
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_id": "mega_braviary_ir2",
+      "species_id": "BRAVIARY",
+      "stone_id": "BRAVIARITE",
+      "ability_id": "liberty_heart",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 10,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 25
+      },
+      "engine_status": "not_integrated"
+    }
+  ],
+  "alternate_forms": [
+    {
+      "form_key": "rattata_kanto_regional_ir",
+      "species_key": "rattata",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "paras_kanto_regional_ir",
+      "species_key": "paras",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "ponyta_kanto_regional_ir",
+      "species_key": "ponyta",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "ledyba_johto_regional_ir",
+      "species_key": "ledyba",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "mareep_johto_regional_ir",
+      "species_key": "mareep",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "sneasel_johto_regional_ir",
+      "species_key": "sneasel",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "cacnea_hoenn_regional_ir",
+      "species_key": "cacnea",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "numel_hoenn_regional_ir",
+      "species_key": "numel",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "spheal_hoenn_regional_ir",
+      "species_key": "spheal",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "dunsparce_sevii_islands_regional_ir",
+      "species_key": "dunsparce",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "wingull_sevii_islands_regional_ir",
+      "species_key": "wingull",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "stantler_sinnoh_regional_ir",
+      "species_key": "stantler",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "burmy_sinnoh_regional_ir",
+      "species_key": "burmy",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "buizel_sinnoh_regional_ir",
+      "species_key": "buizel",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "trubbish_unova_regional_ir",
+      "species_key": "trubbish",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "yamask_unova_regional_ir",
+      "species_key": "yamask",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "flabebe_kalos_regional_ir",
+      "species_key": "flabebe",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "skiddo_kalos_regional_ir",
+      "species_key": "skiddo",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "yungoos_alola_regional_ir",
+      "species_key": "yungoos",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "mareanie_alola_regional_ir",
+      "species_key": "mareanie",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "sandshrew_kanto_convergent_ir",
+      "species_key": "pokemon_terrashrew",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "oddish_kanto_convergent_ir",
+      "species_key": "pokemon_luminish",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "geodude_kanto_convergent_ir",
+      "species_key": "pokemon_pyrodude",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "hoothoot_johto_convergent_ir",
+      "species_key": "pokemon_chronhoot",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "slugma_johto_convergent_ir",
+      "species_key": "pokemon_cryslug",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "sudowoodo_johto_convergent_ir",
+      "species_key": "pokemon_coralwood",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "lotad_hoenn_convergent_ir",
+      "species_key": "pokemon_mosslot",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "aron_hoenn_convergent_ir",
+      "species_key": "pokemon_ferron",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "tropius_hoenn_convergent_ir",
+      "species_key": "pokemon_canopius",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "corsola_sevii_islands_convergent_ir",
+      "species_key": "pokemon_reefola",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "krabby_sevii_islands_convergent_ir",
+      "species_key": "pokemon_shellbyte",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "snover_sinnoh_convergent_ir",
+      "species_key": "pokemon_frostfern",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "buneary_sinnoh_convergent_ir",
+      "species_key": "pokemon_thumpup",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "skorupi_sinnoh_convergent_ir",
+      "species_key": "pokemon_glasscorp",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "deerling_unova_convergent_ir",
+      "species_key": "pokemon_mossbuck",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "joltik_unova_convergent_ir",
+      "species_key": "pokemon_voltick",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "espurr_kalos_convergent_ir",
+      "species_key": "pokemon_psylynx",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "honedge_kalos_convergent_ir",
+      "species_key": "pokemon_relicedge",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "cutiefly_alola_convergent_ir",
+      "species_key": "pokemon_bloomidge",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "rockruff_alola_convergent_ir",
+      "species_key": "pokemon_basalup",
+      "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    }
+  ],
+  "required_gates": [
+    "Verify the pinned upstream commit with git before any build.",
+    "Checkout upstream source and confirm all integration-point paths at that exact commit.",
+    "Allocate collision-free item and species IDs.",
+    "Generate complete C data and GBA graphics assets.",
+    "Compile cleanly with the project's supported toolchain.",
+    "Pass upstream and project-specific battle, form, save, and map tests.",
+    "Build and test a ROM using a user-owned compatible base ROM."
+  ],
+  "status_note_es": "Este archivo es un mapa de trabajo verificable. No afirma que el contenido esté integrado ni genera constantes C ficticias."
+}
