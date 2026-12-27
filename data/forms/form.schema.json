@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Infinite Regions alternate form",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "form_key",
+    "species_key",
+    "form_kind",
+    "region_key",
+    "name_es"
+  ],
+  "properties": {
+    "form_key": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "species_key": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "form_kind": {
+      "enum": [
+        "regional",
+        "seasonal",
+        "gender",
+        "cosmetic",
+        "special"
+      ]
+    },
+    "region_key": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "name_es": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "form_kind": {
+            "const": "regional"
+          }
+        },
+        "required": [
+          "form_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "region_key": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "form_kind": {
+            "enum": [
+              "seasonal",
+              "gender",
+              "cosmetic",
+              "special"
+            ]
+          }
+        },
+        "required": [
+          "form_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "region_key": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}
