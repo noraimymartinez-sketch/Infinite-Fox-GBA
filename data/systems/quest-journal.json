@@ -1930,17 +1930,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_articuno",
           "form_id": "legendary_articuno",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "NUCLEO_GLACIAR",
+          "awakening_form_id": "awakening_articuno"
         },
         {
           "kind": "item",
           "item_id": "ICE_HEAL",
           "quantity": 5
+        },
+        {
+          "kind": "item",
+          "item_id": "NUCLEO_GLACIAR",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Articuno; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "articuno",
-      "location_name_es": "Islas Espuma"
+      "location_name_es": "Islas Espuma",
+      "boss_power_up": {
+        "awakening_item_id": "NUCLEO_GLACIAR",
+        "awakening_form_id": "awakening_articuno",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_zapdos",
@@ -1967,17 +1982,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_zapdos",
           "form_id": "legendary_zapdos",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "NUCLEO_TORMENTA",
+          "awakening_form_id": "awakening_zapdos"
         },
         {
           "kind": "item",
           "item_id": "THUNDER_STONE",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "NUCLEO_TORMENTA",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Zapdos; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "zapdos",
-      "location_name_es": "Central de Energía"
+      "location_name_es": "Central de Energía",
+      "boss_power_up": {
+        "awakening_item_id": "NUCLEO_TORMENTA",
+        "awakening_form_id": "awakening_zapdos",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_moltres",
@@ -2004,17 +2034,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_moltres",
           "form_id": "legendary_moltres",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "NUCLEO_SOLAR",
+          "awakening_form_id": "awakening_moltres"
         },
         {
           "kind": "item",
           "item_id": "FIRE_STONE",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "NUCLEO_SOLAR",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Moltres; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "moltres",
-      "location_name_es": "Camino de la Victoria"
+      "location_name_es": "Camino de la Victoria",
+      "boss_power_up": {
+        "awakening_item_id": "NUCLEO_SOLAR",
+        "awakening_form_id": "awakening_moltres",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_mew",
@@ -2041,17 +2086,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_mew",
           "form_id": "legendary_mew",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "PRISMA_ORIGEN",
+          "awakening_form_id": "awakening_mew"
         },
         {
           "kind": "item",
           "item_id": "RARE_CANDY",
           "quantity": 3
+        },
+        {
+          "kind": "item",
+          "item_id": "PRISMA_ORIGEN",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Mew; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "mew",
-      "location_name_es": "Selva Espejismo"
+      "location_name_es": "Selva Espejismo",
+      "boss_power_up": {
+        "awakening_item_id": "PRISMA_ORIGEN",
+        "awakening_form_id": "awakening_mew",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_lugia",
@@ -2078,17 +2138,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_lugia",
           "form_id": "legendary_lugia",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "NUCLEO_ABISAL",
+          "awakening_form_id": "awakening_lugia"
         },
         {
           "kind": "item",
           "item_id": "MYSTIC_WATER",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "NUCLEO_ABISAL",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Lugia; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "lugia",
-      "location_name_es": "Islas Remolino"
+      "location_name_es": "Islas Remolino",
+      "boss_power_up": {
+        "awakening_item_id": "NUCLEO_ABISAL",
+        "awakening_form_id": "awakening_lugia",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_ho_oh",
@@ -2115,17 +2190,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_ho_oh",
           "form_id": "legendary_ho_oh",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "ASCua_SAGRADA",
+          "awakening_form_id": "awakening_ho_oh"
         },
         {
           "kind": "item",
           "item_id": "SACRED_ASH",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "ASCua_SAGRADA",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Ho-Oh; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "ho_oh",
-      "location_name_es": "Torre Hojalata"
+      "location_name_es": "Torre Hojalata",
+      "boss_power_up": {
+        "awakening_item_id": "ASCua_SAGRADA",
+        "awakening_form_id": "awakening_ho_oh",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_raikou",
@@ -2152,17 +2242,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_raikou",
           "form_id": "legendary_raikou",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "CRESTA_TRUENO",
+          "awakening_form_id": "awakening_raikou"
         },
         {
           "kind": "item",
           "item_id": "MAGNET",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "CRESTA_TRUENO",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Raikou; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "raikou",
-      "location_name_es": "Llanuras del Trueno"
+      "location_name_es": "Llanuras del Trueno",
+      "boss_power_up": {
+        "awakening_item_id": "CRESTA_TRUENO",
+        "awakening_form_id": "awakening_raikou",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_entei",
@@ -2189,17 +2294,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_entei",
           "form_id": "legendary_entei",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "CORAZON_VOLCANICO",
+          "awakening_form_id": "awakening_entei"
         },
         {
           "kind": "item",
           "item_id": "CHARCOAL",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "CORAZON_VOLCANICO",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Entei; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "entei",
-      "location_name_es": "Monte Ascuas"
+      "location_name_es": "Monte Ascuas",
+      "boss_power_up": {
+        "awakening_item_id": "CORAZON_VOLCANICO",
+        "awakening_form_id": "awakening_entei",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_suicune",
@@ -2226,17 +2346,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_suicune",
           "form_id": "legendary_suicune",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "CRISTAL_PUREZA",
+          "awakening_form_id": "awakening_suicune"
         },
         {
           "kind": "item",
           "item_id": "MYSTIC_WATER",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "CRISTAL_PUREZA",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Suicune; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "suicune",
-      "location_name_es": "Torre Quemada y rutas lacustres"
+      "location_name_es": "Torre Quemada y rutas lacustres",
+      "boss_power_up": {
+        "awakening_item_id": "CRISTAL_PUREZA",
+        "awakening_form_id": "awakening_suicune",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_regirock",
@@ -2263,17 +2398,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_regirock",
           "form_id": "legendary_regirock",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "NUCLEO_LITICO",
+          "awakening_form_id": "awakening_regirock"
         },
         {
           "kind": "item",
           "item_id": "HARD_STONE",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "NUCLEO_LITICO",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Regirock; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "regirock",
-      "location_name_es": "Ruinas del Desierto"
+      "location_name_es": "Ruinas del Desierto",
+      "boss_power_up": {
+        "awakening_item_id": "NUCLEO_LITICO",
+        "awakening_form_id": "awakening_regirock",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_regice",
@@ -2300,17 +2450,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_regice",
           "form_id": "legendary_regice",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "NUCLEO_PERMAFROST",
+          "awakening_form_id": "awakening_regice"
         },
         {
           "kind": "item",
           "item_id": "NEVER_MELT_ICE",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "NUCLEO_PERMAFROST",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Regice; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "regice",
-      "location_name_es": "Cueva Insular"
+      "location_name_es": "Cueva Insular",
+      "boss_power_up": {
+        "awakening_item_id": "NUCLEO_PERMAFROST",
+        "awakening_form_id": "awakening_regice",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_registeel",
@@ -2337,17 +2502,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_registeel",
           "form_id": "legendary_registeel",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "NUCLEO_ALEACION",
+          "awakening_form_id": "awakening_registeel"
         },
         {
           "kind": "item",
           "item_id": "METAL_COAT",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "NUCLEO_ALEACION",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Registeel; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "registeel",
-      "location_name_es": "Tumba Antigua"
+      "location_name_es": "Tumba Antigua",
+      "boss_power_up": {
+        "awakening_item_id": "NUCLEO_ALEACION",
+        "awakening_form_id": "awakening_registeel",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_latias",
@@ -2448,17 +2628,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_jirachi",
           "form_id": "legendary_jirachi",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "ESTRELLA_DESEO",
+          "awakening_form_id": "awakening_jirachi"
         },
         {
           "kind": "item",
           "item_id": "STAR_PIECE",
           "quantity": 3
+        },
+        {
+          "kind": "item",
+          "item_id": "ESTRELLA_DESEO",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Jirachi; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "jirachi",
-      "location_name_es": "Cascada Meteoro"
+      "location_name_es": "Cascada Meteoro",
+      "boss_power_up": {
+        "awakening_item_id": "ESTRELLA_DESEO",
+        "awakening_form_id": "awakening_jirachi",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_deoxys",
@@ -2485,17 +2680,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_deoxys",
           "form_id": "legendary_deoxys",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "MATRIZ_METEORICA",
+          "awakening_form_id": "awakening_deoxys"
         },
         {
           "kind": "item",
           "item_id": "COMET_SHARD",
           "quantity": 2
+        },
+        {
+          "kind": "item",
+          "item_id": "MATRIZ_METEORICA",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Deoxys; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "deoxys",
-      "location_name_es": "Isla Origen"
+      "location_name_es": "Isla Origen",
+      "boss_power_up": {
+        "awakening_item_id": "MATRIZ_METEORICA",
+        "awakening_form_id": "awakening_deoxys",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     },
     {
       "id": "side_legendary_groudon",
@@ -2633,17 +2843,32 @@
           "kind": "pokemon",
           "project_species_id": "pokemon_celebi",
           "form_id": "legendary_celebi",
-          "exclusive_to_side_quest": true
+          "exclusive_to_side_quest": true,
+          "held_item_id": "SEMILLA_CRONICA",
+          "awakening_form_id": "awakening_celebi"
         },
         {
           "kind": "item",
           "item_id": "MIRACLE_SEED",
           "quantity": 1
+        },
+        {
+          "kind": "item",
+          "item_id": "SEMILLA_CRONICA",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Objeto de despertar de Celebi; el ejemplar entregado lo lleva equipado."
         }
       ],
       "repeatable": false,
       "legendary_target": "celebi",
-      "location_name_es": "Bosque Encinar"
+      "location_name_es": "Bosque Encinar",
+      "boss_power_up": {
+        "awakening_item_id": "SEMILLA_CRONICA",
+        "awakening_form_id": "awakening_celebi",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     }
   ],
   "reward_rules": {
