@@ -92,6 +92,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_dexnav*.py' -v
       - name: Run quest journal tests
         run: python -m unittest discover -s tests -p 'test_quest_journal.py' -v
+      - name: Run quest activation state-machine tests
+        run: python -m unittest discover -s tests -p 'test_quest_activation.py' -v
       - name: Run battle mechanics tests
         run: python -m unittest discover -s tests -p 'test_battle_mechanics.py' -v
       - name: Simulate first Kanto locality event-state sequence
