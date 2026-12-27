@@ -161,3 +161,6 @@ Se amplió `data/systems/battle_mechanics.json` con el registro de 26 megaevoluc
 ## Despertares legendarios adicionales (2026-12-27)
 
 Se añadieron siete formas especiales de despertar: Regigigas, Solgaleo, Lunala, Xerneas, Yveltal, Cresselia y Dracósmico. Cada forma tiene tipos, estadísticas, habilidad, movimiento exclusivo y reliquia asociada en los catálogos de datos. Se amplió el esquema de formas y se creó una especificación de sprites GBA de 4bpp, lienzos de 64x64 y secuencias de animación. El prototipo Python modela activación del jefe, activación por reliquia y reversión al terminar el combate. Esto sigue siendo datos y prototipo: no se han generado sprites binarios ni se han conectado rutinas al motor C. El repositorio no contiene el árbol upstream clonado; no se puede declarar una ROM modificada ni un parche BPS.
+
+
+La ejecución de GitHub Actions `52062421105` terminó correctamente el 27-12-2026: validadores de catálogos y **209 pruebas automatizadas** superados. Esta comprobación valida los datos y prototipos; no equivale a una compilación de la ROM modificada.
