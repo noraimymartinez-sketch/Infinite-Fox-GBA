@@ -8,6 +8,7 @@ on:
       - "data/moves/**"
       - "data/abilities/**"
       - "data/forms/**"
+      - "data/regions/**"
       - "tools/**"
       - "tests/**"
       - ".github/workflows/project-data-check.yml"
@@ -17,6 +18,8 @@ on:
       - "data/pokedex/**"
       - "data/moves/**"
       - "data/abilities/**"
+      - "data/forms/**"
+      - "data/regions/**"
       - "tools/**"
       - "tests/**"
       - ".github/workflows/project-data-check.yml"
@@ -45,5 +48,7 @@ jobs:
         run: python tools/validate_abilities_data.py
       - name: Validate alternate form registry
         run: python tools/validate_forms_data.py
+      - name: Validate region catalog
+        run: python tools/validate_regions_data.py
       - name: Run automated tests
         run: python -m unittest discover -s tests -v
