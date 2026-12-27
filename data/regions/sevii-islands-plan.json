@@ -207,7 +207,7 @@
       "id": "sevii_exploration",
       "name_es": "Exploración del archipiélago",
       "objective": "main_sevii_islands",
-      "quest_count": 16
+      "quest_count": 17
     },
     {
       "id": "sevii_rocket_remnants",
@@ -220,5 +220,6 @@
     "Plan de contenido: todavía no son mapas compilados de GBA.",
     "Cada zona necesitará mapas, conexiones, encuentros, scripts y pruebas propias.",
     "Las misiones opcionales tienen recompensas explícitas y no bloquean la campaña principal."
-  ]
+  ],
+  "total_side_quests": 19
 }
