@@ -2,35 +2,28 @@
 
 ## Estado
 
-**Bloqueador confirmado en el enlace del prototipo (2026-12-27).** La compilación MAP_VERSION=hybrid incluye scripts y tablas de mapas FRLG, pero falla al enlazar porque los mapas FRLG hacen referencia a variables VAR_* que no están declaradas en la configuración Emerald.
+**Bloqueador confirmado; compilación detenida preventivamente.** El prototipo anterior llegó al enlazador, pero falló por referencias FRLG `VAR_*` que no existen en el conjunto Emerald.
 
-## Causa técnica
+## Hallazgo directo en el upstream fijado
 
-En el upstream fijado 2821e2c716f1052d1b58e3b8180cd43a30b8b103, include/constants/vars.h selecciona el conjunto de variables según IS_FRLG:
+Revisión: `2821e2c716f1052d1b58e3b8180cd43a30b8b103`.
 
-- En modo FRLG incluye constants/vars_frlg.h.
-- En modo Emerald declara el conjunto de variables de Emerald.
+- `include/constants/vars.h` selecciona definiciones distintas según `IS_FRLG`.
+- `include/constants/vars_frlg.h` asigna variables FRLG en el rango `0x4020–0x40FF`.
+- Emerald utiliza ese mismo rango para sus propias variables. Por ejemplo, el slot `0x4020` es `VAR_RECYCLE_GOODS` en Emerald y `VAR_REPEL_STEP_COUNT` en FRLG; `0x4023` es `VAR_STARTER_MON` en Emerald y `VAR_RENEWABLE_ITEM_STEP_COUNTER` en FRLG.
+- Una comparación estática de los dos encabezados encontró **96 posiciones numéricas con nombres/funciones diferentes**. Por tanto, incluir ambos encabezados o crear alias no es una solución segura.
 
-El prototipo híbrido compila el ejecutable Emerald, por lo que IS_FRLG sigue siendo falso. Haber habilitado los scripts y los mapas FRLG no hace que sus variables estén disponibles. El enlazador informa referencias no definidas como VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR, VAR_MAP_SCENE_PEWTER_CITY y VAR_MAP_SCENE_CERULEAN_CITY_RIVAL.
+## Herramienta añadida
 
-## Por qué no se debe aplicar un alias rápido
+`tools/audit_hybrid_variables.py` analiza la rama Emerald de `vars.h`, las definiciones de `vars_frlg.h` y los scripts de mapas FRLG. Informa:
+- símbolos FRLG que faltan en Emerald;
+- colisiones de posiciones numéricas;
+- si los scripts FRLG completos pueden compilarse sin conflicto.
 
-No basta con incluir vars_frlg.h sin más. Los dos juegos tienen conjuntos de variables de historia propios y sus identificadores pueden ocupar las mismas posiciones numéricas con significados distintos. Asignar alias indiscriminadamente podría hacer que una escena de Kanto altere el estado de una ciudad de Hoenn, o viceversa. También podría dañar partidas guardadas y causar bloqueos narrativos.
+Es una auditoría de solo lectura. No cambia el upstream ni genera alias. Tiene pruebas automatizadas en `tests/test_hybrid_variables.py`.
 
-## Trabajo requerido antes de volver a compilar
+## Decisión técnica
 
-1. Extraer del upstream fijado todos los VAR_* usados por mapas y scripts FRLG.
-2. Extraer las definiciones de variables Emerald y FRLG y construir una tabla nombre/ID.
-3. Detectar colisiones numéricas y comprobar el rango real de variables disponible en el sistema de guardado.
-4. Diseñar un espacio de variables híbrido no solapado, o adaptar los eventos FRLG a un sistema de estado de mapa propio.
-5. Auditar los accesos en scripts, código C, mapas y datos de guardado.
-6. Añadir pruebas que demuestren que avanzar una escena FRLG no modifica ninguna variable de historia Emerald.
-7. Solo entonces reactivar la compilación híbrida y probar guardado/carga y recorridos de ida y vuelta.
+El flujo de compilación híbrida completa queda pausado hasta diseñar almacenamiento separado y compatible con las partidas guardadas. Próximo enfoque seguro: prototipo de una localidad Kanto con eventos propios y estado aislado, sin importar en bloque todos los scripts FRLG. Después habrá que probar guardado/carga, viajes entre regiones y que los eventos de una región no alteren el progreso de otra.
 
-## Alternativa de alcance reducido
-
-Para un primer prototipo jugable, integrar primero una sola localidad de Kanto con eventos mínimos propios y variables nuevas verificadas, en lugar de enlazar todos los eventos FRLG y sus dependencias de historia de una vez.
-
-## Evidencia
-
-La ejecución de GitHub Actions 52053047545 completó compilación de objetos y llegó al enlazador, pero terminó con referencias FRLG VAR_* no definidas. No se generó ni verificó una ROM híbrida. El archivo upstream sin modificar sigue siendo independiente de este prototipo.
+No se ha generado una ROM híbrida ni un parche BPS final.
