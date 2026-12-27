@@ -7668,10 +7668,10 @@
               "battle_role": "team_slot_5"
             },
             {
-              "species_key": "gardevoir",
+              "species_key": "aerodactyl",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
-              "native_ability_candidate": "synchronize",
+              "native_ability_candidate": "rock_head",
               "ability_slots": {
                 "switchable": 3,
                 "innate": 3
@@ -7687,12 +7687,12 @@
               },
               "held_item": "scizorite",
               "moves": [
-                "moonblast",
-                "psychic",
-                "focus_blast",
-                "trick"
+                "dual_wingbeat",
+                "stone_edge",
+                "earthquake",
+                "roost"
               ],
-              "battle_role": "team_slot_6"
+              "battle_role": "team_slot_flexible_speed_control"
             }
           ]
         }
