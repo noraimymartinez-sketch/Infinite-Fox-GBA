@@ -8,6 +8,7 @@ on:
       - "tools/create_bps_patch.py"
       - "tools/verify_base_rom.py"
       - "patches/beta/**"
+      - "data/regions/kanto/first-beta-content.json"
       - "tests/test_create_bps_patch.py"
 permissions:
   contents: read
@@ -41,9 +42,12 @@ jobs:
           test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
           while IFS= read -r patch; do
             [[ -z "$patch" || "$patch" == \#* ]] && continue
-            git -C upstream apply --check "../patches/beta/$patch"
-            git -C upstream apply "../patches/beta/$patch"
-          done < ../patches/beta/series
+            echo "Checking beta patch: $patch"
+            git -C upstream apply --check --verbose "../patches/beta/$patch"
+            git -C upstream apply --verbose "../patches/beta/$patch"
+          done < patches/beta/series
+      - name: Validate Kanto beta content contract
+        run: python -m json.tool data/regions/kanto/first-beta-content.json > /dev/null
       - name: Compile Infinite Regions beta engine (Emerald base)
         run: make -C upstream -j2
       - name: Verify beta engine build output
@@ -53,5 +57,6 @@ jobs:
       - name: Confirm beta patch gate
         run: |
           grep -Fxq '0001-region-state-foundation.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
-          grep -Fxq '0002-persistent-regional-progression.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
-          echo "Project-specific C patches are included. A local compatible base ROM is still required for BPS packaging."
+          grep -Fxq '0002-persistent-regional-progress.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
+          grep -Fxq '0003-kanto-trainer-parties.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
+          echo "Project-specific C patches and trainer data are included. A local compatible base ROM is still required for BPS packaging."
