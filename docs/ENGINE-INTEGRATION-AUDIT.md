@@ -21,3 +21,16 @@ El catálogo `data/systems/mega-stone-catalog.json` establece una relación veri
 ## Criterio para declarar integración
 
 Una función solo podrá marcarse como integrada cuando existan cambios en el código fuente upstream, compilación reproducible, pruebas de combate/guardado y una ROM de desarrollo resultante. Los validadores actuales comprueban datos de diseño; no demuestran funcionamiento dentro del juego.
+
+## Puntos de extensión identificados en pokeemerald-expansion
+
+Se inspeccionó el árbol público de la rama `master` del upstream como mapa de referencia (no como prueba de que ese código esté incorporado en este repositorio). Los puntos de extensión que deben revisarse al preparar la integración son:
+
+- `src/battle_gimmick.c` y `include/battle_gimmick.h`: gestión general de fenómenos de combate y el identificador `GIMMICK_MEGA`.
+- `src/data/gimmicks.h`: tabla `gGimmicksInfo`, donde la entrada Mega enlaza `CanMegaEvolve` y `ActivateMegaEvolution`.
+- `include/constants/items.h` y `src/data/items.h`: constantes y datos de objetos; el upstream ya posee entradas de Megapiedras y el efecto `HOLD_EFFECT_MEGA_STONE`.
+- `include/constants/species.h` y `src/data/pokemon/species_info.h`: identificadores y datos de especies/formas.
+- `src/data/pokemon/form_change_tables.h`: asociaciones de cambio de forma de combate con especie destino y objeto requerido.
+- `test/battle/form_change/mega_evolution.c`: pruebas existentes de activación y resultados de Mega Evolución.
+
+Esto proporciona una ruta concreta de integración, pero no se ha añadido código C. Cada una de las 30 propuestas originales todavía necesitaría una entrada de especie/formulario, datos completos, piedra registrada, sprites/paletas/animaciones y pruebas de combate propias. También debe verificarse que el checkout real use exactamente la revisión upstream prevista antes de copiar o modificar estos puntos.
