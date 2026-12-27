@@ -73,3 +73,9 @@ Corrección experimental añadida al repositorio:
 - El workflow híbrido aplica el parche después del parche de mapjson y antes de compilar.
 
 Esta es una corrección basada en el error real del enlazador; todavía necesita confirmación en una nueva compilación. La inclusión de scripts no garantiza que todos los scripts FRLG sean semánticamente compatibles con Emerald ni que el juego sea jugable.
+
+## Inventario automatizado de escritores IV/EV
+
+Se añadió `tools/audit_iv_ev_writers.py`, que recorre `src/` e `include/` del checkout upstream y enumera sitios probables de escritura de IV/EV y funciones de creación. Se ejecuta en el workflow de verificación upstream y cuenta con pruebas de patrones.
+
+El informe es una ayuda para revisión manual: los accesos indirectos, macros, funciones envoltorio y asignaciones en formatos de datos pueden requerir búsquedas adicionales. No modifica el motor ni certifica por sí solo que se hayan cubierto todas las rutas.
