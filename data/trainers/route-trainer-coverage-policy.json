@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "policy_id": "infinite_regions_route_trainer_coverage",
+  "status": "design_policy_not_map_integrated",
+  "language": "es",
+  "scope": {
+    "regions": [
+      "kanto",
+      "johto",
+      "hoenn",
+      "sevii_islands",
+      "sinnoh",
+      "unova",
+      "kalos",
+      "alola"
+    ],
+    "applies_to": "all explorable routes in every region"
+  },
+  "route_classes": {
+    "normal": {
+      "required": true,
+      "min_trainers": 2,
+      "placement": "at_least_two_distinct_route_segments",
+      "notes_es": "Cada ruta normal debe tener al menos dos entrenadores en sectores diferentes. Las rutas largas pueden tener más, distribuidos sin aglomeraciones."
+    },
+    "optional": {
+      "required": true,
+      "min_trainers": 2,
+      "placement": "distributed_and_non_blocking",
+      "notes_es": "Las rutas opcionales también deben ofrecer combates, pero nunca bloquear la campaña principal."
+    },
+    "mission_only": {
+      "required": false,
+      "min_normal_trainers": 0,
+      "placement": "mission_encounters_only",
+      "notes_es": "No colocar entrenadores normales de ruta. Solo personajes, guardianes o combates especiales expresamente justificados por la misión."
+    }
+  },
+  "placement_rules": [
+    "No colocar todos los entrenadores al comienzo de una ruta.",
+    "Alternar clases, equipos, estilos tácticos y niveles según la progresión.",
+    "Mantener espacios razonables entre combates y permitir volver a curarse.",
+    "Asignar a cada entrenador un mapa, sector, posición, equipo, IA, diálogo y recompensa.",
+    "Los fenómenos de combate solo pueden usarse si el jugador ya los desbloqueó y el equipo es compatible.",
+    "Cada ruta debe incluir encuentros salvajes variados que respeten bioma, rareza y progresión."
+  ],
+  "required_route_record_fields": [
+    "region",
+    "route_id",
+    "route_name_es",
+    "access_class",
+    "map_id",
+    "segments",
+    "trainer_placements",
+    "wild_encounter_table",
+    "progression_tier"
+  ],
+  "trainer_placement_fields": [
+    "trainer_id",
+    "archetype_id",
+    "segment_id",
+    "map_coordinate",
+    "team_id",
+    "level_band",
+    "ai_profile",
+    "dialogue_id",
+    "reward_id"
+  ],
+  "acceptance_checks": [
+    "Todas las rutas normales y opcionales de las ocho regiones aparecen en el inventario.",
+    "Cada ruta normal y opcional tiene al menos dos colocaciones de entrenadores en sectores diferentes.",
+    "Cada zona mission_only tiene cero entrenadores normales de ruta.",
+    "No existen referencias a mapas, sectores, arquetipos o equipos inexistentes.",
+    "Las ubicaciones y eventos se verifican en mapas/scripts del motor antes de declarar integración."
+  ],
+  "note_es": "Este archivo define una regla verificable, no una lista de rutas ya pobladas. El inventario de rutas y las posiciones reales deben completarse al auditar los mapas del motor."
+}
