@@ -15,6 +15,10 @@ Entre los grupos se encuentran:
 
 El archivo `data/maps/PalletTown_Frlg/map.json` declara `REGION_KANTO`, conexiones hacia `MAP_ROUTE1` y `MAP_ROUTE21_NORTH`, además de eventos, warps y scripts de esa localidad. Esto demuestra que el upstream incluye datos estructurados de Kanto, no solo nombres de mapas.
 
+## Bloqueo de compatibilidad confirmado
+
+La inspección de `tools/mapjson/mapjson.cpp` encontró filtros explícitos: al generar grupos con versión `emerald`, el generador descarta mapas cuyo campo `region` no sea `REGION_HOENN`; al generar con `firered`, conserva `REGION_KANTO`. El mismo generador filtra los layouts por versión: Emerald acepta layouts `emerald` y FireRed acepta layouts `frlg`. Por tanto, los mapas FRLG detectados no entran automáticamente en el objetivo Emerald. No basta con cambiar una lista de mapas: también hay que adaptar la generación de grupos, las tablas de layouts y validar la compatibilidad de tilesets, eventos y recursos.
+
 ## Qué significa para Infinite Regions
 
 La estrategia más prometedora es auditar la compatibilidad de esos mapas con el objetivo Emerald antes de dibujarlos de nuevo. Se debe revisar:
