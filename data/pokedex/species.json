@@ -21,7 +21,8 @@
       "abilities": [
         "chlorophyll",
         "flower_veil"
-      ]
+      ],
+      "description_es": "Sus pétalos almacenan la luz del día y la liberan en destellos que favorecen el crecimiento de las plantas cercanas. Al anochecer, sus flores se cierran para conservar la energía acumulada."
     },
     {
       "dex_id": 9002,
@@ -43,7 +44,8 @@
       "abilities": [
         "levitate",
         "infiltrator"
-      ]
+      ],
+      "description_es": "Se desplaza silenciosamente entre la vegetación y las zonas cubiertas de niebla. Sus hojas brillan como pequeñas llamas y confunden a quienes intentan seguir su rastro."
     },
     {
       "dex_id": 9003,
@@ -65,7 +67,8 @@
       "abilities": [
         "solid_rock",
         "regenerator"
-      ]
+      ],
+      "description_es": "Construye refugios de roca alrededor de los arrecifes y resiste las corrientes más fuertes. Cuando el ecosistema se altera, regenera lentamente su coraza para protegerse."
     },
     {
       "dex_id": 9004,
@@ -87,7 +90,8 @@
       "abilities": [
         "tough_claws",
         "swift_swim"
-      ]
+      ],
+      "description_es": "Recorre las costas con movimientos rápidos y utiliza sus pinzas para abrirse paso entre las rocas. Es especialmente activo cuando sube la marea."
     },
     {
       "dex_id": 9005,
@@ -109,7 +113,8 @@
       "abilities": [
         "prankster",
         "moonlight_guard"
-      ]
+      ],
+      "description_es": "Aparece durante las noches despejadas y guía a otros Pokémon por senderos oscuros. Sus saltos silenciosos y sus destellos lunares le permiten desaparecer entre las sombras."
     },
     {
       "dex_id": 9006,
@@ -131,7 +136,8 @@
       "abilities": [
         "flame_body",
         "sand_force"
-      ]
+      ],
+      "description_es": "Excava túneles en terrenos cálidos y aprovecha el calor subterráneo para mantener encendidas sus marcas incandescentes. Puede detectar cambios de temperatura bajo la tierra."
     },
     {
       "dex_id": 9007,
@@ -153,7 +159,8 @@
       "abilities": [
         "wind_rider",
         "lightning_rod"
-      ]
+      ],
+      "description_es": "Planea aprovechando las corrientes de aire y acumula electricidad en las aletas de su cuerpo. Antes de una tormenta suele elevarse por encima de las nubes."
     },
     {
       "dex_id": 9008,
@@ -175,7 +182,8 @@
       "abilities": [
         "sturdy",
         "overgrow"
-      ]
+      ],
+      "description_es": "Su cuerpo rocoso está cubierto de musgo resistente que retiene la humedad. Permanece inmóvil durante largos periodos y se confunde con las piedras del bosque."
     },
     {
       "dex_id": 9030,
@@ -217,7 +225,8 @@
       },
       "abilities": [
         "colossus_engine"
-      ]
+      ],
+      "description_es": "Según las antiguas leyendas, desplazó continentes arrastrando enormes masas de tierra. Su despertar libera una fuerza colosal que supera los límites de su cuerpo habitual."
     },
     {
       "dex_id": 9032,
@@ -238,7 +247,8 @@
       },
       "abilities": [
         "solar_lance"
-      ]
+      ],
+      "description_es": "Conocido como la bestia que devora el sol, viaja entre dimensiones y emite una luz capaz de disipar la oscuridad. Su despertar concentra energía solar en su corona."
     },
     {
       "dex_id": 9033,
@@ -259,7 +269,8 @@
       },
       "abilities": [
         "lunar_eclipse"
-      ]
+      ],
+      "description_es": "Conocida como la bestia que invoca la luna, absorbe la luz que la rodea y puede abrir caminos hacia otros mundos. Su despertar envuelve sus alas en un eclipse resplandeciente."
     },
     {
       "dex_id": 9034,
@@ -279,7 +290,8 @@
       },
       "abilities": [
         "life_sanctuary"
-      ]
+      ],
+      "description_es": "Se dice que puede compartir la energía de la vida con todos los seres que lo rodean. Cuando despliega sus astas luminosas, el bosque entero parece recuperar su vitalidad."
     },
     {
       "dex_id": 9035,
@@ -300,7 +312,8 @@
       },
       "abilities": [
         "dusk_reaper"
-      ]
+      ],
+      "description_es": "Al extender sus alas absorbe la energía vital de cuanto lo rodea y queda ligado a un largo periodo de reposo. Su despertar convierte esa energía en un poder devastador."
     },
     {
       "dex_id": 9036,
@@ -320,7 +333,8 @@
       },
       "abilities": [
         "astral_dream"
-      ]
+      ],
+      "description_es": "Su presencia está asociada con sueños tranquilos y noches serenas. Las plumas que desprende reflejan la luz lunar y se consideran un símbolo de esperanza para quienes sufren pesadillas."
     },
     {
       "dex_id": 9037,
