@@ -67,7 +67,7 @@ def validate_asset(path: Path, profile: dict):
         errors.append(f"{_label(path)}: palette exceeds {exact} colors")
     return errors
 
-def collect_assets(spec):
+def collect_assets(spec, root=ROOT):
     assets = []
     for item in spec.get("assets", []):
         for key in ("front_sprite", "back_sprite"):
