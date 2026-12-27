@@ -64,5 +64,7 @@ jobs:
         run: bash -n tools/check_upstream_checkout.sh
       - name: Check base ROM verifier CLI
         run: python tools/verify_base_rom.py --help
+      - name: Check BPS patch generator CLI
+        run: python tools/create_bps_patch.py --help
       - name: Run automated tests
         run: python -m unittest discover -s tests -v
