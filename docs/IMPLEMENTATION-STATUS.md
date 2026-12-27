@@ -233,3 +233,12 @@ La auditoría directa de `include/constants/abilities.h` del commit upstream fij
 Se completaron las 14 descripciones españolas que faltaban en el catálogo de 49 especies: ocho convergentes originales y seis legendarios (Regigigas, Solgaleo, Lunala, Xerneas, Yveltal y Cresselia). El esquema y el validador ahora exigen una descripción de al menos 20 caracteres; se añadieron pruebas para descripciones ausentes o demasiado cortas.
 
 **Límite:** las descripciones ya están en el catálogo de datos, pero el menú Pokédex del juego aún no está integrado con estas entradas.
+
+
+## Cobertura total de especies y entrenadores por ruta (2026-12-27)
+
+Se aprobó el alcance de cobertura global en `docs/CONTENT-COVERAGE-AND-ROUTE-TRAINERS.md`. El objetivo exige todas las especies oficiales de todas las generaciones hasta el corte de contenido elegido, sus formas oficiales, Mega Evoluciones y formas Gigamax correspondientes, además de las variantes regionales, convergentes y Mega regionales originales aprobadas para el proyecto.
+
+También se elimina el límite de 24 arquetipos de entrenadores: la plantilla deberá crecer según las necesidades de las ocho regiones y sus expansiones. Cada ruta normal/explorable debe tener varios entrenadores repartidos en distintos tramos; quedan exentas únicamente las zonas cuyo acceso dependa realmente de una misión, donde el contenido se diseña alrededor de esa misión.
+
+**Estado real:** se ha registrado y versionado el requisito, pero no se ha ampliado todavía el catálogo completo de especies ni el número de entrenadores integrados. El catálogo actual de 49 especies sigue siendo parcial. No existen aún mapas y scripts de todas las rutas ni una auditoría automática de cobertura global. La aceptación exige catálogo completo, recursos, IDs, datos de motor, entrenadores colocados en mapas, pruebas y compilación.
