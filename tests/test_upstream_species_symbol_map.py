@@ -13,5 +13,5 @@ class UpstreamSpeciesSymbolMapTests(unittest.TestCase):
         self.assertEqual(summary["official_mega_targets_resolved"],48)
         self.assertEqual(summary["custom_mega_targets_required"],53)
         self.assertEqual(summary["special_species_resolved_in_project"],17)
-        self.assertEqual(summary["mega_project_species_references_missing"],1)
+        self.assertEqual(summary["mega_project_species_references_missing"],0)
 if __name__=="__main__":unittest.main()
