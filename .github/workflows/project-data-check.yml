@@ -105,6 +105,10 @@ jobs:
         run: python tools/validate_story_expansion.py
       - name: Validate balanced battle item progression
         run: python tools/validate_battle_item_progression.py
+      - name: Validate Mega Stone catalog
+        run: python tools/validate_mega_stone_catalog.py
+      - name: Test Mega Stone catalog
+        run: python -m unittest discover -s tests -p 'test_mega_stone_catalog.py' -v
       - name: Run battle item progression tests
         run: python -m unittest discover -s tests -p 'test_battle_item_progression.py' -v
       - name: Run focused DexNav rules tests
