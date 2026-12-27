@@ -40,7 +40,7 @@ jobs:
           git -C upstream checkout --detach "$UPSTREAM_COMMIT"
           test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
           while IFS= read -r patch; do
-            [[ -z "$patch" || "$patch" == #* ]] && continue
+            [[ -z "$patch" || "$patch" == \#* ]] && continue
             git -C upstream apply --check "../patches/beta/$patch"
             git -C upstream apply "../patches/beta/$patch"
           done < ../patches/beta/series
