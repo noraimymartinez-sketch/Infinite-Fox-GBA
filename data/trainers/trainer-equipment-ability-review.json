@@ -1,0 +1,499 @@
+{
+  "schema_version": 1,
+  "catalog_id": "trainer_equipment_and_ability_symbol_audit",
+  "status": "symbol_audit_only_not_full_species_legality_or_runtime_validation",
+  "upstream": {
+    "repository": "rh-hideout/pokeemerald-expansion",
+    "commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103",
+    "ability_source": "include/constants/abilities.h",
+    "item_source": "include/constants/items.h"
+  },
+  "scope": {
+    "trainer_archetypes": 96,
+    "trainer_members": 1335,
+    "distinct_held_items": 30,
+    "distinct_native_ability_candidates": 59
+  },
+  "held_item_audit": {
+    "status": "all_symbols_resolved",
+    "checked_symbols": 30,
+    "missing_symbols": [],
+    "items": [
+      {
+        "item_key": "choice_specs",
+        "occurrences": 64,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "leftovers",
+        "occurrences": 210,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "life_orb",
+        "occurrences": 178,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "damp_rock",
+        "occurrences": 25,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "heavy_duty_boots",
+        "occurrences": 224,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "heat_rock",
+        "occurrences": 22,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "choice_band",
+        "occurrences": 80,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "choice_scarf",
+        "occurrences": 118,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "rocky_helmet",
+        "occurrences": 120,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "black_sludge",
+        "occurrences": 14,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "assault_vest",
+        "occurrences": 26,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "focus_sash",
+        "occurrences": 35,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "light_clay",
+        "occurrences": 45,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "sitrus_berry",
+        "occurrences": 59,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "safety_goggles",
+        "occurrences": 35,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "metagrossite",
+        "occurrences": 4,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "gardevoirite",
+        "occurrences": 3,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "charizardite_x",
+        "occurrences": 3,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "scizorite",
+        "occurrences": 4,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "charizardite_y",
+        "occurrences": 1,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "mimikium_z",
+        "occurrences": 4,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "electrium_z",
+        "occurrences": 3,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "kommonium_z",
+        "occurrences": 3,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "decidium_z",
+        "occurrences": 4,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "lunalium_z",
+        "occurrences": 1,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "mental_herb",
+        "occurrences": 17,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "lum_berry",
+        "occurrences": 10,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "smooth_rock",
+        "occurrences": 8,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "terrain_extender",
+        "occurrences": 7,
+        "upstream_symbol": "present"
+      },
+      {
+        "item_key": "air_balloon",
+        "occurrences": 8,
+        "upstream_symbol": "present"
+      }
+    ],
+    "limitations_es": [
+      "La existencia del símbolo no demuestra que el objeto sea apropiado para cada especie, fase de historia o formato de combate.",
+      "Las Megapiedras y Cristales Z requieren además validar compatibilidad del portador y desbloqueo narrativo."
+    ]
+  },
+  "ability_audit": {
+    "status": "upstream_symbols_and_custom_handler_gaps_identified",
+    "checked_distinct_candidates": 59,
+    "upstream_symbols_present": 54,
+    "project_custom_missing_upstream_handlers": 5,
+    "unregistered_missing": [],
+    "abilities": [
+      {
+        "ability_key": "swift_swim",
+        "occurrences": 37,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "torrent",
+        "occurrences": 16,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "regenerator",
+        "occurrences": 62,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "tough_claws",
+        "occurrences": 25,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "drizzle",
+        "occurrences": 12,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "blaze",
+        "occurrences": 13,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "protosynthesis",
+        "occurrences": 67,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "chlorophyll",
+        "occurrences": 44,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "flame_body",
+        "occurrences": 22,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "drought",
+        "occurrences": 16,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "technician",
+        "occurrences": 41,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "clear_body",
+        "occurrences": 68,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "pressure",
+        "occurrences": 96,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "quark_drive",
+        "occurrences": 62,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "inner_focus",
+        "occurrences": 25,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "wind_rider",
+        "occurrences": 27,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "intimidate",
+        "occurrences": 57,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "levitate",
+        "occurrences": 98,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "cursed_body",
+        "occurrences": 28,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "prankster",
+        "occurrences": 58,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "toxic_debris",
+        "occurrences": 17,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "unaware",
+        "occurrences": 8,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "poison_heal",
+        "occurrences": 47,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "purifying_salt",
+        "occurrences": 12,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "colossus_engine",
+        "occurrences": 14,
+        "engine_status": "project_custom_requires_engine_handler"
+      },
+      {
+        "ability_key": "solid_rock",
+        "occurrences": 33,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "sand_stream",
+        "occurrences": 25,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "iron_barbs",
+        "occurrences": 8,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "supreme_overlord",
+        "occurrences": 13,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "sturdy",
+        "occurrences": 11,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "rough_skin",
+        "occurrences": 23,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "astral_dream",
+        "occurrences": 15,
+        "engine_status": "project_custom_requires_engine_handler"
+      },
+      {
+        "ability_key": "grassy_surge",
+        "occurrences": 14,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "psychic_surge",
+        "occurrences": 19,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "life_sanctuary",
+        "occurrences": 10,
+        "engine_status": "project_custom_requires_engine_handler"
+      },
+      {
+        "ability_key": "magic_guard",
+        "occurrences": 32,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "good_as_gold",
+        "occurrences": 38,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "overgrow",
+        "occurrences": 14,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "snow_warning",
+        "occurrences": 6,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "thermal_exchange",
+        "occurrences": 9,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "slush_rush",
+        "occurrences": 10,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "lunar_eclipse",
+        "occurrences": 13,
+        "engine_status": "project_custom_requires_engine_handler"
+      },
+      {
+        "ability_key": "solar_lance",
+        "occurrences": 12,
+        "engine_status": "project_custom_requires_engine_handler"
+      },
+      {
+        "ability_key": "synchronize",
+        "occurrences": 2,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "rock_head",
+        "occurrences": 1,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "flash_fire",
+        "occurrences": 9,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "teravolt",
+        "occurrences": 2,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "long_reach",
+        "occurrences": 2,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "disguise",
+        "occurrences": 2,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "electric_surge",
+        "occurrences": 10,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "bulletproof",
+        "occurrences": 2,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "guts",
+        "occurrences": 4,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "armor_tail",
+        "occurrences": 4,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "magic_bounce",
+        "occurrences": 4,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "unseen_fist",
+        "occurrences": 4,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "multiscale",
+        "occurrences": 4,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "sand_force",
+        "occurrences": 3,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "sand_rush",
+        "occurrences": 2,
+        "engine_status": "upstream_symbol_present"
+      },
+      {
+        "ability_key": "surge_surfer",
+        "occurrences": 3,
+        "engine_status": "upstream_symbol_present"
+      }
+    ],
+    "custom_gaps": [
+      "colossus_engine",
+      "astral_dream",
+      "life_sanctuary",
+      "lunar_eclipse",
+      "solar_lance"
+    ],
+    "limitations_es": [
+      "El símbolo presente no demuestra que la habilidad sea legal para la especie concreta; falta cruzar cada candidato con las habilidades nativas/ocultas de cada forma.",
+      "Las cinco habilidades personalizadas necesitan handlers C y pruebas de combate; el catálogo JSON no las implementa."
+    ]
+  },
+  "next_steps_es": [
+    "Cruzar cada held item con la compatibilidad de la especie y el momento de progresión.",
+    "Cruzar cada habilidad candidata con los datos de especie y forma del upstream fijado.",
+    "Implementar y probar handlers C para las cinco habilidades personalizadas utilizadas por los equipos.",
+    "Revisar estrategias de equipo después de cerrar legalidad de movimientos, objetos y habilidades."
+  ]
+}
