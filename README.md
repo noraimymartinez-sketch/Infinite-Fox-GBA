@@ -53,4 +53,4 @@ El repositorio conserva el nombre **Infinite-Fox-GBA** elegido anteriormente. El
 
 ## Seguimiento de integración del motor
 
-El mapa `data/project/engine-integration-map.json` registra los puntos de extensión del motor para las 30 nuevas megaformas y las 40 formas regionales/convergentes. El validador correspondiente se ejecuta en CI. El mapa mantiene todas estas formas marcadas como no integradas hasta que existan registros C, gráficos GBA y pruebas reales.
+El mapa `data/project/engine-integration-map.json` registra los puntos de extensión del motor para las 30 nuevas megaformas y las 40 formas regionales/convergentes. El validador correspondiente se ejecuta en CI. El mapa mantiene todas estas formas marcadas como no integradas hasta que existan registros C, gráficos GBA y pruebas reales. El script `tools/audit_upstream_source.py` comprueba el commit, los archivos y los símbolos clave de Mega Evolución en un checkout local; el workflow `Upstream source audit` repite esa auditoría con el SHA upstream fijado. Esta auditoría no equivale a compilar ni a integrar contenido jugable.
