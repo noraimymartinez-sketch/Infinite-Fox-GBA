@@ -107,6 +107,8 @@ jobs:
         run: python tools/validate_trainer_moveset_audit.py
       - name: Test trainer move metadata audit
         run: python -m unittest discover -s tests -p 'test_trainer_moveset_audit.py' -v
+      - name: Validate trainer STAB and low-accuracy follow-up audit
+        run: python tools/validate_trainer_moveset_audit.py
       - name: Audit trainer species, ability and held-item compatibility
         run: python tools/validate_trainer_compatibility.py
       - name: Validate trainer nature and EV alignment
