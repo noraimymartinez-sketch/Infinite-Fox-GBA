@@ -2,52 +2,31 @@
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
   "beta": "Kanto foundation",
-  "status": "content_contract_pending_map_and_script_engine_registration",
+  "status": "maps_scripts_and_trainer_objects_added_compile_validation_pending",
   "region": "KANTO",
-  "starting_location": "MAP_PALLET_TOWN",
+  "starting_location": "MAP_INFINITE_REGIONS_PALLET_TOWN",
   "campaign_flow": [
-    "Pallet Town: player home and introductory dialogue",
-    "Pallet Town: meet Professor Oak",
-    "Professor Oak's Lab: choose the first partner Pokemon",
-    "Pallet Town: receive Pokedex and Pokeballs",
-    "Route 1: first trainer encounters",
-    "Viridian City: first Pokemon Center and Mart access"
+    "Pallet Town: enter the first Kanto town and read its town sign",
+    "Pallet Town: speak with Professor Lirio for the original introductory dialogue",
+    "Pallet Town: speak with the regional guide about future region unlocks",
+    "Route 1: challenge Tomás, whose party contains Pidgey at level 4",
+    "Route 1: challenge Miguel, whose party contains Rattata at level 4"
   ],
   "pallet_town_events": [
     {
-      "id": "IR_PALLET_EVENT_START",
-      "trigger": "new_game_entry",
-      "action": "initialize Kanto campaign flags and show original opening dialogue"
-    },
-    {
-      "id": "IR_PALLET_EVENT_MOM",
-      "trigger": "talk_to_mother",
-      "action": "heal party and explain save/region travel basics"
-    },
-    {
-      "id": "IR_PALLET_EVENT_OAK",
-      "trigger": "enter_north_exit_before_starter",
-      "action": "Professor Oak stops the player and escorts them to the lab"
-    },
-    {
-      "id": "IR_PALLET_EVENT_STARTER",
-      "trigger": "interact_with_starter_podium",
-      "action": "offer one of the three Kanto starter species and persist starter selection"
-    },
-    {
-      "id": "IR_PALLET_EVENT_POKEDEX",
-      "trigger": "after_starter_selection",
-      "action": "Oak grants Pokedex and unlocks Route 1 progression"
+      "id": "IR_PALLET_EVENT_PROFESSOR",
+      "trigger": "talk_to_professor_lirio",
+      "action": "show original Spanish introductory dialogue"
     },
     {
       "id": "IR_PALLET_EVENT_TRAVEL_GUIDE",
       "trigger": "talk_to_region_guide",
-      "action": "show only unlocked regions; call guarded travel preparation for configured destinations"
+      "action": "explain that Kanto is the starting region and others unlock later; the C travel-preparation API is available but not yet wired to an interactive destination menu"
     },
     {
       "id": "IR_PALLET_EVENT_SIGN",
-      "trigger": "read_town_signs",
-      "action": "display original Pallet Town and Route 1 sign text"
+      "trigger": "read_town_sign",
+      "action": "display the original Pallet Town sign"
     }
   ],
   "route_1_trainers": [
@@ -69,7 +48,7 @@
           ]
         }
       ],
-      "placement_status": "trainer_party_added_to_upstream_trainer_catalog; map_object_pending"
+      "placement_status": "trainer_party_and_route1_map_object_script_added; build_and_emulator_validation_pending"
     },
     {
       "id": "TRAINER_MIGUEL_KANTO_ROUTE1",
@@ -89,7 +68,7 @@
           ]
         }
       ],
-      "placement_status": "trainer_party_added_to_upstream_trainer_catalog; map_object_pending"
+      "placement_status": "trainer_party_and_route1_map_object_script_added; build_and_emulator_validation_pending"
     }
   ],
   "travel_rules": {
@@ -102,7 +81,7 @@
     "c_api": "InfiniteRegions_PrepareTravel(region, mapGroup, mapNum, warpId)",
     "api_behavior": "validates unlock, stores current region in SaveBlock3 and sets the standard Emerald warp destination; the caller's field script performs the transition",
     "destinations": {
-      "KANTO": "MAP_PALLET_TOWN",
+      "KANTO": "MAP_INFINITE_REGIONS_PALLET_TOWN",
       "JOHTO": null,
       "HOENN": null,
       "SEVII": null,
@@ -113,9 +92,10 @@
     }
   },
   "implementation_gates": [
-    "SaveBlock3 persistence must pass a clean compile and save/load emulator test.",
-    "Pallet Town and Route 1 map headers, layouts, event scripts, and map-group registration are not yet included in the beta patch series.",
-    "The two trainer parties are defined in the engine trainer catalog but are not yet attached to Route 1 map objects.",
+    "The SaveBlock3 regional progress extension and migration must pass a clean compile and save/load emulator test.",
+    "Pallet Town and Route 1 map headers, layouts, event scripts, and map-group registration are now included in the beta patch series; the build must verify the FRLG layout and tileset references are valid in the Emerald target.",
+    "Tomás and Miguel trainer parties are defined in the upstream trainer catalog and attached to Route 1 map objects; battle execution still needs emulator testing.",
+    "The region travel C API validates unlock state and prepares an Emerald warp destination, but an interactive travel menu/NPC destination registry is not yet wired.",
     "A local compatible Emerald base ROM and verified SHA-256 are required to create the user's BPS."
   ]
 }
