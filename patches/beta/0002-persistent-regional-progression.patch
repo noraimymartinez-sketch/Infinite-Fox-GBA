@@ -23,7 +23,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 @@ -20,6 +22,9 @@
  bool8 InfiniteRegions_UnlockRegion(u8 region);
  bool8 InfiniteRegions_SetCurrentRegion(u8 region);
-+bool8 InfiniteRegions_TravelToRegion(u8 region, s8 mapGroup, s8 mapNum, s8 warpId);
++bool8 InfiniteRegions_PrepareTravel(u8 region, s8 mapGroup, s8 mapNum, s8 warpId);
  u8 InfiniteRegions_GetCurrentRegion(void);
  u8 InfiniteRegions_GetUnlockedRegionMask(void);
 +bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag);
