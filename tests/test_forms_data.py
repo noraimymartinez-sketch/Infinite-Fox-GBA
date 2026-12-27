@@ -43,6 +43,10 @@ class FormCatalogTests(unittest.TestCase):
         item = dict(VALID, form_kind="cosmetic", region_key="kanto")
         self.assertTrue(any("must be null" in e for e in MODULE.validate_catalog({"schema_version": 1, "forms": [item]})))
 
+    def test_valid_convergent_form(self):
+        item = dict(VALID, form_key="convergent_species", form_kind="convergent", region_key="alola", convergent_species_key="pokemon_example")
+        self.assertEqual(MODULE.validate_catalog({"schema_version": 1, "forms": [item]}), [])
+
     def test_unknown_form_kind(self):
         item = dict(VALID, form_kind="unknown")
         self.assertTrue(any("form_kind" in e for e in MODULE.validate_catalog({"schema_version": 1, "forms": [item]})))
