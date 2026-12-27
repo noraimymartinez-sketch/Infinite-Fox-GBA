@@ -9,7 +9,7 @@ Este archivo diferencia lo que está realmente guardado en el repositorio de lo 
 | IV perfectos | Especificación | Falta implementar inicialización en todos los generadores |
 | Catálogos Pokémon/movimientos/habilidades/formas | Esquemas y catálogos vacíos | Poblar y validar con fuentes y permisos adecuados |
 | Regiones Kanto/Johto/Hoenn | Configuración y validador | Falta integrar progresión al motor |
-| Progresión regional | Borrador de diseño validado | Falta mapas, conexiones, eventos y pruebas en juego |
+| Progresión regional | Borrador general validado; recorrido de los ocho gimnasios de Kanto definido y validado automáticamente | `data/regions/progression-plan.json`, `data/regions/kanto-route-plan.json`, `tools/validate_kanto_route_plan.py`; falta integrar mapas, conexiones, eventos y pruebas en juego |
 | Mapas Kanto upstream | Auditoría de disponibilidad | 417 entradas FRLG detectadas; compatibilidad con objetivo Emerald no demostrada |
 | Motor upstream | Preparación reproducible | Falta ejecutar checkout y compilación en entorno local con toolchain |
 | Traducción española | Objetivo definido | Falta traducir y probar textos del juego |
