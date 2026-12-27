@@ -176,6 +176,30 @@
         "sturdy",
         "overgrow"
       ]
+    },
+    {
+      "dex_id": 9030,
+      "species_key": "pokemon_dracosmico",
+      "name_es": "Dracósmico",
+      "generation": 9,
+      "types": [
+        "dragon",
+        "fire",
+        "ice",
+        "electric"
+      ],
+      "base_stats": {
+        "hp": 130,
+        "attack": 150,
+        "defense": 120,
+        "sp_attack": 150,
+        "sp_defense": 120,
+        "speed": 130
+      },
+      "abilities": [
+        "pressure"
+      ],
+      "description_es": "Pokémon Dragón Supremo nacido cuando Kyurem se fusiona simultáneamente con Reshiram y Zekrom. Forma única del proyecto Infinite Regions."
     }
   ]
 }
