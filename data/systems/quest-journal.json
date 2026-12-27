@@ -3143,12 +3143,12 @@
           "project_species_id": "pokemon_yveltal",
           "form_id": "legendary_yveltal",
           "exclusive_to_side_quest": true,
-          "held_item_id": "RELIQUIA_CREpusCULAR",
+          "held_item_id": "RELIQUIA_CREPUSCULAR",
           "awakening_form_id": "awakening_yveltal"
         },
         {
           "kind": "item",
-          "item_id": "RELIQUIA_CREpusCULAR",
+          "item_id": "RELIQUIA_CREPUSCULAR",
           "quantity": 1,
           "unique": true,
           "description_es": "Reliquia Crepuscular; el Pokémon entregado lo lleva equipado."
@@ -3158,7 +3158,7 @@
       "legendary_target": "yveltal",
       "location_name_es": "Cráter del Ocaso",
       "boss_power_up": {
-        "awakening_item_id": "RELIQUIA_CREpusCULAR",
+        "awakening_item_id": "RELIQUIA_CREPUSCULAR",
         "awakening_form_id": "awakening_yveltal",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
