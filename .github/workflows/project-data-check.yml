@@ -41,6 +41,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install Pillow for graphics exporter tests
+        run: python -m pip install Pillow
       - name: Validate project configuration
         run: python tools/validate_project_data.py
       - name: Audit alternate-form and Mega engine readiness
