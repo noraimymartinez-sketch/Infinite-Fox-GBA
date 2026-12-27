@@ -482,6 +482,606 @@
       "boss_activation": "automatic_on_boss_intro",
       "visual_asset_key": "awakening_eevee_sprite",
       "animation_set_key": "anim_awakening_eevee"
+    },
+    {
+      "form_key": "rattata_kanto_regional_ir",
+      "species_key": "rattata",
+      "form_kind": "regional",
+      "region_key": "kanto",
+      "name_es": "Rattata de Kanto",
+      "types": [
+        "dark",
+        "normal"
+      ],
+      "habitat_key": "kanto_rattata_habitat",
+      "design_note_es": "Riberas urbanas y callejones; nocturno y oportunista.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "paras_kanto_regional_ir",
+      "species_key": "paras",
+      "form_kind": "regional",
+      "region_key": "kanto",
+      "name_es": "Paras de Kanto",
+      "types": [
+        "bug",
+        "rock"
+      ],
+      "habitat_key": "kanto_paras_habitat",
+      "design_note_es": "Se alimenta de minerales en cuevas calizas.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "ponyta_kanto_regional_ir",
+      "species_key": "ponyta",
+      "form_kind": "regional",
+      "region_key": "kanto",
+      "name_es": "Ponyta de Kanto",
+      "types": [
+        "fire",
+        "electric"
+      ],
+      "habitat_key": "kanto_ponyta_habitat",
+      "design_note_es": "Corre por llanuras tormentosas y acumula electricidad estática.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "ledyba_johto_regional_ir",
+      "species_key": "ledyba",
+      "form_kind": "regional",
+      "region_key": "johto",
+      "name_es": "Ledyba de Johto",
+      "types": [
+        "bug",
+        "fairy"
+      ],
+      "habitat_key": "johto_ledyba_habitat",
+      "design_note_es": "Polinizador de bosques de flores luminosas.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "mareep_johto_regional_ir",
+      "species_key": "mareep",
+      "form_kind": "regional",
+      "region_key": "johto",
+      "name_es": "Mareep de Johto",
+      "types": [
+        "electric",
+        "ice"
+      ],
+      "habitat_key": "johto_mareep_habitat",
+      "design_note_es": "Su lana aislante almacena energía de las ventiscas.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "sneasel_johto_regional_ir",
+      "species_key": "sneasel",
+      "form_kind": "regional",
+      "region_key": "johto",
+      "name_es": "Sneasel de Johto",
+      "types": [
+        "ice",
+        "fighting"
+      ],
+      "habitat_key": "johto_sneasel_habitat",
+      "design_note_es": "Cazador de riscos helados con garras para escalar.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "cacnea_hoenn_regional_ir",
+      "species_key": "cacnea",
+      "form_kind": "regional",
+      "region_key": "hoenn",
+      "name_es": "Cacnea de Hoenn",
+      "types": [
+        "grass",
+        "water"
+      ],
+      "habitat_key": "hoenn_cacnea_habitat",
+      "design_note_es": "Cactus de manglares que almacena agua salobre.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "numel_hoenn_regional_ir",
+      "species_key": "numel",
+      "form_kind": "regional",
+      "region_key": "hoenn",
+      "name_es": "Numel de Hoenn",
+      "types": [
+        "fire",
+        "ground"
+      ],
+      "habitat_key": "hoenn_numel_habitat",
+      "design_note_es": "Volcánico, con placas minerales que retienen calor.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "spheal_hoenn_regional_ir",
+      "species_key": "spheal",
+      "form_kind": "regional",
+      "region_key": "hoenn",
+      "name_es": "Spheal de Hoenn",
+      "types": [
+        "water",
+        "rock"
+      ],
+      "habitat_key": "hoenn_spheal_habitat",
+      "design_note_es": "Habita costas cálidas y rompe conchas con su cuerpo.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "dunsparce_sevii_islands_regional_ir",
+      "species_key": "dunsparce",
+      "form_kind": "regional",
+      "region_key": "sevii_islands",
+      "name_es": "Dunsparce de las Islas Sete",
+      "types": [
+        "ground",
+        "fairy"
+      ],
+      "habitat_key": "sevii_islands_dunsparce_habitat",
+      "design_note_es": "Excava túneles entre raíces y ruinas insulares.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "wingull_sevii_islands_regional_ir",
+      "species_key": "wingull",
+      "form_kind": "regional",
+      "region_key": "sevii_islands",
+      "name_es": "Wingull de las Islas Sete",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "habitat_key": "sevii_islands_wingull_habitat",
+      "design_note_es": "Planea sobre corrientes tropicales y bancos de niebla.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "stantler_sinnoh_regional_ir",
+      "species_key": "stantler",
+      "form_kind": "regional",
+      "region_key": "sinnoh",
+      "name_es": "Stantler de Sinnoh",
+      "types": [
+        "psychic",
+        "ice"
+      ],
+      "habitat_key": "sinnoh_stantler_habitat",
+      "design_note_es": "Sus astas refractan auroras y distorsionan la percepción.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "burmy_sinnoh_regional_ir",
+      "species_key": "burmy",
+      "form_kind": "regional",
+      "region_key": "sinnoh",
+      "name_es": "Burmy de Sinnoh",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "habitat_key": "sinnoh_burmy_habitat",
+      "design_note_es": "Construye caparazones con limaduras de hierro de las minas.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "buizel_sinnoh_regional_ir",
+      "species_key": "buizel",
+      "form_kind": "regional",
+      "region_key": "sinnoh",
+      "name_es": "Buizel de Sinnoh",
+      "types": [
+        "water",
+        "electric"
+      ],
+      "habitat_key": "sinnoh_buizel_habitat",
+      "design_note_es": "Usa corrientes eléctricas de lagos geotérmicos.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "trubbish_unova_regional_ir",
+      "species_key": "trubbish",
+      "form_kind": "regional",
+      "region_key": "unova",
+      "name_es": "Trubbish de Teselia",
+      "types": [
+        "poison",
+        "steel"
+      ],
+      "habitat_key": "unova_trubbish_habitat",
+      "design_note_es": "Se adapta a plantas de reciclaje y absorbe metales.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "yamask_unova_regional_ir",
+      "species_key": "yamask",
+      "form_kind": "regional",
+      "region_key": "unova",
+      "name_es": "Yamask de Teselia",
+      "types": [
+        "ghost",
+        "ground"
+      ],
+      "habitat_key": "unova_yamask_habitat",
+      "design_note_es": "Vinculado a máscaras de arcilla de antiguas ciudades.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "flabebe_kalos_regional_ir",
+      "species_key": "flabebe",
+      "form_kind": "regional",
+      "region_key": "kalos",
+      "name_es": "Flabébé de Kalos",
+      "types": [
+        "fairy",
+        "grass"
+      ],
+      "habitat_key": "kalos_flabebe_habitat",
+      "design_note_es": "Vive en jardines de piedra y flores alpinas.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "skiddo_kalos_regional_ir",
+      "species_key": "skiddo",
+      "form_kind": "regional",
+      "region_key": "kalos",
+      "name_es": "Skiddo de Kalos",
+      "types": [
+        "grass",
+        "rock"
+      ],
+      "habitat_key": "kalos_skiddo_habitat",
+      "design_note_es": "Escala terrazas montañosas y se nutre de líquenes.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "yungoos_alola_regional_ir",
+      "species_key": "yungoos",
+      "form_kind": "regional",
+      "region_key": "alola",
+      "name_es": "Yungoos de Alola",
+      "types": [
+        "normal",
+        "fire"
+      ],
+      "habitat_key": "alola_yungoos_habitat",
+      "design_note_es": "Cazador diurno de matorrales volcánicos.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "mareanie_alola_regional_ir",
+      "species_key": "mareanie",
+      "form_kind": "regional",
+      "region_key": "alola",
+      "name_es": "Mareanie de Alola",
+      "types": [
+        "poison",
+        "water"
+      ],
+      "habitat_key": "alola_mareanie_habitat",
+      "design_note_es": "Se refugia en arrecifes de coral negro.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "sandshrew_kanto_convergent_ir",
+      "species_key": "sandshrew",
+      "form_kind": "convergent",
+      "region_key": "kanto",
+      "convergent_species_key": "pokemon_terrashrew",
+      "name_es": "Terrashrew",
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "habitat_key": "kanto_sandshrew_convergent_habitat",
+      "design_note_es": "Convergente excavador de llanuras de grava; no es pariente de Sandshrew.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "oddish_kanto_convergent_ir",
+      "species_key": "oddish",
+      "form_kind": "convergent",
+      "region_key": "kanto",
+      "convergent_species_key": "pokemon_luminish",
+      "name_es": "Luminish",
+      "types": [
+        "grass",
+        "electric"
+      ],
+      "habitat_key": "kanto_oddish_convergent_habitat",
+      "design_note_es": "Organismo fotosintético que emite destellos; evolución convergente.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "geodude_kanto_convergent_ir",
+      "species_key": "geodude",
+      "form_kind": "convergent",
+      "region_key": "kanto",
+      "convergent_species_key": "pokemon_pyrodude",
+      "name_es": "Pyrodude",
+      "types": [
+        "fire",
+        "rock"
+      ],
+      "habitat_key": "kanto_geodude_convergent_habitat",
+      "design_note_es": "Nódulo volcánico animado por calor interno; linaje independiente.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "hoothoot_johto_convergent_ir",
+      "species_key": "hoothoot",
+      "form_kind": "convergent",
+      "region_key": "johto",
+      "convergent_species_key": "pokemon_chronhoot",
+      "name_es": "Chronhoot",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "habitat_key": "johto_hoothoot_convergent_habitat",
+      "design_note_es": "Ave nocturna que percibe ritmos temporales; especie independiente.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "slugma_johto_convergent_ir",
+      "species_key": "slugma",
+      "form_kind": "convergent",
+      "region_key": "johto",
+      "convergent_species_key": "pokemon_cryslug",
+      "name_es": "Cryslug",
+      "types": [
+        "ice",
+        "poison"
+      ],
+      "habitat_key": "johto_slugma_convergent_habitat",
+      "design_note_es": "Molusco criogénico que produce una baba refrigerante.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "sudowoodo_johto_convergent_ir",
+      "species_key": "sudowoodo",
+      "form_kind": "convergent",
+      "region_key": "johto",
+      "convergent_species_key": "pokemon_coralwood",
+      "name_es": "Coralwood",
+      "types": [
+        "water",
+        "rock"
+      ],
+      "habitat_key": "johto_sudowoodo_convergent_habitat",
+      "design_note_es": "Organismo coralino que imita árboles costeros.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "lotad_hoenn_convergent_ir",
+      "species_key": "lotad",
+      "form_kind": "convergent",
+      "region_key": "hoenn",
+      "convergent_species_key": "pokemon_mosslot",
+      "name_es": "Mosslot",
+      "types": [
+        "grass",
+        "water"
+      ],
+      "habitat_key": "hoenn_lotad_convergent_habitat",
+      "design_note_es": "Plataforma vegetal flotante de lagunas de montaña.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "aron_hoenn_convergent_ir",
+      "species_key": "aron",
+      "form_kind": "convergent",
+      "region_key": "hoenn",
+      "convergent_species_key": "pokemon_ferron",
+      "name_es": "Ferron",
+      "types": [
+        "steel",
+        "bug"
+      ],
+      "habitat_key": "hoenn_aron_convergent_habitat",
+      "design_note_es": "Insecto acorazado que imita minerales de hierro.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "tropius_hoenn_convergent_ir",
+      "species_key": "tropius",
+      "form_kind": "convergent",
+      "region_key": "hoenn",
+      "convergent_species_key": "pokemon_canopius",
+      "name_es": "Canopius",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "habitat_key": "hoenn_tropius_convergent_habitat",
+      "design_note_es": "Reptil planeador con hojas en forma de vela.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "corsola_sevii_islands_convergent_ir",
+      "species_key": "corsola",
+      "form_kind": "convergent",
+      "region_key": "sevii_islands",
+      "convergent_species_key": "pokemon_reefola",
+      "name_es": "Reefola",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "habitat_key": "sevii_islands_corsola_convergent_habitat",
+      "design_note_es": "Colonia marina luminiscente sin parentesco con Corsola.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "krabby_sevii_islands_convergent_ir",
+      "species_key": "krabby",
+      "form_kind": "convergent",
+      "region_key": "sevii_islands",
+      "convergent_species_key": "pokemon_shellbyte",
+      "name_es": "Shellbyte",
+      "types": [
+        "water",
+        "electric"
+      ],
+      "habitat_key": "sevii_islands_krabby_convergent_habitat",
+      "design_note_es": "Crustáceo de arrecife que descarga electricidad.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "snover_sinnoh_convergent_ir",
+      "species_key": "snover",
+      "form_kind": "convergent",
+      "region_key": "sinnoh",
+      "convergent_species_key": "pokemon_frostfern",
+      "name_es": "Frostfern",
+      "types": [
+        "grass",
+        "ice"
+      ],
+      "habitat_key": "sinnoh_snover_convergent_habitat",
+      "design_note_es": "Helecho móvil que prospera bajo nieve perpetua.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "buneary_sinnoh_convergent_ir",
+      "species_key": "buneary",
+      "form_kind": "convergent",
+      "region_key": "sinnoh",
+      "convergent_species_key": "pokemon_thumpup",
+      "name_es": "Thumpup",
+      "types": [
+        "normal",
+        "fighting"
+      ],
+      "habitat_key": "sinnoh_buneary_convergent_habitat",
+      "design_note_es": "Mamífero saltador de praderas, linaje distinto.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "skorupi_sinnoh_convergent_ir",
+      "species_key": "skorupi",
+      "form_kind": "convergent",
+      "region_key": "sinnoh",
+      "convergent_species_key": "pokemon_glasscorp",
+      "name_es": "Glasscorp",
+      "types": [
+        "bug",
+        "rock"
+      ],
+      "habitat_key": "sinnoh_skorupi_convergent_habitat",
+      "design_note_es": "Artrópodo de cristal que vive en desiertos fríos.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "deerling_unova_convergent_ir",
+      "species_key": "deerling",
+      "form_kind": "convergent",
+      "region_key": "unova",
+      "convergent_species_key": "pokemon_mossbuck",
+      "name_es": "Mossbuck",
+      "types": [
+        "grass",
+        "ground"
+      ],
+      "habitat_key": "unova_deerling_convergent_habitat",
+      "design_note_es": "Herbívoro de humedales que cambia su camuflaje con el barro.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "joltik_unova_convergent_ir",
+      "species_key": "joltik",
+      "form_kind": "convergent",
+      "region_key": "unova",
+      "convergent_species_key": "pokemon_voltick",
+      "name_es": "Voltick",
+      "types": [
+        "electric",
+        "bug"
+      ],
+      "habitat_key": "unova_joltik_convergent_habitat",
+      "design_note_es": "Ácaro eléctrico de tamaño diminuto, especie independiente.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "espurr_kalos_convergent_ir",
+      "species_key": "espurr",
+      "form_kind": "convergent",
+      "region_key": "kalos",
+      "convergent_species_key": "pokemon_psylynx",
+      "name_es": "Psylynx",
+      "types": [
+        "psychic",
+        "dark"
+      ],
+      "habitat_key": "kalos_espurr_convergent_habitat",
+      "design_note_es": "Felino de bosque que regula su energía psíquica.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "honedge_kalos_convergent_ir",
+      "species_key": "honedge",
+      "form_kind": "convergent",
+      "region_key": "kalos",
+      "convergent_species_key": "pokemon_relicedge",
+      "name_es": "Relicedge",
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "habitat_key": "kalos_honedge_convergent_habitat",
+      "design_note_es": "Entidad mineral con forma de espada, no relacionada con Honedge.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "cutiefly_alola_convergent_ir",
+      "species_key": "cutiefly",
+      "form_kind": "convergent",
+      "region_key": "alola",
+      "convergent_species_key": "pokemon_bloomidge",
+      "name_es": "Bloomidge",
+      "types": [
+        "bug",
+        "fairy"
+      ],
+      "habitat_key": "alola_cutiefly_convergent_habitat",
+      "design_note_es": "Polinizador de flores tropicales con alas iridiscentes.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
+    },
+    {
+      "form_key": "rockruff_alola_convergent_ir",
+      "species_key": "rockruff",
+      "form_kind": "convergent",
+      "region_key": "alola",
+      "convergent_species_key": "pokemon_basalup",
+      "name_es": "Basalup",
+      "types": [
+        "rock",
+        "fire"
+      ],
+      "habitat_key": "alola_rockruff_convergent_habitat",
+      "design_note_es": "Cánido de roca volcánica que almacena calor en su pelaje.",
+      "ecological_role_es": "Ocupa un nicho ecológico similar por adaptación independiente; no comparte parentesco evolutivo con la especie de referencia.",
+      "implementation_status": "design_only"
     }
   ]
 }
