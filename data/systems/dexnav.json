@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "system_id": "infinite_regions_dexnav",
+  "display_name_es": "DexNav",
+  "implementation_status": "design_only",
+  "inspiration_note_es": "Sistema original inspirado en funciones generales de búsqueda por ruta y captura directa; no copia código, interfaz ni recursos de otros proyectos.",
+  "route_index": {
+    "shows_species_by_route": true,
+    "shows_generation": true,
+    "shows_forms": true,
+    "shows_rarity": true,
+    "shows_seen_and_caught": true,
+    "filters": [
+      "generacion",
+      "forma",
+      "rareza",
+      "hora_del_dia"
+    ]
+  },
+  "search": {
+    "target_species_selection": true,
+    "search_without_random_battles": true,
+    "search_rank_max": 10,
+    "rank_gains_from_successful_searches": true,
+    "chain_bonus": true,
+    "habitat_and_time_restrictions": true
+  },
+  "direct_capture": {
+    "enabled": true,
+    "starts_battle": false,
+    "requires_capture_item": true,
+    "consumes_item_on_attempt": true,
+    "success_chance": {
+      "base_percent": 30,
+      "per_search_rank_percent": 5,
+      "maximum_percent": 85,
+      "minimum_percent": 10
+    },
+    "modifiers": [
+      "catch_rate",
+      "pokemon_level",
+      "route_research_rank"
+    ],
+    "failed_attempt": {
+      "pokemon_may_escape": true,
+      "base_escape_percent": 20,
+      "chain_breaks_on_escape": true
+    },
+    "safeguards": [
+      "No garantiza capturas.",
+      "No permite capturar especies no desbloqueadas en la ruta.",
+      "Los Pokémon de historia o jefes requieren eventos normales.",
+      "Los límites de inventario y objetos se respetan."
+    ]
+  },
+  "route_data_contract": {
+    "source_file_pattern": "data/regions/*-encounters.json",
+    "each_encounter_has_generation": true,
+    "forms_use_explicit_form_id": true,
+    "original_species_use_project_species_id": true
+  },
+  "design_rules_es": [
+    "El listado se genera desde la tabla real de encuentros de cada ruta; no debe mostrar especies no disponibles.",
+    "El DexNav debe distinguir especie base, forma regional y forma original del proyecto.",
+    "La rareza y los niveles deben respetar la progresión y el ecosistema de cada zona.",
+    "La captura directa no inicia combate, pero consume un objeto y puede fallar.",
+    "Las bonificaciones de búsqueda mejoran la probabilidad sin volverla garantizada."
+  ]
+}
