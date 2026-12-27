@@ -66,6 +66,12 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 diff --git a/data/maps/PalletTown_InfiniteRegions/map.json b/data/maps/PalletTown_InfiniteRegions/map.json
 --- a/data/maps/PalletTown_InfiniteRegions/map.json
 +++ b/data/maps/PalletTown_InfiniteRegions/map.json
+@@ -40,3 +40,3 @@
+       "trainer_type": "TRAINER_TYPE_NONE",
+       "trainer_sight_or_berry_tree_id": "0",
+-      "script": "PalletTown_InfiniteRegions_EventScript_RegionGuide",
++      "script": "PalletTown_InfiniteRegions_EventScript_RegionGuideTravel",
+       "flag": "0"
 @@ -57,2 +57,10 @@
 -  "warp_events": [],
 +  "warp_events": [
@@ -97,10 +103,12 @@ diff --git a/data/maps/Route1_InfiniteRegions/map.json b/data/maps/Route1_Infini
 diff --git a/data/maps/PalletTown_InfiniteRegions/scripts.inc b/data/maps/PalletTown_InfiniteRegions/scripts.inc
 --- a/data/maps/PalletTown_InfiniteRegions/scripts.inc
 +++ b/data/maps/PalletTown_InfiniteRegions/scripts.inc
-@@ -11,3 +11,14 @@
- PalletTown_InfiniteRegions_EventScript_RegionGuide::
--	msgbox PalletTown_InfiniteRegions_Text_RegionGuide, MSGBOX_NPC
--	end
+@@ -30,3 +30,23 @@
+ PalletTown_InfiniteRegions_Text_TownSign:
+ 	.string "PUEBLO PALETA\n"
+ 	.string "El comienzo de una gran aventura.$"
++
++PalletTown_InfiniteRegions_EventScript_RegionGuideTravel::
 +	lock
 +	faceplayer
 +	msgbox PalletTown_InfiniteRegions_Text_RegionGuide, MSGBOX_DEFAULT
@@ -114,11 +122,6 @@ diff --git a/data/maps/PalletTown_InfiniteRegions/scripts.inc b/data/maps/Pallet
 +	special Special_InfiniteRegionsTravel
 +	releaseall
 +	end
-@@ -26,4 +37,9 @@
- PalletTown_InfiniteRegions_Text_RegionGuide:
- 	.string "KANTO es la primera region de tu\n"
- 	.string "viaje. Otras regiones se abriran\n"
- 	.string "cuando avances en la aventura.$"
 +
 +PalletTown_InfiniteRegions_Text_TravelPrompt:
 +	.string "Destino disponible: KANTO.\n"
