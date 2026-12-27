@@ -166,3 +166,11 @@ Se añadieron siete formas especiales de despertar: Regigigas, Solgaleo, Lunala,
 La ejecución de GitHub Actions `52062421105` terminó correctamente el 27-12-2026: validadores de catálogos y **209 pruebas automatizadas** superados. Esta comprobación valida los datos y prototipos; no equivale a una compilación de la ROM modificada.
 
 La comprobación posterior `52062546648` también terminó correctamente con **209 pruebas automatizadas**. Incluye la comprobación cruzada de las siete formas, sus especies, habilidades, movimientos, reliquias y especificaciones visuales. No prueba todavía los recursos binarios ni el motor de batalla GBA.
+
+## Contrato y simulación de activación de misiones (2026-12-27)
+
+Se añadió `docs/QUEST-ACTIVATION.md`, un runtime de referencia `tools/quest_activation_runtime.py` y pruebas para los estados bloqueada/disponible/activa/completada. El modelo exige todos los prerrequisitos, acceso regional y evento de desbloqueo; las misiones secundarias requieren interacción en su ubicación exacta; las expediciones legendarias esperan al Atlas, completan las pruebas antes del jefe y no exigen capturarlo. Se protegen los objetivos y recompensas contra duplicados.
+
+Se completaron campos de activación específicos para 27 misiones legendarias y se corrigió el validador del diario para admitir correctamente la lista vacía de requisitos de la primera misión principal. El workflow ejecuta ahora el archivo de pruebas del runtime.
+
+**Límite:** el runtime es un simulador Python de referencia. No activa NPC, mapas, eventos ni recompensas en la ROM y no guarda todavía en el SaveBlock3 real. La integración en C, la migración del guardado y las pruebas en emulador siguen pendientes.
