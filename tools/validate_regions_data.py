@@ -46,7 +46,7 @@ def validate_catalog(data: Any) -> list[str]:
         if not isinstance(name, str) or not name.strip():
             errors.append(f"{p}.name_es must be non-empty")
         role = region["role"]
-        if role not in ROLES:
+        if not isinstance(role, str) or role not in ROLES:
             errors.append(f"{p}.role is invalid")
         elif role == "main":
             main_count += 1
@@ -58,7 +58,7 @@ def validate_catalog(data: Any) -> list[str]:
         else:
             orders.add(order)
         unlock = region["unlock"]
-        if unlock not in UNLOCKS:
+        if not isinstance(unlock, str) or unlock not in UNLOCKS:
             errors.append(f"{p}.unlock is invalid")
         if role == "main" and unlock != "start":
             errors.append(f"{p}: main region must unlock at start")
