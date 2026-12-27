@@ -17,10 +17,10 @@ if [ -e "$DESTINATION" ] && [ ! -d "$DESTINATION/.git" ]; then
 fi
 
 if [ ! -d "$DESTINATION/.git" ]; then
-  git clone --filter=blob:none --no-checkout "$UPSTREAM_URL" "$DESTINATION"
+  git clone --filter=blob:none "$UPSTREAM_URL" "$DESTINATION"
 fi
 
-git -C "$DESTINATION" fetch --filter=blob:none origin "$PINNED_COMMIT"
+git -C "$DESTINATION" fetch --filter=blob:none origin master
 git -C "$DESTINATION" checkout --detach "$PINNED_COMMIT"
 ACTUAL="$(git -C "$DESTINATION" rev-parse HEAD)"
 if [ "$ACTUAL" != "$PINNED_COMMIT" ]; then
