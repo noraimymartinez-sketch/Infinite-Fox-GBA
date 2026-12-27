@@ -1,8 +1,9 @@
 diff --git a/include/global.h b/include/global.h
 --- a/include/global.h
 +++ b/include/global.h
-@@ -310,2 +310,6 @@
+@@ -310,2 +310,8 @@
  #endif // OW_ALLOW_SAFARI_SAVING
++    u16 infiniteRegionsMagic;
 +    u8 infiniteRegionsVersion;
 +    u8 infiniteRegionsCurrent;
 +    u8 infiniteRegionsUnlockedMask;
@@ -42,6 +43,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 -static EWRAM_DATA u8 sCurrentRegion = INFINITE_REGIONS_REGION_KANTO;
 -static EWRAM_DATA u8 sUnlockedRegionMask = (1 << INFINITE_REGIONS_REGION_KANTO);
 -static EWRAM_DATA bool8 sInitialized = FALSE;
++#define INFINITE_REGIONS_SAVE_MAGIC 0x4952
 +#define INFINITE_REGIONS_SAVE_VERSION 1
 +#define INFINITE_REGIONS_VALID_MASK ((1 << INFINITE_REGIONS_REGION_COUNT) - 1)
  
@@ -56,8 +58,10 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 -    sInitialized = TRUE;
 +    // Version zero is an older Emerald save or a newly cleared SaveBlock3.
 +    // Initialize only our appended fields; never clear unrelated Emerald data.
-+    if (gSaveBlock3Ptr->infiniteRegionsVersion != INFINITE_REGIONS_SAVE_VERSION)
++    if (gSaveBlock3Ptr->infiniteRegionsMagic != INFINITE_REGIONS_SAVE_MAGIC
++        || gSaveBlock3Ptr->infiniteRegionsVersion != INFINITE_REGIONS_SAVE_VERSION)
 +    {
++        gSaveBlock3Ptr->infiniteRegionsMagic = INFINITE_REGIONS_SAVE_MAGIC;
 +        gSaveBlock3Ptr->infiniteRegionsVersion = INFINITE_REGIONS_SAVE_VERSION;
 +        gSaveBlock3Ptr->infiniteRegionsCurrent = INFINITE_REGIONS_REGION_KANTO;
 +        gSaveBlock3Ptr->infiniteRegionsUnlockedMask = (1 << INFINITE_REGIONS_REGION_KANTO);
