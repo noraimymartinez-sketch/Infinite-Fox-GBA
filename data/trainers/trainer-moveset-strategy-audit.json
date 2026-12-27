@@ -5,7 +5,9 @@
   "upstream": {
     "repository": "rh-hideout/pokeemerald-expansion",
     "commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103",
-    "source": "src/data/moves_info.h"
+    "source": "src/data/moves_info.h",
+    "ref": "master",
+    "note": "Metadata file was retrieved from the upstream master ref for this audit; this report does not claim byte-for-byte pin verification."
   },
   "source_presets": "data/trainers/trainer-team-presets.json",
   "summary": {
@@ -19,36 +21,10 @@
     "mixed_damage_category_members": 261,
     "all_status_members": [],
     "low_accuracy_move_slots": 274,
-    "attack_ev_without_physical_move_count": 161,
-    "attack_ev_without_physical_move_sample": [
-      "signal_engineer/dificil/ir_convergent_skyray",
-      "signal_engineer/experto/ir_convergent_skyray",
-      "signal_engineer/experto/rotom_wash",
-      "artisan_duelist/dificil/ir_convergent_coralisk",
-      "artisan_duelist/experto/ir_convergent_coralisk",
-      "artisan_duelist/experto/slowking_galar",
-      "artisan_duelist/experto/toxapex",
-      "night_route_guide/dificil/ir_convergent_skyray",
-      "night_route_guide/dificil/rotom_wash",
-      "night_route_guide/experto/rotom_wash",
-      "volcanic_geologist/dificil/gengar",
-      "volcanic_geologist/dificil/ir_convergent_coralisk"
-    ],
-    "sp_attack_ev_without_special_move_count": 94,
-    "sp_attack_ev_without_special_move_sample": [
-      "urban_cartographer/dificil/barraskewda",
-      "urban_cartographer/experto/ir_convergent_tideclaw",
-      "habitat_restorer/dificil/lilligant_hisui",
-      "habitat_restorer/dificil/great_tusk",
-      "habitat_restorer/experto/ir_convergent_embermole",
-      "deep_sea_surveyor/dificil/ir_convergent_tideclaw",
-      "deep_sea_surveyor/dificil/barraskewda",
-      "deep_sea_surveyor/experto/barraskewda",
-      "deep_sea_surveyor/experto/ferrothorn",
-      "sky_weather_reader/dificil/lilligant_hisui",
-      "sky_weather_reader/dificil/great_tusk",
-      "sky_weather_reader/experto/lilligant_hisui"
-    ],
+    "attack_ev_without_physical_move_count": 0,
+    "attack_ev_without_physical_move_sample": [],
+    "sp_attack_ev_without_special_move_count": 0,
+    "sp_attack_ev_without_special_move_sample": [],
     "physical_moves_without_attack_ev_count": 492,
     "physical_moves_without_attack_ev_sample": [
       "urban_cartographer/dificil/barraskewda",
@@ -240,7 +216,13 @@
         "accuracy": "70",
         "team": "night_route_guide"
       }
-    ]
+    ],
+    "offensive_ev_category_corrections": {
+      "attack_to_sp_attack": 161,
+      "sp_attack_to_attack": 94,
+      "total": 255
+    },
+    "low_accuracy_review_ref": "data/trainers/trainer-moveset-followup-audit.json"
   },
   "method_es": "Clasificación extraída de DAMAGE_CATEGORY_* y metadatos de tipo/potencia/precisión/prioridad/efecto de moves_info.h. La potencia condicional se conserva como expresión. No calcula daño, STAB, cobertura defensiva, sinergia de habilidad/objeto ni legalidad de learnset."
 }
