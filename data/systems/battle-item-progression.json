@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "system_id": "balanced_battle_item_progression",
+  "display_name_es": "Progresión equilibrada de objetos de fenómenos de combate",
+  "implementation_status": "design_only",
+  "global_rules": {
+    "no_major_mechanic_before_story_tutorial": true,
+    "key_items_are_story_unlocks_not_consumables": true,
+    "rare_items_are_never_required_for_main_story": true,
+    "unique_key_items_once_per_save": true,
+    "guaranteed_first_access_before_first_mandatory_battle_using_mechanic": true,
+    "no_unlimited_early_farming": true,
+    "repeatable_sources_have_daily_or_story_caps": true,
+    "rewards_are_claimed_once_and_persisted": true,
+    "shops_sell_only_previously_unlocked_item_families": true,
+    "player_and_boss_trainers_obey_same_battle_limits": true
+  },
+  "progression": [
+    {
+      "stage": "kanto_midgame",
+      "story_gate": "main_kanto_badges",
+      "region": "kanto",
+      "mechanics": [
+        "z_moves"
+      ],
+      "reward_focus": "Z-Ring and a small starter selection of common type Z-Crystals",
+      "availability": "guaranteed story reward plus optional type research quests"
+    },
+    {
+      "stage": "kanto_late",
+      "story_gate": "main_kanto_team_rocket",
+      "region": "kanto",
+      "mechanics": [
+        "mega_evolution"
+      ],
+      "reward_focus": "Mega Bracelet and a limited set of species-compatible Mega Stones",
+      "availability": "one guaranteed compatible stone; additional stones from optional trials and exploration"
+    },
+    {
+      "stage": "johto_postgame",
+      "story_gate": "main_johto_guardians",
+      "region": "johto",
+      "mechanics": [
+        "z_moves",
+        "mega_evolution"
+      ],
+      "reward_focus": "remaining common Z-Crystals and expanded Mega Stone research",
+      "availability": "regional shrines, side quests, rematches; no mandatory legendary stone"
+    },
+    {
+      "stage": "hoenn_postgame",
+      "story_gate": "main_hoenn_crisis",
+      "region": "hoenn",
+      "mechanics": [
+        "dynamax",
+        "gigantamax"
+      ],
+      "reward_focus": "Dynamax Band, Gigantamax Factor research, Dynamax Candies and Max Mushrooms",
+      "availability": "first guaranteed Dynamax tutorial reward, then capped arena trials and exploration"
+    },
+    {
+      "stage": "interregional_postgame",
+      "story_gate": "main_interregional",
+      "region": "interregional",
+      "mechanics": [
+        "terastallization"
+      ],
+      "reward_focus": "Tera Orb and access to type-specific Tera Shards",
+      "availability": "guaranteed tutorial supply, research contracts, optional champion trials"
+    },
+    {
+      "stage": "champion_endgame",
+      "story_gate": "main_champions",
+      "region": "interregional",
+      "mechanics": [
+        "z_moves",
+        "mega_evolution",
+        "dynamax",
+        "gigantamax",
+        "terastallization"
+      ],
+      "reward_focus": "rare signature crystals, remaining Mega Stones, high-value candy and Tera Shard bundles",
+      "availability": "expert rematches, hidden caches and one-time challenge rewards"
+    }
+  ],
+  "mechanics": [
+    {
+      "id": "z_moves",
+      "key_item": {
+        "item_id": "Z_RING",
+        "name_es": "Pulsera Z",
+        "consumable": false,
+        "obtainability": "main_story_reward",
+        "story_gate": "main_kanto_badges"
+      },
+      "battle_resource": {
+        "item_family": "Z_CRYSTAL",
+        "catalog_scope": "18 type crystals plus species-specific signature crystals",
+        "initial_grant": "two common crystals chosen to support the player's team",
+        "full_type_access": "earned gradually from regional shrines, type-specialist quests and postgame rematches",
+        "signature_crystals": "optional late-game quests or expert trials; never required for story"
+      },
+      "balance": {
+        "max_new_crystals_per_story_milestone": 3,
+        "duplicate_policy": "convert duplicate unique crystals into research tokens",
+        "shop_policy": "only types already discovered may be purchased; limited stock"
+      }
+    },
+    {
+      "id": "mega_evolution",
+      "key_item": {
+        "item_id": "MEGA_BRACELET",
+        "name_es": "Megapulsera",
+        "consumable": false,
+        "obtainability": "main_story_reward",
+        "story_gate": "main_kanto_team_rocket"
+      },
+      "battle_resource": {
+        "item_family": "MEGA_STONE",
+        "catalog_scope": "species-specific stones for compatible official and project forms",
+        "initial_grant": "one guaranteed stone for a compatible Pokémon obtainable by this point",
+        "full_registry_access": "stones distributed across Kanto, Johto, Hoenn and interregional optional content",
+        "rare_forms": "Z and alternate-form stones reserved for late optional trials"
+      },
+      "balance": {
+        "max_guaranteed_stones_per_major_region": 4,
+        "additional_stones": "optional side quests, hidden caches and trainer challenge milestones",
+        "duplicate_policy": "no duplicate unique stones; duplicates convert to research tokens",
+        "shop_policy": "postgame research exchange only"
+      }
+    },
+    {
+      "id": "dynamax",
+      "key_item": {
+        "item_id": "DYNAMAX_BAND",
+        "name_es": "Muñequera Dinamax",
+        "consumable": false,
+        "obtainability": "main_story_reward",
+        "story_gate": "main_hoenn_crisis"
+      },
+      "battle_resource": {
+        "item_family": "DYNAMAX_CANDY",
+        "name_es": "Caramelo Dinamax",
+        "effect_design": "raises a Pokémon's Dynamax level by one step up to the defined cap",
+        "sources": "arena trial rewards, rare exploration caches and capped rematches",
+        "first_grant": 5,
+        "repeatable_cap_per_story_tier": 3
+      },
+      "balance": {
+        "max_candy_level_cap": 10,
+        "no_random_early_drops": true,
+        "training_items_do_not_unlock_dynamax": true
+      }
+    },
+    {
+      "id": "gigantamax",
+      "key_item": {
+        "item_id": "GIGANTAMAX_RESEARCH_LICENSE",
+        "name_es": "Licencia de investigación Gigamax",
+        "consumable": false,
+        "obtainability": "optional_side_quest",
+        "story_gate": "main_hoenn_crisis"
+      },
+      "battle_resource": {
+        "item_family": "MAX_MUSHROOM",
+        "name_es": "Maxiseta",
+        "secondary_item": "GMAX_FACTOR",
+        "name_es_secondary": "Factor Gigamax",
+        "sources": "Hoenn power-site research, rare dens and postgame specialist trials",
+        "first_grant": "one guaranteed Maxiseta bundle after research quest",
+        "gmax_factor": "species-specific and earned through dedicated optional research"
+      },
+      "balance": {
+        "max_mushrooms_per_bundle": 3,
+        "repeatable_cap_per_story_tier": 2,
+        "not_every_species_can_gigantamax": true,
+        "never_sell_gmax_factor_before_species_research": true
+      }
+    },
+    {
+      "id": "terastallization",
+      "key_item": {
+        "item_id": "TERA_ORB",
+        "name_es": "Orbe Teracristal",
+        "consumable": false,
+        "obtainability": "main_story_reward",
+        "story_gate": "main_interregional"
+      },
+      "battle_resource": {
+        "item_family": "TERA_SHARD",
+        "name_es": "Fragmento Teracristal",
+        "catalog_scope": "18 types",
+        "initial_grant": "small bundle matching types represented in the current team",
+        "sources": "type research quests, regional caches, champion trials and capped rematches",
+        "type_change_cost": 50,
+        "restoration": "recharge at Pokémon Centers after a defined number of trainer battles"
+      },
+      "balance": {
+        "max_shards_per_early_quest": 5,
+        "larger_bundles_postgame": true,
+        "rare_type_shards_are_optional": true,
+        "never_require_specific_tera_type_for_story": true
+      }
+    }
+  ],
+  "z_crystal_types": [
+    "NORMAL",
+    "FIRE",
+    "WATER",
+    "ELECTRIC",
+    "GRASS",
+    "ICE",
+    "FIGHTING",
+    "POISON",
+    "GROUND",
+    "FLYING",
+    "PSYCHIC",
+    "BUG",
+    "ROCK",
+    "GHOST",
+    "DRAGON",
+    "DARK",
+    "STEEL",
+    "FAIRY"
+  ],
+  "tera_shard_types": [
+    "NORMAL",
+    "FIRE",
+    "WATER",
+    "ELECTRIC",
+    "GRASS",
+    "ICE",
+    "FIGHTING",
+    "POISON",
+    "GROUND",
+    "FLYING",
+    "PSYCHIC",
+    "BUG",
+    "ROCK",
+    "GHOST",
+    "DRAGON",
+    "DARK",
+    "STEEL",
+    "FAIRY"
+  ],
+  "item_delivery_rules": [
+    {
+      "source": "main_story",
+      "guarantee": "key item and tutorial resources only at the first relevant mechanic unlock"
+    },
+    {
+      "source": "side_quests",
+      "guarantee": "unique Mega Stones, type crystals, Tera Shards or Max Mushrooms; optional and non-repeatable by default"
+    },
+    {
+      "source": "exploration",
+      "guarantee": "small fixed bundles; rare cache locations are documented and do not respawn"
+    },
+    {
+      "source": "battle_facilities",
+      "guarantee": "repeatable rewards with a per-tier cap and postgame unlock"
+    },
+    {
+      "source": "shops",
+      "guarantee": "only previously discovered item families; limited stock; no early access to late-game items"
+    }
+  ],
+  "integration_notes_es": [
+    "Este archivo define el equilibrio y la distribución prevista; no añade todavía objetos al inventario real de la ROM.",
+    "Los nombres y efectos deben vincularse al catálogo de objetos y al motor de combate antes de generar una ROM.",
+    "Dinamax y Gigamax comparten la Muñequera Dinamax; la licencia de investigación y el Factor Gigamax determinan qué especies pueden usar Gigamax.",
+    "Los caramelos Dinamax mejoran el nivel Dinamax; las Maxisetas y el Factor Gigamax son recursos distintos.",
+    "Los cristales Z y los fragmentos teracristalizados se entregan gradualmente para evitar un inventario completo al inicio."
+  ]
+}
