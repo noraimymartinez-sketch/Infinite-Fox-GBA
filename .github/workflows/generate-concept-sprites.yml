@@ -7,6 +7,8 @@ on:
       - "data/pokedex/species.json"
       - "data/systems/battle_mechanics.json"
       - "data/visuals/regional-mega-assets.json"
+      - "data/visuals/battle-sprite-animation-spec.json"
+      - "tools/validate_battle_sprite_animation_spec.py"
       - "tools/generate_concept_sprites.py"
       - "tools/build_sprite_contact_sheet.py"
       - "tools/build_sprite_art_review.py"
@@ -35,6 +37,8 @@ jobs:
         run: python tools/build_sprite_contact_sheet.py
       - name: Build art-direction and technical review
         run: python tools/build_sprite_art_review.py --root build/concept-sprites
+      - name: Validate battle animation production specification
+        run: python tools/validate_battle_sprite_animation_spec.py
       - name: Validate complete sprite pack
         run: python tools/validate_generated_sprite_pack.py --root build/concept-sprites
       - name: Upload generated sprite pack
