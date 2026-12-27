@@ -262,7 +262,7 @@ diff --git a/src/new_game.c b/src/new_game.c
 +        SetWarpDestination(MAP_GROUP(MAP_INFINITE_REGIONS_PALLET_TOWN), MAP_NUM(MAP_INFINITE_REGIONS_PALLET_TOWN), WARP_ID_NONE, 12, 15);
      WarpIntoMap();
  }
-@@ -179,6 +180,7 @@
+@@ -177,5 +178,6 @@
      ClearFrontierRecord();
      ClearSav1();
      ClearSav3();
