@@ -402,7 +402,7 @@ Se añadieron los parches beta 0002-persistent-regional-progression.patch y 0003
 Se amplió la serie beta a seis parches revisables:
 
 1. `0001-region-state-foundation.patch`: registro de las ocho regiones e inicialización de Kanto desde el menú principal.
-2. `0002-persistent-regional-progression.patch`: campos regionales con firma y versión en SaveBlock3, máscara de desbloqueos, ocho bytes de banderas regionales y API `InfiniteRegions_PrepareTravel`, que verifica el desbloqueo y prepara el warp estándar de Emerald con los IDs de mapa proporcionados por el llamador.
+2. `0002-persistent-regional-progression.patch`: campos regionales con firma y versión en SaveBlock3, máscara de desbloqueos, ocho bytes de banderas regionales y API `InfiniteRegions_PrepareTravel`, que verifica el desbloqueo y prepara el warp estándar de Emerald con mapa, warp y coordenadas de llegada proporcionados por el llamador.
 3. `0003-kanto-trainer-parties.patch`: equipos iniciales de Tomás (Pidgey Nv. 4) y Miguel (Rattata Nv. 4).
 4. `0004-kanto-pallet-town-and-route1.patch`: grupo de mapas propio, Pueblo Paleta, Ruta 1, diálogos originales, conexiones, objetos de ambos entrenadores y comienzo de partidas nuevas en Pueblo Paleta.
 5. `0005-emerald-kanto-map-blockout-compatibility.patch`: permite que mapjson incluya los mapas Kanto originales de la beta en el objetivo Emerald y usa layouts Emerald temporales (Littleroot Town y Route 104) hasta crear los mapas y gráficos Kanto definitivos.
