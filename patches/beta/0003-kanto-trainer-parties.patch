@@ -2,7 +2,8 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 index 7269194..0000000 100644
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -16881,0 +16882,25 @@
+@@ -16882,0 +16883,26 @@
++
 +=== TRAINER_TOMAS_KANTO_ROUTE1 ===
 +Name: TOMAS
 +Class: Youngster
