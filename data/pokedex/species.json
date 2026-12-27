@@ -387,6 +387,220 @@
         "teravolt"
       ],
       "description_es": "Dragón de los ideales; aporta la energía eléctrica al pacto de la tríada."
+    },
+    {
+      "dex_id": 9040,
+      "species_key": "pokemon_uxie",
+      "name_es": "Uxie",
+      "generation": 4,
+      "types": [
+        "psychic"
+      ],
+      "base_stats": {
+        "hp": 75,
+        "attack": 75,
+        "defense": 130,
+        "sp_attack": 75,
+        "sp_defense": 130,
+        "speed": 95
+      },
+      "abilities": [
+        "levitate"
+      ],
+      "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
+    },
+    {
+      "dex_id": 9041,
+      "species_key": "pokemon_mesprit",
+      "name_es": "Mesprit",
+      "generation": 4,
+      "types": [
+        "psychic"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 105,
+        "defense": 105,
+        "sp_attack": 105,
+        "sp_defense": 105,
+        "speed": 80
+      },
+      "abilities": [
+        "levitate"
+      ],
+      "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
+    },
+    {
+      "dex_id": 9042,
+      "species_key": "pokemon_azelf",
+      "name_es": "Azelf",
+      "generation": 4,
+      "types": [
+        "psychic"
+      ],
+      "base_stats": {
+        "hp": 75,
+        "attack": 125,
+        "defense": 70,
+        "sp_attack": 125,
+        "sp_defense": 70,
+        "speed": 115
+      },
+      "abilities": [
+        "levitate"
+      ],
+      "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
+    },
+    {
+      "dex_id": 9043,
+      "species_key": "pokemon_arceus",
+      "name_es": "Arceus",
+      "generation": 4,
+      "types": [
+        "normal"
+      ],
+      "base_stats": {
+        "hp": 120,
+        "attack": 120,
+        "defense": 120,
+        "sp_attack": 120,
+        "sp_defense": 120,
+        "speed": 120
+      },
+      "abilities": [
+        "multitype"
+      ],
+      "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
+    },
+    {
+      "dex_id": 9044,
+      "species_key": "pokemon_marshadow",
+      "name_es": "Marshadow",
+      "generation": 7,
+      "types": [
+        "fighting",
+        "ghost"
+      ],
+      "base_stats": {
+        "hp": 90,
+        "attack": 125,
+        "defense": 80,
+        "sp_attack": 90,
+        "sp_defense": 90,
+        "speed": 125
+      },
+      "abilities": [
+        "technician"
+      ],
+      "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
+    },
+    {
+      "dex_id": 9045,
+      "species_key": "pokemon_dragonite",
+      "name_es": "Dragonite",
+      "generation": 1,
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "base_stats": {
+        "hp": 91,
+        "attack": 134,
+        "defense": 95,
+        "sp_attack": 100,
+        "sp_defense": 100,
+        "speed": 80
+      },
+      "abilities": [
+        "inner_focus"
+      ],
+      "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
+    },
+    {
+      "dex_id": 9046,
+      "species_key": "pokemon_tyranitar",
+      "name_es": "Tyranitar",
+      "generation": 2,
+      "types": [
+        "rock",
+        "dark"
+      ],
+      "base_stats": {
+        "hp": 100,
+        "attack": 134,
+        "defense": 110,
+        "sp_attack": 95,
+        "sp_defense": 100,
+        "speed": 61
+      },
+      "abilities": [
+        "sand_stream"
+      ],
+      "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
+    },
+    {
+      "dex_id": 9047,
+      "species_key": "pokemon_gardevoir",
+      "name_es": "Gardevoir",
+      "generation": 3,
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "base_stats": {
+        "hp": 68,
+        "attack": 65,
+        "defense": 65,
+        "sp_attack": 125,
+        "sp_defense": 115,
+        "speed": 80
+      },
+      "abilities": [
+        "synchronize"
+      ],
+      "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
+    },
+    {
+      "dex_id": 9048,
+      "species_key": "pokemon_pikachu_legendary",
+      "name_es": "Pikachu Legendario",
+      "generation": 1,
+      "types": [
+        "electric"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 95,
+        "defense": 70,
+        "sp_attack": 95,
+        "sp_defense": 80,
+        "speed": 140
+      },
+      "abilities": [
+        "static"
+      ],
+      "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
+    },
+    {
+      "dex_id": 9049,
+      "species_key": "pokemon_eevee",
+      "name_es": "Eevee",
+      "generation": 1,
+      "types": [
+        "normal"
+      ],
+      "base_stats": {
+        "hp": 85,
+        "attack": 75,
+        "defense": 75,
+        "sp_attack": 85,
+        "sp_defense": 85,
+        "speed": 110
+      },
+      "abilities": [
+        "adaptability"
+      ],
+      "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
     }
   ]
 }
