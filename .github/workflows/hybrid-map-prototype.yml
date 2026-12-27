@@ -12,6 +12,8 @@ on:
       - "tests/test_hybrid_tileset_includes.py"
       - "tests/test_hybrid_script_includes.py"
       - "tools/prepare_frgl_hidden_items.py"
+      - "tools/audit_hybrid_variable_namespace.py"
+      - "tests/test_hybrid_variable_namespace.py"
       - "tests/test_prepare_frgl_hidden_items.py"
       - "docs/MAP-INTEGRATION-PLAN.md"
 
@@ -52,6 +54,8 @@ jobs:
         run: python tools/prepare_hybrid_tileset_includes.py --root upstream --apply
       - name: Omit incompatible FRLG hidden-item events for compile isolation
         run: python tools/prepare_frgl_hidden_items.py --root upstream --apply
+      - name: Audit FRLG variables against Emerald namespace
+        run: python tools/audit_hybrid_variable_namespace.py --root upstream --json
       - name: Compile experimental Emerald plus FRLG map tables
         run: make -C upstream MAP_VERSION=hybrid -j2
       - name: Verify experimental output
