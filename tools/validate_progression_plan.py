@@ -58,7 +58,7 @@ def validate_plan(data: Any) -> list[str]:
             unlocks = step.get("unlocks")
             if not isinstance(unlocks, list) or any(not isinstance(x, str) for x in unlocks) or set(unlocks) != {"johto", "hoenn"}:
                 errors.append(f"{label}.unlocks must contain johto and hoenn")
-        if region in {"johto", "hoenn"} and kind == "postgame" and not unlock_step_seen:
+        if isinstance(region, str) and region in {"johto", "hoenn"} and kind == "postgame" and not unlock_step_seen:
             errors.append(f"{label}: postgame region appears before the unlock step")
     if kinds and kinds[0] != "start":
         errors.append("The first progression step must be start")
