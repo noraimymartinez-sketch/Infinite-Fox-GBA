@@ -154,6 +154,55 @@
       "description_es": "Refuerza los movimientos según el último tipo de energía recibido.",
       "effect_key": "primal_adaptability",
       "generation": 9
+    },
+    {
+      "ability_id": "multitype",
+      "name_es": "Multitipo",
+      "description_es": "Cambia su tipo para adaptarse a la placa que lleva.",
+      "effect_key": "multitype",
+      "generation": 4
+    },
+    {
+      "ability_id": "technician",
+      "name_es": "Experto",
+      "description_es": "Potencia los movimientos de poca fuerza.",
+      "effect_key": "technician",
+      "generation": 3
+    },
+    {
+      "ability_id": "inner_focus",
+      "name_es": "Foco Interno",
+      "description_es": "Evita que se amedrente y mantiene la concentración.",
+      "effect_key": "inner_focus",
+      "generation": 3
+    },
+    {
+      "ability_id": "sand_stream",
+      "name_es": "Chorro Arena",
+      "description_es": "Invoca una tormenta de arena al entrar en combate.",
+      "effect_key": "sand_stream",
+      "generation": 3
+    },
+    {
+      "ability_id": "synchronize",
+      "name_es": "Sincronía",
+      "description_es": "Puede transmitir ciertos problemas de estado al rival.",
+      "effect_key": "synchronize",
+      "generation": 3
+    },
+    {
+      "ability_id": "static",
+      "name_es": "Electricidad Estática",
+      "description_es": "Puede paralizar al rival que entre en contacto.",
+      "effect_key": "static",
+      "generation": 3
+    },
+    {
+      "ability_id": "adaptability",
+      "name_es": "Adaptable",
+      "description_es": "Aumenta la potencia de los movimientos que coinciden con sus tipos.",
+      "effect_key": "adaptability",
+      "generation": 3
     }
   ]
 }
