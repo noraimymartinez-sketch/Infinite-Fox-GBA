@@ -80,8 +80,8 @@
     ],
     "requires_region_unlocked": true,
     "destination_map_and_warp_must_be_configured": true,
-    "c_api": "InfiniteRegions_PrepareTravel(region, mapGroup, mapNum, warpId)",
-    "api_behavior": "the regional travel guide passes the chosen region to a registered field special; the C special checks unlock state, sets the Kanto warp and starts the warp",
+    "c_api": "InfiniteRegions_PrepareTravel(region, mapGroup, mapNum, warpId, x, y)",
+    "api_behavior": "the C API verifies unlock state, stores the current region in SaveBlock3 and prepares the standard Emerald warp using the caller-supplied destination and arrival coordinates",
     "destinations": {
       "KANTO": "MAP_INFINITE_REGIONS_PALLET_TOWN",
       "JOHTO": null,
