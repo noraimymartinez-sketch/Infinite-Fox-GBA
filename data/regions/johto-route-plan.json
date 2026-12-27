@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "status": "design_draft_not_engine_implementation",
+  "region": "johto",
+  "design_notes_es": [
+    "Johto se plantea como contenido posterior a la Liga de Kanto.",
+    "Este plan no crea mapas, scripts, entrenadores ni eventos dentro de la ROM.",
+    "Los IDs de mapas y flags se asignarán solo después de auditar los recursos y rangos reales del motor.",
+    "La conexión con Kanto debe conservar el progreso y permitir viajes de ida y vuelta."
+  ],
+  "entry": {
+    "id": "johto_postgame",
+    "requirement": "kanto_league",
+    "location": "Ciudad Cerezo"
+  },
+  "gyms": [
+    {"order":1,"id":"johto_gym_01","city":"Ciudad Malva","leader":"Pegaso","type":"Volador","badge":"Medalla Céfiro","prerequisites":["johto_postgame"]},
+    {"order":2,"id":"johto_gym_02","city":"Pueblo Azalea","leader":"Antón","type":"Bicho","badge":"Medalla Colmena","prerequisites":["johto_gym_01"]},
+    {"order":3,"id":"johto_gym_03","city":"Ciudad Trigal","leader":"Blanca","type":"Normal","badge":"Medalla Planicie","prerequisites":["johto_gym_02"]},
+    {"order":4,"id":"johto_gym_04","city":"Ciudad Iris","leader":"Morti","type":"Fantasma","badge":"Medalla Niebla","prerequisites":["johto_gym_03"]},
+    {"order":5,"id":"johto_gym_05","city":"Ciudad Orquídea","leader":"Aníbal","type":"Lucha","badge":"Medalla Tormenta","prerequisites":["johto_gym_04"]},
+    {"order":6,"id":"johto_gym_06","city":"Ciudad Olivo","leader":"Yasmina","type":"Acero","badge":"Medalla Mineral","prerequisites":["johto_gym_05"]},
+    {"order":7,"id":"johto_gym_07","city":"Ciudad Caoba","leader":"Fredo","type":"Hielo","badge":"Medalla Glaciar","prerequisites":["johto_gym_06"]},
+    {"order":8,"id":"johto_gym_08","city":"Ciudad Endrino","leader":"Débora","type":"Dragón","badge":"Medalla Dragón","prerequisites":["johto_gym_07"]}
+  ],
+  "league": {
+    "id":"johto_league",
+    "location":"Meseta Añil",
+    "prerequisites":["johto_gym_01","johto_gym_02","johto_gym_03","johto_gym_04","johto_gym_05","johto_gym_06","johto_gym_07","johto_gym_08"],
+    "completion_unlocks":["johto_champion_story_complete"]
+  },
+  "implementation_checklist": [
+    "Auditar y asignar mapas reales de Johto; no reutilizar IDs de Kanto o Hoenn.",
+    "Crear conexiones, interiores, rutas, cuevas y puntos de transporte.",
+    "Implementar los ocho gimnasios y sus eventos de medalla.",
+    "Integrar la Liga y sus equipos de entrenadores.",
+    "Implementar el viaje entre Johto y Kanto sin pérdida de progreso.",
+    "Probar guardado, reinicio, bloqueos y recorrido completo en emulador."
+  ]
+}
