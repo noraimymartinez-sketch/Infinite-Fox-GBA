@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "region": "kanto",
+  "locality_id": "route_1",
+  "implementation_status": "design_only",
+  "language": "es",
+  "entry_requirements": [
+    "route1_access"
+  ],
+  "exit_target": "viridian_city",
+  "characters": [
+    {
+      "id": "guide_ina",
+      "role": "route_guide",
+      "display_name": "Ina",
+      "map_anchor": "north_path"
+    },
+    {
+      "id": "young_trainer_tomas",
+      "role": "trainer",
+      "display_name": "Tomás",
+      "map_anchor": "east_grass_edge"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "route1_arrival",
+      "speaker": "narrator",
+      "text": "La Ruta 1 se extiende entre Pueblo Paleta y Ciudad Verde. Cada paso abre una nueva posibilidad."
+    },
+    {
+      "id": "guide_warning",
+      "speaker": "guide_ina",
+      "text": "¡Hola! Si acabas de comenzar tu viaje, recuerda revisar el estado de tu equipo y avanzar con calma."
+    },
+    {
+      "id": "trainer_intro",
+      "speaker": "young_trainer_tomas",
+      "text": "Estoy practicando mis primeras estrategias. ¿Te gustaría medir lo que has aprendido en un combate amistoso?"
+    },
+    {
+      "id": "trainer_after",
+      "speaker": "young_trainer_tomas",
+      "text": "¡Buen combate! Cada encuentro enseña algo nuevo. ¡Sigue adelante!"
+    },
+    {
+      "id": "viridian_arrival",
+      "speaker": "narrator",
+      "text": "A lo lejos aparecen las primeras casas de Ciudad Verde. La aventura continúa."
+    }
+  ],
+  "encounter_design": {
+    "habitat": "grass",
+    "species_pool_status": "pending_catalog",
+    "level_range": {
+      "min": 2,
+      "max": 4
+    },
+    "notes": [
+      "Species must be selected only after the project's legal species catalog is populated and validated.",
+      "Encounter rates and battle scripts are not implemented."
+    ]
+  },
+  "trainer_battle": {
+    "id": "route1_tomas_battle",
+    "opponent": "young_trainer_tomas",
+    "party_status": "pending_catalog",
+    "rematch_policy": "not_defined"
+  },
+  "map_requirements": {
+    "map_key": "kanto_route_1",
+    "required_connections": [
+      "pallet_town",
+      "viridian_city"
+    ],
+    "required_warps": [],
+    "npc_anchors": [
+      "guide_ina",
+      "young_trainer_tomas"
+    ],
+    "grass_areas": [
+      "route1_grass_a",
+      "route1_grass_b"
+    ]
+  },
+  "notes": [
+    "All dialogue is original project text.",
+    "No Pokémon species, moves, items, rewards, map coordinates, event-variable IDs or save offsets are invented.",
+    "This file is a content design only; it does not add runtime maps, encounters, NPCs or battles."
+  ]
+}
