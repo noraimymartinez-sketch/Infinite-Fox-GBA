@@ -1,0 +1,30 @@
+name: Project data checks
+
+on:
+  push:
+    paths:
+      - "data/project/**"
+      - "tools/validate_project_data.py"
+      - ".github/workflows/project-data-check.yml"
+  pull_request:
+    paths:
+      - "data/project/**"
+      - "tools/validate_project_data.py"
+      - ".github/workflows/project-data-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-project-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate project configuration
+        run: python tools/validate_project_data.py
