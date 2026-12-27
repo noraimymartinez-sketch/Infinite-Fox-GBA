@@ -63,3 +63,14 @@ La validación de datos más reciente, ejecución 52053781650, terminó correcta
 Se añadió `data/project/kanto-state.schema.json`, un ejemplo versionado `data/project/regional-event-state.example.json` y el validador `tools/validate_regional_event_state.py`. El contrato separa los indicadores lógicos de Kanto, Johto y Hoenn en registros distintos, usa claves nombradas y rechaza campos que pudieran introducir offsets/variables globales ajenas. Se añadieron pruebas unitarias y un paso de CI.
 
 Esto es una estructura de datos y una validación previa: todavía no está conectada al sistema de guardado del motor, no realiza migraciones de partidas y no demuestra persistencia en emulador. No debe utilizarse como formato de guardado final hasta implementar y probar su serialización/migración dentro del motor.
+
+
+## Validación de política IV/EV y auditorías automáticas (2026-12-27)
+
+Se añadió `data/project/ev-iv-policy.json` como contrato legible por máquina para las reglas de IV perfectos y EV. Se añadió `tools/validate_ev_iv_policy.py` y seis pruebas en `tests/test_ev_iv_policy.py`. El validador comprueba que la política cubra jugador y oponentes, todas las rutas de creación previstas y todos los puntos de aplicación EV. La política conserva deliberadamente el estado `specification_only`: no afirma que el motor ya aplique estas reglas.
+
+La ejecución de GitHub Actions `52055212927` terminó correctamente con **127 pruebas automatizadas** y todos los pasos de validación de datos, incluyendo el nuevo contrato IV/EV. Una ejecución anterior falló mientras se corregía la comprobación de cobertura de actores; el commit posterior corrigió el defecto y la ejecución más reciente pasó.
+
+La auditoría estática híbrida `52054608803` también terminó correctamente y ejecutó **112 pruebas**. El inventario de mapas no informa archivos de mapa ni layouts ausentes, pero la auditoría de variables sigue encontrando símbolos FRLG que no existen en Emerald y colisiones de posiciones numéricas. Por eso, el resultado correcto es: auditoría ejecutada con éxito, integración híbrida bloqueada. El workflow no compila ni produce una ROM.
+
+Siguiente puerta técnica: diseñar una capa de estado regional verdaderamente aislada en el motor, y probar serialización/guardado/carga antes de importar eventos de mapas FRLG. En paralelo, las reglas IV/EV deben integrarse en las rutas reales del motor y probarse en cada categoría de Pokémon. No se ha generado todavía una ROM modificada ni un parche BPS.
