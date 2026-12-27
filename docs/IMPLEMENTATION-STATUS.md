@@ -219,3 +219,10 @@ Se añadió el esquema JSON, la guía `docs/SPECIES-ENGINE-METADATA.md`, el audi
 Se añadieron contratos de diseño para las siete habilidades que aparecen en el catálogo de especies pero no existen en el enum upstream fijado: Guardia lunar, Motor del Coloso, Lanza Solar, Eclipse Lunar, Santuario Vital, Segador del Ocaso y Sueño Astral. Cada contrato identifica sus especies usuarias y propone disparador, efecto, duración y límites. Los valores numéricos y condiciones son propuestas pendientes de aprobación; no son comportamiento implementado. Se agregó validador, prueba y paso de CI.
 
 **Límite:** no se modificó el enum de habilidades ni se escribieron handlers C. Antes de implementarlos hay que aprobar el balance y verificar que los hooks del motor soporten cada efecto.
+
+
+## Propuesta de IDs C para habilidades personalizadas (2026-12-27)
+
+La auditoría directa de `include/constants/abilities.h` del commit upstream fijado confirma que `ABILITY_SPECIAL_ORDER` termina en ID 320 y que el siguiente rango libre comienza en 321. Se preparó una asignación de revisión para las siete habilidades personalizadas, IDs 321–327, junto con fragmentos propuestos para el enum y `gAbilitiesInfo`, usando los nombres y descripciones españolas del catálogo.
+
+**Límite:** los fragmentos no están incluidos por el motor; los ratings de IA son provisionales y no hay handlers de combate. No se cambió ningún archivo del motor upstream ni se compiló una ROM modificada.
