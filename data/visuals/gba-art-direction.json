@@ -113,7 +113,8 @@
         8
       ],
       "palette_colors_max": 16,
-      "transparent_index": 0
+      "transparent_index": 0,
+      "palette_colors": 16
     },
     "tileset": {
       "format": "PNG indexed color",
