@@ -42,6 +42,10 @@ jobs:
           python-version: "3.12"
       - name: Validate project configuration
         run: python tools/validate_project_data.py
+      - name: Validate GBA visual asset profiles
+        run: python tools/validate_gba_visual_assets.py
+      - name: Test GBA visual asset profiles
+        run: python -m unittest discover -s tests -p 'test_gba_visual_assets.py' -v
       - name: Validate species catalog
         run: python tools/validate_species_data.py
       - name: Validate move catalog
