@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "regions": {
+    "kanto": {
+      "completed_events": [],
+      "flags": {}
+    },
+    "johto": {
+      "completed_events": [],
+      "flags": {}
+    },
+    "hoenn": {
+      "completed_events": [],
+      "flags": {}
+    }
+  }
+}
