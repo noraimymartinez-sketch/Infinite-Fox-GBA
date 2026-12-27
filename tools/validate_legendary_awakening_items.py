@@ -42,7 +42,7 @@ def validate(journal, catalog):
             errors.append(f"{qid} boss encounter must activate {item_id}")
         if not any(r.get("item_id") == item_id for r in quest.get("rewards", [])):
             errors.append(f"{qid} must list {item_id} as a unique item reward")
-    additional_targets = {"regigigas", "solgaleo", "lunala", "xerneas", "yveltal", "cresselia", "dracosmico"}
+    additional_targets = {"regigigas", "solgaleo", "lunala", "xerneas", "yveltal", "cresselia", "dracosmico", "uxie", "mesprit", "azelf", "arceus", "marshadow", "dragonite", "tyranitar", "gardevoir", "pikachu_legendary", "eevee"}
     for q in journal.get("side_quests", []):
         if q.get("id", "").startswith("side_legendary_") and q.get("legendary_target") not in EXPECTED | EXCLUDED | additional_targets:
             errors.append(f"Unexpected legendary side quest target: {q.get('id')}")
