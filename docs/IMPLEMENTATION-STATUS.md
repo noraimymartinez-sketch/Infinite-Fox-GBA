@@ -14,6 +14,7 @@ Este archivo diferencia lo que está realmente guardado en el repositorio de lo 
 | Mapas Kanto upstream | Auditor estático y prototipo de modo híbrido añadidos | `tools/audit_hybrid_map_assets.py` revisa mapas/layouts/conexiones/warps; `tools/prepare_hybrid_mapjson.py` parchea el generador solo en el checkout externo; compilación experimental pendiente |
 | Motor upstream | Compilación limpia del upstream fijado confirmada por GitHub Actions | `pokeemerald.gba` generado y verificado; SHA-256 `583d23dd3a6d11f49e4d0506eefc61115c411e271c89fd74041a46c3cb507496`; es el motor original sin cambios de Infinite Regions |
 | MO olvidables y uso de campo | Política y prototipo Python validados como datos/reglas | `data/systems/move-teaching-menu.json`, `data/systems/hm-field-usage.json`, `tools/move_teaching_rules.py`; las MO se olvidan sin Quitamovimientos y sus acciones de campo solo requieren haber obtenido la MO. Falta integrar banderas, menú y scripts en C/mapas. |
+| Auditoría de movimientos de entrenadores | Metadatos de 4.999 slots contrastados con `moves_info.h` del upstream fijado; 0 símbolos desconocidos; categorías: 1.935 físicos, 1.688 especiales y 1.376 de estado. Señales para revisión: 161 miembros con EV de Ataque pero sin movimiento físico y 94 con EV de Ataque Especial pero sin movimiento especial; 274 slots con precisión inferior a 85%. | `data/trainers/trainer-moveset-strategy-audit.json`, `tools/validate_trainer_moveset_audit.py`; es auditoría estática, no simulación: no confirma cobertura por tipos, daño, STAB, sinergia completa con habilidades/objetos ni legalidad de learnsets. |
 | Auditoría de objetos y habilidades de entrenadores | Auditoría de símbolos upstream | `data/trainers/trainer-equipment-ability-review.json`; 30/30 objetos y 54/59 habilidades candidatas tienen símbolo upstream; 5 habilidades personalizadas requieren handlers. Falta validar compatibilidad por especie/forma y progresión. |
 | Traducción española | Objetivo definido | Falta traducir y probar textos del juego |
 | Parche BPS | No creado | Requiere una ROM construida y una base compatible verificada |
@@ -318,3 +319,12 @@ No se encontraron EV fuera de los límites configurados ni movimientos duplicado
 Se añadieron `tools/validate_trainer_nature_alignment.py` y `tests/test_trainer_nature_alignment.py`, integrados en CI. Esta revisión no demuestra que los movimientos sean los mejores para cada rol: falta cruzar categoría física/especial, potencia, precisión, prioridad, efectos, cobertura y learnsets, además de simular sinergia de objetos y cambios. Las correcciones de naturaleza son alineación matemática preliminar, no una certificación competitiva completa.
 
 **Estado:** datos corregidos y validador preparado; pendiente confirmación de CI. No se ha modificado el motor C ni compilado una ROM.
+
+
+## Auditoría de categorías y precisión de movimientos de entrenadores (2026-12-27)
+
+Se contrastaron los 4.999 slots de movimientos de 1.335 miembros de equipos contra `src/data/moves_info.h` del commit upstream fijado. Los 4.999 movimientos tienen metadatos reconocidos: 1.935 físicos, 1.688 especiales y 1.376 de estado. Se registraron 274 slots con precisión inferior a 85% para revisión contextual, no como errores automáticos.
+
+El cruce con EV detecta 161 miembros con EV de Ataque pero sin movimiento físico y 94 con EV de Ataque Especial pero sin movimiento especial. Son candidatos prioritarios para revisión manual; los conteos de movimientos sin EV ofensivos no se consideran fallos por sí solos porque los equipos Normal tienen EV desactivados. El informe conserva muestras y límites de interpretación.
+
+Se añadieron un validador y tres pruebas automatizadas al workflow de datos. Esta auditoría no calcula daño real ni comprueba STAB, cobertura contra tipos, habilidades/objetos en combate o legalidad de learnsets; tampoco integra los equipos al motor C.
