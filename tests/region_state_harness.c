@@ -81,7 +81,16 @@ int main(void)
     assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_HOENN);
     assert(sWarpGroup == 2 && sWarpMap == 7 && sWarpId == 0);
     assert(sWarpX == 4 && sWarpY == 5);
+
+    /* Alola is a valid region ID but remains locked in this save. */
+    gTestSaveBlock.infiniteRegionsUnlockedMask = (1 << INFINITE_REGIONS_REGION_KANTO)
+                                                | (1 << INFINITE_REGIONS_REGION_HOENN);
+    gTestSaveBlock.infiniteRegionsCurrent = INFINITE_REGIONS_REGION_HOENN;
+    sWarpStarted = FALSE;
     assert(!InfiniteRegions_PrepareTravel(INFINITE_REGIONS_REGION_ALOLA, 4, 4, 0, 8, 9));
+    assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_HOENN);
+    assert(sWarpGroup == 2 && sWarpMap == 7 && sWarpId == 0);
+    assert(sWarpX == 4 && sWarpY == 5);
 
     gSpecialVar_0x8004 = INFINITE_REGIONS_REGION_KANTO;
     sWarpStarted = FALSE;
