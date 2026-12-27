@@ -1,0 +1,1074 @@
+{
+  "schema_version": 1,
+  "title_es": "Propuesta de asignación de IDs de especie personalizados",
+  "upstream": {
+    "repository": "rh-hideout/pokeemerald-expansion",
+    "commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103",
+    "source_path": "include/constants/species.h",
+    "last_upstream_species_symbol": "SPECIES_GLIMMORA_MEGA",
+    "last_upstream_species_id": 1572,
+    "custom_start_alias_id": 1572
+  },
+  "policy_es": "Asignación preliminar y determinista para revisión. Los IDs propuestos se calculan después del último ID upstream; no están escritos en species.h ni pueden usarse en una ROM hasta aplicar y compilar los cambios C.",
+  "counts": {
+    "custom_base_species": 31,
+    "regional_forms": 30,
+    "awakening_forms": 17,
+    "custom_mega_forms": 53,
+    "total_custom_species_ids": 131,
+    "first_proposed_id": 1573,
+    "last_proposed_id": 1703,
+    "proposed_custom_end_id": 1704,
+    "duplicate_symbols": 0
+  },
+  "entries": [
+    {
+      "id": 1573,
+      "symbol": "SPECIES_SOLBLOOM",
+      "kind": "custom_base_species",
+      "key": "ir_convergent_solbloom",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1574,
+      "symbol": "SPECIES_WISPINE",
+      "kind": "custom_base_species",
+      "key": "ir_convergent_wispine",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1575,
+      "symbol": "SPECIES_CORALISK",
+      "kind": "custom_base_species",
+      "key": "ir_convergent_coralisk",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1576,
+      "symbol": "SPECIES_TIDECLAW",
+      "kind": "custom_base_species",
+      "key": "ir_convergent_tideclaw",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1577,
+      "symbol": "SPECIES_MOONHARE",
+      "kind": "custom_base_species",
+      "key": "ir_convergent_moonhare",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1578,
+      "symbol": "SPECIES_EMBERMOLE",
+      "kind": "custom_base_species",
+      "key": "ir_convergent_embermole",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1579,
+      "symbol": "SPECIES_SKYRAY",
+      "kind": "custom_base_species",
+      "key": "ir_convergent_skyray",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1580,
+      "symbol": "SPECIES_MOSSLING",
+      "kind": "custom_base_species",
+      "key": "ir_convergent_mossling",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1581,
+      "symbol": "SPECIES_DRACOSMICO",
+      "kind": "custom_base_species",
+      "key": "pokemon_dracosmico",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1582,
+      "symbol": "SPECIES_PIKACHU_LEGENDARY",
+      "kind": "custom_base_species",
+      "key": "pokemon_pikachu_legendary",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1583,
+      "symbol": "SPECIES_TERRASHREW",
+      "kind": "custom_base_species",
+      "key": "pokemon_terrashrew",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1584,
+      "symbol": "SPECIES_LUMINISH",
+      "kind": "custom_base_species",
+      "key": "pokemon_luminish",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1585,
+      "symbol": "SPECIES_PYRODUDE",
+      "kind": "custom_base_species",
+      "key": "pokemon_pyrodude",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1586,
+      "symbol": "SPECIES_CHRONHOOT",
+      "kind": "custom_base_species",
+      "key": "pokemon_chronhoot",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1587,
+      "symbol": "SPECIES_CRYSLUG",
+      "kind": "custom_base_species",
+      "key": "pokemon_cryslug",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1588,
+      "symbol": "SPECIES_CORALWOOD",
+      "kind": "custom_base_species",
+      "key": "pokemon_coralwood",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1589,
+      "symbol": "SPECIES_MOSSLOT",
+      "kind": "custom_base_species",
+      "key": "pokemon_mosslot",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1590,
+      "symbol": "SPECIES_FERRON",
+      "kind": "custom_base_species",
+      "key": "pokemon_ferron",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1591,
+      "symbol": "SPECIES_CANOPIUS",
+      "kind": "custom_base_species",
+      "key": "pokemon_canopius",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1592,
+      "symbol": "SPECIES_REEFOLA",
+      "kind": "custom_base_species",
+      "key": "pokemon_reefola",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1593,
+      "symbol": "SPECIES_SHELLBYTE",
+      "kind": "custom_base_species",
+      "key": "pokemon_shellbyte",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1594,
+      "symbol": "SPECIES_FROSTFERN",
+      "kind": "custom_base_species",
+      "key": "pokemon_frostfern",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1595,
+      "symbol": "SPECIES_THUMPUP",
+      "kind": "custom_base_species",
+      "key": "pokemon_thumpup",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1596,
+      "symbol": "SPECIES_GLASSCORP",
+      "kind": "custom_base_species",
+      "key": "pokemon_glasscorp",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1597,
+      "symbol": "SPECIES_MOSSBUCK",
+      "kind": "custom_base_species",
+      "key": "pokemon_mossbuck",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1598,
+      "symbol": "SPECIES_VOLTICK",
+      "kind": "custom_base_species",
+      "key": "pokemon_voltick",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1599,
+      "symbol": "SPECIES_PSYLYNX",
+      "kind": "custom_base_species",
+      "key": "pokemon_psylynx",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1600,
+      "symbol": "SPECIES_RELICEDGE",
+      "kind": "custom_base_species",
+      "key": "pokemon_relicedge",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1601,
+      "symbol": "SPECIES_BLOOMIDGE",
+      "kind": "custom_base_species",
+      "key": "pokemon_bloomidge",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1602,
+      "symbol": "SPECIES_BASALUP",
+      "kind": "custom_base_species",
+      "key": "pokemon_basalup",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1603,
+      "symbol": "SPECIES_HORIZON_WYRM",
+      "kind": "custom_base_species",
+      "key": "ir_legendary_horizon_wyrm",
+      "base_species_symbol": null,
+      "base_species_id": null
+    },
+    {
+      "id": 1604,
+      "symbol": "SPECIES_RAICHU_KANTO_STORM_IR",
+      "kind": "regional_form",
+      "key": "raichu_kanto_storm",
+      "base_species_symbol": "SPECIES_RAICHU",
+      "base_species_id": 26
+    },
+    {
+      "id": 1605,
+      "symbol": "SPECIES_GROWLITHE_JOHTO_ASH_IR",
+      "kind": "regional_form",
+      "key": "growlithe_johto_ash",
+      "base_species_symbol": "SPECIES_GROWLITHE",
+      "base_species_id": 58
+    },
+    {
+      "id": 1606,
+      "symbol": "SPECIES_VULPIX_HOENN_RAINFOREST_IR",
+      "kind": "regional_form",
+      "key": "vulpix_hoenn_rainforest",
+      "base_species_symbol": "SPECIES_VULPIX",
+      "base_species_id": 37
+    },
+    {
+      "id": 1607,
+      "symbol": "SPECIES_CORSOLA_SEVII_SUNLIT_IR",
+      "kind": "regional_form",
+      "key": "corsola_sevii_sunlit",
+      "base_species_symbol": "SPECIES_CORSOLA",
+      "base_species_id": 222
+    },
+    {
+      "id": 1608,
+      "symbol": "SPECIES_MAGNEMITE_KANTO_INDUSTRIAL_IR",
+      "kind": "regional_form",
+      "key": "magnemite_kanto_industrial",
+      "base_species_symbol": "SPECIES_MAGNEMITE",
+      "base_species_id": 81
+    },
+    {
+      "id": 1609,
+      "symbol": "SPECIES_PHANPY_JOHTO_HIGHLAND_IR",
+      "kind": "regional_form",
+      "key": "phanpy_johto_highland",
+      "base_species_symbol": "SPECIES_PHANPY",
+      "base_species_id": 231
+    },
+    {
+      "id": 1610,
+      "symbol": "SPECIES_SLUGMA_HOENN_VOLCANIC_IR",
+      "kind": "regional_form",
+      "key": "slugma_hoenn_volcanic",
+      "base_species_symbol": "SPECIES_SLUGMA",
+      "base_species_id": 218
+    },
+    {
+      "id": 1611,
+      "symbol": "SPECIES_NOCTOWL_JOHTO_DUSK_IR",
+      "kind": "regional_form",
+      "key": "noctowl_johto_dusk",
+      "base_species_symbol": "SPECIES_NOCTOWL",
+      "base_species_id": 164
+    },
+    {
+      "id": 1612,
+      "symbol": "SPECIES_SHINX_SEVII_TROPIC_IR",
+      "kind": "regional_form",
+      "key": "shinx_sevii_tropic",
+      "base_species_symbol": "SPECIES_SHINX",
+      "base_species_id": 403
+    },
+    {
+      "id": 1613,
+      "symbol": "SPECIES_LAPRAS_SEVII_GLACIER_IR",
+      "kind": "regional_form",
+      "key": "lapras_sevii_glacier",
+      "base_species_symbol": "SPECIES_LAPRAS",
+      "base_species_id": 131
+    },
+    {
+      "id": 1614,
+      "symbol": "SPECIES_RATTATA_KANTO_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "rattata_kanto_regional_ir",
+      "base_species_symbol": "SPECIES_RATTATA",
+      "base_species_id": 19
+    },
+    {
+      "id": 1615,
+      "symbol": "SPECIES_PARAS_KANTO_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "paras_kanto_regional_ir",
+      "base_species_symbol": "SPECIES_PARAS",
+      "base_species_id": 46
+    },
+    {
+      "id": 1616,
+      "symbol": "SPECIES_PONYTA_KANTO_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "ponyta_kanto_regional_ir",
+      "base_species_symbol": "SPECIES_PONYTA",
+      "base_species_id": 77
+    },
+    {
+      "id": 1617,
+      "symbol": "SPECIES_LEDYBA_JOHTO_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "ledyba_johto_regional_ir",
+      "base_species_symbol": "SPECIES_LEDYBA",
+      "base_species_id": 165
+    },
+    {
+      "id": 1618,
+      "symbol": "SPECIES_MAREEP_JOHTO_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "mareep_johto_regional_ir",
+      "base_species_symbol": "SPECIES_MAREEP",
+      "base_species_id": 179
+    },
+    {
+      "id": 1619,
+      "symbol": "SPECIES_SNEASEL_JOHTO_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "sneasel_johto_regional_ir",
+      "base_species_symbol": "SPECIES_SNEASEL",
+      "base_species_id": 215
+    },
+    {
+      "id": 1620,
+      "symbol": "SPECIES_CACNEA_HOENN_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "cacnea_hoenn_regional_ir",
+      "base_species_symbol": "SPECIES_CACNEA",
+      "base_species_id": 331
+    },
+    {
+      "id": 1621,
+      "symbol": "SPECIES_NUMEL_HOENN_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "numel_hoenn_regional_ir",
+      "base_species_symbol": "SPECIES_NUMEL",
+      "base_species_id": 322
+    },
+    {
+      "id": 1622,
+      "symbol": "SPECIES_SPHEAL_HOENN_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "spheal_hoenn_regional_ir",
+      "base_species_symbol": "SPECIES_SPHEAL",
+      "base_species_id": 363
+    },
+    {
+      "id": 1623,
+      "symbol": "SPECIES_DUNSPARCE_SEVII_ISLANDS_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "dunsparce_sevii_islands_regional_ir",
+      "base_species_symbol": "SPECIES_DUNSPARCE",
+      "base_species_id": 206
+    },
+    {
+      "id": 1624,
+      "symbol": "SPECIES_WINGULL_SEVII_ISLANDS_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "wingull_sevii_islands_regional_ir",
+      "base_species_symbol": "SPECIES_WINGULL",
+      "base_species_id": 278
+    },
+    {
+      "id": 1625,
+      "symbol": "SPECIES_STANTLER_SINNOH_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "stantler_sinnoh_regional_ir",
+      "base_species_symbol": "SPECIES_STANTLER",
+      "base_species_id": 234
+    },
+    {
+      "id": 1626,
+      "symbol": "SPECIES_BURMY_SINNOH_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "burmy_sinnoh_regional_ir",
+      "base_species_symbol": "SPECIES_BURMY",
+      "base_species_id": 412
+    },
+    {
+      "id": 1627,
+      "symbol": "SPECIES_BUIZEL_SINNOH_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "buizel_sinnoh_regional_ir",
+      "base_species_symbol": "SPECIES_BUIZEL",
+      "base_species_id": 418
+    },
+    {
+      "id": 1628,
+      "symbol": "SPECIES_TRUBBISH_UNOVA_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "trubbish_unova_regional_ir",
+      "base_species_symbol": "SPECIES_TRUBBISH",
+      "base_species_id": 568
+    },
+    {
+      "id": 1629,
+      "symbol": "SPECIES_YAMASK_UNOVA_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "yamask_unova_regional_ir",
+      "base_species_symbol": "SPECIES_YAMASK",
+      "base_species_id": 562
+    },
+    {
+      "id": 1630,
+      "symbol": "SPECIES_FLABEBE_KALOS_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "flabebe_kalos_regional_ir",
+      "base_species_symbol": "SPECIES_FLABEBE",
+      "base_species_id": 669
+    },
+    {
+      "id": 1631,
+      "symbol": "SPECIES_SKIDDO_KALOS_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "skiddo_kalos_regional_ir",
+      "base_species_symbol": "SPECIES_SKIDDO",
+      "base_species_id": 672
+    },
+    {
+      "id": 1632,
+      "symbol": "SPECIES_YUNGOOS_ALOLA_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "yungoos_alola_regional_ir",
+      "base_species_symbol": "SPECIES_YUNGOOS",
+      "base_species_id": 734
+    },
+    {
+      "id": 1633,
+      "symbol": "SPECIES_MAREANIE_ALOLA_REGIONAL_IR_IR",
+      "kind": "regional_form",
+      "key": "mareanie_alola_regional_ir",
+      "base_species_symbol": "SPECIES_MAREANIE",
+      "base_species_id": 747
+    },
+    {
+      "id": 1634,
+      "symbol": "SPECIES_AWAKENING_REGIGIGAS_IR",
+      "kind": "awakening_form",
+      "key": "awakening_regigigas",
+      "base_species_symbol": "SPECIES_REGIGIGAS",
+      "base_species_id": 486
+    },
+    {
+      "id": 1635,
+      "symbol": "SPECIES_AWAKENING_SOLGALEO_IR",
+      "kind": "awakening_form",
+      "key": "awakening_solgaleo",
+      "base_species_symbol": "SPECIES_SOLGALEO",
+      "base_species_id": 791
+    },
+    {
+      "id": 1636,
+      "symbol": "SPECIES_AWAKENING_LUNALA_IR",
+      "kind": "awakening_form",
+      "key": "awakening_lunala",
+      "base_species_symbol": "SPECIES_LUNALA",
+      "base_species_id": 792
+    },
+    {
+      "id": 1637,
+      "symbol": "SPECIES_AWAKENING_XERNEAS_IR",
+      "kind": "awakening_form",
+      "key": "awakening_xerneas",
+      "base_species_symbol": "SPECIES_XERNEAS",
+      "base_species_id": 716
+    },
+    {
+      "id": 1638,
+      "symbol": "SPECIES_AWAKENING_YVELTAL_IR",
+      "kind": "awakening_form",
+      "key": "awakening_yveltal",
+      "base_species_symbol": "SPECIES_YVELTAL",
+      "base_species_id": 717
+    },
+    {
+      "id": 1639,
+      "symbol": "SPECIES_AWAKENING_CRESSELIA_IR",
+      "kind": "awakening_form",
+      "key": "awakening_cresselia",
+      "base_species_symbol": "SPECIES_CRESSELIA",
+      "base_species_id": 488
+    },
+    {
+      "id": 1640,
+      "symbol": "SPECIES_AWAKENING_DRACOSMICO_IR",
+      "kind": "awakening_form",
+      "key": "awakening_dracosmico",
+      "base_species_symbol": "SPECIES_DRACOSMICO",
+      "base_species_id": null
+    },
+    {
+      "id": 1641,
+      "symbol": "SPECIES_AWAKENING_UXIE_IR",
+      "kind": "awakening_form",
+      "key": "awakening_uxie",
+      "base_species_symbol": "SPECIES_UXIE",
+      "base_species_id": 480
+    },
+    {
+      "id": 1642,
+      "symbol": "SPECIES_AWAKENING_MESPRIT_IR",
+      "kind": "awakening_form",
+      "key": "awakening_mesprit",
+      "base_species_symbol": "SPECIES_MESPRIT",
+      "base_species_id": 481
+    },
+    {
+      "id": 1643,
+      "symbol": "SPECIES_AWAKENING_AZELF_IR",
+      "kind": "awakening_form",
+      "key": "awakening_azelf",
+      "base_species_symbol": "SPECIES_AZELF",
+      "base_species_id": 482
+    },
+    {
+      "id": 1644,
+      "symbol": "SPECIES_AWAKENING_ARCEUS_IR",
+      "kind": "awakening_form",
+      "key": "awakening_arceus",
+      "base_species_symbol": "SPECIES_ARCEUS",
+      "base_species_id": 493
+    },
+    {
+      "id": 1645,
+      "symbol": "SPECIES_AWAKENING_MARSHADOW_IR",
+      "kind": "awakening_form",
+      "key": "awakening_marshadow",
+      "base_species_symbol": "SPECIES_MARSHADOW",
+      "base_species_id": 802
+    },
+    {
+      "id": 1646,
+      "symbol": "SPECIES_AWAKENING_DRAGONITE_IR",
+      "kind": "awakening_form",
+      "key": "awakening_dragonite",
+      "base_species_symbol": "SPECIES_DRAGONITE",
+      "base_species_id": 149
+    },
+    {
+      "id": 1647,
+      "symbol": "SPECIES_AWAKENING_TYRANITAR_IR",
+      "kind": "awakening_form",
+      "key": "awakening_tyranitar",
+      "base_species_symbol": "SPECIES_TYRANITAR",
+      "base_species_id": 248
+    },
+    {
+      "id": 1648,
+      "symbol": "SPECIES_AWAKENING_GARDEVOIR_IR",
+      "kind": "awakening_form",
+      "key": "awakening_gardevoir",
+      "base_species_symbol": "SPECIES_GARDEVOIR",
+      "base_species_id": 282
+    },
+    {
+      "id": 1649,
+      "symbol": "SPECIES_AWAKENING_PIKACHU_LEGENDARY_IR",
+      "kind": "awakening_form",
+      "key": "awakening_pikachu_legendary",
+      "base_species_symbol": "SPECIES_PIKACHU_LEGENDARY",
+      "base_species_id": null
+    },
+    {
+      "id": 1650,
+      "symbol": "SPECIES_AWAKENING_EEVEE_IR",
+      "kind": "awakening_form",
+      "key": "awakening_eevee",
+      "base_species_symbol": "SPECIES_EEVEE",
+      "base_species_id": 133
+    },
+    {
+      "id": 1651,
+      "symbol": "SPECIES_NOCTOWL_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_noctowl_ir",
+      "base_species_symbol": "SPECIES_NOCTOWL",
+      "base_species_id": 164
+    },
+    {
+      "id": 1652,
+      "symbol": "SPECIES_MOSSLING_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_mossling_ir",
+      "base_species_symbol": "SPECIES_MOSSLING",
+      "base_species_id": null
+    },
+    {
+      "id": 1653,
+      "symbol": "SPECIES_HORIZON_WYRM_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_horizon_wyrm_ir",
+      "base_species_symbol": "SPECIES_HORIZON_WYRM",
+      "base_species_id": null
+    },
+    {
+      "id": 1654,
+      "symbol": "SPECIES_NINETALES_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_ninetales_ir",
+      "base_species_symbol": "SPECIES_NINETALES",
+      "base_species_id": 38
+    },
+    {
+      "id": 1655,
+      "symbol": "SPECIES_BUTTERFREE_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_butterfree_ir",
+      "base_species_symbol": "SPECIES_BUTTERFREE",
+      "base_species_id": 12
+    },
+    {
+      "id": 1656,
+      "symbol": "SPECIES_MAROWAK_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_marowak_ir",
+      "base_species_symbol": "SPECIES_MAROWAK",
+      "base_species_id": 105
+    },
+    {
+      "id": 1657,
+      "symbol": "SPECIES_AERODACTYL_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_aerodactyl_ir",
+      "base_species_symbol": "SPECIES_AERODACTYL",
+      "base_species_id": 142
+    },
+    {
+      "id": 1658,
+      "symbol": "SPECIES_ARBOK_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_arbok_ir",
+      "base_species_symbol": "SPECIES_ARBOK",
+      "base_species_id": 24
+    },
+    {
+      "id": 1659,
+      "symbol": "SPECIES_PINSIR_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_pinsir_ir",
+      "base_species_symbol": "SPECIES_PINSIR",
+      "base_species_id": 127
+    },
+    {
+      "id": 1660,
+      "symbol": "SPECIES_TAUROS_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_tauros_ir",
+      "base_species_symbol": "SPECIES_TAUROS",
+      "base_species_id": 128
+    },
+    {
+      "id": 1661,
+      "symbol": "SPECIES_KINGDRA_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_kingdra_ir",
+      "base_species_symbol": "SPECIES_KINGDRA",
+      "base_species_id": 230
+    },
+    {
+      "id": 1662,
+      "symbol": "SPECIES_FLYGON_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_flygon_ir",
+      "base_species_symbol": "SPECIES_FLYGON",
+      "base_species_id": 330
+    },
+    {
+      "id": 1663,
+      "symbol": "SPECIES_MILOTIC_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_milotic_ir",
+      "base_species_symbol": "SPECIES_MILOTIC",
+      "base_species_id": 350
+    },
+    {
+      "id": 1664,
+      "symbol": "SPECIES_VILEPLUME_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_vileplume_ir",
+      "base_species_symbol": "SPECIES_VILEPLUME",
+      "base_species_id": 45
+    },
+    {
+      "id": 1665,
+      "symbol": "SPECIES_DONPHAN_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_donphan_ir",
+      "base_species_symbol": "SPECIES_DONPHAN",
+      "base_species_id": 232
+    },
+    {
+      "id": 1666,
+      "symbol": "SPECIES_GARDEVOIR_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_gardevoir_ir",
+      "base_species_symbol": "SPECIES_GARDEVOIR",
+      "base_species_id": 282
+    },
+    {
+      "id": 1667,
+      "symbol": "SPECIES_RAPIDASH_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_rapidash_ir",
+      "base_species_symbol": "SPECIES_RAPIDASH",
+      "base_species_id": 78
+    },
+    {
+      "id": 1668,
+      "symbol": "SPECIES_UMBREON_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_umbreon_ir",
+      "base_species_symbol": "SPECIES_UMBREON",
+      "base_species_id": 197
+    },
+    {
+      "id": 1669,
+      "symbol": "SPECIES_LAPRAS_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_lapras_ir",
+      "base_species_symbol": "SPECIES_LAPRAS",
+      "base_species_id": 131
+    },
+    {
+      "id": 1670,
+      "symbol": "SPECIES_DRAGONITE_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_dragonite_ir",
+      "base_species_symbol": "SPECIES_DRAGONITE",
+      "base_species_id": 149
+    },
+    {
+      "id": 1671,
+      "symbol": "SPECIES_MACHAMP_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_machamp_ir",
+      "base_species_symbol": "SPECIES_MACHAMP",
+      "base_species_id": 68
+    },
+    {
+      "id": 1672,
+      "symbol": "SPECIES_JOLTEON_MEGA_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_jolteon_ir",
+      "base_species_symbol": "SPECIES_JOLTEON",
+      "base_species_id": 135
+    },
+    {
+      "id": 1673,
+      "symbol": "SPECIES_FLYGON_MEGA_STORM_IR",
+      "kind": "custom_mega_form",
+      "key": "mega_flygon_storm_ir",
+      "base_species_symbol": "SPECIES_FLYGON",
+      "base_species_id": 330
+    },
+    {
+      "id": 1674,
+      "symbol": "SPECIES_SANDSLASH_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_sandslash_ir2",
+      "base_species_symbol": "SPECIES_SANDSLASH",
+      "base_species_id": 28
+    },
+    {
+      "id": 1675,
+      "symbol": "SPECIES_GOLDUCK_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_golduck_ir2",
+      "base_species_symbol": "SPECIES_GOLDUCK",
+      "base_species_id": 55
+    },
+    {
+      "id": 1676,
+      "symbol": "SPECIES_ARCANINE_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_arcanine_ir2",
+      "base_species_symbol": "SPECIES_ARCANINE",
+      "base_species_id": 59
+    },
+    {
+      "id": 1677,
+      "symbol": "SPECIES_SLOWKING_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_slowking_ir2",
+      "base_species_symbol": "SPECIES_SLOWKING",
+      "base_species_id": 199
+    },
+    {
+      "id": 1678,
+      "symbol": "SPECIES_XATU_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_xatu_ir2",
+      "base_species_symbol": "SPECIES_XATU",
+      "base_species_id": 178
+    },
+    {
+      "id": 1679,
+      "symbol": "SPECIES_JUMPLUFF_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_jumpluff_ir2",
+      "base_species_symbol": "SPECIES_JUMPLUFF",
+      "base_species_id": 189
+    },
+    {
+      "id": 1680,
+      "symbol": "SPECIES_MIGHTYENA_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_mightyena_ir2",
+      "base_species_symbol": "SPECIES_MIGHTYENA",
+      "base_species_id": 262
+    },
+    {
+      "id": 1681,
+      "symbol": "SPECIES_LUDICOLO_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_ludicolo_ir2",
+      "base_species_symbol": "SPECIES_LUDICOLO",
+      "base_species_id": 272
+    },
+    {
+      "id": 1682,
+      "symbol": "SPECIES_SHIFTRY_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_shiftry_ir2",
+      "base_species_symbol": "SPECIES_SHIFTRY",
+      "base_species_id": 275
+    },
+    {
+      "id": 1683,
+      "symbol": "SPECIES_TORKOAL_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_torkoal_ir2",
+      "base_species_symbol": "SPECIES_TORKOAL",
+      "base_species_id": 324
+    },
+    {
+      "id": 1684,
+      "symbol": "SPECIES_LUXRAY_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_luxray_ir2",
+      "base_species_symbol": "SPECIES_LUXRAY",
+      "base_species_id": 405
+    },
+    {
+      "id": 1685,
+      "symbol": "SPECIES_ROSERADE_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_roserade_ir2",
+      "base_species_symbol": "SPECIES_ROSERADE",
+      "base_species_id": 407
+    },
+    {
+      "id": 1686,
+      "symbol": "SPECIES_FLOATZEL_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_floatzel_ir2",
+      "base_species_symbol": "SPECIES_FLOATZEL",
+      "base_species_id": 419
+    },
+    {
+      "id": 1687,
+      "symbol": "SPECIES_MISMAGIUS_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_mismagius_ir2",
+      "base_species_symbol": "SPECIES_MISMAGIUS",
+      "base_species_id": 429
+    },
+    {
+      "id": 1688,
+      "symbol": "SPECIES_KROOKODILE_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_krookodile_ir2",
+      "base_species_symbol": "SPECIES_KROOKODILE",
+      "base_species_id": 553
+    },
+    {
+      "id": 1689,
+      "symbol": "SPECIES_ZOROARK_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_zoroark_ir2",
+      "base_species_symbol": "SPECIES_ZOROARK",
+      "base_species_id": 571
+    },
+    {
+      "id": 1690,
+      "symbol": "SPECIES_HAXORUS_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_haxorus_ir2",
+      "base_species_symbol": "SPECIES_HAXORUS",
+      "base_species_id": 612
+    },
+    {
+      "id": 1691,
+      "symbol": "SPECIES_GOLURK_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_golurk_ir2",
+      "base_species_symbol": "SPECIES_GOLURK",
+      "base_species_id": 623
+    },
+    {
+      "id": 1692,
+      "symbol": "SPECIES_TALONFLAME_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_talonflame_ir2",
+      "base_species_symbol": "SPECIES_TALONFLAME",
+      "base_species_id": 663
+    },
+    {
+      "id": 1693,
+      "symbol": "SPECIES_AEGISLASH_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_aegislash_ir2",
+      "base_species_symbol": "SPECIES_AEGISLASH",
+      "base_species_id": 681
+    },
+    {
+      "id": 1694,
+      "symbol": "SPECIES_GOODRA_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_goodra_ir2",
+      "base_species_symbol": "SPECIES_GOODRA",
+      "base_species_id": 706
+    },
+    {
+      "id": 1695,
+      "symbol": "SPECIES_PANGORO_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_pangoro_ir2",
+      "base_species_symbol": "SPECIES_PANGORO",
+      "base_species_id": 675
+    },
+    {
+      "id": 1696,
+      "symbol": "SPECIES_DECIDUEYE_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_decidueye_ir2",
+      "base_species_symbol": "SPECIES_DECIDUEYE",
+      "base_species_id": 724
+    },
+    {
+      "id": 1697,
+      "symbol": "SPECIES_VIKAVOLT_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_vikavolt_ir2",
+      "base_species_symbol": "SPECIES_VIKAVOLT",
+      "base_species_id": 738
+    },
+    {
+      "id": 1698,
+      "symbol": "SPECIES_MIMIKYU_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_mimikyu_ir2",
+      "base_species_symbol": "SPECIES_MIMIKYU",
+      "base_species_id": 778
+    },
+    {
+      "id": 1699,
+      "symbol": "SPECIES_TSAREENA_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_tsareena_ir2",
+      "base_species_symbol": "SPECIES_TSAREENA",
+      "base_species_id": 763
+    },
+    {
+      "id": 1700,
+      "symbol": "SPECIES_MUDSDALE_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_mudsdale_ir2",
+      "base_species_symbol": "SPECIES_MUDSDALE",
+      "base_species_id": 750
+    },
+    {
+      "id": 1701,
+      "symbol": "SPECIES_CACTURNE_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_cacturne_ir2",
+      "base_species_symbol": "SPECIES_CACTURNE",
+      "base_species_id": 332
+    },
+    {
+      "id": 1702,
+      "symbol": "SPECIES_WALREIN_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_walrein_ir2",
+      "base_species_symbol": "SPECIES_WALREIN",
+      "base_species_id": 365
+    },
+    {
+      "id": 1703,
+      "symbol": "SPECIES_BRAVIARY_MEGA_IR2",
+      "kind": "custom_mega_form",
+      "key": "mega_braviary_ir2",
+      "base_species_symbol": "SPECIES_BRAVIARY",
+      "base_species_id": 628
+    }
+  ]
+}
