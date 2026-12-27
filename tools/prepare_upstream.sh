@@ -3,7 +3,7 @@
 set -euo pipefail
 
 UPSTREAM_URL="https://github.com/rh-hideout/pokeemerald-expansion.git"
-PINNED_COMMIT="2821e2c716f1052d1b58e3e8180cd43a30b8b103"
+PINNED_COMMIT="2055c608d21511b5937f73c437a899497ea6ff08"
 DESTINATION="${1:-$HOME/Infinite-Regions-upstream}"
 MARKER="$DESTINATION/.infinite-regions-upstream-commit"
 
