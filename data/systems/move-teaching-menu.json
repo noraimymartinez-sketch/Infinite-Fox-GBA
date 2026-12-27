@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "system_id": "pokemon_party_menu_move_teaching",
+  "status": "design_only_engine_integration_pending",
+  "language": "es",
+  "access": {
+    "entry_point": "pokemon_party_menu",
+    "menu_label_es": "Enseñar movimiento",
+    "available_outside_battle": true,
+    "available_during_battle": false,
+    "targets": [
+      "owned_party_pokemon",
+      "owned_pc_pokemon"
+    ],
+    "excluded": [
+      "eggs",
+      "opponent_pokemon",
+      "rental_pokemon"
+    ]
+  },
+  "eligible_move_sources": [
+    {
+      "source": "level_up",
+      "description_es": "Movimientos del learnset de la especie hasta el nivel actual o movimientos de nivel anterior recuperables."
+    },
+    {
+      "source": "move_relearner",
+      "description_es": "Movimientos que la especie pudo aprender por nivel y que el juego permite recordar."
+    },
+    {
+      "source": "tm_hm",
+      "description_es": "MT/MO desbloqueadas y compatibles con la especie; se respetan las reglas de consumo del objeto."
+    },
+    {
+      "source": "move_tutor",
+      "description_es": "Movimientos de tutores que el jugador ya haya desbloqueado en la historia."
+    }
+  ],
+  "rules": {
+    "never_offer_incompatible_moves": true,
+    "never_offer_locked_moves": true,
+    "verify_species_form_and_game_generation_compatibility": true,
+    "maximum_moves": 4,
+    "when_full": "ask_player_which_existing_move_to_forget",
+    "allow_cancel_without_changes": true,
+    "confirm_before_replacing": true,
+    "preserve_pp_and_move_order_of_unmodified_slots": true,
+    "no_free_unlocked_moves_consumable_required": false,
+    "level_up_and_relearner_moves_require_no_item": true,
+    "tm_consumption": "follow_original_tm_item_rules",
+    "tutor_cost": "follow_the_unlocked_tutor_rule",
+    "save_after_change": true
+  },
+  "flow_es": [
+    "Abrir el menú Pokémon",
+    "Elegir un Pokémon propio",
+    "Seleccionar Enseñar movimiento",
+    "Ver solo movimientos compatibles y desbloqueados",
+    "Consultar tipo, categoría, potencia, precisión y PP",
+    "Elegir el movimiento",
+    "Si ya conoce cuatro, seleccionar cuál olvidar",
+    "Confirmar o cancelar"
+  ],
+  "safeguards_es": [
+    "No se pueden enseñar movimientos de otra especie ni de una forma incompatible.",
+    "No se saltan requisitos de historia, MT/MO ni tutores.",
+    "La sustitución de un movimiento requiere confirmación.",
+    "Cancelar no cambia el equipo."
+  ]
+}
