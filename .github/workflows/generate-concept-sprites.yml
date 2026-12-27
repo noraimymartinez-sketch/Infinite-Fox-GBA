@@ -10,6 +10,7 @@ on:
       - "data/visuals/battle-sprite-animation-spec.json"
       - "data/visuals/trainer-and-character-graphics-spec.json"
       - "tools/validate_sprite_asset_manifest.py"
+      - "docs/SPRITE-PRODUCTION-PLAN.md"
       - "tools/validate_battle_sprite_animation_spec.py"
       - "tools/generate_concept_sprites.py"
       - "tools/build_sprite_contact_sheet.py"
