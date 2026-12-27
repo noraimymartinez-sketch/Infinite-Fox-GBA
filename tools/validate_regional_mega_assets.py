@@ -45,5 +45,5 @@ def main():
     errors=validate(load("data/forms/forms.json"),load("data/systems/battle_mechanics.json"),load("data/abilities/abilities.json"),load("data/visuals/regional-mega-assets.json"))
     if errors:
         print("\n".join("ERROR: "+e for e in errors),file=sys.stderr);raise SystemExit(1)
-    print("Regional and Mega asset inventory: OK (50 forms, 30 Megas, 80 visual specifications; artwork pending)")
+    print("Regional and Mega asset inventory: OK (50 forms, 30 Megas, 80 visual specifications; concept art generated separately)")
 if __name__=="__main__": main()
