@@ -1,0 +1,1746 @@
+{
+  "schema_version": 1,
+  "display_name_es": "Inventario visual de las 40 formas nuevas y 30 megaevoluciones",
+  "implementation_status": "asset_specification_only",
+  "gba_profile": {
+    "format": "4bpp_indexed",
+    "front_canvas_px": [
+      64,
+      64
+    ],
+    "back_canvas_px": [
+      64,
+      64
+    ],
+    "palette_colors_including_transparency": 16,
+    "transparent_index": 0,
+    "alignment_px": 8,
+    "notes_es": "Inventario y rutas previstas; los archivos PNG/PAL aún no existen. Crear arte original y convertirlo con herramientas del upstream."
+  },
+  "asset_count": 70,
+  "assets": [
+    {
+      "asset_key": "sprite_rattata_kanto_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "rattata_kanto_regional_ir",
+      "species_key": "rattata",
+      "display_name_es": "Rattata de Kanto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/rattata_kanto_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/rattata_kanto_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/rattata_kanto_regional/palette.pal",
+      "animation_set_key": "anim_rattata_kanto_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_paras_kanto_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "paras_kanto_regional_ir",
+      "species_key": "paras",
+      "display_name_es": "Paras de Kanto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/paras_kanto_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/paras_kanto_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/paras_kanto_regional/palette.pal",
+      "animation_set_key": "anim_paras_kanto_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_ponyta_kanto_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "ponyta_kanto_regional_ir",
+      "species_key": "ponyta",
+      "display_name_es": "Ponyta de Kanto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/ponyta_kanto_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/ponyta_kanto_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/ponyta_kanto_regional/palette.pal",
+      "animation_set_key": "anim_ponyta_kanto_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_ledyba_johto_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "ledyba_johto_regional_ir",
+      "species_key": "ledyba",
+      "display_name_es": "Ledyba de Johto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/ledyba_johto_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/ledyba_johto_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/ledyba_johto_regional/palette.pal",
+      "animation_set_key": "anim_ledyba_johto_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mareep_johto_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "mareep_johto_regional_ir",
+      "species_key": "mareep",
+      "display_name_es": "Mareep de Johto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/mareep_johto_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/mareep_johto_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/mareep_johto_regional/palette.pal",
+      "animation_set_key": "anim_mareep_johto_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_sneasel_johto_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "sneasel_johto_regional_ir",
+      "species_key": "sneasel",
+      "display_name_es": "Sneasel de Johto",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/sneasel_johto_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/sneasel_johto_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/sneasel_johto_regional/palette.pal",
+      "animation_set_key": "anim_sneasel_johto_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_cacnea_hoenn_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "cacnea_hoenn_regional_ir",
+      "species_key": "cacnea",
+      "display_name_es": "Cacnea de Hoenn",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/cacnea_hoenn_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/cacnea_hoenn_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/cacnea_hoenn_regional/palette.pal",
+      "animation_set_key": "anim_cacnea_hoenn_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_numel_hoenn_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "numel_hoenn_regional_ir",
+      "species_key": "numel",
+      "display_name_es": "Numel de Hoenn",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/numel_hoenn_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/numel_hoenn_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/numel_hoenn_regional/palette.pal",
+      "animation_set_key": "anim_numel_hoenn_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_spheal_hoenn_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "spheal_hoenn_regional_ir",
+      "species_key": "spheal",
+      "display_name_es": "Spheal de Hoenn",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/spheal_hoenn_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/spheal_hoenn_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/spheal_hoenn_regional/palette.pal",
+      "animation_set_key": "anim_spheal_hoenn_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_dunsparce_sevii_islands_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "dunsparce_sevii_islands_regional_ir",
+      "species_key": "dunsparce",
+      "display_name_es": "Dunsparce de las Islas Sete",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/dunsparce_sevii_islands_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/dunsparce_sevii_islands_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/dunsparce_sevii_islands_regional/palette.pal",
+      "animation_set_key": "anim_dunsparce_sevii_islands_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_wingull_sevii_islands_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "wingull_sevii_islands_regional_ir",
+      "species_key": "wingull",
+      "display_name_es": "Wingull de las Islas Sete",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/wingull_sevii_islands_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/wingull_sevii_islands_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/wingull_sevii_islands_regional/palette.pal",
+      "animation_set_key": "anim_wingull_sevii_islands_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_stantler_sinnoh_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "stantler_sinnoh_regional_ir",
+      "species_key": "stantler",
+      "display_name_es": "Stantler de Sinnoh",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/stantler_sinnoh_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/stantler_sinnoh_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/stantler_sinnoh_regional/palette.pal",
+      "animation_set_key": "anim_stantler_sinnoh_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_burmy_sinnoh_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "burmy_sinnoh_regional_ir",
+      "species_key": "burmy",
+      "display_name_es": "Burmy de Sinnoh",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/burmy_sinnoh_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/burmy_sinnoh_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/burmy_sinnoh_regional/palette.pal",
+      "animation_set_key": "anim_burmy_sinnoh_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_buizel_sinnoh_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "buizel_sinnoh_regional_ir",
+      "species_key": "buizel",
+      "display_name_es": "Buizel de Sinnoh",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/buizel_sinnoh_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/buizel_sinnoh_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/buizel_sinnoh_regional/palette.pal",
+      "animation_set_key": "anim_buizel_sinnoh_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_trubbish_unova_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "trubbish_unova_regional_ir",
+      "species_key": "trubbish",
+      "display_name_es": "Trubbish de Teselia",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/trubbish_unova_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/trubbish_unova_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/trubbish_unova_regional/palette.pal",
+      "animation_set_key": "anim_trubbish_unova_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_yamask_unova_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "yamask_unova_regional_ir",
+      "species_key": "yamask",
+      "display_name_es": "Yamask de Teselia",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/yamask_unova_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/yamask_unova_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/yamask_unova_regional/palette.pal",
+      "animation_set_key": "anim_yamask_unova_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_flabebe_kalos_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "flabebe_kalos_regional_ir",
+      "species_key": "flabebe",
+      "display_name_es": "Flabébé de Kalos",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/flabebe_kalos_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/flabebe_kalos_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/flabebe_kalos_regional/palette.pal",
+      "animation_set_key": "anim_flabebe_kalos_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_skiddo_kalos_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "skiddo_kalos_regional_ir",
+      "species_key": "skiddo",
+      "display_name_es": "Skiddo de Kalos",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/skiddo_kalos_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/skiddo_kalos_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/skiddo_kalos_regional/palette.pal",
+      "animation_set_key": "anim_skiddo_kalos_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_yungoos_alola_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "yungoos_alola_regional_ir",
+      "species_key": "yungoos",
+      "display_name_es": "Yungoos de Alola",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/yungoos_alola_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/yungoos_alola_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/yungoos_alola_regional/palette.pal",
+      "animation_set_key": "anim_yungoos_alola_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mareanie_alola_regional_ir",
+      "asset_kind": "regional",
+      "form_key": "mareanie_alola_regional_ir",
+      "species_key": "mareanie",
+      "display_name_es": "Mareanie de Alola",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/mareanie_alola_regional/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/mareanie_alola_regional/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/mareanie_alola_regional/palette.pal",
+      "animation_set_key": "anim_mareanie_alola_regional_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_sandshrew_kanto_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "sandshrew_kanto_convergent_ir",
+      "species_key": "pokemon_terrashrew",
+      "display_name_es": "Terrashrew",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/sandshrew_kanto_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/sandshrew_kanto_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/sandshrew_kanto_convergent/palette.pal",
+      "animation_set_key": "anim_sandshrew_kanto_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_oddish_kanto_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "oddish_kanto_convergent_ir",
+      "species_key": "pokemon_luminish",
+      "display_name_es": "Luminish",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/oddish_kanto_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/oddish_kanto_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/oddish_kanto_convergent/palette.pal",
+      "animation_set_key": "anim_oddish_kanto_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_geodude_kanto_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "geodude_kanto_convergent_ir",
+      "species_key": "pokemon_pyrodude",
+      "display_name_es": "Pyrodude",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/geodude_kanto_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/geodude_kanto_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/geodude_kanto_convergent/palette.pal",
+      "animation_set_key": "anim_geodude_kanto_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_hoothoot_johto_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "hoothoot_johto_convergent_ir",
+      "species_key": "pokemon_chronhoot",
+      "display_name_es": "Chronhoot",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/hoothoot_johto_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/hoothoot_johto_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/hoothoot_johto_convergent/palette.pal",
+      "animation_set_key": "anim_hoothoot_johto_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_slugma_johto_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "slugma_johto_convergent_ir",
+      "species_key": "pokemon_cryslug",
+      "display_name_es": "Cryslug",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/slugma_johto_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/slugma_johto_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/slugma_johto_convergent/palette.pal",
+      "animation_set_key": "anim_slugma_johto_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_sudowoodo_johto_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "sudowoodo_johto_convergent_ir",
+      "species_key": "pokemon_coralwood",
+      "display_name_es": "Coralwood",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/sudowoodo_johto_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/sudowoodo_johto_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/sudowoodo_johto_convergent/palette.pal",
+      "animation_set_key": "anim_sudowoodo_johto_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_lotad_hoenn_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "lotad_hoenn_convergent_ir",
+      "species_key": "pokemon_mosslot",
+      "display_name_es": "Mosslot",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/lotad_hoenn_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/lotad_hoenn_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/lotad_hoenn_convergent/palette.pal",
+      "animation_set_key": "anim_lotad_hoenn_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_aron_hoenn_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "aron_hoenn_convergent_ir",
+      "species_key": "pokemon_ferron",
+      "display_name_es": "Ferron",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/aron_hoenn_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/aron_hoenn_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/aron_hoenn_convergent/palette.pal",
+      "animation_set_key": "anim_aron_hoenn_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_tropius_hoenn_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "tropius_hoenn_convergent_ir",
+      "species_key": "pokemon_canopius",
+      "display_name_es": "Canopius",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/tropius_hoenn_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/tropius_hoenn_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/tropius_hoenn_convergent/palette.pal",
+      "animation_set_key": "anim_tropius_hoenn_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_corsola_sevii_islands_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "corsola_sevii_islands_convergent_ir",
+      "species_key": "pokemon_reefola",
+      "display_name_es": "Reefola",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/corsola_sevii_islands_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/corsola_sevii_islands_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/corsola_sevii_islands_convergent/palette.pal",
+      "animation_set_key": "anim_corsola_sevii_islands_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_krabby_sevii_islands_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "krabby_sevii_islands_convergent_ir",
+      "species_key": "pokemon_shellbyte",
+      "display_name_es": "Shellbyte",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/krabby_sevii_islands_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/krabby_sevii_islands_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/krabby_sevii_islands_convergent/palette.pal",
+      "animation_set_key": "anim_krabby_sevii_islands_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_snover_sinnoh_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "snover_sinnoh_convergent_ir",
+      "species_key": "pokemon_frostfern",
+      "display_name_es": "Frostfern",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/snover_sinnoh_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/snover_sinnoh_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/snover_sinnoh_convergent/palette.pal",
+      "animation_set_key": "anim_snover_sinnoh_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_buneary_sinnoh_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "buneary_sinnoh_convergent_ir",
+      "species_key": "pokemon_thumpup",
+      "display_name_es": "Thumpup",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/buneary_sinnoh_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/buneary_sinnoh_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/buneary_sinnoh_convergent/palette.pal",
+      "animation_set_key": "anim_buneary_sinnoh_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_skorupi_sinnoh_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "skorupi_sinnoh_convergent_ir",
+      "species_key": "pokemon_glasscorp",
+      "display_name_es": "Glasscorp",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/skorupi_sinnoh_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/skorupi_sinnoh_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/skorupi_sinnoh_convergent/palette.pal",
+      "animation_set_key": "anim_skorupi_sinnoh_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_deerling_unova_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "deerling_unova_convergent_ir",
+      "species_key": "pokemon_mossbuck",
+      "display_name_es": "Mossbuck",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/deerling_unova_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/deerling_unova_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/deerling_unova_convergent/palette.pal",
+      "animation_set_key": "anim_deerling_unova_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_joltik_unova_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "joltik_unova_convergent_ir",
+      "species_key": "pokemon_voltick",
+      "display_name_es": "Voltick",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/joltik_unova_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/joltik_unova_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/joltik_unova_convergent/palette.pal",
+      "animation_set_key": "anim_joltik_unova_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_espurr_kalos_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "espurr_kalos_convergent_ir",
+      "species_key": "pokemon_psylynx",
+      "display_name_es": "Psylynx",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/espurr_kalos_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/espurr_kalos_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/espurr_kalos_convergent/palette.pal",
+      "animation_set_key": "anim_espurr_kalos_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_honedge_kalos_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "honedge_kalos_convergent_ir",
+      "species_key": "pokemon_relicedge",
+      "display_name_es": "Relicedge",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/honedge_kalos_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/honedge_kalos_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/honedge_kalos_convergent/palette.pal",
+      "animation_set_key": "anim_honedge_kalos_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_cutiefly_alola_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "cutiefly_alola_convergent_ir",
+      "species_key": "pokemon_bloomidge",
+      "display_name_es": "Bloomidge",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/cutiefly_alola_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/cutiefly_alola_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/cutiefly_alola_convergent/palette.pal",
+      "animation_set_key": "anim_cutiefly_alola_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_rockruff_alola_convergent_ir",
+      "asset_kind": "convergent",
+      "form_key": "rockruff_alola_convergent_ir",
+      "species_key": "pokemon_basalup",
+      "display_name_es": "Basalup",
+      "front_sprite": {
+        "path": "graphics/pokemon/alternate_forms/rockruff_alola_convergent/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/alternate_forms/rockruff_alola_convergent/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/alternate_forms/rockruff_alola_convergent/palette.pal",
+      "animation_set_key": "anim_rockruff_alola_convergent_ir",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_sandslash_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_sandslash_ir2",
+      "species_id": "SANDSLASH",
+      "display_name_es": "Mega Sandslash (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_sandslash_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_sandslash_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_sandslash_ir2/palette.pal",
+      "animation_set_key": "anim_mega_sandslash_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_golduck_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_golduck_ir2",
+      "species_id": "GOLDUCK",
+      "display_name_es": "Mega Golduck (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_golduck_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_golduck_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_golduck_ir2/palette.pal",
+      "animation_set_key": "anim_mega_golduck_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_arcanine_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_arcanine_ir2",
+      "species_id": "ARCANINE",
+      "display_name_es": "Mega Arcanine (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_arcanine_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_arcanine_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_arcanine_ir2/palette.pal",
+      "animation_set_key": "anim_mega_arcanine_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_slowking_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_slowking_ir2",
+      "species_id": "SLOWKING",
+      "display_name_es": "Mega Slowking (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_slowking_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_slowking_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_slowking_ir2/palette.pal",
+      "animation_set_key": "anim_mega_slowking_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_xatu_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_xatu_ir2",
+      "species_id": "XATU",
+      "display_name_es": "Mega Xatu (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_xatu_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_xatu_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_xatu_ir2/palette.pal",
+      "animation_set_key": "anim_mega_xatu_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_jumpluff_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_jumpluff_ir2",
+      "species_id": "JUMPLUFF",
+      "display_name_es": "Mega Jumpluff (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_jumpluff_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_jumpluff_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_jumpluff_ir2/palette.pal",
+      "animation_set_key": "anim_mega_jumpluff_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_mightyena_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_mightyena_ir2",
+      "species_id": "MIGHTYENA",
+      "display_name_es": "Mega Mightyena (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_mightyena_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_mightyena_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_mightyena_ir2/palette.pal",
+      "animation_set_key": "anim_mega_mightyena_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_ludicolo_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_ludicolo_ir2",
+      "species_id": "LUDICOLO",
+      "display_name_es": "Mega Ludicolo (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_ludicolo_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_ludicolo_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_ludicolo_ir2/palette.pal",
+      "animation_set_key": "anim_mega_ludicolo_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_shiftry_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_shiftry_ir2",
+      "species_id": "SHIFTRY",
+      "display_name_es": "Mega Shiftry (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_shiftry_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_shiftry_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_shiftry_ir2/palette.pal",
+      "animation_set_key": "anim_mega_shiftry_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_torkoal_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_torkoal_ir2",
+      "species_id": "TORKOAL",
+      "display_name_es": "Mega Torkoal (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_torkoal_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_torkoal_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_torkoal_ir2/palette.pal",
+      "animation_set_key": "anim_mega_torkoal_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_luxray_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_luxray_ir2",
+      "species_id": "LUXRAY",
+      "display_name_es": "Mega Luxray (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_luxray_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_luxray_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_luxray_ir2/palette.pal",
+      "animation_set_key": "anim_mega_luxray_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_roserade_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_roserade_ir2",
+      "species_id": "ROSERADE",
+      "display_name_es": "Mega Roserade (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_roserade_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_roserade_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_roserade_ir2/palette.pal",
+      "animation_set_key": "anim_mega_roserade_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_floatzel_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_floatzel_ir2",
+      "species_id": "FLOATZEL",
+      "display_name_es": "Mega Floatzel (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_floatzel_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_floatzel_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_floatzel_ir2/palette.pal",
+      "animation_set_key": "anim_mega_floatzel_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_mismagius_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_mismagius_ir2",
+      "species_id": "MISMAGIUS",
+      "display_name_es": "Mega Mismagius (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_mismagius_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_mismagius_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_mismagius_ir2/palette.pal",
+      "animation_set_key": "anim_mega_mismagius_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_krookodile_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_krookodile_ir2",
+      "species_id": "KROOKODILE",
+      "display_name_es": "Mega Krookodile (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_krookodile_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_krookodile_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_krookodile_ir2/palette.pal",
+      "animation_set_key": "anim_mega_krookodile_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_zoroark_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_zoroark_ir2",
+      "species_id": "ZOROARK",
+      "display_name_es": "Mega Zoroark (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_zoroark_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_zoroark_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_zoroark_ir2/palette.pal",
+      "animation_set_key": "anim_mega_zoroark_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_haxorus_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_haxorus_ir2",
+      "species_id": "HAXORUS",
+      "display_name_es": "Mega Haxorus (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_haxorus_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_haxorus_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_haxorus_ir2/palette.pal",
+      "animation_set_key": "anim_mega_haxorus_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_golurk_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_golurk_ir2",
+      "species_id": "GOLURK",
+      "display_name_es": "Mega Golurk (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_golurk_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_golurk_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_golurk_ir2/palette.pal",
+      "animation_set_key": "anim_mega_golurk_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_talonflame_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_talonflame_ir2",
+      "species_id": "TALONFLAME",
+      "display_name_es": "Mega Talonflame (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_talonflame_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_talonflame_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_talonflame_ir2/palette.pal",
+      "animation_set_key": "anim_mega_talonflame_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_aegislash_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_aegislash_ir2",
+      "species_id": "AEGISLASH",
+      "display_name_es": "Mega Aegislash (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_aegislash_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_aegislash_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_aegislash_ir2/palette.pal",
+      "animation_set_key": "anim_mega_aegislash_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_goodra_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_goodra_ir2",
+      "species_id": "GOODRA",
+      "display_name_es": "Mega Goodra (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_goodra_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_goodra_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_goodra_ir2/palette.pal",
+      "animation_set_key": "anim_mega_goodra_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_pangoro_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_pangoro_ir2",
+      "species_id": "PANGORO",
+      "display_name_es": "Mega Pangoro (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_pangoro_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_pangoro_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_pangoro_ir2/palette.pal",
+      "animation_set_key": "anim_mega_pangoro_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_decidueye_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_decidueye_ir2",
+      "species_id": "DECIDUEYE",
+      "display_name_es": "Mega Decidueye (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_decidueye_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_decidueye_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_decidueye_ir2/palette.pal",
+      "animation_set_key": "anim_mega_decidueye_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_vikavolt_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_vikavolt_ir2",
+      "species_id": "VIKAVOLT",
+      "display_name_es": "Mega Vikavolt (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_vikavolt_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_vikavolt_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_vikavolt_ir2/palette.pal",
+      "animation_set_key": "anim_mega_vikavolt_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_mimikyu_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_mimikyu_ir2",
+      "species_id": "MIMIKYU",
+      "display_name_es": "Mega Mimikyu (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_mimikyu_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_mimikyu_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_mimikyu_ir2/palette.pal",
+      "animation_set_key": "anim_mega_mimikyu_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_tsareena_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_tsareena_ir2",
+      "species_id": "TSAREENA",
+      "display_name_es": "Mega Tsareena (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_tsareena_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_tsareena_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_tsareena_ir2/palette.pal",
+      "animation_set_key": "anim_mega_tsareena_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_mudsdale_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_mudsdale_ir2",
+      "species_id": "MUDSDALE",
+      "display_name_es": "Mega Mudsdale (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_mudsdale_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_mudsdale_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_mudsdale_ir2/palette.pal",
+      "animation_set_key": "anim_mega_mudsdale_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_cacturne_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_cacturne_ir2",
+      "species_id": "CACTURNE",
+      "display_name_es": "Mega Cacturne (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_cacturne_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_cacturne_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_cacturne_ir2/palette.pal",
+      "animation_set_key": "anim_mega_cacturne_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_walrein_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_walrein_ir2",
+      "species_id": "WALREIN",
+      "display_name_es": "Mega Walrein (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_walrein_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_walrein_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_walrein_ir2/palette.pal",
+      "animation_set_key": "anim_mega_walrein_ir2",
+      "production_status": "not_created"
+    },
+    {
+      "asset_key": "sprite_mega_braviary_ir2",
+      "asset_kind": "mega",
+      "form_id": "mega_braviary_ir2",
+      "species_id": "BRAVIARY",
+      "display_name_es": "Mega Braviary (Infinite Regions)",
+      "front_sprite": {
+        "path": "graphics/pokemon/mega/mega_braviary_ir2/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/mega/mega_braviary_ir2/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/mega/mega_braviary_ir2/palette.pal",
+      "animation_set_key": "anim_mega_braviary_ir2",
+      "production_status": "not_created"
+    }
+  ],
+  "animation_contract": {
+    "target_fps": 30,
+    "required_sequences": [
+      {
+        "id": "idle",
+        "frames": [
+          "idle_a",
+          "idle_b"
+        ]
+      },
+      {
+        "id": "attack",
+        "frames": [
+          "windup",
+          "release",
+          "impact"
+        ]
+      },
+      {
+        "id": "form_change",
+        "frames": [
+          "aura_start",
+          "silhouette",
+          "reveal"
+        ]
+      }
+    ],
+    "frames_per_sequence": {
+      "idle": [
+        2,
+        4
+      ],
+      "attack": [
+        3,
+        6
+      ],
+      "form_change": [
+        3,
+        8
+      ]
+    },
+    "notes_es": "Los nombres son marcadores de producción, no fotogramas existentes."
+  }
+}
