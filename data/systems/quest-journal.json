@@ -1018,6 +1018,206 @@
         "persistence": "save_on_each_objective_event",
         "duplicate_policy": "never_reactivate_completed_objective"
       }
+    },
+    {
+      "id": "main_kanto_regional_network",
+      "region": "kanto",
+      "title_es": "La red de ayuda de Kanto",
+      "description_es": "Reúne a investigadores, guardabosques y líderes locales para crear una red permanente de protección Pokémon.",
+      "prerequisites": [
+        "main_kanto_champions_trial"
+      ],
+      "completion_event": "kanto_regional_network_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_champions_trial",
+        "required_completed_objectives": [
+          "main_kanto_champions_trial"
+        ],
+        "activation_event": "activate_main_kanto_regional_network",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_field_research_center",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "kanto_regional_network_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_johto_sacred_route",
+      "region": "johto",
+      "title_es": "La ruta de los santuarios",
+      "description_es": "Conecta los santuarios de Johto y resuelve una disputa sobre cómo preservar sus tradiciones sin aislar a las comunidades.",
+      "prerequisites": [
+        "main_johto_silver_covenant"
+      ],
+      "completion_event": "johto_sacred_route_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_silver_covenant",
+        "required_completed_objectives": [
+          "main_johto_silver_covenant"
+        ],
+        "activation_event": "activate_main_johto_sacred_route",
+        "activation_type": "story_event",
+        "start_location_key": "johto_sacred_grove",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "johto_sacred_route_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_hoenn_blue_horizon",
+      "region": "hoenn",
+      "title_es": "El horizonte azul",
+      "description_es": "Coordina a las comunidades costeras para restaurar rutas marinas y detener una anomalía que amenaza la vida oceánica.",
+      "prerequisites": [
+        "main_hoenn_sky_archive"
+      ],
+      "completion_event": "hoenn_blue_horizon_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_sky_archive",
+        "required_completed_objectives": [
+          "main_hoenn_sky_archive"
+        ],
+        "activation_event": "activate_main_hoenn_blue_horizon",
+        "activation_type": "story_event",
+        "start_location_key": "hoenn_oceanic_station",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "hoenn_blue_horizon_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_sevii_final_beacon",
+      "region": "sevii_islands",
+      "title_es": "El faro de las siete promesas",
+      "description_es": "Activa una red de faros, protege los hábitats insulares y prepara el archipiélago para una nueva etapa sin los restos de Rocket.",
+      "prerequisites": [
+        "main_sevii_warden_pact"
+      ],
+      "completion_event": "sevii_final_beacon_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_warden_pact",
+        "required_completed_objectives": [
+          "main_sevii_warden_pact"
+        ],
+        "activation_event": "activate_main_sevii_final_beacon",
+        "activation_type": "story_event",
+        "start_location_key": "sevii_one_island_harbor",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "sevii_final_beacon_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_sinnoh_distortion_balance",
+      "region": "sinnoh",
+      "title_es": "El equilibrio de la distorsión",
+      "description_es": "Cierra las brechas inestables y decide cómo proteger los lugares afectados sin borrar sus misterios.",
+      "prerequisites": [
+        "main_sinnoh_spear_pillar"
+      ],
+      "completion_event": "sinnoh_distortion_balance_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_spear_pillar",
+        "required_completed_objectives": [
+          "main_sinnoh_spear_pillar"
+        ],
+        "activation_event": "activate_main_sinnoh_distortion_balance",
+        "activation_type": "story_event",
+        "start_location_key": "sinnoh_distortion_research_post",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "sinnoh_distortion_balance_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_unova_united_regions",
+      "region": "unova",
+      "title_es": "Una Teselia para todos",
+      "description_es": "Une a las comunidades y resuelve el último conflicto entre los custodios de las reliquias y quienes quieren explotarlas.",
+      "prerequisites": [
+        "main_unova_dragon_concord"
+      ],
+      "completion_event": "unova_united_regions_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_dragon_concord",
+        "required_completed_objectives": [
+          "main_unova_dragon_concord"
+        ],
+        "activation_event": "activate_main_unova_united_regions",
+        "activation_type": "story_event",
+        "start_location_key": "unova_nacrene_forum",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "unova_united_regions_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_kalos_lumiose_pact",
+      "region": "kalos",
+      "title_es": "El pacto de Luminalia",
+      "description_es": "Concluye la investigación de la megaenergía y establece un acuerdo para proteger a los Pokémon y las ciudades.",
+      "prerequisites": [
+        "main_kalos_life_balance"
+      ],
+      "completion_event": "kalos_lumiose_pact_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_life_balance",
+        "required_completed_objectives": [
+          "main_kalos_life_balance"
+        ],
+        "activation_event": "activate_main_kalos_lumiose_pact",
+        "activation_type": "story_event",
+        "start_location_key": "kalos_lumiose_power_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "kalos_lumiose_pact_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_alola_final_ohana",
+      "region": "alola",
+      "title_es": "El gran vínculo de Alola",
+      "description_es": "Completa la última prueba colectiva, reúne a las cuatro islas y prepara el torneo de campeones.",
+      "prerequisites": [
+        "main_alola_guardian_council"
+      ],
+      "completion_event": "alola_final_ohana_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_guardian_council",
+        "required_completed_objectives": [
+          "main_alola_guardian_council"
+        ],
+        "activation_event": "activate_main_alola_final_ohana",
+        "activation_type": "story_event",
+        "start_location_key": "alola_poni_council",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "alola_final_ohana_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     }
   ],
   "side_quests": [
