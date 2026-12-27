@@ -94,3 +94,11 @@ Se añadió `tools/simulate_kanto_locality.py` y seis pruebas para simular la se
 La ejecución CI `52055873339` completó correctamente con 144 pruebas. El log confirma tanto `Kanto Pallet Town event plan: OK` como `Kanto event-state simulation: OK`. La simulación es JSON/Python, no persistencia dentro de una ROM.
 
 Se amplió `docs/KANTO-ISOLATED-EVENT-STATE.md` con la auditoría del sistema SaveBlock3 del upstream fijado: fragmentos de 116 bytes, máximo estructural de 1.624 bytes y aserción de tamaño en compilación. El espacio libre real sigue sin medirse con la configuración final; no se ha cambiado todavía el formato de guardado del motor.
+
+## Contenido original de la primera escena Kanto (2026-12-27)
+
+Se añadió `data/regions/kanto-pallet-town-scene.json` con personajes originales (Profesor Lirio y Nilo), diálogos originales en español, selección de los tres iniciales de Kanto, reglas de diseño para el primer combate rival y requisitos de mapa/NPC/warps. Se añadió `tools/validate_kanto_pallet_town_scene.py`, pruebas unitarias y un paso de CI. El contenido permanece `design_only`; no se han implementado NPC, combate ni mapa en el motor.
+
+## Auditoría automatizada de rutas IV/EV (2026-12-27)
+
+Se añadió `tools/audit_iv_ev_writers.py` para inventariar sitios probables de escritura y creación de IV/EV en `src/` e `include/` del upstream fijado. El workflow de compilación upstream ejecuta el inventario antes de compilar. Tiene pruebas con archivos de ejemplo. La auditoría requiere revisión manual y no demuestra cobertura exhaustiva ni aplica cambios al motor.
