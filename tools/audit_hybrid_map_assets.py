@@ -60,8 +60,8 @@ def audit(root: Path) -> dict[str, Any]:
                 "layout_id": layout_id,
                 "layout_version": layout_version,
                 "layout_found": layout is not None,
-                "border_found": bool(layout and (root / layout.get("border_filepath", "")).is_file()),
-                "blockdata_found": bool(layout and (root / layout.get("blockdata_filepath", "")).is_file()),
+                "border_found": bool(layout and layout.get("border_filepath") and (root / layout["border_filepath"]).is_file()),
+                "blockdata_found": bool(layout and layout.get("blockdata_filepath") and (root / layout["blockdata_filepath"]).is_file()),
                 "connections": [x.get("map") for x in (data.get("connections") or []) if isinstance(x, dict) and x.get("map")],
                 "warp_destinations": [x.get("dest_map") for x in (data.get("warp_events") or []) if isinstance(x, dict) and x.get("dest_map")],
             })
