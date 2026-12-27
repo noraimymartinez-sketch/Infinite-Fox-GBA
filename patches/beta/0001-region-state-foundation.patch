@@ -114,7 +114,7 @@ index 7fc7e41..3333333 100644
  #include "menu.h"
  #include "list_menu.h"
  #include "mystery_event_menu.h"
-@@ -438,6 +439,7 @@ static u32 InitMainMenu(bool8 returningFromOptionsMenu)
+@@ -438,4 +439,5 @@ static u32 InitMainMenu(bool8 returningFromOptionsMenu)
  {
 +    InfiniteRegions_Init();
      SetVBlankCallback(NULL);
