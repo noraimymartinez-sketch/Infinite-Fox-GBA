@@ -36,4 +36,4 @@ The script verifies the base ROM digest and upstream commit, checks and applies 
 
 ## Current integration blocker
 
-The experimental FRLG hybrid is blocked by 96 collisions between FRLG and Emerald variable IDs. Do not import all FRLG scripts or create aliases blindly. The first beta uses Emerald as its foundation. The first isolated regional-state module is in place; next it needs compile verification, save-block persistence, and a small in-game route/event that exercises region unlock and switching. Do not import all FRLG scripts or create aliases blindly.
+The experimental FRLG hybrid is blocked by 96 collisions between FRLG and Emerald variable IDs. Do not import all FRLG scripts or create aliases blindly. The beta uses Emerald as its foundation. SaveBlock3 persistence and the guarded warp-preparation hook are now authored; compile and emulator save/load verification remain required. Next, add a Kanto map blockout with original scripts and attach the new trainers to map objects. Do not import all FRLG scripts or create aliases blindly.
