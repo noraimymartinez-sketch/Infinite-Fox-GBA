@@ -41,6 +41,13 @@ def validate(data,archetypes):
      if sum(vals)>756 or sum(1 for x in vals if x)>3:errors.append(f"{p}: EV spread exceeds project limits")
     if not m.get("held_item"):errors.append(f"{p}: missing held_item")
     if not m.get("ability_source"):errors.append(f"{p}: missing ability source")
+    if m.get("battle_form"):
+     mega_items={"mega_gardevoir":"gardevoirite","mega_charizard_y":"charizardite_y","mega_scizor":"scizorite","mega_metagross":"metagrossite","mega_lucario":"lucarionite","mega_diancie":"diancite"}
+     form=m["battle_form"].get("form_key")
+     if form not in mega_items or m.get("held_item")!=mega_items.get(form):errors.append(f"{p}: Mega form and Mega Stone must match")
+    if m.get("z_move_access"):
+     z_items={"decidueye":"decidium_z","mimikyu":"mimikium_z","tapu_koko":"tapunium_z","kommo_o":"kommonium_z","incineroar":"incinium_z","lycanroc_dusk":"lycanium_z","pokemon_zekrom":"dragonium_z","pokemon_lunala":"lunalium_z"}
+     if m.get("held_item")!=z_items.get(species):errors.append(f"{p}: Z-Crystal must match its compatible user")
  if found!=expected:errors.append(f"team coverage mismatch: {len(found)} teams for {len(expected)} archetypes")
  return errors
 def main():
