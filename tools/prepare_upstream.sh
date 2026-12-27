@@ -19,11 +19,8 @@ if [ -e "$DESTINATION" ]; then
   exit 1
 fi
 
-mkdir -p "$DESTINATION"
-git -C "$DESTINATION" init
-git -C "$DESTINATION" remote add origin "$UPSTREAM_URL"
-git -C "$DESTINATION" fetch --no-tags --depth=1 origin "$PINNED_COMMIT"
-git -C "$DESTINATION" checkout --detach FETCH_HEAD
+git clone --no-checkout "$UPSTREAM_URL" "$DESTINATION"
+git -C "$DESTINATION" checkout --detach "$PINNED_COMMIT"
 ACTUAL="$(git -C "$DESTINATION" rev-parse HEAD)"
 if [ "$ACTUAL" != "$PINNED_COMMIT" ]; then
   echo "ERROR: Retrieved upstream revision does not match the pin." >&2
