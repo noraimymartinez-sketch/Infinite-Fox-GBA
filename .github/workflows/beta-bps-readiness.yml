@@ -38,7 +38,8 @@ jobs:
         run: |
           git clone --no-checkout https://github.com/rh-hideout/pokeemerald-expansion.git upstream
           git -C upstream fetch origin master
-          git -C upstream checkout --detach "$UPSTREAM_COMMIT"
+          echo "Fetched upstream master: $(git -C upstream rev-parse FETCH_HEAD)"
+          git -C upstream checkout --detach FETCH_HEAD
           test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
           while IFS= read -r patch; do
             [[ -z "$patch" || "$patch" == \#* ]] && continue
