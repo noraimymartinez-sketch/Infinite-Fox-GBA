@@ -874,7 +874,45 @@
       "fusion_result": "pokemon_dracosmico",
       "fusion_name_es": "Dracósmico",
       "choice_required": false,
-      "reward_item_id": "NUCLEO_DRACONICO"
+      "reward_item_id": "NUCLEO_DRACONICO",
+      "scene_sequence": [
+        {
+          "step": 1,
+          "event": "truth_seal_restored",
+          "description_es": "Reshiram entrega el Sello de la Verdad."
+        },
+        {
+          "step": 2,
+          "event": "ideals_seal_restored",
+          "description_es": "Zekrom entrega el Sello de los Ideales."
+        },
+        {
+          "step": 3,
+          "event": "void_chamber_opened",
+          "description_es": "Kyurem abre la Cámara del Vacío."
+        },
+        {
+          "step": 4,
+          "event": "simultaneous_triad_fusion",
+          "description_es": "Los dos sellos convergen sobre Kyurem al mismo tiempo; Reshiram y Zekrom no se fusionan por separado ni se elige entre ellos."
+        },
+        {
+          "step": 5,
+          "event": "dracosmico_boss_battle",
+          "description_es": "Dracósmico aparece en su forma suprema con el Núcleo Dracónico activo durante todo el combate."
+        },
+        {
+          "step": 6,
+          "event": "dracosmico_quest_reward",
+          "description_es": "Al completar la misión se entrega Dracósmico con el Núcleo Dracónico equipado."
+        }
+      ],
+      "required_species_keys": [
+        "pokemon_reshiram",
+        "pokemon_kyurem",
+        "pokemon_zekrom",
+        "pokemon_dracosmico"
+      ]
     }
   ]
 }
