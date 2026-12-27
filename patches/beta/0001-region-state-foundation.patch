@@ -1,0 +1,122 @@
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+new file mode 100644
+index 0000000..1111111
+--- /dev/null
++++ b/include/infinite_regions/region_state.h
+@@ -0,0 +1,31 @@
++#ifndef GUARD_INFINITE_REGIONS_REGION_STATE_H
++#define GUARD_INFINITE_REGIONS_REGION_STATE_H
++
++enum InfiniteRegionsRegion
++{
++    INFINITE_REGIONS_REGION_KANTO,
++    INFINITE_REGIONS_REGION_JOHTO,
++    INFINITE_REGIONS_REGION_HOENN,
++    INFINITE_REGIONS_REGION_SEVII,
++    INFINITE_REGIONS_REGION_SINNOH,
++    INFINITE_REGIONS_REGION_UNOVA,
++    INFINITE_REGIONS_REGION_KALOS,
++    INFINITE_REGIONS_REGION_ALOLA,
++    INFINITE_REGIONS_REGION_COUNT
++};
++
++void InfiniteRegions_Init(void);
++bool8 InfiniteRegions_IsRegionValid(u8 region);
++bool8 InfiniteRegions_IsRegionUnlocked(u8 region);
++bool8 InfiniteRegions_UnlockRegion(u8 region);
++bool8 InfiniteRegions_SetCurrentRegion(u8 region);
++u8 InfiniteRegions_GetCurrentRegion(void);
++u8 InfiniteRegions_GetUnlockedRegionMask(void);
++
++#endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
+diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
+new file mode 100644
+index 0000000..2222222
+--- /dev/null
++++ b/src/infinite_regions/region_state.c
+@@ -0,0 +1,73 @@
++#include "global.h"
++#include "infinite_regions/region_state.h"
++
++// This first beta keeps region progression in runtime memory only.
++// A later save-format milestone will move these fields into a versioned save block.
++EWRAM_DATA static u8 sCurrentRegion = INFINITE_REGIONS_REGION_KANTO;
++EWRAM_DATA static u8 sUnlockedRegionMask = (1 << INFINITE_REGIONS_REGION_KANTO);
++EWRAM_DATA static bool8 sInitialized = FALSE;
++
++void InfiniteRegions_Init(void)
++{
++    if (sInitialized)
++        return;
++
++    sCurrentRegion = INFINITE_REGIONS_REGION_KANTO;
++    sUnlockedRegionMask = (1 << INFINITE_REGIONS_REGION_KANTO);
++    sInitialized = TRUE;
++}
++
++bool8 InfiniteRegions_IsRegionValid(u8 region)
++{
++    return region < INFINITE_REGIONS_REGION_COUNT;
++}
++
++bool8 InfiniteRegions_IsRegionUnlocked(u8 region)
++{
++    InfiniteRegions_Init();
++
++    if (!InfiniteRegions_IsRegionValid(region))
++        return FALSE;
++
++    return (sUnlockedRegionMask & (1 << region)) != 0;
++}
++
++bool8 InfiniteRegions_UnlockRegion(u8 region)
++{
++    InfiniteRegions_Init();
++
++    if (!InfiniteRegions_IsRegionValid(region))
++        return FALSE;
++
++    sUnlockedRegionMask |= (1 << region);
++    return TRUE;
++}
++
++bool8 InfiniteRegions_SetCurrentRegion(u8 region)
++{
++    InfiniteRegions_Init();
++
++    if (!InfiniteRegions_IsRegionUnlocked(region))
++        return FALSE;
++
++    sCurrentRegion = region;
++    return TRUE;
++}
++
++u8 InfiniteRegions_GetCurrentRegion(void)
++{
++    InfiniteRegions_Init();
++    return sCurrentRegion;
++}
++
++u8 InfiniteRegions_GetUnlockedRegionMask(void)
++{
++    InfiniteRegions_Init();
++    return sUnlockedRegionMask;
++}
+diff --git a/src/main_menu.c b/src/main_menu.c
+index 7fc7e41..3333333 100644
+--- a/src/main_menu.c
++++ b/src/main_menu.c
+@@ -31,6 +31,7 @@
+ #include "link.h"
+ #include "main.h"
+ #include "main_menu.h"
++#include "infinite_regions/region_state.h"
+ #include "menu.h"
+ #include "list_menu.h"
+ #include "mystery_event_menu.h"
+@@ -438,6 +439,7 @@ static u32 InitMainMenu(bool8 returningFromOptionsMenu)
+ {
++    InfiniteRegions_Init();
+     SetVBlankCallback(NULL);
+ 
+     SetGpuReg(REG_OFFSET_DISPCNT, 0);
