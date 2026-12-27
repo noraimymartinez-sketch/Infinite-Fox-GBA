@@ -7,6 +7,7 @@ on:
       - "data/pokedex/species.json"
       - "data/systems/battle_mechanics.json"
       - "data/visuals/regional-mega-assets.json"
+      - "data/trainers/trainer-archetypes.json"
       - "data/visuals/battle-sprite-animation-spec.json"
       - "data/visuals/trainer-and-character-graphics-spec.json"
       - "tools/validate_sprite_asset_manifest.py"
@@ -16,6 +17,10 @@ on:
       - "tools/build_sprite_contact_sheet.py"
       - "tools/build_sprite_art_review.py"
       - "tools/validate_generated_sprite_pack.py"
+      - "tools/build_sprite_motion_studies.py"
+      - "tools/generate_character_sprite_concepts.py"
+      - "tools/validate_visual_concept_artifacts.py"
+      - "tools/build_character_and_motion_contact_sheets.py"
       - ".github/workflows/generate-concept-sprites.yml"
   workflow_dispatch:
 
@@ -46,10 +51,33 @@ jobs:
         run: python tools/validate_battle_sprite_animation_spec.py
       - name: Validate complete sprite pack
         run: python tools/validate_generated_sprite_pack.py --root build/concept-sprites
+      - name: Generate provisional motion studies for all creature sprites
+        run: python tools/build_sprite_motion_studies.py --source build/concept-sprites --output build/animation-concepts
+      - name: Generate trainer and protagonist sprite concepts
+        run: python tools/generate_character_sprite_concepts.py --output build/character-concepts
+      - name: Build character and animation contact sheets
+        run: python tools/build_character_and_motion_contact_sheets.py
+      - name: Validate motion studies and character concepts
+        run: python tools/validate_visual_concept_artifacts.py
       - name: Upload generated sprite pack
         uses: actions/upload-artifact@v4
         with:
           name: infinite-regions-concept-sprites
           path: build/concept-sprites/
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload provisional animation motion studies
+        uses: actions/upload-artifact@v4
+        with:
+          name: infinite-regions-animation-motion-studies
+          path: build/animation-concepts/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Upload trainer and protagonist concepts
+        uses: actions/upload-artifact@v4
+        with:
+          name: infinite-regions-character-concepts
+          path: build/character-concepts/
           if-no-files-found: error
           retention-days: 30
