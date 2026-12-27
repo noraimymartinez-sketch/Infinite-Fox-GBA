@@ -5,8 +5,8 @@
   "upstream": {
     "repository": "rh-hideout/pokeemerald-expansion",
     "pinned_commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103",
-    "status": "pin_requires_local_git_verification",
-    "note_es": "El identificador configurado en los scripts del proyecto no pudo verificarse mediante el endpoint de commits durante esta revisión. No se cambia automáticamente para evitar compilar contra una revisión distinta."
+    "status": "verified_by_upstream_source_audit",
+    "note_es": "La revisión fijada se verifica en CI: el workflow comprueba que el checkout de master coincide con el SHA fijado antes de auditar los puntos de extensión."
   },
   "global_status": "planning_only_no_engine_source_in_project",
   "integration_points": [
@@ -83,7 +83,7 @@
   ],
   "content_counts": {
     "new_mega_forms": 30,
-    "regional_forms": 20,
+    "regional_forms": 30,
     "convergent_forms": 20,
     "original_project_species": 20
   },
@@ -898,6 +898,66 @@
       "form_key": "rockruff_alola_convergent_ir",
       "species_key": "pokemon_basalup",
       "form_kind": "convergent",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "raichu_kanto_storm",
+      "species_key": "raichu",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "growlithe_johto_ash",
+      "species_key": "growlithe",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "vulpix_hoenn_rainforest",
+      "species_key": "vulpix",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "corsola_sevii_sunlit",
+      "species_key": "corsola",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "magnemite_kanto_industrial",
+      "species_key": "magnemite",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "phanpy_johto_highland",
+      "species_key": "phanpy",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "slugma_hoenn_volcanic",
+      "species_key": "slugma",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "noctowl_johto_dusk",
+      "species_key": "noctowl",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "shinx_sevii_tropic",
+      "species_key": "shinx",
+      "form_kind": "regional",
+      "engine_status": "not_integrated"
+    },
+    {
+      "form_key": "lapras_sevii_glacier",
+      "species_key": "lapras",
+      "form_kind": "regional",
       "engine_status": "not_integrated"
     }
   ],
