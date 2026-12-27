@@ -53,6 +53,10 @@ jobs:
         run: python tools/validate_form_engine_bindings.py
       - name: Test form-to-engine binding manifest
         run: python -m unittest discover -s tests -p 'test_form_engine_bindings.py' -v
+      - name: Check generated custom species C enum proposal
+        run: python tools/render_custom_species_enum.py --check
+      - name: Test custom species C enum proposal renderer
+        run: python -m unittest discover -s tests -p 'test_render_custom_species_enum.py' -v
       - name: Validate engine integration map
         run: python tools/validate_engine_integration_map.py
       - name: Test engine integration map
