@@ -25,7 +25,7 @@ def render(data):
   name=e["name_es"].replace("\\","\\\\").replace('"','\\"')
   desc=e["description_es"].replace("\\","\\\\").replace('"','\\"')
   info.extend([f"    [{e['symbol']}] =","    {",f'        .name = _("{name}"),',f'        .description = COMPOUND_STRING("{desc}"),',f"        .aiRating = {e['ai_rating_proposal']},","    },",""])
- return "\\n".join(enum)+"\\n","\\n".join(info).rstrip()+"\\n"
+ return "\n".join(enum)+"\n","\n".join(info).rstrip()+"\n"
 def main():
  p=argparse.ArgumentParser(description=__doc__); p.add_argument("--write",action="store_true"); p.add_argument("--check",action="store_true"); a=p.parse_args()
  data=json.loads(MANIFEST.read_text(encoding="utf-8")); enum,info=render(data)
@@ -33,5 +33,5 @@ def main():
   if a.write: path.write_text(content,encoding="utf-8")
   elif a.check and (not path.exists() or path.read_text(encoding="utf-8")!=content): raise SystemExit(f"{path.name} is stale; regenerate with --write")
  if a.write or a.check: print(f"Validated {len(data['entries'])} ability IDs and AbilityInfo proposals; handlers remain unimplemented.")
- else: print(enum+"\\n"+info,end="")
+ else: print(enum+"\n"+info,end="")
 if __name__=="__main__": main()
