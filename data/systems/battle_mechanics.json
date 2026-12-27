@@ -620,6 +620,42 @@
       "content_pack": "original",
       "mega_stone": "HORIZONITE",
       "design_note_es": "Mega forma original opcional para legendario regional de misión."
+    },
+    {
+      "form_id": "mega_magearna_original_color",
+      "species_id": "MAGEARNA",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "official",
+      "source_game": "Pokemon Legends: Z-A",
+      "content_pack": "Mega Dimension",
+      "mega_stone": "MAGEARNITE_ORIGINAL",
+      "display_name": "Mega Magearna (Original Color)",
+      "design_note_es": "Variante cromática oficial listada por Mega Dimension; requiere revisar cómo se representa el color alternativo en el motor."
+    },
+    {
+      "form_id": "mega_tatsugiri_droopy",
+      "species_id": "TATSUGIRI",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "official",
+      "source_game": "Pokemon Legends: Z-A",
+      "content_pack": "Mega Dimension",
+      "mega_stone": "TATSUGIRINITE",
+      "display_name": "Mega Tatsugiri (Droopy Form)",
+      "design_note_es": "Variante de forma oficial; compartir datos comunes de mega y conservar la forma base Droopy."
+    },
+    {
+      "form_id": "mega_tatsugiri_stretchy",
+      "species_id": "TATSUGIRI",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "official",
+      "source_game": "Pokemon Legends: Z-A",
+      "content_pack": "Mega Dimension",
+      "mega_stone": "TATSUGIRINITE",
+      "display_name": "Mega Tatsugiri (Stretchy Form)",
+      "design_note_es": "Variante de forma oficial; compartir datos comunes de mega y conservar la forma base Stretchy."
     }
   ],
   "regional_unlocks": [
@@ -658,13 +694,14 @@
   ],
   "mega_registry_metadata": {
     "official_legends_za_base_forms": 26,
-    "official_mega_dimension_forms": 18,
+    "official_mega_dimension_forms": 21,
     "project_original_forms": 3,
     "notes_es": [
       "Las formas oficiales se registran para adaptación con su identidad de Legends: Z-A; el listado no incluye sprites, código o recursos extraídos del juego.",
       "Mega Raichu X/Y, Absol Z, Garchomp Z y Lucario Z se mantienen como formas diferenciadas.",
       "Tatsugiri conserva un identificador de forma de referencia; las variantes Curly, Droopy y Stretchy requieren confirmar si el motor las representa como formas separadas.",
-      "La compatibilidad con Pokémon Emerald exige crear datos de forma, piedras, estadísticas, habilidades, gráficos y rutinas de batalla compatibles; este registro por sí solo no las implementa."
+      "La compatibilidad con Pokémon Emerald exige crear datos de forma, piedras, estadísticas, habilidades, gráficos y rutinas de batalla compatibles; este registro por sí solo no las implementa.",
+      "Mega Magearna (Original Color) y las formas Droopy/Stretchy de Mega Tatsugiri se registran separadas de sus variantes para no perder identidad de forma."
     ]
   }
 }
