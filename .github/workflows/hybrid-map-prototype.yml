@@ -1,21 +1,14 @@
-name: Experimental hybrid map build
+name: Hybrid map variable audit
 
 on:
   workflow_dispatch:
   push:
     paths:
       - ".github/workflows/hybrid-map-prototype.yml"
+      - "tools/audit_hybrid_variables.py"
+      - "tests/test_hybrid_variables.py"
       - "tools/audit_hybrid_map_assets.py"
-      - "tools/prepare_hybrid_mapjson.py"
-      - "tools/prepare_hybrid_script_includes.py"
-      - "tools/prepare_hybrid_tileset_includes.py"
-      - "tests/test_hybrid_tileset_includes.py"
-      - "tests/test_hybrid_script_includes.py"
-      - "tools/prepare_frgl_hidden_items.py"
-      - "tools/audit_hybrid_variable_namespace.py"
-      - "tests/test_hybrid_variable_namespace.py"
-      - "tests/test_prepare_frgl_hidden_items.py"
-      - "docs/MAP-INTEGRATION-PLAN.md"
+      - "docs/HYBRID-VARIABLE-ARCHITECTURE.md"
 
 permissions:
   contents: read
@@ -25,16 +18,12 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-hybrid-prototype:
+  audit-hybrid:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 30
     steps:
       - name: Check out project tools
         uses: actions/checkout@v4
-      - name: Install upstream build dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y build-essential binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi git libpng-dev python3
       - name: Clone pinned upstream source
         env:
           UPSTREAM_COMMIT: 2821e2c716f1052d1b58e3b8180cd43a30b8b103
@@ -44,24 +33,11 @@ jobs:
           test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
       - name: Run project tooling tests
         run: python -m unittest discover -s tests -v
-      - name: Audit upstream map assets
+      - name: Audit Kanto and Hoenn map assets
         run: python tools/audit_hybrid_map_assets.py --root upstream --json
-      - name: Apply guarded hybrid mapjson patch
-        run: python tools/prepare_hybrid_mapjson.py --root upstream --apply
-      - name: Include FRLG map scripts in hybrid build
-        run: python tools/prepare_hybrid_script_includes.py --root upstream --apply
-      - name: Include FRLG tileset tables and graphics in hybrid build
-        run: python tools/prepare_hybrid_tileset_includes.py --root upstream --apply
-      - name: Omit incompatible FRLG hidden-item events for compile isolation
-        run: python tools/prepare_frgl_hidden_items.py --root upstream --apply
-      - name: Audit FRLG variables against Emerald namespace
-        run: python tools/audit_hybrid_variable_namespace.py --root upstream --json
-      - name: Compile experimental Emerald plus FRLG map tables
-        run: make -C upstream MAP_VERSION=hybrid -j2
-      - name: Verify experimental output
+      - name: Audit Emerald and FRLG variable namespace
+        run: python tools/audit_hybrid_variables.py --root upstream --json
+      - name: Record compile gate
         run: |
-          test -s upstream/pokeemerald.gba
-          sha256sum upstream/pokeemerald.gba
-          echo "Experimental hybrid map-table build completed; gameplay is not yet validated."
-          echo "FRLG hidden-item events were omitted in this compile-isolation prototype."
-          echo "No ROM artifact is uploaded."
+          echo "The hybrid compile is intentionally gated until FRLG story variables have a collision-free storage design."
+          echo "This workflow performs static audits only; it does not produce a ROM."
