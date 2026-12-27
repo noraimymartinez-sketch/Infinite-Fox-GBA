@@ -1,0 +1,661 @@
+{
+  "schema_version": 1,
+  "display_name_es": "Guía de sprites y animaciones de despertares legendarios",
+  "implementation_status": "asset_specification_only",
+  "gba_sprite_profile": {
+    "format": "4bpp_indexed",
+    "front_sprite_canvas_px": [
+      64,
+      64
+    ],
+    "back_sprite_canvas_px": [
+      64,
+      64
+    ],
+    "palette_colors_including_transparency": 16,
+    "transparent_index": 0,
+    "tileset_alignment_px": 8,
+    "notes_es": "Especificación de producción; todavía no contiene PNG, paletas ni datos comprimidos listos para insertar en la ROM."
+  },
+  "assets": [
+    {
+      "form_key": "awakening_regigigas",
+      "visual_asset_key": "regigigas_titanic",
+      "species_key": "regigigas",
+      "front_sprite": {
+        "path": "graphics/pokemon/regigigas_titanic/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/regigigas_titanic/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/regigigas_titanic/palette.pal",
+      "animation_set_key": "anim_awakening_regigigas"
+    },
+    {
+      "form_key": "awakening_solgaleo",
+      "visual_asset_key": "solgaleo_solar_crown",
+      "species_key": "solgaleo",
+      "front_sprite": {
+        "path": "graphics/pokemon/solgaleo_solar_crown/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/solgaleo_solar_crown/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/solgaleo_solar_crown/palette.pal",
+      "animation_set_key": "anim_awakening_solgaleo"
+    },
+    {
+      "form_key": "awakening_lunala",
+      "visual_asset_key": "lunala_lunar_eclipse",
+      "species_key": "lunala",
+      "front_sprite": {
+        "path": "graphics/pokemon/lunala_lunar_eclipse/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/lunala_lunar_eclipse/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/lunala_lunar_eclipse/palette.pal",
+      "animation_set_key": "anim_awakening_lunala"
+    },
+    {
+      "form_key": "awakening_xerneas",
+      "visual_asset_key": "xerneas_tree_of_life",
+      "species_key": "xerneas",
+      "front_sprite": {
+        "path": "graphics/pokemon/xerneas_tree_of_life/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/xerneas_tree_of_life/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/xerneas_tree_of_life/palette.pal",
+      "animation_set_key": "anim_awakening_xerneas"
+    },
+    {
+      "form_key": "awakening_yveltal",
+      "visual_asset_key": "yveltal_dusk_wing",
+      "species_key": "yveltal",
+      "front_sprite": {
+        "path": "graphics/pokemon/yveltal_dusk_wing/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/yveltal_dusk_wing/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/yveltal_dusk_wing/palette.pal",
+      "animation_set_key": "anim_awakening_yveltal"
+    },
+    {
+      "form_key": "awakening_cresselia",
+      "visual_asset_key": "cresselia_astral_dream",
+      "species_key": "cresselia",
+      "front_sprite": {
+        "path": "graphics/pokemon/cresselia_astral_dream/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/cresselia_astral_dream/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/cresselia_astral_dream/palette.pal",
+      "animation_set_key": "anim_awakening_cresselia"
+    },
+    {
+      "form_key": "awakening_dracosmico",
+      "visual_asset_key": "dracosmico_supreme",
+      "species_key": "dracosmico",
+      "front_sprite": {
+        "path": "graphics/pokemon/dracosmico_supreme/front.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "back_sprite": {
+        "path": "graphics/pokemon/dracosmico_supreme/back.png",
+        "canvas_px": [
+          64,
+          64
+        ]
+      },
+      "palette_path": "graphics/pokemon/dracosmico_supreme/palette.pal",
+      "animation_set_key": "anim_awakening_dracosmico"
+    }
+  ],
+  "animation_sets": [
+    {
+      "animation_set_key": "anim_awakening_regigigas",
+      "form_key": "awakening_regigigas",
+      "sequences": [
+        {
+          "id": "awakening_intro",
+          "frames": [
+            {
+              "frame": "aura_gather",
+              "duration_ms": 180
+            },
+            {
+              "frame": "silhouette_flash",
+              "duration_ms": 100
+            },
+            {
+              "frame": "full_reveal",
+              "duration_ms": 260
+            }
+          ]
+        },
+        {
+          "id": "idle",
+          "frames": [
+            {
+              "frame": "idle_a",
+              "duration_ms": 420
+            },
+            {
+              "frame": "idle_b",
+              "duration_ms": 420
+            }
+          ]
+        },
+        {
+          "id": "signature_attack",
+          "frames": [
+            {
+              "frame": "windup",
+              "duration_ms": 120
+            },
+            {
+              "frame": "energy_charge",
+              "duration_ms": 180
+            },
+            {
+              "frame": "release",
+              "duration_ms": 120
+            },
+            {
+              "frame": "impact",
+              "duration_ms": 180
+            }
+          ]
+        },
+        {
+          "id": "return_to_base",
+          "frames": [
+            {
+              "frame": "aura_collapse",
+              "duration_ms": 180
+            },
+            {
+              "frame": "base_form_reveal",
+              "duration_ms": 220
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "animation_set_key": "anim_awakening_solgaleo",
+      "form_key": "awakening_solgaleo",
+      "sequences": [
+        {
+          "id": "awakening_intro",
+          "frames": [
+            {
+              "frame": "aura_gather",
+              "duration_ms": 180
+            },
+            {
+              "frame": "silhouette_flash",
+              "duration_ms": 100
+            },
+            {
+              "frame": "full_reveal",
+              "duration_ms": 260
+            }
+          ]
+        },
+        {
+          "id": "idle",
+          "frames": [
+            {
+              "frame": "idle_a",
+              "duration_ms": 420
+            },
+            {
+              "frame": "idle_b",
+              "duration_ms": 420
+            }
+          ]
+        },
+        {
+          "id": "signature_attack",
+          "frames": [
+            {
+              "frame": "windup",
+              "duration_ms": 120
+            },
+            {
+              "frame": "energy_charge",
+              "duration_ms": 180
+            },
+            {
+              "frame": "release",
+              "duration_ms": 120
+            },
+            {
+              "frame": "impact",
+              "duration_ms": 180
+            }
+          ]
+        },
+        {
+          "id": "return_to_base",
+          "frames": [
+            {
+              "frame": "aura_collapse",
+              "duration_ms": 180
+            },
+            {
+              "frame": "base_form_reveal",
+              "duration_ms": 220
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "animation_set_key": "anim_awakening_lunala",
+      "form_key": "awakening_lunala",
+      "sequences": [
+        {
+          "id": "awakening_intro",
+          "frames": [
+            {
+              "frame": "aura_gather",
+              "duration_ms": 180
+            },
+            {
+              "frame": "silhouette_flash",
+              "duration_ms": 100
+            },
+            {
+              "frame": "full_reveal",
+              "duration_ms": 260
+            }
+          ]
+        },
+        {
+          "id": "idle",
+          "frames": [
+            {
+              "frame": "idle_a",
+              "duration_ms": 420
+            },
+            {
+              "frame": "idle_b",
+              "duration_ms": 420
+            }
+          ]
+        },
+        {
+          "id": "signature_attack",
+          "frames": [
+            {
+              "frame": "windup",
+              "duration_ms": 120
+            },
+            {
+              "frame": "energy_charge",
+              "duration_ms": 180
+            },
+            {
+              "frame": "release",
+              "duration_ms": 120
+            },
+            {
+              "frame": "impact",
+              "duration_ms": 180
+            }
+          ]
+        },
+        {
+          "id": "return_to_base",
+          "frames": [
+            {
+              "frame": "aura_collapse",
+              "duration_ms": 180
+            },
+            {
+              "frame": "base_form_reveal",
+              "duration_ms": 220
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "animation_set_key": "anim_awakening_xerneas",
+      "form_key": "awakening_xerneas",
+      "sequences": [
+        {
+          "id": "awakening_intro",
+          "frames": [
+            {
+              "frame": "aura_gather",
+              "duration_ms": 180
+            },
+            {
+              "frame": "silhouette_flash",
+              "duration_ms": 100
+            },
+            {
+              "frame": "full_reveal",
+              "duration_ms": 260
+            }
+          ]
+        },
+        {
+          "id": "idle",
+          "frames": [
+            {
+              "frame": "idle_a",
+              "duration_ms": 420
+            },
+            {
+              "frame": "idle_b",
+              "duration_ms": 420
+            }
+          ]
+        },
+        {
+          "id": "signature_attack",
+          "frames": [
+            {
+              "frame": "windup",
+              "duration_ms": 120
+            },
+            {
+              "frame": "energy_charge",
+              "duration_ms": 180
+            },
+            {
+              "frame": "release",
+              "duration_ms": 120
+            },
+            {
+              "frame": "impact",
+              "duration_ms": 180
+            }
+          ]
+        },
+        {
+          "id": "return_to_base",
+          "frames": [
+            {
+              "frame": "aura_collapse",
+              "duration_ms": 180
+            },
+            {
+              "frame": "base_form_reveal",
+              "duration_ms": 220
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "animation_set_key": "anim_awakening_yveltal",
+      "form_key": "awakening_yveltal",
+      "sequences": [
+        {
+          "id": "awakening_intro",
+          "frames": [
+            {
+              "frame": "aura_gather",
+              "duration_ms": 180
+            },
+            {
+              "frame": "silhouette_flash",
+              "duration_ms": 100
+            },
+            {
+              "frame": "full_reveal",
+              "duration_ms": 260
+            }
+          ]
+        },
+        {
+          "id": "idle",
+          "frames": [
+            {
+              "frame": "idle_a",
+              "duration_ms": 420
+            },
+            {
+              "frame": "idle_b",
+              "duration_ms": 420
+            }
+          ]
+        },
+        {
+          "id": "signature_attack",
+          "frames": [
+            {
+              "frame": "windup",
+              "duration_ms": 120
+            },
+            {
+              "frame": "energy_charge",
+              "duration_ms": 180
+            },
+            {
+              "frame": "release",
+              "duration_ms": 120
+            },
+            {
+              "frame": "impact",
+              "duration_ms": 180
+            }
+          ]
+        },
+        {
+          "id": "return_to_base",
+          "frames": [
+            {
+              "frame": "aura_collapse",
+              "duration_ms": 180
+            },
+            {
+              "frame": "base_form_reveal",
+              "duration_ms": 220
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "animation_set_key": "anim_awakening_cresselia",
+      "form_key": "awakening_cresselia",
+      "sequences": [
+        {
+          "id": "awakening_intro",
+          "frames": [
+            {
+              "frame": "aura_gather",
+              "duration_ms": 180
+            },
+            {
+              "frame": "silhouette_flash",
+              "duration_ms": 100
+            },
+            {
+              "frame": "full_reveal",
+              "duration_ms": 260
+            }
+          ]
+        },
+        {
+          "id": "idle",
+          "frames": [
+            {
+              "frame": "idle_a",
+              "duration_ms": 420
+            },
+            {
+              "frame": "idle_b",
+              "duration_ms": 420
+            }
+          ]
+        },
+        {
+          "id": "signature_attack",
+          "frames": [
+            {
+              "frame": "windup",
+              "duration_ms": 120
+            },
+            {
+              "frame": "energy_charge",
+              "duration_ms": 180
+            },
+            {
+              "frame": "release",
+              "duration_ms": 120
+            },
+            {
+              "frame": "impact",
+              "duration_ms": 180
+            }
+          ]
+        },
+        {
+          "id": "return_to_base",
+          "frames": [
+            {
+              "frame": "aura_collapse",
+              "duration_ms": 180
+            },
+            {
+              "frame": "base_form_reveal",
+              "duration_ms": 220
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "animation_set_key": "anim_awakening_dracosmico",
+      "form_key": "awakening_dracosmico",
+      "sequences": [
+        {
+          "id": "awakening_intro",
+          "frames": [
+            {
+              "frame": "aura_gather",
+              "duration_ms": 180
+            },
+            {
+              "frame": "silhouette_flash",
+              "duration_ms": 100
+            },
+            {
+              "frame": "full_reveal",
+              "duration_ms": 260
+            }
+          ]
+        },
+        {
+          "id": "idle",
+          "frames": [
+            {
+              "frame": "idle_a",
+              "duration_ms": 420
+            },
+            {
+              "frame": "idle_b",
+              "duration_ms": 420
+            }
+          ]
+        },
+        {
+          "id": "signature_attack",
+          "frames": [
+            {
+              "frame": "windup",
+              "duration_ms": 120
+            },
+            {
+              "frame": "energy_charge",
+              "duration_ms": 180
+            },
+            {
+              "frame": "release",
+              "duration_ms": 120
+            },
+            {
+              "frame": "impact",
+              "duration_ms": 180
+            }
+          ]
+        },
+        {
+          "id": "return_to_base",
+          "frames": [
+            {
+              "frame": "aura_collapse",
+              "duration_ms": 180
+            },
+            {
+              "frame": "base_form_reveal",
+              "duration_ms": 220
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
