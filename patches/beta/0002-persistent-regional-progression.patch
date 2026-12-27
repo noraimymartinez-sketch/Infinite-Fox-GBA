@@ -56,17 +56,25 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 -    sCurrentRegion = INFINITE_REGIONS_REGION_KANTO;
 -    sUnlockedRegionMask = (1 << INFINITE_REGIONS_REGION_KANTO);
 -    sInitialized = TRUE;
-+    // Version zero is an older Emerald save or a newly cleared SaveBlock3.
-+    // Initialize only our appended fields; never clear unrelated Emerald data.
-+    if (gSaveBlock3Ptr->infiniteRegionsMagic != INFINITE_REGIONS_SAVE_MAGIC
-+        || gSaveBlock3Ptr->infiniteRegionsVersion != INFINITE_REGIONS_SAVE_VERSION)
++    // Old Emerald saves have no marker. Initialize only our appended fields;
++    // never clear unrelated Emerald save data.
++    if (gSaveBlock3Ptr->infiniteRegionsMagic != INFINITE_REGIONS_SAVE_MAGIC)
 +    {
 +        gSaveBlock3Ptr->infiniteRegionsMagic = INFINITE_REGIONS_SAVE_MAGIC;
-+        gSaveBlock3Ptr->infiniteRegionsVersion = INFINITE_REGIONS_SAVE_VERSION;
++        gSaveBlock3Ptr->infiniteRegionsVersion = 0;
 +        gSaveBlock3Ptr->infiniteRegionsCurrent = INFINITE_REGIONS_REGION_KANTO;
 +        gSaveBlock3Ptr->infiniteRegionsUnlockedMask = (1 << INFINITE_REGIONS_REGION_KANTO);
 +        memset(gSaveBlock3Ptr->infiniteRegionsEventFlags, 0, sizeof(gSaveBlock3Ptr->infiniteRegionsEventFlags));
-+        return;
++    }
++
++    // Version zero is the first regional-save layout. Future versions are not
++    // destructively reset by an older executable.
++    if (gSaveBlock3Ptr->infiniteRegionsVersion < INFINITE_REGIONS_SAVE_VERSION)
++    {
++        gSaveBlock3Ptr->infiniteRegionsUnlockedMask |= (1 << INFINITE_REGIONS_REGION_KANTO);
++        if (gSaveBlock3Ptr->infiniteRegionsCurrent >= INFINITE_REGIONS_REGION_COUNT)
++            gSaveBlock3Ptr->infiniteRegionsCurrent = INFINITE_REGIONS_REGION_KANTO;
++        gSaveBlock3Ptr->infiniteRegionsVersion = INFINITE_REGIONS_SAVE_VERSION;
 +    }
 +
 +    gSaveBlock3Ptr->infiniteRegionsUnlockedMask &= INFINITE_REGIONS_VALID_MASK;
