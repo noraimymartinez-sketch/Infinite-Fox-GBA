@@ -84,6 +84,126 @@
       "priority": 0,
       "target": "single_opponent",
       "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "memoria_infinita",
+      "name_es": "Memoria Infinita",
+      "type": "psychic",
+      "category": "special",
+      "power": 95,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "pulso_empatico",
+      "name_es": "Pulso Empático",
+      "type": "fairy",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "voluntad_primordial",
+      "name_es": "Voluntad Primordial",
+      "type": "psychic",
+      "category": "physical",
+      "power": 110,
+      "accuracy": 95,
+      "pp": 5,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "juicio_del_origen",
+      "name_es": "Juicio del Origen",
+      "type": "normal",
+      "category": "special",
+      "power": 120,
+      "accuracy": 90,
+      "pp": 5,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "sombra_del_olvido",
+      "name_es": "Sombra del Olvido",
+      "type": "ghost",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "aliento_eon",
+      "name_es": "Aliento Eón",
+      "type": "dragon",
+      "category": "special",
+      "power": 110,
+      "accuracy": 95,
+      "pp": 5,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "fractura_tectonica",
+      "name_es": "Fractura Tectónica",
+      "type": "rock",
+      "category": "physical",
+      "power": 110,
+      "accuracy": 90,
+      "pp": 5,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "destello_astral",
+      "name_es": "Destello Astral",
+      "type": "fairy",
+      "category": "special",
+      "power": 100,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "trueno_eterno",
+      "name_es": "Trueno Eterno",
+      "type": "electric",
+      "category": "special",
+      "power": 110,
+      "accuracy": 95,
+      "pp": 5,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
+    },
+    {
+      "move_id": "prisma_primordial",
+      "name_es": "Prisma Primordial",
+      "type": "normal",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10,
+      "priority": 0,
+      "target": "single_opponent",
+      "effect_key": "legendary_awakening_signature"
     }
   ]
 }
