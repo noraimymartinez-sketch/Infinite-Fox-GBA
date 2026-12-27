@@ -176,6 +176,36 @@
       "repeatable": false
     },
     {
+      "id": "side_hoenn_convergent_legend",
+      "title_es": "La voz del abismo",
+      "region": "hoenn",
+      "location_key": "hoenn_abyssal_cavern",
+      "category": "legendary",
+      "description_es": "Investiga una señal antigua bajo el océano y descubre un Pokémon legendario convergente cuya existencia fue confundida con una leyenda regional.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "decode_abyssal_signal",
+          "description_es": "Descifra la señal que emite la cámara submarina."
+        },
+        {
+          "id": "complete_abyssal_trial",
+          "description_es": "Supera la prueba y demuestra que puedes proteger el santuario."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_legendary_convergent_abyssal",
+          "form_id": "legendary_convergent_abyssal",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
       "id": "side_world_regional_legend",
       "title_es": "El guardián de los tres horizontes",
       "region": "kanto",
