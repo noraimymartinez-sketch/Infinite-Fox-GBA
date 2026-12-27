@@ -189,3 +189,10 @@ Se añadió `tools/validate_gba_visual_assets.py` y pruebas automáticas para in
 Se añadieron 24 zonas de exploración conceptuales (tres por cada una de Kanto, Johto, Hoenn, Islas Sete, Sinnoh, Teselia, Kalos y Alola), 16 conceptos de formas regionales/convergentes y diez relatos opcionales adicionales: Uxie, Mesprit, Azelf, Arceus, Marshadow, Dragonite Eón, Tyranitar Colosal, Gardevoir Astral, Pikachu Legendario y Eevee Primordial. Los diez relatos incluyen objetivos, ubicación, reliquia y recompensa descritos en los catálogos del proyecto. También se incorporaron sus especies, habilidades, movimientos y diez formas especiales al registro de datos.
 
 Los nombres y enlaces de catálogo se validan mediante GitHub Actions. Estos elementos siguen siendo datos y diseño: las zonas no tienen mapas compilados; las formas no tienen sprites/animaciones creados; las misiones no están conectadas a NPC, scripts ni eventos reales; y las especies/movimientos/habilidades todavía no están integrados en las tablas y rutinas C de Emerald. El catálogo por sí solo no produce una ROM jugable ni un parche BPS.
+
+
+## Propuesta C de IDs personalizados (2026-12-27)
+
+Se corrigió la normalización de símbolos de formas para evitar sufijos repetidos, se regeneró la asignación propuesta de 131 IDs y se añadió `tools/render_custom_species_enum.py`. El generador produce `data/project/species-custom-enum.proposal.inc`, un fragmento C de revisión con los IDs 1573–1703 y `SPECIES_CUSTOM_END = 1704`. Se añadieron cuatro pruebas y comprobación de vigencia en CI. La ejecución `52150024452` terminó correctamente; las 255 pruebas automatizadas pasaron y los pasos del generador/propuesta también.
+
+**No es integración del motor:** el fragmento no está incluido por ningún archivo C y no hay todavía entradas `SpeciesInfo`, learnsets, gráficos finales ni tablas de formas. Se mantiene como propuesta hasta completar esos datos y compilar un checkout de trabajo modificado.
