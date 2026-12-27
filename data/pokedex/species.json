@@ -198,6 +198,150 @@
         "levitate"
       ],
       "description_es": "Pokémon Dragón Supremo de tipo Dragón/Fuego; su energía reúne la verdad de Reshiram, los ideales de Zekrom y el vacío de Kyurem."
+    },
+    {
+      "dex_id": 9031,
+      "species_key": "regigigas",
+      "name_es": "Regigigas",
+      "generation": 4,
+      "types": [
+        "normal"
+      ],
+      "base_stats": {
+        "hp": 110,
+        "attack": 160,
+        "defense": 110,
+        "sp_attack": 80,
+        "sp_defense": 110,
+        "speed": 100
+      },
+      "abilities": [
+        "colossus_engine"
+      ]
+    },
+    {
+      "dex_id": 9032,
+      "species_key": "solgaleo",
+      "name_es": "Solgaleo",
+      "generation": 4,
+      "types": [
+        "psychic",
+        "steel"
+      ],
+      "base_stats": {
+        "hp": 137,
+        "attack": 137,
+        "defense": 107,
+        "sp_attack": 113,
+        "sp_defense": 89,
+        "speed": 97
+      },
+      "abilities": [
+        "solar_lance"
+      ]
+    },
+    {
+      "dex_id": 9033,
+      "species_key": "lunala",
+      "name_es": "Lunala",
+      "generation": 4,
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "base_stats": {
+        "hp": 137,
+        "attack": 113,
+        "defense": 89,
+        "sp_attack": 137,
+        "sp_defense": 107,
+        "speed": 97
+      },
+      "abilities": [
+        "lunar_eclipse"
+      ]
+    },
+    {
+      "dex_id": 9034,
+      "species_key": "xerneas",
+      "name_es": "Xerneas",
+      "generation": 4,
+      "types": [
+        "fairy"
+      ],
+      "base_stats": {
+        "hp": 126,
+        "attack": 131,
+        "defense": 95,
+        "sp_attack": 131,
+        "sp_defense": 98,
+        "speed": 99
+      },
+      "abilities": [
+        "life_sanctuary"
+      ]
+    },
+    {
+      "dex_id": 9035,
+      "species_key": "yveltal",
+      "name_es": "Yveltal",
+      "generation": 4,
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "base_stats": {
+        "hp": 126,
+        "attack": 131,
+        "defense": 95,
+        "sp_attack": 131,
+        "sp_defense": 98,
+        "speed": 99
+      },
+      "abilities": [
+        "dusk_reaper"
+      ]
+    },
+    {
+      "dex_id": 9036,
+      "species_key": "cresselia",
+      "name_es": "Cresselia",
+      "generation": 4,
+      "types": [
+        "psychic"
+      ],
+      "base_stats": {
+        "hp": 120,
+        "attack": 70,
+        "defense": 120,
+        "sp_attack": 75,
+        "sp_defense": 130,
+        "speed": 85
+      },
+      "abilities": [
+        "astral_dream"
+      ]
+    },
+    {
+      "dex_id": 9037,
+      "species_key": "dracosmico",
+      "name_es": "Dracósmico",
+      "generation": 9,
+      "types": [
+        "dragon",
+        "fire"
+      ],
+      "base_stats": {
+        "hp": 130,
+        "attack": 150,
+        "defense": 120,
+        "sp_attack": 150,
+        "sp_defense": 120,
+        "speed": 130
+      },
+      "abilities": [
+        "triune_dragon_core"
+      ]
     }
   ]
 }
