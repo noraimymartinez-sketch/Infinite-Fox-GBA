@@ -35,6 +35,8 @@ jobs:
           test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
       - name: Audit Kanto and Emerald map assets
         run: python tools/audit_hybrid_map_assets.py --root upstream
+      - name: Inventory IV and EV mutation sites
+        run: python tools/audit_iv_ev_writers.py --root upstream
       - name: Build upstream Emerald target
         run: make -C upstream -j2
       - name: Verify build output
