@@ -17,7 +17,7 @@ def validate(policy,archetypes,teams):
     moves=member.get("moves",[])
     if len(moves) not in (3,4):e.append(f"{t['archetype_id']}/{diff}/{member.get('species_key')}: requires 3 or 4 moves")
     if len(moves)!=len(set(moves)):e.append(f"{t['archetype_id']}/{diff}/{member.get('species_key')}: duplicate move")
-    if member.get("battle_role") not in ("team_slot_1","team_slot_2","team_slot_3","team_slot_4"):e.append(f"{t['archetype_id']}: invalid member role slot")
+    if not isinstance(member.get("battle_role"), str) or not member.get("battle_role").strip():e.append(f"{t['archetype_id']}: member must declare a tactical role")
  if policy.get("legality_requirements") is None or len(policy["legality_requirements"])<5:e.append("move legality requirements incomplete")
  return e
 def main():
