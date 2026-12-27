@@ -20,14 +20,52 @@
     "normal": {
       "required": true,
       "min_trainers": 2,
-      "placement": "at_least_two_distinct_route_segments",
-      "notes_es": "Cada ruta normal debe tener al menos dos entrenadores en sectores diferentes. Las rutas largas pueden tener más, distribuidos sin aglomeraciones."
+      "max_target_trainers": 4,
+      "density_by_length": {
+        "short": {
+          "target": 2,
+          "maximum": 2,
+          "segments": 2
+        },
+        "medium": {
+          "target": 3,
+          "maximum": 3,
+          "segments": 3
+        },
+        "long": {
+          "target": 4,
+          "maximum": 4,
+          "segments": 4
+        },
+        "very_long": {
+          "target": 5,
+          "maximum": 5,
+          "segments": 5
+        }
+      },
+      "placement": "one_trainer_per_segment_with_buffered_gaps",
+      "notes_es": "La cantidad depende de la longitud y número de sectores: 2 en rutas cortas, 3 en medianas, 4 en largas y hasta 5 solo en rutas muy largas. El máximo es un objetivo de diseño, no una obligación de llenar cada sector."
     },
     "optional": {
       "required": true,
       "min_trainers": 2,
+      "max_target_trainers": 3,
+      "density_by_length": {
+        "short": {
+          "target": 2,
+          "maximum": 2
+        },
+        "medium": {
+          "target": 2,
+          "maximum": 2
+        },
+        "long": {
+          "target": 3,
+          "maximum": 3
+        }
+      },
       "placement": "distributed_and_non_blocking",
-      "notes_es": "Las rutas opcionales también deben ofrecer combates, pero nunca bloquear la campaña principal."
+      "notes_es": "Rutas opcionales: 2 entrenadores normalmente y 3 solo si son largas; nunca bloquear la campaña principal."
     },
     "mission_only": {
       "required": false,
@@ -42,7 +80,10 @@
     "Mantener espacios razonables entre combates y permitir volver a curarse.",
     "Asignar a cada entrenador un mapa, sector, posición, equipo, IA, diálogo y recompensa.",
     "Los fenómenos de combate solo pueden usarse si el jugador ya los desbloqueó y el equipo es compatible.",
-    "Cada ruta debe incluir encuentros salvajes variados que respeten bioma, rareza y progresión."
+    "Cada ruta debe incluir encuentros salvajes variados que respeten bioma, rareza y progresión.",
+    "Permitir repetir el mismo arquetipo/clase en distintas rutas y regiones, pero cada aparición debe ser un personaje independiente con nombre propio, trainer_id, diálogo, equipo y recompensa.",
+    "No colocar entrenadores en sectores consecutivos sin un descanso, punto de interés o bifurcación entre ellos.",
+    "En rutas cortas, usar dos entrenadores separados; no superar dos salvo que el mapa sea reclasificado y justificado como largo."
   ],
   "required_route_record_fields": [
     "region",
@@ -64,14 +105,19 @@
     "level_band",
     "ai_profile",
     "dialogue_id",
-    "reward_id"
+    "reward_id",
+    "character_name_es",
+    "display_name_es"
   ],
   "acceptance_checks": [
     "Todas las rutas normales y opcionales de las ocho regiones aparecen en el inventario.",
     "Cada ruta normal y opcional tiene al menos dos colocaciones de entrenadores en sectores diferentes.",
     "Cada zona mission_only tiene cero entrenadores normales de ruta.",
     "No existen referencias a mapas, sectores, arquetipos o equipos inexistentes.",
-    "Las ubicaciones y eventos se verifican en mapas/scripts del motor antes de declarar integración."
+    "Las ubicaciones y eventos se verifican en mapas/scripts del motor antes de declarar integración.",
+    "La densidad respeta el tamaño de ruta: corta 2, mediana 3, larga 4 y muy larga como máximo 5.",
+    "Los arquetipos repetidos tienen trainer_id y nombres de personaje distintos.",
+    "Cada equipo tiene movimientos compatibles con la especie, legales para el nivel/desbloqueo y coherentes con el rol táctico."
   ],
   "note_es": "Este archivo define una regla verificable, no una lista de rutas ya pobladas. El inventario de rutas y las posiciones reales deben completarse al auditar los mapas del motor."
 }
