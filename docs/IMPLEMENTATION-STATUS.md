@@ -9,7 +9,7 @@ Este archivo diferencia lo que está realmente guardado en el repositorio de lo 
 | Auditoría IV/EV del motor | Puntos de creación y estructura de datos inspeccionados en el upstream fijado | `docs/ENGINE-IV-EV-INTEGRATION-AUDIT.md`; se identificaron rutas adicionales que sobrescriben IV después de la creación; no hay parche de motor aplicado |
 | IV perfectos | Especificación | Falta implementar inicialización en todos los generadores |
 | Catálogos Pokémon/movimientos/habilidades/formas | Catálogos de proyecto ampliados y validados como datos; incluye especies legendarias nuevas, habilidades, movimientos y formas especiales | `data/pokedex/species.json`, `data/abilities/abilities.json`, `data/moves/moves.json`, `data/forms/forms.json`; falta integrar los registros en las tablas C del motor, asignar índices internos y probar encuentros/combates |
-| Regiones Kanto/Johto/Hoenn | Configuración y validador | Falta integrar progresión al motor |
+| Estado regional en C | Primer parche C preparado y listado en la serie beta | patches/beta/0001-region-state-foundation.patch añade ocho IDs regionales, Kanto desbloqueado inicialmente y API para consultar/desbloquear/cambiar región. Estado solo en RAM; falta guardado persistente, integración con mapas/eventos y compilación CI del parche. |
 | Progresión regional | Rutas de diseño para los ocho gimnasios de Kanto, Johto y Hoenn; validadores automáticos y pruebas de progresión añadidos | `data/regions/*-route-plan.json`, `tools/validate_*_route_plan.py`; los workflows comprueban los tres planes. Falta integrar mapas, conexiones, eventos, equipos y pruebas dentro del juego |
 | Mapas Kanto upstream | Auditor estático y prototipo de modo híbrido añadidos | `tools/audit_hybrid_map_assets.py` revisa mapas/layouts/conexiones/warps; `tools/prepare_hybrid_mapjson.py` parchea el generador solo en el checkout externo; compilación experimental pendiente |
 | Motor upstream | Compilación limpia del upstream fijado confirmada por GitHub Actions | `pokeemerald.gba` generado y verificado; SHA-256 `583d23dd3a6d11f49e4d0506eefc61115c411e271c89fd74041a46c3cb507496`; es el motor original sin cambios de Infinite Regions |
@@ -370,3 +370,15 @@ Se añadieron `tools/build_beta_bps.sh`, `patches/beta/series`, `docs/BETA-BPS-W
 La serie de parches está vacía deliberadamente porque aún no hay una modificación C funcional de Infinite Regions que pueda formar una beta auténtica. El constructor rechaza crear un parche del motor vanilla y etiquetarlo como Infinite Regions. El nuevo workflow comprueba la toolchain, las pruebas BPS y la compilación limpia del upstream, pero no genera una beta ni sube una ROM.
 
 Ejecuciones iniciales tras añadir el flujo: Beta BPS readiness #1 (52173053544) y Project data checks #511 (52173041741), ambas en cola al actualizar este documento. La compilación limpia upstream no resuelve el bloqueo de variables híbridas FRLG: el primer alcance de beta debe introducir cambios propios pequeños sobre Emerald, sin importar masivamente scripts FRLG.
+
+
+## Primer bloque funcional del motor: registro regional (2026-12-27)
+
+Se añadió el parche patches/beta/0001-region-state-foundation.patch y se incorporó a patches/beta/series. El parche crea:
+
+- Enumeración estable para Kanto, Johto, Hoenn, Islas Sete, Sinnoh, Teselia, Kalos y Alola.
+- Estado inicial con Kanto desbloqueado y seleccionado.
+- API C para validar regiones, consultar el estado, desbloquear regiones y cambiar la región activa únicamente si está desbloqueada.
+- Inicialización idempotente desde la inicialización del menú principal de Emerald.
+
+**Límite deliberado de esta primera beta:** el estado se conserva solo en RAM. Todavía no se escribe en el guardado, no cambia mapas ni crea viajes entre regiones, y no integra misiones. El parche requiere pasar la compilación CI y pruebas de ejecución antes de declararse validado. El primer BPS sigue pendiente.
