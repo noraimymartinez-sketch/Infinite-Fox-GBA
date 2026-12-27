@@ -8,7 +8,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 FILE = ROOT / "data" / "systems" / "quest-journal.json"
-REGIONS = {"kanto", "johto", "hoenn"}
+REGIONS = {"kanto", "johto", "hoenn", "sevii_islands"}
 REWARD_KINDS = {"pokemon", "item", "key_item", "currency", "unlock", "mega_stone"}
 
 def validate(data: Any) -> list[str]:
