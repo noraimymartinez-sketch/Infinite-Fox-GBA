@@ -13,7 +13,7 @@ diff --git a/tools/mapjson/mapjson.cpp b/tools/mapjson/mapjson.cpp
 diff --git a/data/maps/PalletTown_InfiniteRegions/map.json b/data/maps/PalletTown_InfiniteRegions/map.json
 --- a/data/maps/PalletTown_InfiniteRegions/map.json
 +++ b/data/maps/PalletTown_InfiniteRegions/map.json
-@@ -2,7 +2,7 @@
+@@ -2,6 +2,6 @@
    "id": "MAP_INFINITE_REGIONS_PALLET_TOWN",
    "name": "PalletTown_InfiniteRegions",
 -  "layout": "LAYOUT_PALLET_TOWN",
@@ -24,7 +24,7 @@ diff --git a/data/maps/PalletTown_InfiniteRegions/map.json b/data/maps/PalletTow
 diff --git a/data/maps/Route1_InfiniteRegions/map.json b/data/maps/Route1_InfiniteRegions/map.json
 --- a/data/maps/Route1_InfiniteRegions/map.json
 +++ b/data/maps/Route1_InfiniteRegions/map.json
-@@ -2,7 +2,7 @@
+@@ -2,6 +2,6 @@
    "id": "MAP_INFINITE_REGIONS_ROUTE1",
    "name": "Route1_InfiniteRegions",
 -  "layout": "LAYOUT_ROUTE1",
