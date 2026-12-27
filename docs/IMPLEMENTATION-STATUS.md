@@ -82,3 +82,9 @@ Se añadió `data/regions/kanto-pallet-town-event-plan.json` con una secuencia d
 Se añadió `tools/validate_kanto_locality_events.py`, seis pruebas unitarias y un paso dedicado en `project-data-check.yml`. El validador comprueba orden de dependencias, flags disponibles, claves únicas y que el plan permanezca marcado como `design_only`.
 
 Esto es el primer contrato de eventos aislados para una localidad, no una escena jugable. Faltan integración de NPC, diálogos, combate, mapas/warps, serialización real en el guardado y pruebas en emulador. El activo FRLG candidato aún debe adaptarse y revisarse; no se han importado sus scripts.
+
+## Simulación de eventos de Pueblo Paleta (2026-12-27)
+
+Se añadió `tools/simulate_kanto_locality.py` y seis pruebas para simular la secuencia del primer mapa sobre el contrato JSON regional. La simulación comprueba que no se pueda saltar directamente a la elección del inicial, que los eventos se completen en orden, que el progreso Kanto sobreviva a un ciclo JSON de guardado/carga y que Johto/Hoenn permanezcan intactos. El workflow de CI ejecuta esta simulación.
+
+**Límite importante:** es una simulación de datos Python; no usa el motor, no modifica una partida GBA y no demuestra persistencia real en el archivo de guardado de Emerald. Esa integración requiere código C en el checkout upstream, selección de una estructura/espacio de guardado seguro, migración versionada y pruebas en emulador.
