@@ -34,3 +34,7 @@ Validación del repositorio: 91 pruebas automatizadas superadas en ejecución `5
 La prueba de referencias detectó que el validador buscaba `ability_key`, mientras que el catálogo de habilidades define `ability_id`. Se corrigieron `tools/validate_catalog_links.py` y el fixture de `tests/test_catalog_links.py`. La ejecución posterior `52052560564` terminó correctamente con todas las pruebas automatizadas superadas.
 
 La compilación híbrida `52052171214` ya completó la instalación, clonación del upstream fijado, pruebas, auditoría y aplicación de los tres parches experimentales. En la última consulta seguía ejecutando `make -C upstream MAP_VERSION=hybrid -j2`; no se había alcanzado la verificación del archivo ROM. Esta compilación experimental no acredita jugabilidad ni genera un parche BPS.
+
+## Herramienta de generación BPS preparada (2026-12-27)
+
+Se añadió `tools/create_bps_patch.py`, un generador BPS1 determinista con acciones SourceRead/TargetRead y CRC32 de origen, destino y parche. Se añadieron pruebas de ida y vuelta con un decodificador de prueba y comprobaciones de codificación variable; las comprobaciones sintéticas locales pasaron. El workflow de validación ahora comprueba también la CLI del generador. Esto prepara el último paso de empaquetado, pero no crea todavía el parche del juego: faltan la ROM objetivo modificada, la base compatible verificada y la prueba de aplicación byte por byte. Ver `docs/BPS-PATCH-GENERATION.md`.
