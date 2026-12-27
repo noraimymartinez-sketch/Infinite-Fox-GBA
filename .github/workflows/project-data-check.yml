@@ -52,6 +52,8 @@ jobs:
         run: python tools/validate_regions_data.py
       - name: Validate isolated regional event-state contract
         run: python tools/validate_regional_event_state.py
+      - name: Validate first Kanto locality event plan
+        run: python tools/validate_kanto_locality_events.py
       - name: Validate machine-readable IV/EV policy
         run: python tools/validate_ev_iv_policy.py
       - name: Validate regional progression plan
