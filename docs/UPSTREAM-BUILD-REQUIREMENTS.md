@@ -41,3 +41,16 @@ La opción `--check` verifica checkout, commit, Makefile, config.mk y herramient
 El archivo `rom.sha1` del upstream contiene una suma para su artefacto `pokeemerald.gba`; no debe confundirse con una suma verificada de una ROM original Pokémon Emerald USA Rev 1. La verificación de la ROM base objetivo sigue siendo una tarea separada.
 
 La compilación upstream no implementa automáticamente Kanto, Johto, Hoenn ni las reglas personalizadas de Infinite Regions. Tampoco autoriza a distribuir una ROM completa. Para distribuir el proyecto, se debe revisar la licencia y los avisos de terceros y, cuando corresponda, compartir únicamente un parche que requiera que el usuario aporte su propia ROM compatible.
+
+## Verificación automática en GitHub Actions
+
+El repositorio incluye el flujo manual `.github/workflows/upstream-build-verification.yml`. Para ejecutarlo desde Android:
+
+1. Abre el repositorio en GitHub.
+2. Entra en la pestaña **Actions**.
+3. Selecciona **Upstream engine build verification**.
+4. Pulsa **Run workflow** y confirma.
+
+Este flujo instala las dependencias en un runner temporal de Ubuntu, descarga el commit upstream fijado, ejecuta `make -j2` y comprueba que exista `pokeemerald.gba`. No sube el archivo ROM como artefacto y no modifica el repositorio upstream.
+
+**Alcance:** esta prueba compila el motor upstream sin modificaciones. No es todavía una compilación de Pokémon Infinite Regions ni incluye los mapas Kanto adaptados, Johto o las reglas propias del proyecto.
