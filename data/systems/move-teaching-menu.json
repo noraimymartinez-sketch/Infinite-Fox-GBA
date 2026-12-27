@@ -65,6 +65,75 @@
     "No se pueden enseñar movimientos de otra especie ni de una forma incompatible.",
     "No se saltan requisitos de historia, MT/MO ni tutores.",
     "La sustitución de un movimiento requiere confirmación.",
-    "Cancelar no cambia el equipo."
-  ]
+    "Cancelar no cambia el equipo.",
+    "Las MO se pueden olvidar desde el menú Pokémon o desde el PC como cualquier otro movimiento; nunca requieren visitar al Quitamovimientos.",
+    "Una acción de campo asociada a una MO se desbloquea al obtener esa MO; no exige enseñarla a un Pokémon, tenerla equipada ni conseguir una medalla.",
+    "Olvidar una MO no revoca el permiso de campo ya obtenido; el permiso depende de una bandera persistente de MO conseguida."
+  ],
+  "hm_rules": {
+    "forgetting": {
+      "hms_are_ordinary_forgettable_moves": true,
+      "requires_move_deleter": false,
+      "can_forget_from_party_menu": true,
+      "can_forget_from_pc_menu": true,
+      "requires_confirmation": true,
+      "requires_being_outside_battle": true,
+      "must_not_lock_move_slot": true
+    },
+    "field_use": {
+      "unlock_condition": "corresponding_hm_obtained",
+      "requires_teaching_move_to_pokemon": false,
+      "requires_badge": false,
+      "requires_move_known_by_party_pokemon": false,
+      "requires_hm_item_consumption": false,
+      "persist_obtained_hm_flag": true,
+      "check_only_obtained_hm_flag": true
+    },
+    "hm_field_actions": [
+      {
+        "move": "cut",
+        "hm_flag": "hm_obtained_cut"
+      },
+      {
+        "move": "fly",
+        "hm_flag": "hm_obtained_fly"
+      },
+      {
+        "move": "surf",
+        "hm_flag": "hm_obtained_surf"
+      },
+      {
+        "move": "strength",
+        "hm_flag": "hm_obtained_strength"
+      },
+      {
+        "move": "flash",
+        "hm_flag": "hm_obtained_flash"
+      },
+      {
+        "move": "rock_smash",
+        "hm_flag": "hm_obtained_rock_smash"
+      },
+      {
+        "move": "waterfall",
+        "hm_flag": "hm_obtained_waterfall"
+      },
+      {
+        "move": "dive",
+        "hm_flag": "hm_obtained_dive"
+      },
+      {
+        "move": "whirlpool",
+        "hm_flag": "hm_obtained_whirlpool"
+      },
+      {
+        "move": "rock_climb",
+        "hm_flag": "hm_obtained_rock_climb"
+      },
+      {
+        "move": "defog",
+        "hm_flag": "hm_obtained_defog"
+      }
+    ]
+  }
 }
