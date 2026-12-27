@@ -7,7 +7,8 @@
     "source_path": "include/constants/species.h",
     "last_upstream_species_symbol": "SPECIES_GLIMMORA_MEGA",
     "last_upstream_species_id": 1572,
-    "custom_start_alias_id": 1572
+    "custom_start_alias_id": 1572,
+    "source_symbol_count": 1671
   },
   "policy_es": "Asignación preliminar y determinista para revisión. Los IDs propuestos se calculan después del último ID upstream; no están escritos en species.h ni pueden usarse en una ROM hasta aplicar y compilar los cambios C.",
   "counts": {
