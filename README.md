@@ -54,3 +54,12 @@ El repositorio conserva el nombre **Infinite-Fox-GBA** elegido anteriormente. El
 ## Seguimiento de integración del motor
 
 El mapa `data/project/engine-integration-map.json` registra los puntos de extensión del motor para las 30 nuevas megaformas y las 50 formas regionales/convergentes. El validador correspondiente se ejecuta en CI. El mapa mantiene todas estas formas marcadas como no integradas hasta que existan registros C, gráficos GBA y pruebas reales. El script `tools/audit_upstream_source.py` comprueba el commit, los archivos y los símbolos clave de Mega Evolución en un checkout local; el workflow `Upstream source audit` repite esa auditoría con el SHA upstream fijado. Esta auditoría no equivale a compilar ni a integrar contenido jugable. El workflow [Generate GBA concept sprites](https://github.com/noraimymartinez-sketch/Infinite-Fox-GBA/actions/runs/52112262954) produce un paquete provisional de 160 PNG indexados y 80 paletas RGB555; los diseños no son arte final. El nuevo informe `tools/audit_form_engine_readiness.py` verifica las políticas de datos de las 30 formas regionales, las 20 especies convergentes y las 30 Mega Evoluciones, y señala que los 80 conjuntos tienen arte conceptual de prueba, pero aún no están integrados como recursos finales. El contrato de enlace `data/project/form-engine-bindings.json` y su especificación en `docs/FORM-ENGINE-BINDING-SPEC.md` documentan cómo preparar las entradas `SpeciesInfo` y tablas de formas sin inventar IDs de especie ni afirmar que existe integración C. Todavía no se han aplicado cambios C al motor: el repositorio del proyecto no contiene un checkout de trabajo de `pokeemerald-expansion`.
+
+
+## Preparación técnica de especies y formas
+
+- [Resolución de símbolos contra pokeemerald-expansion](docs/UPSTREAM-SPECIES-RESOLUTION.md)
+- [Propuesta de asignación de 131 IDs personalizados](docs/CUSTOM-SPECIES-ID-ALLOCATION.md)
+- [Manifiesto de asignación](data/project/custom-species-id-allocation.json)
+
+Estos IDs son una propuesta de planificación; aún no están registrados en el motor C ni forman parte de una ROM compilada.
