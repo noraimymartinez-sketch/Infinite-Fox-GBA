@@ -276,3 +276,12 @@ La cobertura se ajustó por longitud: rutas cortas 2 entrenadores; medianas 3; l
 Se añadió un contrato para los 36 roles tácticos actuales y sus perfiles de movimientos: clima, pivote, control de estado, hazards, Trick Room, soporte dobles, Mega, Z y otros. El validador cruza roles, arquetipos y presets, revisa que los sets tengan 3–4 movimientos sin duplicados y registra los criterios de legalidad por especie, forma, nivel y progreso.
 
 **Estado:** el contrato de estrategia y la auditoría estructural están versionados. Los 288 presets siguen siendo diseños; cada movimiento aún requiere validación de learnset y disponibilidad en el motor upstream. No se declara integración C ni colocación real en mapas.
+
+
+### Instancias de personajes con nombre propio y ejemplo de Ruta 1
+
+Se generó `data/trainers/trainer-character-instances.json` con **192 instancias nombradas**, dos por cada uno de los 96 arquetipos. Cada instancia tiene identificador único, región, clase visible, nombre, equipo base, perfiles de dificultad, diálogo y recompensa reservados. Se añadieron validador y pruebas; la asignación a mapas permanece pendiente. El ejemplo solicitado está incluido: «Miguel — Científico» y «Juan — Científico» usan el mismo arquetipo táctico, pero son personajes distintos.
+
+La Ruta 1 de Kanto ahora tiene dos entrenadores de diseño separados por sectores: Tomás y Científico Miguel. El validador exige un combate para cada personaje y mantiene los equipos como pendientes de catálogo. La ruta es corta y por eso se limita a dos entrenadores; no se añaden combates innecesarios.
+
+**Límite:** las 192 instancias no significan 192 NPC colocados en mapas. Los IDs de diálogo/recompensa y las ubicaciones están preparados como diseño; faltan equipos finales legales, posiciones reales, eventos y scripts en el motor.
