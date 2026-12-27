@@ -38,3 +38,7 @@ Cada sprite definitivo debe pasar revisión humana para:
 ## Artefactos
 
 El workflow publica el paquete de conceptos, la lámina y las fichas como artefacto de GitHub Actions. Un resultado verde certifica las comprobaciones automáticas del paquete conceptual, no la calidad artística final ni su integración en una ROM.
+
+## Especificación de animaciones de combate
+
+Se añadió `data/visuals/battle-sprite-animation-spec.json` con seis estados requeridos por criatura: entrada, reposo, ataque, daño, debilitamiento y retorno. Define número de fotogramas, duración, bucle, lienzo, paleta y controles de aprobación. Es una especificación de producción: los fotogramas siguen sin existir. El workflow valida su consistencia antes de publicar el paquete conceptual.
