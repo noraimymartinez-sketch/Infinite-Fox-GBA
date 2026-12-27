@@ -113,3 +113,10 @@ La ejecución `52056140272` terminó correctamente con **151 pruebas automatizad
 Se añadió `data/regions/kanto-route-1-scene.json` con diálogo original en español, personajes propios, requisitos de entrada desde Pueblo Paleta y conexión de diseño hacia Ciudad Verde. Se documentaron las zonas de hierba y el rango de niveles previsto, pero la lista de especies y el equipo del entrenador permanecen pendientes hasta que exista un catálogo validado.
 
 El validador `tools/validate_kanto_route1_scene.py` y seis pruebas unitarias comprueban identidad, prerrequisito, conexiones, diálogos y que el contenido siga marcado como `design_only`. El workflow de datos incorpora esta comprobación. No se han creado mapas compilables, encuentros, entrenadores ni scripts de combate dentro del motor.
+
+
+## Encuentros iniciales de Ruta 1 (2026-12-27)
+
+Se añadió `data/regions/kanto-route1-encounters.json` con una tabla de diseño para encuentros de hierba: Pidgey, Rattata, Caterpie, Weedle y Pikachu, niveles 2–5 y pesos relativos que suman 100. Se incorporó `tools/validate_kanto_route1_encounters.py`, cinco pruebas unitarias y su ejecución en `.github/workflows/project-data-check.yml`.
+
+La ejecución `52056587292` terminó correctamente con **162 pruebas automatizadas**. La tabla sigue marcada `design_only`: aún no está conectada al sistema de encuentros del motor, y las especies deben estar presentes en el catálogo definitivo para compilarla. No representa contenido jugable todavía.
