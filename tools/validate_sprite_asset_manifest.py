@@ -17,7 +17,7 @@ def main():
     if manifest.get("asset_count") != 80 or len(assets) != 80:
         raise SystemExit(f"Expected 80 visual records, got {len(assets)}")
     keys, paths = set(), set()
-    kinds = {"regional": 0, "mega": 0}
+    kinds = {"regional": 0, "convergent": 0, "mega": 0}
     for asset in assets:
         kind = asset.get("asset_kind")
         if kind not in kinds:
@@ -45,8 +45,8 @@ def main():
         paths.add(palette)
         if not asset.get("animation_set_key"):
             raise SystemExit(f"Missing animation_set_key for {asset_key}")
-    if kinds != {"regional": 50, "mega": 30}:
-        raise SystemExit(f"Expected 50 regional/convergent + 30 Mega assets, got {kinds}")
+    if kinds != {"regional": 30, "convergent": 20, "mega": 30}:
+        raise SystemExit(f"Expected 30 regional + 20 convergent + 30 Mega assets, got {kinds}")
     if len(paths) != 240:
         raise SystemExit(f"Expected 240 unique front/back/palette paths, got {len(paths)}")
     print("PASS: 80 visual assets resolve to registries; 160 sprite paths and 80 palettes are unique.")
