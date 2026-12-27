@@ -339,3 +339,12 @@ Se añadió `data/trainers/trainer-moveset-followup-audit.json`: los 274 slots c
 La revisión STAB es parcial: 289 miembros que usan 25 especies del catálogo propio se comprobaron y ninguno carece de un movimiento dañino de su tipo. Quedan 69 especies upstream fuera del catálogo propio sin cruce de tipos. Se registró además la diversidad de tipos dañinos de las 288 variantes de equipo (entre 3 y 13 tipos distintos por variante); esto no equivale a una simulación de efectividad ni a cobertura completa contra el metajuego.
 
 El informe de metadatos de movimientos usa el archivo obtenido del ref `master` de pokeemerald-expansion; no se afirma que ese archivo se haya recuperado directamente del commit fijado. La revisión sigue siendo estática y no integra cambios al motor C ni demuestra equilibrio competitivo.
+
+
+## Registro de tipos para las especies de equipos rivales (2026-12-27)
+
+Se completó el cruce de las 69 especies usadas por los equipos de entrenadores que no estaban en el catálogo propio. Se añadió `data/trainers/trainer-species-type-registry.json`, con 69 entradas y cero especies sin tipo. La extracción cubre nueve archivos de familias de especies del motor upstream y conserva el blob SHA de cada fuente. 66 entradas proceden de expresiones de tipo directas; tres resuelven macros de familia bajo la configuración moderna de tipos (Clefable, Gardevoir y Whimsicott). La forma Rotom Lavado se registra con sus tipos Eléctrico/Agua.
+
+La fuente se tomó del ref `master` de pokeemerald-expansion y no se presenta como una extracción verificada del commit base fijado; el informe conserva explícitamente `commit_pinned: false`. Se añadieron un validador, pruebas y pasos de CI.
+
+**Alcance:** ya no quedan especies sin tipo para el cruce posterior, pero todavía no se ha calculado la efectividad real de cada movimiento contra los 18 tipos defensivos ni la cobertura combinada de los equipos. La matriz de tipos del motor contiene condiciones de configuración que deben evaluarse con la configuración efectiva del proyecto. Esto sigue siendo auditoría de datos, no simulación de combates ni integración C.
