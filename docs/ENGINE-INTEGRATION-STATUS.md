@@ -32,3 +32,8 @@ El inventario visual contiene 80 conjuntos previstos (50 formas regionales/conve
 Se inspeccionaron los puntos de extensión públicos del upstream, incluidos `include/constants/species.h`, `src/data/pokemon/species_info.h`, `src/data/pokemon/form_species_tables.h` y `src/data/pokemon/form_change_tables.h`. Sin embargo, este repositorio no contiene un checkout de trabajo del motor ni una compilación de referencia. No se han escrito ni aplicado cambios C: asignar IDs o clonar registros sin verificar cada especie, habilidad, movimiento, piedra y tabla de forma podría producir un parche que no compila o corrompa datos. La integración C sigue pendiente y debe hacerse sobre un checkout reproducible del SHA fijado, con pruebas y compilación.
 
 Artefacto de conceptos: https://github.com/noraimymartinez-sketch/Infinite-Fox-GBA/actions/runs/52112262954 (artefacto `infinite-regions-concept-sprites`, disponible durante 30 días).
+
+## Mejoras recientes del flujo de sprites
+
+Se añadieron `tools/build_sprite_contact_sheet.py` y `tools/validate_generated_sprite_pack.py`. El workflow ahora genera una lámina de comparación frontal/trasera y valida que existan los 80 registros, 160 PNG de 64×64 en modo indexado, 80 paletas RGB555 de 32 bytes y la vista previa. El generador marca explícitamente el índice de transparencia PNG como índice 0, y el validador exige esa condición antes de publicar el artefacto. Estas comprobaciones verifican el paquete conceptual y sus formatos; no sustituyen la revisión artística, la conversión final del motor ni las pruebas en hardware/emulador.
+
