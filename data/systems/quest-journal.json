@@ -41,7 +41,20 @@
       "title_es": "Comienza tu viaje",
       "description_es": "Conoce al Profesor Lirio, elige tu primer Pokémon y supera el primer combate con Nilo.",
       "prerequisites": [],
-      "completion_event": "route1_access_granted"
+      "completion_event": "route1_access_granted",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "new_game_started",
+        "required_completed_objectives": [],
+        "activation_event": "activate_main_kanto_pallet",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "route1_access_granted",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_kanto_badges",
@@ -51,7 +64,22 @@
       "prerequisites": [
         "main_kanto_pallet"
       ],
-      "completion_event": "kanto_eight_badges"
+      "completion_event": "kanto_eight_badges",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_pallet",
+        "required_completed_objectives": [
+          "main_kanto_pallet"
+        ],
+        "activation_event": "activate_main_kanto_badges",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "kanto_eight_badges",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_kanto_team_rocket",
@@ -61,7 +89,22 @@
       "prerequisites": [
         "main_kanto_badges"
       ],
-      "completion_event": "kanto_rocket_arc_complete"
+      "completion_event": "kanto_rocket_arc_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_badges",
+        "required_completed_objectives": [
+          "main_kanto_badges"
+        ],
+        "activation_event": "activate_main_kanto_team_rocket",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "kanto_rocket_arc_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_kanto_league",
@@ -71,7 +114,22 @@
       "prerequisites": [
         "main_kanto_mewtwo_project"
       ],
-      "completion_event": "kanto_league_complete"
+      "completion_event": "kanto_league_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_mewtwo_project",
+        "required_completed_objectives": [
+          "main_kanto_mewtwo_project"
+        ],
+        "activation_event": "activate_main_kanto_league",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "kanto_league_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_johto",
@@ -81,7 +139,22 @@
       "prerequisites": [
         "main_kanto_league"
       ],
-      "completion_event": "johto_postgame_complete"
+      "completion_event": "johto_postgame_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_league",
+        "required_completed_objectives": [
+          "main_kanto_league"
+        ],
+        "activation_event": "activate_main_johto",
+        "activation_type": "story_event",
+        "start_location_key": "johto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "johto_postgame_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_johto_guardians",
@@ -91,7 +164,22 @@
       "prerequisites": [
         "main_johto"
       ],
-      "completion_event": "johto_guardian_arc_complete"
+      "completion_event": "johto_guardian_arc_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "activate_main_johto_guardians",
+        "activation_type": "story_event",
+        "start_location_key": "johto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "johto_guardian_arc_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_hoenn",
@@ -101,7 +189,22 @@
       "prerequisites": [
         "main_kanto_league"
       ],
-      "completion_event": "hoenn_postgame_complete"
+      "completion_event": "hoenn_postgame_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_league",
+        "required_completed_objectives": [
+          "main_kanto_league"
+        ],
+        "activation_event": "activate_main_hoenn",
+        "activation_type": "story_event",
+        "start_location_key": "hoenn_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "hoenn_postgame_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_hoenn_crisis",
@@ -111,7 +214,22 @@
       "prerequisites": [
         "main_hoenn"
       ],
-      "completion_event": "hoenn_crisis_complete"
+      "completion_event": "hoenn_crisis_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "activate_main_hoenn_crisis",
+        "activation_type": "story_event",
+        "start_location_key": "hoenn_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "hoenn_crisis_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_interregional",
@@ -122,7 +240,23 @@
         "main_johto_guardians",
         "main_hoenn_crisis"
       ],
-      "completion_event": "interregional_story_unlocked"
+      "completion_event": "interregional_story_unlocked",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_crisis",
+        "required_completed_objectives": [
+          "main_johto_guardians",
+          "main_hoenn_crisis"
+        ],
+        "activation_event": "activate_main_interregional",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "interregional_story_unlocked",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_champions",
@@ -132,7 +266,22 @@
       "prerequisites": [
         "main_interregional"
       ],
-      "completion_event": "interregional_champions_complete"
+      "completion_event": "interregional_champions_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_interregional",
+        "required_completed_objectives": [
+          "main_interregional"
+        ],
+        "activation_event": "activate_main_champions",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "interregional_champions_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_sevii_islands",
@@ -142,7 +291,22 @@
       "prerequisites": [
         "main_kanto_league"
       ],
-      "completion_event": "sevii_islands_expedition_complete"
+      "completion_event": "sevii_islands_expedition_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_league",
+        "required_completed_objectives": [
+          "main_kanto_league"
+        ],
+        "activation_event": "activate_main_sevii_islands",
+        "activation_type": "story_event",
+        "start_location_key": "sevii_islands_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "sevii_islands_expedition_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_sevii_rocket_remnants",
@@ -152,7 +316,22 @@
       "prerequisites": [
         "main_sevii_islands"
       ],
-      "completion_event": "sevii_rocket_remnants_defeated"
+      "completion_event": "sevii_rocket_remnants_defeated",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "activate_main_sevii_rocket_remnants",
+        "activation_type": "story_event",
+        "start_location_key": "sevii_islands_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "sevii_rocket_remnants_defeated",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_kanto_mewtwo_project",
@@ -167,6 +346,21 @@
         "legendary_species": "MEWTWO",
         "classification": "main_story",
         "capture_optional": true
+      },
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_team_rocket",
+        "required_completed_objectives": [
+          "main_kanto_team_rocket"
+        ],
+        "activation_event": "activate_main_kanto_mewtwo_project",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "kanto_mewtwo_story_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
       }
     },
     {
@@ -177,7 +371,22 @@
       "prerequisites": [
         "main_sevii_rocket_remnants"
       ],
-      "completion_event": "sevii_archive_story_complete"
+      "completion_event": "sevii_archive_story_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_rocket_remnants",
+        "required_completed_objectives": [
+          "main_sevii_rocket_remnants"
+        ],
+        "activation_event": "activate_main_sevii_fractured_archive",
+        "activation_type": "story_event",
+        "start_location_key": "sevii_islands_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "sevii_archive_story_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_johto_echoes",
@@ -187,7 +396,22 @@
       "prerequisites": [
         "main_johto_guardians"
       ],
-      "completion_event": "johto_echoes_story_complete"
+      "completion_event": "johto_echoes_story_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_guardians",
+        "required_completed_objectives": [
+          "main_johto_guardians"
+        ],
+        "activation_event": "activate_main_johto_echoes",
+        "activation_type": "story_event",
+        "start_location_key": "johto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "johto_echoes_story_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_hoenn_primal_echoes",
@@ -197,7 +421,22 @@
       "prerequisites": [
         "main_hoenn_crisis"
       ],
-      "completion_event": "hoenn_primal_echoes_complete"
+      "completion_event": "hoenn_primal_echoes_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_crisis",
+        "required_completed_objectives": [
+          "main_hoenn_crisis"
+        ],
+        "activation_event": "activate_main_hoenn_primal_echoes",
+        "activation_type": "story_event",
+        "start_location_key": "hoenn_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "hoenn_primal_echoes_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_interregional_frontier",
@@ -210,7 +449,25 @@
         "main_johto_echoes",
         "main_hoenn_primal_echoes"
       ],
-      "completion_event": "interregional_frontier_unlocked"
+      "completion_event": "interregional_frontier_unlocked",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_primal_echoes",
+        "required_completed_objectives": [
+          "main_champions",
+          "main_sevii_fractured_archive",
+          "main_johto_echoes",
+          "main_hoenn_primal_echoes"
+        ],
+        "activation_event": "activate_main_interregional_frontier",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "interregional_frontier_unlocked",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_postgame_legendary_atlas",
@@ -220,7 +477,22 @@
       "prerequisites": [
         "main_interregional_frontier"
       ],
-      "completion_event": "legendary_atlas_unlocked"
+      "completion_event": "legendary_atlas_unlocked",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_interregional_frontier",
+        "required_completed_objectives": [
+          "main_interregional_frontier"
+        ],
+        "activation_event": "activate_main_postgame_legendary_atlas",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "legendary_atlas_unlocked",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     },
     {
       "id": "main_postgame_champion_circuit",
@@ -230,7 +502,22 @@
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
-      "completion_event": "postgame_champion_circuit_complete"
+      "completion_event": "postgame_champion_circuit_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "activate_main_postgame_champion_circuit",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_story_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "postgame_champion_circuit_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     }
   ],
   "side_quests": [
@@ -262,7 +549,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_pallet",
+        "required_completed_objectives": [
+          "main_kanto_pallet"
+        ],
+        "activation_event": "accept_side_kanto_echoes_of_the_forest",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "viridian_forest",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_echoes_of_the_forest",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_johto_moonlit_migration",
@@ -292,7 +596,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "accept_side_johto_moonlit_migration",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_moonlit_marsh",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_moonlit_migration",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_hoenn_prism_of_the_tides",
@@ -322,7 +643,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_hoenn_prism_of_the_tides",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_tidal_shrine",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_prism_of_the_tides",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_hoenn_convergent_legend",
@@ -352,7 +690,29 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_hoenn_convergent_legend",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "hoenn_abyssal_cavern",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_convergent_legend",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_hoenn_convergent_legend_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+      }
     },
     {
       "id": "side_world_regional_legend",
@@ -384,7 +744,31 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_kanto_league",
+          "main_johto",
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_world_regional_legend",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "hidden_interregional_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_world_regional_legend",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_world_regional_legend_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+      }
     },
     {
       "id": "side_kanto_lost_cartographer",
@@ -414,7 +798,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_pallet",
+        "required_completed_objectives": [
+          "main_kanto_pallet"
+        ],
+        "activation_event": "accept_side_kanto_lost_cartographer",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_hidden_grotto",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_lost_cartographer",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_kanto_moonlit_signal",
@@ -444,7 +845,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_badges",
+        "required_completed_objectives": [
+          "main_kanto_badges"
+        ],
+        "activation_event": "accept_side_kanto_moonlit_signal",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_lighthouse",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_moonlit_signal",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_kanto_mega_stone_trial",
@@ -474,7 +892,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_badges",
+        "required_completed_objectives": [
+          "main_kanto_badges"
+        ],
+        "activation_event": "accept_side_kanto_mega_stone_trial",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_ancient_lab",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_mega_stone_trial",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_johto_embers_of_the_past",
@@ -504,7 +939,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "accept_side_johto_embers_of_the_past",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_ember_shrine",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_embers_of_the_past",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_johto_sky_library",
@@ -534,7 +986,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_guardians",
+        "required_completed_objectives": [
+          "main_johto_guardians"
+        ],
+        "activation_event": "accept_side_johto_sky_library",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_sky_ruins",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_sky_library",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_johto_mega_duel",
@@ -564,7 +1033,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_guardians",
+        "required_completed_objectives": [
+          "main_johto_guardians"
+        ],
+        "activation_event": "accept_side_johto_mega_duel",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_sacred_arena",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_mega_duel",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_hoenn_sunken_archive",
@@ -594,7 +1080,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_hoenn_sunken_archive",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_sunken_archive",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_sunken_archive",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_hoenn_gigantamax_research",
@@ -622,7 +1125,24 @@
           "item_id": "GMAX_RESEARCH_PASS"
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_crisis",
+        "required_completed_objectives": [
+          "main_hoenn_crisis"
+        ],
+        "activation_event": "accept_side_hoenn_gigantamax_research",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_power_site",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_gigantamax_research",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_interregional_convergent_guardian",
@@ -652,7 +1172,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_interregional",
+        "required_completed_objectives": [
+          "main_interregional"
+        ],
+        "activation_event": "accept_side_interregional_convergent_guardian",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "interregional_reflection_gate",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_interregional_convergent_guardian",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_interregional_mega_z_trials",
@@ -688,7 +1225,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_champions",
+        "required_completed_objectives": [
+          "main_champions"
+        ],
+        "activation_event": "accept_side_interregional_mega_z_trials",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "interregional_mega_archive",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_interregional_mega_z_trials",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_one_island_lighthouse",
@@ -717,7 +1271,24 @@
           "quantity": 3
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_one_island_lighthouse",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_one_island_lighthouse",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_one_island_lighthouse",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_two_island_artisan",
@@ -746,7 +1317,24 @@
           "amount": 12000
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_two_island_artisan",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_two_island_market",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_two_island_artisan",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_three_island_forest",
@@ -776,7 +1364,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_three_island_forest",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_three_island_forest",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_three_island_forest",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_four_island_ice_cavern",
@@ -805,7 +1410,24 @@
           "quantity": 10
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_four_island_ice_cavern",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_four_island_icefall_cave",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_four_island_ice_cavern",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_four_island_mega_ninetales",
@@ -835,7 +1457,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_four_island_mega_ninetales",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_four_island_icefall_cave",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_four_island_mega_ninetales",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_five_island_meadow",
@@ -864,7 +1503,24 @@
           "quantity": 8
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_five_island_meadow",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_five_island_meadow",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_five_island_meadow",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_five_island_mega_butterfree",
@@ -894,7 +1550,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_five_island_mega_butterfree",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_five_island_memorial_pillars",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_five_island_mega_butterfree",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_six_island_ruins",
@@ -922,7 +1595,24 @@
           "item_id": "SEVII_ARCHIVE_KEY"
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_six_island_ruins",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_six_island_pattern_bush",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_six_island_ruins",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_six_island_mega_marowak",
@@ -952,7 +1642,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_six_island_mega_marowak",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_six_island_ancient_ruins",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_six_island_mega_marowak",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_seven_island_rocket_cache",
@@ -981,7 +1688,24 @@
           "quantity": 2
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_rocket_remnants",
+        "required_completed_objectives": [
+          "main_sevii_rocket_remnants"
+        ],
+        "activation_event": "accept_side_sevii_seven_island_rocket_cache",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_seven_island_rocket_warehouse",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_seven_island_rocket_cache",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_seven_island_mega_aerodactyl",
@@ -1011,7 +1735,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_rocket_remnants",
+        "required_completed_objectives": [
+          "main_sevii_rocket_remnants"
+        ],
+        "activation_event": "accept_side_sevii_seven_island_mega_aerodactyl",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_seven_island_ancient_valley",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_seven_island_mega_aerodactyl",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_dotted_hole",
@@ -1040,7 +1781,24 @@
           "quantity": 2
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_dotted_hole",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_dotted_hole",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_dotted_hole",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_berry_forest",
@@ -1069,7 +1827,24 @@
           "quantity": 6
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_berry_forest",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_berry_forest",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_berry_forest",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_water_labyrinth",
@@ -1098,7 +1873,24 @@
           "quantity": 1
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_water_labyrinth",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_water_labyrinth",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_water_labyrinth",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_rocket_remnant_leader",
@@ -1128,7 +1920,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_rocket_remnants",
+        "required_completed_objectives": [
+          "main_sevii_rocket_remnants"
+        ],
+        "activation_event": "accept_side_sevii_rocket_remnant_leader",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_network_centre",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_rocket_remnant_leader",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_legendary_shrine",
@@ -1157,7 +1966,24 @@
           "quantity": 1
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_rocket_remnants",
+        "required_completed_objectives": [
+          "main_sevii_rocket_remnants"
+        ],
+        "activation_event": "accept_side_sevii_legendary_shrine",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_faraway_island_shrine",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_legendary_shrine",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_trainer_tower",
@@ -1186,7 +2012,24 @@
           "amount": 30000
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_trainer_tower",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_trainer_tower",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_trainer_tower",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_mega_pinsir",
@@ -1216,7 +2059,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_mega_pinsir",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_three_island_forest",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_mega_pinsir",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_mega_tauros",
@@ -1246,7 +2106,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_mega_tauros",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_six_island_ranch",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_mega_tauros",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_kanto_mega_arbok",
@@ -1276,7 +2153,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_team_rocket",
+        "required_completed_objectives": [
+          "main_kanto_team_rocket"
+        ],
+        "activation_event": "accept_side_kanto_mega_arbok",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_rock_tunnel",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_mega_arbok",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_johto_mega_kingdra",
@@ -1306,7 +2200,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_guardians",
+        "required_completed_objectives": [
+          "main_johto_guardians"
+        ],
+        "activation_event": "accept_side_johto_mega_kingdra",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_whirl_islands",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_mega_kingdra",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_hoenn_mega_flygon",
@@ -1336,7 +2247,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_crisis",
+        "required_completed_objectives": [
+          "main_hoenn_crisis"
+        ],
+        "activation_event": "accept_side_hoenn_mega_flygon",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_desert_ruins",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_mega_flygon",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_hoenn_mega_milotic",
@@ -1366,7 +2294,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_crisis",
+        "required_completed_objectives": [
+          "main_hoenn_crisis"
+        ],
+        "activation_event": "accept_side_hoenn_mega_milotic",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_lilycove_lake",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_mega_milotic",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_kanto_mega_vileplume",
@@ -1396,7 +2341,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_team_rocket",
+        "required_completed_objectives": [
+          "main_kanto_team_rocket"
+        ],
+        "activation_event": "accept_side_kanto_mega_vileplume",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_safari_zone",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_mega_vileplume",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_johto_mega_donphan",
@@ -1426,7 +2388,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_guardians",
+        "required_completed_objectives": [
+          "main_johto_guardians"
+        ],
+        "activation_event": "accept_side_johto_mega_donphan",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_national_park",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_mega_donphan",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_kanto_solar_grove",
@@ -1456,7 +2435,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_badges",
+        "required_completed_objectives": [
+          "main_kanto_badges"
+        ],
+        "activation_event": "accept_side_kanto_solar_grove",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_solar_grove",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_solar_grove",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_kanto_old_power_station",
@@ -1486,7 +2482,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_team_rocket",
+        "required_completed_objectives": [
+          "main_kanto_team_rocket"
+        ],
+        "activation_event": "accept_side_kanto_old_power_station",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_power_plant",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_old_power_station",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_johto_mistwood",
@@ -1516,7 +2529,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "accept_side_johto_mistwood",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_mistwood",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_mistwood",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_johto_tidal_temple",
@@ -1545,7 +2575,24 @@
           "quantity": 1
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_guardians",
+        "required_completed_objectives": [
+          "main_johto_guardians"
+        ],
+        "activation_event": "accept_side_johto_tidal_temple",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_tidal_temple",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_tidal_temple",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_johto_mountain_migration",
@@ -1575,7 +2622,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "accept_side_johto_mountain_migration",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_mountain_pass",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_mountain_migration",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_hoenn_reef_rescue",
@@ -1605,7 +2669,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_hoenn_reef_rescue",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_coral_reef",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_reef_rescue",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_hoenn_volcanic_observatory",
@@ -1635,7 +2716,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_crisis",
+        "required_completed_objectives": [
+          "main_hoenn_crisis"
+        ],
+        "activation_event": "accept_side_hoenn_volcanic_observatory",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_volcanic_observatory",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_volcanic_observatory",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_hoenn_mega_gardevoir",
@@ -1665,7 +2763,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_crisis",
+        "required_completed_objectives": [
+          "main_hoenn_crisis"
+        ],
+        "activation_event": "accept_side_hoenn_mega_gardevoir",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_ever_grande",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_mega_gardevoir",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_kanto_mega_rapidash",
@@ -1695,7 +2810,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_team_rocket",
+        "required_completed_objectives": [
+          "main_kanto_team_rocket"
+        ],
+        "activation_event": "accept_side_kanto_mega_rapidash",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_cinnabar_track",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_mega_rapidash",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_johto_mega_umbreon",
@@ -1725,7 +2857,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_guardians",
+        "required_completed_objectives": [
+          "main_johto_guardians"
+        ],
+        "activation_event": "accept_side_johto_mega_umbreon",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_lyra_cavern",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_mega_umbreon",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_convergent_tidepool",
@@ -1755,7 +2904,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_convergent_tidepool",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_tidepool",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_convergent_tidepool",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_regional_corsola",
@@ -1785,7 +2951,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_regional_corsola",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_coral_cave",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_regional_corsola",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_mega_lapras",
@@ -1815,7 +2998,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_mega_lapras",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_bay",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_mega_lapras",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_mega_dragonite",
@@ -1845,7 +3045,24 @@
           "exclusive_to_side_quest": true
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_mega_dragonite",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_old_lighthouse",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_mega_dragonite",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_sevii_ancient_archive",
@@ -1874,7 +3091,24 @@
           "quantity": 1
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_ancient_archive",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_six_island_ruins",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_ancient_archive",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_interregional_tera_trial",
@@ -1903,7 +3137,24 @@
           "quantity": 10
         }
       ],
-      "repeatable": false
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_interregional",
+        "required_completed_objectives": [
+          "main_interregional"
+        ],
+        "activation_event": "accept_side_interregional_tera_trial",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "interregional_battle_lab",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_interregional_tera_trial",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     },
     {
       "id": "side_legendary_articuno",
@@ -1955,6 +3206,28 @@
         "awakening_form_id": "awakening_articuno",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_articuno",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_articuno_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_articuno",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_articuno_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2007,6 +3280,28 @@
         "awakening_form_id": "awakening_zapdos",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_zapdos",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_zapdos_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_zapdos",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_zapdos_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2059,6 +3354,28 @@
         "awakening_form_id": "awakening_moltres",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_moltres",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_moltres_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_moltres",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_moltres_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2111,6 +3428,28 @@
         "awakening_form_id": "awakening_mew",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_mew",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_mew_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_mew",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_mew_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2163,6 +3502,28 @@
         "awakening_form_id": "awakening_lugia",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_lugia",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_lugia_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_lugia",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_lugia_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2215,6 +3576,28 @@
         "awakening_form_id": "awakening_ho_oh",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_ho_oh",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_ho_oh_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_ho_oh",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_ho_oh_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2267,6 +3650,28 @@
         "awakening_form_id": "awakening_raikou",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_raikou",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_raikou_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_raikou",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_raikou_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2319,6 +3724,28 @@
         "awakening_form_id": "awakening_entei",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_entei",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_entei_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_entei",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_entei_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2371,6 +3798,28 @@
         "awakening_form_id": "awakening_suicune",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_suicune",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_suicune_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_suicune",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_suicune_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2423,6 +3872,28 @@
         "awakening_form_id": "awakening_regirock",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_regirock",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_regirock_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_regirock",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_regirock_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2475,6 +3946,28 @@
         "awakening_form_id": "awakening_regice",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_regice",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_regice_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_regice",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_regice_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2527,6 +4020,28 @@
         "awakening_form_id": "awakening_registeel",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_registeel",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_registeel_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_registeel",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_registeel_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2564,7 +4079,29 @@
       ],
       "repeatable": false,
       "legendary_target": "latias",
-      "location_name_es": "Isla del Sur"
+      "location_name_es": "Isla del Sur",
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_latias",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_latias_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_latias",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_latias_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+      }
     },
     {
       "id": "side_legendary_latios",
@@ -2601,7 +4138,29 @@
       ],
       "repeatable": false,
       "legendary_target": "latios",
-      "location_name_es": "Isla del Sur"
+      "location_name_es": "Isla del Sur",
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_latios",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_latios_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_latios",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_latios_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+      }
     },
     {
       "id": "side_legendary_jirachi",
@@ -2653,6 +4212,28 @@
         "awakening_form_id": "awakening_jirachi",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_jirachi",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_jirachi_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_jirachi",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_jirachi_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2705,6 +4286,28 @@
         "awakening_form_id": "awakening_deoxys",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_deoxys",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_deoxys_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_deoxys",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_deoxys_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2742,7 +4345,29 @@
       ],
       "repeatable": false,
       "legendary_target": "groudon",
-      "location_name_es": "Cueva Terrena"
+      "location_name_es": "Cueva Terrena",
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_groudon",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_groudon_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_groudon",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_groudon_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+      }
     },
     {
       "id": "side_legendary_kyogre",
@@ -2779,7 +4404,29 @@
       ],
       "repeatable": false,
       "legendary_target": "kyogre",
-      "location_name_es": "Caverna Abisal"
+      "location_name_es": "Caverna Abisal",
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_kyogre",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_kyogre_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_kyogre",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_kyogre_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+      }
     },
     {
       "id": "side_legendary_rayquaza",
@@ -2816,7 +4463,29 @@
       ],
       "repeatable": false,
       "legendary_target": "rayquaza",
-      "location_name_es": "Pilar Celeste"
+      "location_name_es": "Pilar Celeste",
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_rayquaza",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_rayquaza_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_rayquaza",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_rayquaza_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+      }
     },
     {
       "id": "side_legendary_celebi",
@@ -2868,6 +4537,28 @@
         "awakening_form_id": "awakening_celebi",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_celebi",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "legendary_celebi_sanctum",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_celebi",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_celebi_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2938,6 +4629,28 @@
         "fusion_result": "pokemon_dracosmico",
         "choice_required": false,
         "post_battle_reward": "pokemon_dracosmico_holding_NUCLEO_DRACONICO"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_dracosmico",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "unova_origin_spire",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_dracosmico",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_dracosmico_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -2985,6 +4698,28 @@
         "awakening_form_id": "awakening_regigigas",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_regigigas",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "sinnoh_temple_of_giants",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_regigigas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_regigigas_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -3032,6 +4767,28 @@
         "awakening_form_id": "awakening_solgaleo",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_solgaleo",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "alola_sun_altar",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_solgaleo",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_solgaleo_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -3079,6 +4836,28 @@
         "awakening_form_id": "awakening_lunala",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_lunala",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "alola_moon_altar",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_lunala",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_lunala_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -3126,6 +4905,28 @@
         "awakening_form_id": "awakening_xerneas",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_xerneas",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "kalos_life_grotto",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_xerneas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_xerneas_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -3173,6 +4974,28 @@
         "awakening_form_id": "awakening_yveltal",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_yveltal",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "kalos_dusk_crater",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_yveltal",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_yveltal_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     },
     {
@@ -3220,6 +5043,28 @@
         "awakening_form_id": "awakening_cresselia",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_postgame_legendary_atlas",
+        "required_completed_objectives": [
+          "main_postgame_legendary_atlas"
+        ],
+        "activation_event": "accept_side_legendary_cresselia",
+        "activation_type": "legendary_board_or_sanctum_interaction",
+        "start_location_key": "sinnoh_lunar_sanctuary",
+        "start_interaction": "inspect_legendary_clue_or_sanctum",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_legendary_cresselia",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false,
+        "additional_gate": "main_postgame_legendary_atlas_completed",
+        "boss_start_event": "begin_side_legendary_cresselia_boss_battle",
+        "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
+        "boss_form_duration": "entire_boss_battle",
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
       }
     }
   ],
@@ -3237,5 +5082,39 @@
     "Las misiones y objetivos deben persistirse en un estado de guardado versionado separado por región.",
     "El menú es una especificación de navegación; todavía no existe una pantalla jugable dentro de la ROM.",
     "Las misiones no deben bloquear la historia principal ni exigir recompensas opcionales."
-  ]
+  ],
+  "activation_rules": {
+    "policy_version": 1,
+    "state_machine": [
+      "locked",
+      "available",
+      "active",
+      "completed"
+    ],
+    "evaluation_order": [
+      "check_region_access",
+      "check_all_prerequisites",
+      "check_unlock_event",
+      "show_available_prompt",
+      "wait_for_explicit_interaction",
+      "activate_and_save",
+      "advance_objectives_on_exact_events",
+      "complete_and_distribute_rewards"
+    ],
+    "safety_rules": [
+      "A locked quest cannot be started by entering its map alone.",
+      "All prerequisites are AND conditions; none may be silently skipped.",
+      "A quest starts only after its activation event and explicit interaction.",
+      "Objective progress is committed once per unique event; revisiting a map cannot duplicate rewards.",
+      "A completed non-repeatable quest remains completed after save/load.",
+      "Legendary capture is optional unless a quest explicitly says otherwise.",
+      "Legendary boss awakening activates only after all investigation objectives and on boss intro, then ends when battle ends."
+    ],
+    "save_policy": {
+      "save_on_acceptance": true,
+      "save_after_each_objective": true,
+      "save_on_completion": true,
+      "reward_grant_idempotent": true
+    }
+  }
 }
