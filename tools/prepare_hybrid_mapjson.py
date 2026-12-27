@@ -30,13 +30,15 @@ REPLACEMENTS = (
 
         if ((version == "emerald" && region != "REGION_HOENN")
          || (version == "firered" && region != "REGION_KANTO")) {''',
-        '''        if (region.empty()) {
-            if (version == "emerald" || version == "hybrid")
+        '''        string map_name = json_to_string(map_data, "name");
+        if (region.empty()) {
+            if (version == "emerald")
                 region = "REGION_HOENN";
             else if (version == "firered")
                 region = "REGION_KANTO";
+            else if (version == "hybrid")
+                region = map_name.find("_Frlg") != string::npos ? "REGION_KANTO" : "REGION_HOENN";
         }
-        string map_name = json_to_string(map_data, "name");
 
         if ((version == "emerald" && region != "REGION_HOENN")
          || (version == "firered" && region != "REGION_KANTO")
