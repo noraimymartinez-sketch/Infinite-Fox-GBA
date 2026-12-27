@@ -133,6 +133,26 @@
         "main_interregional"
       ],
       "completion_event": "interregional_champions_complete"
+    },
+    {
+      "id": "main_sevii_islands",
+      "region": "sevii_islands",
+      "title_es": "El archipiélago de las siete islas",
+      "description_es": "Tras la Liga de Kanto, viaja a las Islas Sete, conoce sus comunidades y descubre los secretos de sus ruinas, bosques y cavernas.",
+      "prerequisites": [
+        "main_kanto_league"
+      ],
+      "completion_event": "sevii_islands_expedition_complete"
+    },
+    {
+      "id": "main_sevii_rocket_remnants",
+      "region": "sevii_islands",
+      "title_es": "Los últimos ecos del Team Rocket",
+      "description_es": "Investiga la actividad residual del Team Rocket en el archipiélago, protege a sus habitantes y resuelve el misterio de la red de almacenes.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "completion_event": "sevii_rocket_remnants_defeated"
     }
   ],
   "side_quests": [
@@ -587,6 +607,744 @@
           "kind": "mega_stone",
           "form_id": "mega_garchomp_z",
           "item_id": "GARCHOMPITE_Z",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_one_island_lighthouse",
+      "title_es": "La luz que guía a los barcos",
+      "region": "sevii_islands",
+      "location_key": "sevii_one_island_lighthouse",
+      "category": "Rescate",
+      "description_es": "Repara el faro de Isla 1 y ayuda a los navegantes a recuperar una ruta segura.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_one_island_lighthouse_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_one_island_lighthouse_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_two_island_artisan",
+      "title_es": "El artesano de Isla 2",
+      "region": "sevii_islands",
+      "location_key": "sevii_two_island_market",
+      "category": "Encargo",
+      "description_es": "Ayuda a un artesano a recuperar materiales perdidos entre las rutas de la isla.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_two_island_artisan_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_two_island_artisan_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 12000
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_three_island_forest",
+      "title_es": "El bosque de los ecos verdes",
+      "region": "sevii_islands",
+      "location_key": "sevii_three_island_forest",
+      "category": "Conservación",
+      "description_es": "Investiga una alteración del bosque y protege a las especies que anidan allí.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_three_island_forest_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_three_island_forest_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_convergent_mossling",
+          "form_id": "convergent_mossling_island_grove",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_four_island_ice_cavern",
+      "title_es": "El corazón de la caverna helada",
+      "region": "sevii_islands",
+      "location_key": "sevii_four_island_icefall_cave",
+      "category": "Exploración",
+      "description_es": "Explora las cámaras heladas, activa los antiguos mecanismos y rescata a un equipo de investigación.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_four_island_ice_cavern_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_four_island_ice_cavern_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "ICE_HEAL",
+          "quantity": 10
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_four_island_mega_ninetales",
+      "title_es": "La llama bajo el hielo",
+      "region": "sevii_islands",
+      "location_key": "sevii_four_island_icefall_cave",
+      "category": "Mega desafío",
+      "description_es": "Supera una prueba de afinidad entre fuego y hielo y descubre una megapiedra oculta.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_four_island_mega_ninetales_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_four_island_mega_ninetales_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_ninetales_ir",
+          "item_id": "NINETALESITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_five_island_meadow",
+      "title_es": "El prado de las flores dormidas",
+      "region": "sevii_islands",
+      "location_key": "sevii_five_island_meadow",
+      "category": "Investigación",
+      "description_es": "Registra una floración extraordinaria y ayuda a restaurar el equilibrio del prado.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_five_island_meadow_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_five_island_meadow_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "SITRUS_BERRY",
+          "quantity": 8
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_five_island_mega_butterfree",
+      "title_es": "Alas de cristal",
+      "region": "sevii_islands",
+      "location_key": "sevii_five_island_memorial_pillars",
+      "category": "Mega desafío",
+      "description_es": "Encuentra las inscripciones de un antiguo santuario y supera el desafío de un cuidador.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_five_island_mega_butterfree_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_five_island_mega_butterfree_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_butterfree_ir",
+          "item_id": "BUTTERFREEITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_six_island_ruins",
+      "title_es": "El lenguaje de las ruinas",
+      "region": "sevii_islands",
+      "location_key": "sevii_six_island_pattern_bush",
+      "category": "Arqueología",
+      "description_es": "Descifra símbolos repartidos por las ruinas y reconstruye la historia de los primeros navegantes.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_six_island_ruins_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_six_island_ruins_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "key_item",
+          "item_id": "SEVII_ARCHIVE_KEY"
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_six_island_mega_marowak",
+      "title_es": "El guardián de la piedra antigua",
+      "region": "sevii_islands",
+      "location_key": "sevii_six_island_ancient_ruins",
+      "category": "Mega desafío",
+      "description_es": "Completa un ritual de combate en las ruinas y recupera una megapiedra custodiada.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_six_island_mega_marowak_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_six_island_mega_marowak_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_marowak_ir",
+          "item_id": "MAROWAKITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_seven_island_rocket_cache",
+      "title_es": "El almacén olvidado",
+      "region": "sevii_islands",
+      "location_key": "sevii_seven_island_rocket_warehouse",
+      "category": "Combate",
+      "description_es": "Desmantela un almacén abandonado del Team Rocket y devuelve los suministros robados.",
+      "prerequisites": [
+        "main_sevii_rocket_remnants"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_seven_island_rocket_cache_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_seven_island_rocket_cache_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_MAX",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_seven_island_mega_aerodactyl",
+      "title_es": "El fósil que aún ruge",
+      "region": "sevii_islands",
+      "location_key": "sevii_seven_island_ancient_valley",
+      "category": "Mega desafío",
+      "description_es": "Investiga un fósil excepcional y supera la prueba de un paleontólogo veterano.",
+      "prerequisites": [
+        "main_sevii_rocket_remnants"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_seven_island_mega_aerodactyl_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_seven_island_mega_aerodactyl_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_aerodactyl_ir",
+          "item_id": "AERODACTYLITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_dotted_hole",
+      "title_es": "El enigma de los puntos",
+      "region": "sevii_islands",
+      "location_key": "sevii_dotted_hole",
+      "category": "Rompecabezas",
+      "description_es": "Resuelve el sistema de inscripciones de la cueva y abre una cámara secreta.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_dotted_hole_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_dotted_hole_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REVIVE",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_berry_forest",
+      "title_es": "La cosecha perdida",
+      "region": "sevii_islands",
+      "location_key": "sevii_berry_forest",
+      "category": "Conservación",
+      "description_es": "Ayuda a los habitantes a recuperar un huerto y protege las bayas de una plaga de Pokémon.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_berry_forest_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_berry_forest_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "BERRY_JUICE",
+          "quantity": 6
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_water_labyrinth",
+      "title_es": "El laberinto de las corrientes",
+      "region": "sevii_islands",
+      "location_key": "sevii_water_labyrinth",
+      "category": "Exploración",
+      "description_es": "Encuentra el camino por las corrientes cambiantes y registra una ruta marítima segura.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_water_labyrinth_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_water_labyrinth_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MYSTIC_WATER",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_rocket_remnant_leader",
+      "title_es": "La última señal del archipiélago",
+      "region": "sevii_islands",
+      "location_key": "sevii_network_centre",
+      "category": "Historia secundaria",
+      "description_es": "Sigue una transmisión cifrada, reúne pruebas contra los remanentes del Team Rocket y derrota a su comandante.",
+      "prerequisites": [
+        "main_sevii_rocket_remnants"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_rocket_remnant_leader_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_rocket_remnant_leader_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_arbok_ir",
+          "item_id": "ARBOKITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_legendary_shrine",
+      "title_es": "El santuario de las mareas lejanas",
+      "region": "sevii_islands",
+      "location_key": "sevii_faraway_island_shrine",
+      "category": "Legendaria",
+      "description_es": "Investiga un santuario remoto y supera una prueba opcional relacionada con una presencia legendaria.",
+      "prerequisites": [
+        "main_sevii_rocket_remnants"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_legendary_shrine_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_legendary_shrine_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MASTER_BALL",
+          "quantity": 1
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_trainer_tower",
+      "title_es": "La torre de los siete desafíos",
+      "region": "sevii_islands",
+      "location_key": "sevii_trainer_tower",
+      "category": "Desafío",
+      "description_es": "Completa una serie de combates con reglas cambiantes y demuestra tu dominio de las estrategias regionales.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_trainer_tower_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_trainer_tower_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 30000
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_mega_pinsir",
+      "title_es": "El duelo del bosque profundo",
+      "region": "sevii_islands",
+      "location_key": "sevii_three_island_forest",
+      "category": "Mega desafío",
+      "description_es": "Derrota a un guardabosques experto y encuentra una piedra vinculada a la fuerza del bosque.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_mega_pinsir_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_mega_pinsir_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_pinsir_ir",
+          "item_id": "PINSIRITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_sevii_mega_tauros",
+      "title_es": "El desafío del rancho olvidado",
+      "region": "sevii_islands",
+      "location_key": "sevii_six_island_ranch",
+      "category": "Mega desafío",
+      "description_es": "Rastrea una manada salvaje y supera una prueba de resistencia organizada por un criador.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "side_sevii_mega_tauros_step_1",
+          "description_es": "Investiga la zona y reúne las pistas necesarias."
+        },
+        {
+          "id": "side_sevii_mega_tauros_step_2",
+          "description_es": "Resuelve el problema y regresa con el personaje que te encargó la misión."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_tauros_ir",
+          "item_id": "TAUROSITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_kanto_mega_arbok",
+      "title_es": "El rey de los túneles",
+      "region": "kanto",
+      "location_key": "kanto_rock_tunnel",
+      "category": "Mega desafío",
+      "description_es": "Investiga las señales de una megaenergía inusual, supera la prueba del especialista local y recupera la megapiedra.",
+      "prerequisites": [
+        "main_kanto_team_rocket"
+      ],
+      "objectives": [
+        {
+          "id": "side_kanto_mega_arbok_step_1",
+          "description_es": "Investiga las señales de megaenergía."
+        },
+        {
+          "id": "side_kanto_mega_arbok_step_2",
+          "description_es": "Supera el desafío del especialista."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_arbok_ir",
+          "item_id": "ARBOKITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_johto_mega_kingdra",
+      "title_es": "El pacto de las profundidades",
+      "region": "johto",
+      "location_key": "johto_whirl_islands",
+      "category": "Mega desafío",
+      "description_es": "Investiga las señales de una megaenergía inusual, supera la prueba del especialista local y recupera la megapiedra.",
+      "prerequisites": [
+        "main_johto_guardians"
+      ],
+      "objectives": [
+        {
+          "id": "side_johto_mega_kingdra_step_1",
+          "description_es": "Investiga las señales de megaenergía."
+        },
+        {
+          "id": "side_johto_mega_kingdra_step_2",
+          "description_es": "Supera el desafío del especialista."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_kingdra_ir",
+          "item_id": "KINGDRAITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_hoenn_mega_flygon",
+      "title_es": "El canto de las dunas",
+      "region": "hoenn",
+      "location_key": "hoenn_desert_ruins",
+      "category": "Mega desafío",
+      "description_es": "Investiga las señales de una megaenergía inusual, supera la prueba del especialista local y recupera la megapiedra.",
+      "prerequisites": [
+        "main_hoenn_crisis"
+      ],
+      "objectives": [
+        {
+          "id": "side_hoenn_mega_flygon_step_1",
+          "description_es": "Investiga las señales de megaenergía."
+        },
+        {
+          "id": "side_hoenn_mega_flygon_step_2",
+          "description_es": "Supera el desafío del especialista."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_flygon_ir",
+          "item_id": "FLYGONITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_hoenn_mega_milotic",
+      "title_es": "El espejo del lago",
+      "region": "hoenn",
+      "location_key": "hoenn_lilycove_lake",
+      "category": "Mega desafío",
+      "description_es": "Investiga las señales de una megaenergía inusual, supera la prueba del especialista local y recupera la megapiedra.",
+      "prerequisites": [
+        "main_hoenn_crisis"
+      ],
+      "objectives": [
+        {
+          "id": "side_hoenn_mega_milotic_step_1",
+          "description_es": "Investiga las señales de megaenergía."
+        },
+        {
+          "id": "side_hoenn_mega_milotic_step_2",
+          "description_es": "Supera el desafío del especialista."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_milotic_ir",
+          "item_id": "MILOTICITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_kanto_mega_vileplume",
+      "title_es": "La flor del claro oculto",
+      "region": "kanto",
+      "location_key": "kanto_safari_zone",
+      "category": "Mega desafío",
+      "description_es": "Investiga las señales de una megaenergía inusual, supera la prueba del especialista local y recupera la megapiedra.",
+      "prerequisites": [
+        "main_kanto_team_rocket"
+      ],
+      "objectives": [
+        {
+          "id": "side_kanto_mega_vileplume_step_1",
+          "description_es": "Investiga las señales de megaenergía."
+        },
+        {
+          "id": "side_kanto_mega_vileplume_step_2",
+          "description_es": "Supera el desafío del especialista."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_vileplume_ir",
+          "item_id": "VILEPLUMITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_johto_mega_donphan",
+      "title_es": "La ruta de los colosos",
+      "region": "johto",
+      "location_key": "johto_national_park",
+      "category": "Mega desafío",
+      "description_es": "Investiga las señales de una megaenergía inusual, supera la prueba del especialista local y recupera la megapiedra.",
+      "prerequisites": [
+        "main_johto_guardians"
+      ],
+      "objectives": [
+        {
+          "id": "side_johto_mega_donphan_step_1",
+          "description_es": "Investiga las señales de megaenergía."
+        },
+        {
+          "id": "side_johto_mega_donphan_step_2",
+          "description_es": "Supera el desafío del especialista."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_donphan_ir",
+          "item_id": "DONPHANITE",
           "exclusive_to_side_quest": true
         }
       ],
