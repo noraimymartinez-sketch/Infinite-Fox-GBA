@@ -40,9 +40,10 @@ jobs:
         env:
           UPSTREAM_COMMIT: 2821e2c716f1052d1b58e3e8180cd43a30b8b103
         run: |
-          git clone --no-checkout https://github.com/rh-hideout/pokeemerald-expansion.git upstream
-          git -C upstream fetch --no-tags origin "$UPSTREAM_COMMIT"
-          git -C upstream checkout --detach "$UPSTREAM_COMMIT"
+          git init upstream
+          git -C upstream remote add origin https://github.com/rh-hideout/pokeemerald-expansion.git
+          git -C upstream fetch --no-tags --depth=1 origin "$UPSTREAM_COMMIT"
+          git -C upstream checkout --detach FETCH_HEAD
           ACTUAL="$(git -C upstream rev-parse HEAD)"
           test "$ACTUAL" = "$UPSTREAM_COMMIT"
           printf '%s\n' "$UPSTREAM_COMMIT" > upstream/.infinite-regions-upstream-commit
