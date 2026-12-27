@@ -1,25 +1,40 @@
 # Diario de misiones y fenómenos de combate
 
-## Diario
+## Diario de aventuras
 
-El menú propuesto contiene tres apartados: objetivos de la historia principal, misiones secundarias y misiones completadas. Cada entrada muestra región, ubicación, requisitos, objetivos parciales, estado y recompensas. Las misiones principales y secundarias tienen cadenas de prerrequisitos independientes para que una recompensa opcional nunca bloquee la campaña.
+El menú propuesto contiene tres apartados: objetivos de la historia principal, misiones secundarias y misiones completadas. Cada entrada muestra región, ubicación, requisitos, objetivos parciales, estado y recompensas. Las cadenas secundarias nunca deben bloquear la campaña.
 
-Se han creado cuatro ejemplos de misiones secundarias:
-- Kanto: investigación de una especie convergente del bosque.
-- Johto: conservación que recompensa una forma regional nocturna.
-- Hoenn: exploración que recompensa una especie convergente marina.
-- Hoenn y postgame interregional: misiones opcionales que recompensan un legendario regional original y un legendario convergente original.
+La historia principal ahora incluye objetivos para Kanto, el conflicto del Equipo Rocket, la Liga, la investigación de los guardianes de Johto, la crisis de Hoenn y un arco interregional de campeones.
 
-Los IDs de proyecto y de forma son reservas de diseño. Antes de crear encuentros o entregar Pokémon, deberán existir entradas completas en los catálogos de especies/formas, con estadísticas, tipos, habilidades, movimientos, sprites y validación de referencias. No se han añadido todavía esos Pokémon al motor.
+Las misiones secundarias se amplían con investigaciones, exploración, conservación, desafíos de combate y misterios legendarios. Sus recompensas incluyen formas regionales, especies convergentes, legendarios regionales/convergentes y megapiedras. Las recompensas de Pokémon y megapiedras son opcionales, únicas por partida y no necesarias para terminar la historia.
 
-## Fenómenos de combate
+Los IDs de especies y formas originales son reservas de diseño. Antes de entregar estas recompensas deberán existir entradas completas en los catálogos, con estadísticas, tipos, habilidades, movimientos, gráficos y validación de referencias.
 
-Se documentan Megaevolución, movimientos Z, Dynamax, Gigamax y Teracristalización. La propuesta limita a un fenómeno principal por combate de entrenador y evita apilar transformaciones en un mismo Pokémon. Los desbloqueos se distribuyen por regiones y postgame.
+## Megaevoluciones oficiales de Legends: Z-A
 
-El registro propone dos megaevoluciones nuevas para especies existentes y dos para especies originales/convergentes. Son conceptos de diseño, no formas jugables: faltan piedras/objetos, estadísticas, habilidades, movimientos, gráficos, animaciones, efectos y código de batalla.
+El registro diferencia las formas oficiales de las originales del proyecto. Incluye 26 megaevoluciones del juego base y 21 entradas de Mega Dimension, con las variantes X/Y/Z y las formas alternativas de Tatsugiri y Magearna registradas por separado cuando corresponde.
+
+Las megaevoluciones oficiales registradas son:
+- Juego base: Mega Clefable, Victreebel, Starmie, Dragonite, Meganium, Feraligatr, Skarmory, Froslass, Emboar, Excadrill, Scolipede, Scrafty, Eelektross, Chandelure, Chesnaught, Delphox, Greninja, Pyroar, Floette, Malamar, Barbaracle, Dragalge, Hawlucha, Zygarde, Drampa y Falinks.
+- Mega Dimension: Mega Raichu X/Y, Chimecho, Absol Z, Staraptor, Garchomp Z, Lucario Z, Heatran, Darkrai, Golurk, Meowstic, Crabominable, Magearna (incluida la variante de color original), Zeraora, Scovillain, Glimmora, Tatsugiri (Curly/Droopy/Stretchy) y Baxcalibur.
+
+Fuentes de comprobación:
+- [Anuncio oficial de Mega Chesnaught, Delphox y Greninja](https://legends.pokemon.com/en-us/news/mega-stones)
+- [Listado de nuevas megaevoluciones del juego base](https://www.serebii.net/legendsz-a/megaevolutions.shtml)
+- [Listado de Mega Dimension](https://www.serebii.net/legendsz-a/dlc-megaevolutions.shtml)
+
+Las formas se registran como identidades de diseño para adaptación; no se copian sprites, ilustraciones, código ni recursos del juego original. Deben construirse o conseguirse recursos con autorización adecuada.
+
+## Megaevoluciones originales de Infinite Regions
+
+Se conservan propuestas originales para Noctowl, la especie convergente Mossling y el legendario Horizon Wyrm. Mega Venusaur se marca como forma oficial que regresa, no como una nueva mega creada por Infinite Regions.
+
+## Otros fenómenos de combate
+
+Se documentan movimientos Z, Dynamax, Gigamax y Teracristalización. La propuesta limita a un fenómeno principal por combate de entrenador y evita apilar transformaciones en un mismo Pokémon. Los desbloqueos se distribuyen por regiones y postgame.
 
 Dynamax/Gigamax y Teracristalización son especialmente grandes para el motor GBA: requieren definir cómo representar el cambio de PS/tamaño, movimientos especiales, tipos temporales y duración sin romper estructuras ni guardados. Se deben implementar por fases y probarse contra el límite de memoria y las rutinas de batalla.
 
 ## Estado de integración
 
-Todo lo añadido en esta fase es diseño JSON, validadores y pruebas Python. No crea pantallas, misiones, recompensas ni transformaciones dentro de una ROM. El workflow de datos comprobará la coherencia de los contratos, no su ejecución en un emulador.
+Todo lo añadido en esta fase es diseño JSON, validadores y pruebas Python. No crea pantallas, misiones, recompensas ni transformaciones dentro de una ROM. Las entradas oficiales requieren todavía datos de forma, megapiedras, estadísticas, habilidades, gráficos y código de batalla compatibles con el motor. El workflow comprueba la coherencia de los contratos, no su ejecución en un emulador.
