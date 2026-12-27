@@ -63,3 +63,11 @@ El workflow publica tres artefactos independientes:
 - `infinite-regions-character-concepts`: clases de entrenador, protagonistas e índice visual.
 
 Los resultados automáticos certifican que los archivos se generaron y tienen dimensiones/formatos previstos. La aprobación artística humana, las animaciones definitivas, los NPC concretos, los iconos/efectos de interfaz y la integración con el motor siguen pendientes.
+
+## Personajes no jugables e interfaz visual
+
+El generador de personajes también produce 16 conceptos de NPC distribuidos por las ocho regiones (profesor, guardabosques, archivista, artesano, meteoróloga, buzo, capitana, conservador, arqueólogo, guía, periodista, técnico, investigadora, florista, sanadora, entre otros). Cada concepto tiene dos vistas de combate y una miniatura de mapa. Sumados a las 24 clases de entrenador y los dos protagonistas, el paquete contiene 42 conjuntos conceptuales.
+
+Se añadieron 37 iconos de interfaz/combate: 18 tipos, 8 estados alterados, 5 fenómenos de combate y 6 efectos visuales de movimientos. Se publican como un artefacto separado para que puedan revisarse sin mezclarlos con los sprites de criaturas.
+
+Estos recursos siguen siendo prototipos originales de baja resolución. No son los NPC narrativos definitivos, no contienen retratos finales ni han sido adaptados a las dimensiones y estructuras exactas del motor.
