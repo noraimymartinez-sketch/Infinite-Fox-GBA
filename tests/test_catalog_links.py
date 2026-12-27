@@ -10,7 +10,7 @@ SPEC.loader.exec_module(MODULE)
 
 SPECIES = {"species": [{"species_key": "pikachu", "abilities": ["static"]}]}
 FORMS = {"forms": [{"species_key": "pikachu", "form_kind": "regional", "region_key": "kanto"}]}
-ABILITIES = {"abilities": [{"ability_key": "static"}]}
+ABILITIES = {"abilities": [{"ability_id": "static"}]}
 REGIONS = {"regions": [{"region_key": "kanto"}]}
 
 class CatalogLinkTests(unittest.TestCase):
