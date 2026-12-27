@@ -42,7 +42,7 @@ def validate_plan(data: Any) -> list[str]:
         else:
             ids.add(step_id)
         region = step.get("region")
-        if region not in {"kanto", "johto", "hoenn"}:
+        if not isinstance(region, str) or region not in {"kanto", "johto", "hoenn"}:
             errors.append(f"{label}.region must be kanto, johto or hoenn")
         kind = step.get("kind")
         if not isinstance(kind, str) or kind not in ALLOWED_KINDS:
@@ -56,7 +56,7 @@ def validate_plan(data: Any) -> list[str]:
         if kind == "unlock":
             unlock_step_seen = True
             unlocks = step.get("unlocks")
-            if not isinstance(unlocks, list) or set(unlocks) != {"johto", "hoenn"}:
+            if not isinstance(unlocks, list) or any(not isinstance(x, str) for x in unlocks) or set(unlocks) != {"johto", "hoenn"}:
                 errors.append(f"{label}.unlocks must contain johto and hoenn")
         if region in {"johto", "hoenn"} and kind == "postgame" and not unlock_step_seen:
             errors.append(f"{label}: postgame region appears before the unlock step")
@@ -66,9 +66,9 @@ def validate_plan(data: Any) -> list[str]:
         errors.append("Progression must contain exactly one league step")
     if kinds.count("unlock") != 1:
         errors.append("Progression must contain exactly one unlock step")
-    if kinds[-1] != "postgame":
+    if kinds and kinds[-1] != "postgame":
         errors.append("The final progression step must be postgame")
-    regions = {s.get("region") for s in steps if isinstance(s, dict)}
+    regions = {s.get("region") for s in steps if isinstance(s, dict) and isinstance(s.get("region"), str)}
     if not {"kanto", "johto", "hoenn"}.issubset(regions):
         errors.append("Progression must include Kanto, Johto and Hoenn")
     return errors
