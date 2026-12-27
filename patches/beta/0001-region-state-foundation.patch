@@ -40,9 +40,9 @@ index 0000000..2222222
 +
 +// This first beta keeps region progression in runtime memory only.
 +// A later save-format milestone will move these fields into a versioned save block.
-+EWRAM_DATA static u8 sCurrentRegion = INFINITE_REGIONS_REGION_KANTO;
-+EWRAM_DATA static u8 sUnlockedRegionMask = (1 << INFINITE_REGIONS_REGION_KANTO);
-+EWRAM_DATA static bool8 sInitialized = FALSE;
++static EWRAM_DATA u8 sCurrentRegion = INFINITE_REGIONS_REGION_KANTO;
++static EWRAM_DATA u8 sUnlockedRegionMask = (1 << INFINITE_REGIONS_REGION_KANTO);
++static EWRAM_DATA bool8 sInitialized = FALSE;
 +
 +void InfiniteRegions_Init(void)
 +{
