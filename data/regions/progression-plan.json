@@ -47,14 +47,14 @@
       "region": "johto",
       "kind": "postgame",
       "required": false,
-      "description_es": "Aventura posterior en Johto; orden de ciudades, eventos y gimnasios pendiente de diseño."
+      "description_es": "Aventura posterior en Johto; se ha definido una ruta de ocho gimnasios y una Liga en un documento de diseño validado automáticamente. Falta implementar mapas y eventos en el motor."
     },
     {
       "id": "hoenn_postgame",
       "region": "hoenn",
       "kind": "postgame",
       "required": false,
-      "description_es": "Aventura posterior en Hoenn; orden de ciudades, eventos y gimnasios pendiente de diseño."
+      "description_es": "Aventura posterior en Hoenn; se ha definido una ruta de ocho gimnasios y una Liga basada en Esmeralda en un documento de diseño validado automáticamente. Falta implementar mapas y eventos en el motor."
     }
   ],
   "implementation_gates": [
