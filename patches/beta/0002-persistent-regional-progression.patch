@@ -115,7 +115,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
      return TRUE;
  }
  
-+bool8 InfiniteRegions_TravelToRegion(u8 region, s8 mapGroup, s8 mapNum, s8 warpId)
++bool8 InfiniteRegions_PrepareTravel(u8 region, s8 mapGroup, s8 mapNum, s8 warpId)
 +{
 +    if (!InfiniteRegions_IsRegionUnlocked(region))
 +        return FALSE;
