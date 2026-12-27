@@ -24,7 +24,7 @@ La base de desarrollo es **pokeemerald-expansion** fijada al commit 2821e2c716f1
 
 ## Estado real
 
-El repositorio contiene configuración, catálogos, validadores, pruebas y una primera serie de parches del motor Emerald. La beta inicial incorpora el registro de ocho regiones, estado regional persistente en SaveBlock3, preparación de viajes con validación de destino, un mapa inicial de Pueblo Paleta, una Ruta 1 propia y dos entrenadores. La compilación de esta serie y las pruebas en emulador siguen pendientes; todavía no existe una ROM modificada ni un BPS distribuible, y las ocho regiones completas no están integradas.
+El repositorio contiene configuración, catálogos, validadores, pruebas y una primera serie de parches del motor Emerald. La beta inicial incorpora el registro de ocho regiones, estado regional persistente en SaveBlock3, preparación de viajes condicionada al desbloqueo de la región, un mapa inicial de Pueblo Paleta, una Ruta 1 propia y dos entrenadores. La compilación de esta serie y las pruebas en emulador siguen pendientes; todavía no existe una ROM modificada ni un BPS distribuible, y las ocho regiones completas no están integradas.
 
 El orden previsto de los ocho gimnasios de Kanto, Johto y Hoenn está documentado en planes de ruta. La campaña conectada de las ocho regiones está descrita en [eight-region-campaign-plan.json](data/regions/eight-region-campaign-plan.json) y [progression-plan.json](data/regions/progression-plan.json). Los planes y validadores comprueban coherencia de datos, no crean mapas ni eventos jugables.
 
