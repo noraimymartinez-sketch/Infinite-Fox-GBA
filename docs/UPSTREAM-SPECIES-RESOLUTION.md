@@ -12,7 +12,8 @@ Fuente: https://github.com/rh-hideout/pokeemerald-expansion/blob/2821e2c716f1052
 
 - Las 30 formas regionales resuelven a un símbolo e ID de especie base existentes.
 - Las 20 formas convergentes tienen registros propios del proyecto; requieren sus propias constantes de especie.
-- Las 17 formas especiales tienen sus especies base registradas en el mapa.
+- Las 17 formas especiales resuelven su especie base en el motor o en el Pokédex propio.
+- Mega Mossling apunta a un registro de especie propio ya existente. Mega Horizon Wyrm referencia una clave de especie que todavía no existe en el Pokédex propio y debe añadirse antes de integrarlo.
 - De 101 Mega-registros, 99 resuelven su especie base a símbolos upstream. Los dos casos que requieren especie base propia son Mega Mossling y Mega Horizon Wyrm.
 - Los 48 Mega objetivos oficiales/retornantes tienen símbolos e IDs de forma presentes en el species.h de esa revisión.
 - Los 53 objetivos Mega restantes requieren constantes de forma propias del proyecto.
