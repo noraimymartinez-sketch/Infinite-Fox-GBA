@@ -49,6 +49,18 @@ class QuestJournalTests(unittest.TestCase):
         self.assertTrue({"kanto", "johto", "hoenn", "sevii_islands"}.issubset(regions))
         self.assertIn("main_interregional", ids)
 
+    def test_every_main_and_side_quest_has_explicit_activation_contract(self):
+        for quest in self.data["main_story_objectives"] + self.data["side_quests"]:
+            self.assertIn("activation", quest)
+            self.assertTrue(quest["activation"]["activation_event"])
+            self.assertTrue(quest["activation"]["start_location_key"])
+            self.assertEqual(quest["activation"]["required_completed_objectives"], quest["prerequisites"])
+
+    def test_rejects_missing_activation_interaction(self):
+        bad = json.loads(json.dumps(self.data))
+        bad["side_quests"][0]["activation"]["start_interaction"] = ""
+        self.assertTrue(any("activation.start_interaction is required" in e for e in MODULE.validate(bad)))
+
     def test_rejects_unknown_prerequisite(self):
         bad = json.loads(json.dumps(self.data))
         bad["side_quests"][0]["prerequisites"] = ["quest_that_does_not_exist"]
