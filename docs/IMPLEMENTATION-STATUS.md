@@ -156,3 +156,8 @@ Se amplió `data/systems/quest-journal.json`: la historia principal ahora contem
 Se amplió `data/systems/battle_mechanics.json` con el registro de 26 megaevoluciones nuevas del juego base de Pokémon Legends: Z-A y 21 entradas de Mega Dimension, diferenciando variantes X/Y/Z y formas alternativas. Se separó Mega Venusaur como megaevolución oficial que regresa y se conservaron tres propuestas originales del proyecto (Noctowl, Mossling y Horizon Wyrm). Se añadieron pruebas para la cobertura del registro oficial y los identificadores de formas Z.
 
 **Estado real:** son datos de diseño, no transformaciones implementadas en el motor GBA. Los nombres y referencias de especies deben verificarse contra el catálogo final; faltan megapiedras funcionales, estadísticas, habilidades, sprites/animaciones, rutinas de batalla, menú de misiones y persistencia del progreso. La compatibilidad de las formas oficiales de Legends: Z-A con el motor Emerald no está probada. No se ha generado una ROM jugable ni un parche BPS.
+
+
+## Despertares legendarios adicionales (2026-12-27)
+
+Se añadieron siete formas especiales de despertar: Regigigas, Solgaleo, Lunala, Xerneas, Yveltal, Cresselia y Dracósmico. Cada forma tiene tipos, estadísticas, habilidad, movimiento exclusivo y reliquia asociada en los catálogos de datos. Se amplió el esquema de formas y se creó una especificación de sprites GBA de 4bpp, lienzos de 64x64 y secuencias de animación. El prototipo Python modela activación del jefe, activación por reliquia y reversión al terminar el combate. Esto sigue siendo datos y prototipo: no se han generado sprites binarios ni se han conectado rutinas al motor C. El repositorio no contiene el árbol upstream clonado; no se puede declarar una ROM modificada ni un parche BPS.
