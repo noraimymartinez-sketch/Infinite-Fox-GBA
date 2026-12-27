@@ -7,6 +7,7 @@ on:
       - ".github/workflows/upstream-build-verification.yml"
       - "docs/UPSTREAM-BUILD-REQUIREMENTS.md"
       - "tools/audit_hybrid_map_assets.py"
+      - "tools/audit_iv_ev_writers.py"
 
 permissions:
   contents: read
