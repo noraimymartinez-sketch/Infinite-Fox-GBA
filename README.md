@@ -4,14 +4,14 @@ Proyecto de ROM hack para Pokémon Emerald USA Rev 1.
 
 ## Objetivo
 
-Crear una aventura Pokémon en español con Kanto como región principal y Johto y Hoenn como contenido posterior, incorporando especies de distintas generaciones y sistemas de juego ampliados.
+Crear una aventura Pokémon en español que conecte Kanto, Johto, Hoenn, las Islas Sete, Sinnoh, Teselia, Kalos y Alola en una sola campaña, incorporando especies de distintas generaciones y sistemas de juego ampliados.
 
 ## Especificación inicial
 
 - **Base prevista:** Pokémon Emerald USA Rev 1.
 - **Idioma:** español completo (textos, menús y documentación del proyecto).
 - **Región principal:** Kanto, sustituyendo la estructura de Hoenn.
-- **Contenido posterior:** Johto y Hoenn.
+- **Contenido posterior previsto:** Islas Sete, Johto, Hoenn, Sinnoh, Teselia, Kalos y Alola.
 - **Pokémon:** especies de todas las generaciones, sujeto a compatibilidad técnica y derechos de uso.
 - **Inspiración de diseño:** opciones de dificultad, profundidad estratégica y calidad de vida inspiradas en proyectos como Pokémon Elite Redux, sin copiar código ni recursos protegidos sin autorización.
 - **IV:** los Pokémon tendrán IV perfectos según las reglas del proyecto.
@@ -24,9 +24,9 @@ Se evaluará **pokeemerald-expansion** como base de código de desarrollo. Esta 
 
 ## Estado real
 
-El repositorio contiene configuración, catálogos/esquemas, validadores, pruebas, prototipos de reglas y documentación técnica. La auditoría del upstream encontró 417 entradas de mapas FRLG agrupadas en 41 grupos, pero su compatibilidad con la compilación Emerald todavía debe demostrarse. Todavía no contiene una ROM compilada, un parche BPS ni una integración funcional de Kanto/Johto/Hoenn en el motor.
+El repositorio contiene configuración, catálogos/esquemas, validadores, pruebas, prototipos de reglas y documentación técnica. La auditoría del upstream encontró 417 entradas de mapas FRLG agrupadas en 41 grupos, pero su compatibilidad con la compilación Emerald todavía debe demostrarse. El catálogo registra las ocho regiones y existe un plan de campaña conectado para ellas. Esto sigue siendo diseño: todavía no contiene una ROM modificada, un parche BPS ni una integración funcional de las ocho regiones en el motor.
 
-El orden previsto de los ocho gimnasios de Kanto y los requisitos de acceso a la Liga están documentados como borrador en [kanto-route-plan.json](data/regions/kanto-route-plan.json); un validador y pruebas automáticas comprueban la coherencia de esas puertas, sin afirmar que ya existan dentro del juego.\n\nConsulta [IMPLEMENTATION-STATUS.md](docs/IMPLEMENTATION-STATUS.md) para el estado por función, [KANTO-ASSET-AUDIT.md](docs/KANTO-ASSET-AUDIT.md) para los recursos de Kanto encontrados, [MAP-INTEGRATION-PLAN.md](docs/MAP-INTEGRATION-PLAN.md) para el plan técnico de integración y [UPSTREAM-BUILD-REQUIREMENTS.md](docs/UPSTREAM-BUILD-REQUIREMENTS.md) para preparar la compilación.
+El orden previsto de los ocho gimnasios de Kanto, Johto y Hoenn está documentado en planes de ruta. La campaña conectada de las ocho regiones está descrita en [eight-region-campaign-plan.json](data/regions/eight-region-campaign-plan.json) y [progression-plan.json](data/regions/progression-plan.json). Los planes y validadores comprueban coherencia de datos, no crean mapas ni eventos jugables.\n\nConsulta [IMPLEMENTATION-STATUS.md](docs/IMPLEMENTATION-STATUS.md) para el estado por función, [KANTO-ASSET-AUDIT.md](docs/KANTO-ASSET-AUDIT.md) para los recursos de Kanto encontrados, [MAP-INTEGRATION-PLAN.md](docs/MAP-INTEGRATION-PLAN.md) para el plan técnico de integración y [UPSTREAM-BUILD-REQUIREMENTS.md](docs/UPSTREAM-BUILD-REQUIREMENTS.md) para preparar la compilación.
 
 ## Hoja de ruta
 
