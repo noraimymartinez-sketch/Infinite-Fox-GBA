@@ -73,7 +73,7 @@
     },
     {
       "form_key": "awakening_regigigas",
-      "species_key": "regigigas",
+      "species_key": "pokemon_regigigas",
       "form_kind": "special",
       "region_key": null,
       "name_es": "Forma Titánica",
@@ -97,7 +97,7 @@
     },
     {
       "form_key": "awakening_solgaleo",
-      "species_key": "solgaleo",
+      "species_key": "pokemon_solgaleo",
       "form_kind": "special",
       "region_key": null,
       "name_es": "Forma Corona Solar",
@@ -122,7 +122,7 @@
     },
     {
       "form_key": "awakening_lunala",
-      "species_key": "lunala",
+      "species_key": "pokemon_lunala",
       "form_kind": "special",
       "region_key": null,
       "name_es": "Forma Eclipse Lunar",
@@ -147,7 +147,7 @@
     },
     {
       "form_key": "awakening_xerneas",
-      "species_key": "xerneas",
+      "species_key": "pokemon_xerneas",
       "form_kind": "special",
       "region_key": null,
       "name_es": "Forma Árbol de Vida",
@@ -171,7 +171,7 @@
     },
     {
       "form_key": "awakening_yveltal",
-      "species_key": "yveltal",
+      "species_key": "pokemon_yveltal",
       "form_kind": "special",
       "region_key": null,
       "name_es": "Forma Ala del Ocaso",
@@ -196,7 +196,7 @@
     },
     {
       "form_key": "awakening_cresselia",
-      "species_key": "cresselia",
+      "species_key": "pokemon_cresselia",
       "form_kind": "special",
       "region_key": null,
       "name_es": "Forma Sueño Astral",
@@ -220,7 +220,7 @@
     },
     {
       "form_key": "awakening_dracosmico",
-      "species_key": "dracosmico",
+      "species_key": "pokemon_dracosmico",
       "form_kind": "special",
       "region_key": null,
       "name_es": "Forma Dragón Supremo",
