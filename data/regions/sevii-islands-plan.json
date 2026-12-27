@@ -28,7 +28,9 @@
         "costa_termal"
       ],
       "quest_ids": [
-        "side_sevii_one_island_lighthouse"
+        "side_sevii_one_island_lighthouse",
+        "side_sevii_mega_lapras",
+        "side_sevii_mega_dragonite"
       ],
       "habitats": [
         "coastal",
@@ -134,7 +136,9 @@
         "side_sevii_six_island_mega_marowak",
         "side_sevii_dotted_hole",
         "side_sevii_mega_tauros",
-        "side_sevii_water_labyrinth"
+        "side_sevii_water_labyrinth",
+        "side_sevii_convergent_tidepool",
+        "side_sevii_regional_corsola"
       ],
       "habitats": [
         "ruins",
@@ -207,13 +211,40 @@
       "id": "sevii_exploration",
       "name_es": "Exploración del archipiélago",
       "objective": "main_sevii_islands",
-      "quest_count": 17
+      "quest_count": 21,
+      "quest_ids": [
+        "side_sevii_one_island_lighthouse",
+        "side_sevii_mega_lapras",
+        "side_sevii_mega_dragonite",
+        "side_sevii_two_island_artisan",
+        "side_sevii_three_island_forest",
+        "side_sevii_mega_pinsir",
+        "side_sevii_berry_forest",
+        "side_sevii_four_island_ice_cavern",
+        "side_sevii_four_island_mega_ninetales",
+        "side_sevii_five_island_meadow",
+        "side_sevii_five_island_mega_butterfree",
+        "side_sevii_six_island_ruins",
+        "side_sevii_six_island_mega_marowak",
+        "side_sevii_dotted_hole",
+        "side_sevii_mega_tauros",
+        "side_sevii_water_labyrinth",
+        "side_sevii_convergent_tidepool",
+        "side_sevii_regional_corsola",
+        "side_sevii_seven_island_mega_aerodactyl",
+        "side_sevii_trainer_tower",
+        "side_sevii_legendary_shrine"
+      ]
     },
     {
       "id": "sevii_rocket_remnants",
       "name_es": "Los últimos ecos del Team Rocket",
       "objective": "main_sevii_rocket_remnants",
-      "quest_count": 2
+      "quest_count": 2,
+      "quest_ids": [
+        "side_sevii_seven_island_rocket_cache",
+        "side_sevii_rocket_remnant_leader"
+      ]
     }
   ],
   "integration_notes_es": [
@@ -221,5 +252,5 @@
     "Cada zona necesitará mapas, conexiones, encuentros, scripts y pruebas propias.",
     "Las misiones opcionales tienen recompensas explícitas y no bloquean la campaña principal."
   ],
-  "total_side_quests": 19
+  "total_side_quests": 23
 }
