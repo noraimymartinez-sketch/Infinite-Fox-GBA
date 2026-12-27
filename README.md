@@ -26,7 +26,7 @@ Se evaluará **pokeemerald-expansion** como base de código de desarrollo. Esta 
 
 El repositorio contiene configuración, catálogos/esquemas, validadores, pruebas, prototipos de reglas y documentación técnica. La auditoría del upstream encontró 417 entradas de mapas FRLG agrupadas en 41 grupos, pero su compatibilidad con la compilación Emerald todavía debe demostrarse. Todavía no contiene una ROM compilada, un parche BPS ni una integración funcional de Kanto/Johto/Hoenn en el motor.
 
-Consulta [IMPLEMENTATION-STATUS.md](docs/IMPLEMENTATION-STATUS.md) para el estado por función, [KANTO-ASSET-AUDIT.md](docs/KANTO-ASSET-AUDIT.md) para los recursos de Kanto encontrados, [MAP-INTEGRATION-PLAN.md](docs/MAP-INTEGRATION-PLAN.md) para el plan técnico de integración y [UPSTREAM-BUILD-REQUIREMENTS.md](docs/UPSTREAM-BUILD-REQUIREMENTS.md) para preparar la compilación.
+El orden previsto de los ocho gimnasios de Kanto y los requisitos de acceso a la Liga están documentados como borrador en [kanto-route-plan.json](data/regions/kanto-route-plan.json); un validador y pruebas automáticas comprueban la coherencia de esas puertas, sin afirmar que ya existan dentro del juego.\n\nConsulta [IMPLEMENTATION-STATUS.md](docs/IMPLEMENTATION-STATUS.md) para el estado por función, [KANTO-ASSET-AUDIT.md](docs/KANTO-ASSET-AUDIT.md) para los recursos de Kanto encontrados, [MAP-INTEGRATION-PLAN.md](docs/MAP-INTEGRATION-PLAN.md) para el plan técnico de integración y [UPSTREAM-BUILD-REQUIREMENTS.md](docs/UPSTREAM-BUILD-REQUIREMENTS.md) para preparar la compilación.
 
 ## Hoja de ruta
 
