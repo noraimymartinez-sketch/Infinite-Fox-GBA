@@ -13,7 +13,7 @@ Usage:
   tools/build_beta_bps.sh --base-rom /path/to/emerald.gba --base-sha256 <SHA256> [--output file.bps]
 The SHA-256 must come from a trusted compatibility reference.
 The script applies only patches listed in patches/beta/series.
-It refuses to create a misleading vanilla-only BPS while the project patch series is empty.
+It refuses to create a misleading vanilla-only BPS when no project engine patches are listed.
 EOF
 }
 while (($#)); do
