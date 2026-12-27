@@ -54,6 +54,8 @@ jobs:
         run: python tools/validate_catalog_links.py
       - name: Check upstream preparation script syntax
         run: bash -n tools/prepare_upstream.sh
+      - name: Check upstream checkout script syntax
+        run: bash -n tools/check_upstream_checkout.sh
       - name: Check base ROM verifier CLI
         run: python tools/verify_base_rom.py --help
       - name: Run automated tests
