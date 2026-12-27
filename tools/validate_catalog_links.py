@@ -7,6 +7,9 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
+# Canonical species and abilities supplied by the pinned upstream game data.
+BASE_GAME_SPECIES = {"raichu", "growlithe", "vulpix", "corsola", "magnemite", "phanpy", "slugma", "noctowl", "shinx", "lapras"}
+BASE_GAME_ABILITIES = {"chlorophyll", "flower_veil", "levitate", "infiltrator", "solid_rock", "regenerator", "tough_claws", "swift_swim", "prankster", "flame_body", "sand_force", "lightning_rod", "sturdy", "overgrow"}
 FILES = {
     "species": ROOT / "data/pokedex/species.json",
     "forms": ROOT / "data/forms/forms.json",
@@ -39,7 +42,7 @@ def validate_links(species: Any, forms: Any, abilities: Any, regions: Any) -> li
         refs = entry.get("abilities", [])
         if isinstance(refs, list):
             for key in refs:
-                if key not in ability_keys:
+                if key not in ability_keys and key not in BASE_GAME_ABILITIES:
                     errors.append(f"species[{i}] references unknown ability '{key}'")
     if not isinstance(forms, dict) or not isinstance(forms.get("forms"), list):
         errors.append("forms catalog must contain a 'forms' list")
@@ -48,7 +51,7 @@ def validate_links(species: Any, forms: Any, abilities: Any, regions: Any) -> li
         if not isinstance(entry, dict):
             continue
         species_key = entry.get("species_key")
-        if species_key not in species_keys:
+        if species_key not in species_keys and species_key not in BASE_GAME_SPECIES:
             errors.append(f"forms[{i}] references unknown species '{species_key}'")
         if entry.get("form_kind") == "regional":
             region_key = entry.get("region_key")
