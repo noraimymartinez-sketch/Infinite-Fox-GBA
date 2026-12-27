@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "system_id": "hm_field_access_by_obtained_item",
+  "status": "design_only_engine_integration_pending",
+  "language": "es",
+  "core_rules": {
+    "hm_moves_are_fully_forgettable": true,
+    "forgetting_requires_move_deleter": false,
+    "field_action_unlock_condition": "obtain_corresponding_hm",
+    "field_action_requires_teaching_to_party_pokemon": false,
+    "field_action_requires_badge": false,
+    "field_action_requires_known_move": false,
+    "hm_items_are_consumed": false,
+    "obtained_hm_flags_persist": true,
+    "forgetting_hm_does_not_revoke_field_access": true
+  },
+  "field_actions": [
+    {
+      "move": "cut",
+      "hm_flag": "hm_obtained_cut"
+    },
+    {
+      "move": "fly",
+      "hm_flag": "hm_obtained_fly"
+    },
+    {
+      "move": "surf",
+      "hm_flag": "hm_obtained_surf"
+    },
+    {
+      "move": "strength",
+      "hm_flag": "hm_obtained_strength"
+    },
+    {
+      "move": "flash",
+      "hm_flag": "hm_obtained_flash"
+    },
+    {
+      "move": "rock_smash",
+      "hm_flag": "hm_obtained_rock_smash"
+    },
+    {
+      "move": "waterfall",
+      "hm_flag": "hm_obtained_waterfall"
+    },
+    {
+      "move": "dive",
+      "hm_flag": "hm_obtained_dive"
+    },
+    {
+      "move": "whirlpool",
+      "hm_flag": "hm_obtained_whirlpool"
+    },
+    {
+      "move": "rock_climb",
+      "hm_flag": "hm_obtained_rock_climb"
+    },
+    {
+      "move": "defog",
+      "hm_flag": "hm_obtained_defog"
+    }
+  ],
+  "flow_es": [
+    "El jugador obtiene la MO correspondiente.",
+    "El juego guarda una bandera permanente de MO conseguida.",
+    "Al interactuar con un obstáculo compatible, el juego comprueba únicamente esa bandera.",
+    "Si la bandera existe, permite la acción sin exigir que un Pokémon conozca el movimiento ni que el jugador tenga una medalla.",
+    "El jugador puede olvidar el movimiento MO desde el menú Pokémon o PC sin acudir al Quitamovimientos."
+  ],
+  "implementation_notes_es": [
+    "Separar el permiso de exploración del moveset de los Pokémon.",
+    "No consumir la MO al obtenerla ni al usar una acción de campo.",
+    "La compatibilidad de especie solo afecta a aprender el movimiento de combate, nunca al permiso de campo."
+  ]
+}
