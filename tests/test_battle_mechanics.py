@@ -28,6 +28,18 @@ class BattleMechanicsTests(unittest.TestCase):
         self.assertTrue(any(x["species_id"] for x in refs))
         self.assertTrue(any(x["project_species_id"] for x in refs))
 
+    def test_official_legends_za_and_mega_dimension_registry_is_complete(self):
+        metadata = self.data["mega_registry_metadata"]
+        official = [x for x in self.data["mega_form_registry"] if x.get("canon_status") == "official"]
+        self.assertEqual(metadata["official_legends_za_base_forms"], 26)
+        self.assertEqual(metadata["official_mega_dimension_forms"], 21)
+        self.assertEqual(len(official), 47)
+        self.assertTrue(all(x["source_game"] == "Pokemon Legends: Z-A" and x["mega_stone"] for x in official))
+
+    def test_z_variants_are_distinct_forms(self):
+        ids = {x["form_id"] for x in self.data["mega_form_registry"]}
+        self.assertTrue({"mega_absol_z", "mega_garchomp_z", "mega_lucario_z", "mega_raichu_x", "mega_raichu_y"}.issubset(ids))
+
     def test_rejects_duplicate_mega_form_ids(self):
         bad = json.loads(json.dumps(self.data))
         bad["mega_form_registry"].append(dict(bad["mega_form_registry"][0]))
