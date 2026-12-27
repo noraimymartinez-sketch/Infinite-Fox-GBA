@@ -38,6 +38,17 @@ class QuestJournalTests(unittest.TestCase):
         bad["reward_rules"]["side_quest_only_species_must_not_be_required_by_main_story"] = False
         self.assertTrue(any("must not be required" in e for e in MODULE.validate(bad)))
 
+    def test_mega_stones_are_optional_mission_rewards(self):
+        stones = [r for q in self.data["side_quests"] for r in q["rewards"] if r["kind"] == "mega_stone"]
+        self.assertGreaterEqual(len(stones), 3)
+        self.assertTrue(all(r["exclusive_to_side_quest"] for r in stones))
+
+    def test_main_story_has_regional_and_interregional_arcs(self):
+        regions = {x["region"] for x in self.data["main_story_objectives"]}
+        ids = {x["id"] for x in self.data["main_story_objectives"]}
+        self.assertTrue({"kanto", "johto", "hoenn"}.issubset(regions))
+        self.assertIn("main_interregional", ids)
+
     def test_rejects_unknown_prerequisite(self):
         bad = json.loads(json.dumps(self.data))
         bad["side_quests"][0]["prerequisites"] = ["quest_that_does_not_exist"]
