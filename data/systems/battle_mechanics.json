@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "system_id": "infinite_regions_battle_mechanics",
+  "display_name_es": "Fenómenos de combate",
+  "implementation_status": "design_only",
+  "mechanics": [
+    {
+      "id": "mega_evolution",
+      "label_es": "Megaevolución",
+      "enabled_in_design": true,
+      "activation": "mega_stone_and_compatible_species",
+      "duration": "until_battle_end",
+      "once_per_battle": true,
+      "requires_trainer_authorization": false,
+      "supports_existing_species": true,
+      "supports_project_species": true,
+      "supports_new_mega_forms": true
+    },
+    {
+      "id": "z_moves",
+      "label_es": "Movimientos Z",
+      "enabled_in_design": true,
+      "activation": "z_ring_and_compatible_z_crystal",
+      "duration": "single_z_move",
+      "once_per_battle": true,
+      "requires_trainer_authorization": false,
+      "supports_existing_species": true,
+      "supports_project_species": true,
+      "supports_new_mega_forms": false
+    },
+    {
+      "id": "dynamax",
+      "label_es": "Dynamax",
+      "enabled_in_design": true,
+      "activation": "dynamax_band_and_arena_energy",
+      "duration": "three_turns",
+      "once_per_battle": true,
+      "requires_trainer_authorization": true,
+      "supports_existing_species": true,
+      "supports_project_species": true,
+      "supports_new_mega_forms": false
+    },
+    {
+      "id": "gigantamax",
+      "label_es": "Gigamax",
+      "enabled_in_design": true,
+      "activation": "gigantamax_factor_and_dynamax_band",
+      "duration": "three_turns",
+      "once_per_battle": true,
+      "requires_trainer_authorization": true,
+      "supports_existing_species": true,
+      "supports_project_species": true,
+      "supports_new_mega_forms": false
+    },
+    {
+      "id": "terastallization",
+      "label_es": "Teracristalización",
+      "enabled_in_design": true,
+      "activation": "tera_orb_and_charge",
+      "duration": "until_battle_end",
+      "once_per_battle": true,
+      "requires_trainer_authorization": false,
+      "supports_existing_species": true,
+      "supports_project_species": true,
+      "supports_new_mega_forms": false
+    }
+  ],
+  "global_rules": {
+    "one_major_battle_phenomenon_per_trainer_battle": true,
+    "cannot_stack_mechanics_on_same_pokemon": true,
+    "player_and_boss_trainers_follow_same_action_limit": true,
+    "wild_battles_default_to_disabled": true,
+    "arena_or_story_unlocks_must_be_explicit": true,
+    "forms_and_stats_require_catalog_validation": true,
+    "competitive_balance_review_required": true
+  },
+  "mega_form_registry": [
+    {
+      "form_id": "mega_venusaur_ir",
+      "species_id": "VENUSAUR",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "design_note_es": "Nueva megaevolución original para una especie existente; estadísticas y habilidad pendientes."
+    },
+    {
+      "form_id": "mega_noctowl_ir",
+      "species_id": "NOCTOWL",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "design_note_es": "Nueva megaevolución original; requiere piedra, diseño y balance propios."
+    },
+    {
+      "form_id": "mega_mossling_ir",
+      "species_id": null,
+      "project_species_id": "ir_convergent_mossling",
+      "form_kind": "mega",
+      "design_note_es": "Mega forma opcional para una especie convergente original; confirmar compatibilidad de lore y balance."
+    },
+    {
+      "form_id": "mega_horizon_wyrm_ir",
+      "species_id": null,
+      "project_species_id": "ir_legendary_horizon_wyrm",
+      "form_kind": "mega",
+      "design_note_es": "Forma mega opcional del legendario original de misión; no es necesaria para obtenerlo."
+    }
+  ],
+  "regional_unlocks": [
+    {
+      "mechanic": "mega_evolution",
+      "region": "kanto",
+      "unlock_event": "kanto_mega_lab_unlocked"
+    },
+    {
+      "mechanic": "z_moves",
+      "region": "johto",
+      "unlock_event": "johto_z_trial_complete"
+    },
+    {
+      "mechanic": "dynamax",
+      "region": "hoenn",
+      "unlock_event": "hoenn_power_spot_unlocked"
+    },
+    {
+      "mechanic": "gigantamax",
+      "region": "hoenn",
+      "unlock_event": "hoenn_gigantamax_research_complete"
+    },
+    {
+      "mechanic": "terastallization",
+      "region": "postgame",
+      "unlock_event": "interregional_tera_research_complete"
+    }
+  ],
+  "integration_notes_es": [
+    "Los sistemas están diseñados como opciones disponibles a lo largo de la aventura, no todos desde el inicio.",
+    "Se permite una sola mecánica principal por combate para conservar decisiones estratégicas y evitar acumulaciones.",
+    "Las entradas mega_form_registry son propuestas de diseño; no afirman que existan sprites, piedras, habilidades ni datos de especies.",
+    "Dynamax y Gigamax requieren revisar el límite de turnos, escalado de PS, movimientos y compatibilidad del motor GBA.",
+    "La implementación real exige ampliar el motor, interfaces, animaciones, datos de batalla y pruebas; el JSON no activa estas funciones."
+  ]
+}
