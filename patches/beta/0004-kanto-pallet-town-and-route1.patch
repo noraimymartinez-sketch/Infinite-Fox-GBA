@@ -1,0 +1,246 @@
+diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
+--- a/data/maps/map_groups.json
++++ b/data/maps/map_groups.json
+@@ -77,2 +77,3 @@
+-    "gMapGroup_IndoorSevenIslandRoute_Frlg"
++    "gMapGroup_IndoorSevenIslandRoute_Frlg",
++    "gMapGroup_InfiniteRegionsKanto"
+   ],
+@@ -1161,4 +1162,8 @@
+   "gMapGroup_IndoorSevenIslandRoute_Frlg": [
+     "SevenIsland_SevaultCanyon_House_Frlg"
+-  ]
++  ],
++  "gMapGroup_InfiniteRegionsKanto": [
++    "PalletTown_InfiniteRegions",
++    "Route1_InfiniteRegions"
++  ]
+ }
+diff --git a/data/event_scripts.s b/data/event_scripts.s
+--- a/data/event_scripts.s
++++ b/data/event_scripts.s
+@@ -1743,2 +1743,4 @@
+ 	.include "data/scripts/bxpy.inc" 
++	.include "data/maps/PalletTown_InfiniteRegions/scripts.inc"
++	.include "data/maps/Route1_InfiniteRegions/scripts.inc"
+ 
+diff --git a/data/maps/PalletTown_InfiniteRegions/map.json b/data/maps/PalletTown_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PalletTown_InfiniteRegions/map.json
+@@ -0,0 +1,63 @@
++{
++  "id": "MAP_INFINITE_REGIONS_PALLET_TOWN",
++  "name": "PalletTown_InfiniteRegions",
++  "layout": "LAYOUT_PALLET_TOWN",
++  "music": "MUS_LITTLEROOT",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_PALLET_TOWN",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_TOWN",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_ROUTE1",
++      "offset": 0,
++      "direction": "up"
++    }
++  ],
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_PROF_BIRCH",
++      "x": 10,
++      "y": 8,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "PalletTown_InfiniteRegions_EventScript_ProfessorLirio",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_BOY_2",
++      "x": 5,
++      "y": 13,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 2,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "PalletTown_InfiniteRegions_EventScript_RegionGuide",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [],
++  "coord_events": [],
++  "bg_events": [
++    {
++      "type": "sign",
++      "x": 10,
++      "y": 14,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "PalletTown_InfiniteRegions_EventScript_TownSign"
++    }
++  ]
++}
+diff --git a/data/maps/PalletTown_InfiniteRegions/scripts.inc b/data/maps/PalletTown_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PalletTown_InfiniteRegions/scripts.inc
+@@ -0,0 +1,33 @@
++PalletTown_InfiniteRegions_MapScripts::
++	.byte 0
++
++PalletTown_InfiniteRegions_EventScript_ProfessorLirio::
++	lock
++	faceplayer
++	msgbox PalletTown_InfiniteRegions_Text_ProfessorLirio, MSGBOX_NPC
++	release
++	end
++
++PalletTown_InfiniteRegions_EventScript_RegionGuide::
++	msgbox PalletTown_InfiniteRegions_Text_RegionGuide, MSGBOX_NPC
++	end
++
++PalletTown_InfiniteRegions_EventScript_TownSign::
++	msgbox PalletTown_InfiniteRegions_Text_TownSign, MSGBOX_SIGN
++	end
++
++PalletTown_InfiniteRegions_Text_ProfessorLirio:
++	.string "Bienvenido a PALLETA. Soy el\n"
++	.string "PROFESOR LIRIO.\p"
++	.string "Esta aventura comenzara en KANTO.\n"
++	.string "Quiero que explores, conozcas\n"
++	.string "POKEMON y descubras nuevas regiones.$"
++
++PalletTown_InfiniteRegions_Text_RegionGuide:
++	.string "KANTO es la primera region de tu\n"
++	.string "viaje. Otras regiones se abriran\n"
++	.string "cuando avances en la aventura.$"
++
++PalletTown_InfiniteRegions_Text_TownSign:
++	.string "PUEBLO PALETA\n"
++	.string "El comienzo de una gran aventura.$"
+diff --git a/data/maps/Route1_InfiniteRegions/map.json b/data/maps/Route1_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route1_InfiniteRegions/map.json
+@@ -0,0 +1,63 @@
++{
++  "id": "MAP_INFINITE_REGIONS_ROUTE1",
++  "name": "Route1_InfiniteRegions",
++  "layout": "LAYOUT_ROUTE1",
++  "music": "MUS_ROUTE101",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_ROUTE_1",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_ROUTE",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_PALLET_TOWN",
++      "offset": 0,
++      "direction": "down"
++    }
++  ],
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
++      "x": 8,
++      "y": 15,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route1_InfiniteRegions_EventScript_Tomas",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_BOY_2",
++      "x": 16,
++      "y": 27,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route1_InfiniteRegions_EventScript_Miguel",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [],
++  "coord_events": [],
++  "bg_events": [
++    {
++      "type": "sign",
++      "x": 9,
++      "y": 35,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "Route1_InfiniteRegions_EventScript_RouteSign"
++    }
++  ]
++}
+diff --git a/data/maps/Route1_InfiniteRegions/scripts.inc b/data/maps/Route1_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route1_InfiniteRegions/scripts.inc
+@@ -0,0 +1,41 @@
++Route1_InfiniteRegions_MapScripts::
++	.byte 0
++
++Route1_InfiniteRegions_EventScript_Tomas::
++	trainerbattle_single TRAINER_TOMAS_KANTO_ROUTE1, Route1_InfiniteRegions_Text_TomasIntro, Route1_InfiniteRegions_Text_TomasDefeated
++	msgbox Route1_InfiniteRegions_Text_TomasAfter, MSGBOX_AUTOCLOSE
++	end
++
++Route1_InfiniteRegions_EventScript_Miguel::
++	trainerbattle_single TRAINER_MIGUEL_KANTO_ROUTE1, Route1_InfiniteRegions_Text_MiguelIntro, Route1_InfiniteRegions_Text_MiguelDefeated
++	msgbox Route1_InfiniteRegions_Text_MiguelAfter, MSGBOX_AUTOCLOSE
++	end
++
++Route1_InfiniteRegions_EventScript_RouteSign::
++	msgbox Route1_InfiniteRegions_Text_RouteSign, MSGBOX_SIGN
++	end
++
++Route1_InfiniteRegions_Text_TomasIntro:
++	.string "Mis POKEMON y yo estamos listos!$"
++
++Route1_InfiniteRegions_Text_TomasDefeated:
++	.string "Vaya, todavia tengo mucho que\n"
++	.string "aprender.$"
++
++Route1_InfiniteRegions_Text_TomasAfter:
++	.string "Entrenare para nuestro proximo\n"
++	.string "encuentro.$"
++
++Route1_InfiniteRegions_Text_MiguelIntro:
++	.string "Vamos a probar quien conoce mejor\n"
++	.string "a sus POKEMON.$"
++
++Route1_InfiniteRegions_Text_MiguelDefeated:
++	.string "Tu equipo ha sido mejor.$"
++
++Route1_InfiniteRegions_Text_MiguelAfter:
++	.string "Seguire estudiando y entrenando.$"
++
++Route1_InfiniteRegions_Text_RouteSign:
++	.string "RUTA 1\n"
++	.string "PUEBLO PALETA - NORTE$"
