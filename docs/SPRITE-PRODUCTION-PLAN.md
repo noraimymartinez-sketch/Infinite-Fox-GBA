@@ -71,3 +71,10 @@ El generador de personajes también produce 16 conceptos de NPC distribuidos por
 Se añadieron 37 iconos de interfaz/combate: 18 tipos, 8 estados alterados, 5 fenómenos de combate y 6 efectos visuales de movimientos. Se publican como un artefacto separado para que puedan revisarse sin mezclarlos con los sprites de criaturas.
 
 Estos recursos siguen siendo prototipos originales de baja resolución. No son los NPC narrativos definitivos, no contienen retratos finales ni han sido adaptados a las dimensiones y estructuras exactas del motor.
+
+
+## Exportación preliminar a carpetas fuente del motor
+
+Se añadió `tools/export_engine_sprite_sources.py`. A partir de los 80 conceptos, prepara un paquete con 160 PNG indexados (frontal/trasero) y 80 paletas `normal.pal` de 15 tripletas RGB visibles. El índice de salida conserva las claves de forma y enumera los recursos ausentes por especie.
+
+El paquete `infinite-regions-engine-source-drafts` es un borrador para revisión, no un paquete listo para copiar al motor. Siguen faltando paletas shiny aprobadas, iconos, huellas, sprites frontales animados, asignaciones de especie/forma y registros en tablas C. La sintaxis de paleta y la conversión deben verificarse contra las herramientas del commit upstream fijado antes de compilar. La guía de estructura gráfica del upstream está enlazada en [ENGINE-SPRITE-SOURCE-EXPORT.md](ENGINE-SPRITE-SOURCE-EXPORT.md).
