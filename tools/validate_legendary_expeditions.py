@@ -40,6 +40,13 @@ def validate(journal, plan):
             errors.append(f"{qid} must reward its specific legendary Pokémon")
         if not quest.get("objectives") or len(quest["objectives"]) < 2:
             errors.append(f"{qid} needs at least two objectives")
+        activation=quest.get("activation", {})
+        for field in ("unlock_objective","discovery_interaction","accept_event","boss_start_event","reward_event"):
+            if not activation.get(field): errors.append(f"{qid} activation.{field} is required")
+        if activation.get("unlock_objective")!="main_postgame_legendary_atlas":
+            errors.append(f"{qid} must remain locked until the legendary atlas")
+        if activation.get("capture_required") is not False:
+            errors.append(f"{qid} must not require capture to complete")
     return errors
 def main():
     journal = json.loads(JOURNAL.read_text(encoding="utf-8"))
