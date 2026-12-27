@@ -2,7 +2,7 @@
 
 ## Honest status
 
-The beta patch series now contains four project-specific patches: an eight-region registry; persistent SaveBlock3 regional progress and guarded warp preparation; two Kanto trainer parties; and the first Pallet Town/Route 1 maps with dialogue and trainer objects. Compilation and emulator save/load/travel/battle checks are still required. The BPS builder only runs locally against the user's own compatible base ROM and a trusted SHA-256.
+The beta patch series now contains five project-specific patches: an eight-region registry; persistent SaveBlock3 regional progress and guarded warp preparation; two Kanto trainer parties; and the first Pallet Town/Route 1 maps with dialogue and trainer objects, plus map-generator support for the Emerald target. These maps currently use temporary Littleroot Town and Route 104 layouts; final Kanto layouts and graphics remain outstanding. Compilation and emulator save/load/travel/battle checks are still required. The BPS builder only runs locally against the user's own compatible base ROM and a trusted SHA-256.
 
 ## Requirements
 
@@ -36,4 +36,4 @@ The script verifies the base ROM digest and upstream commit, checks and applies 
 
 ## Current integration blocker
 
-The experimental FRLG hybrid is blocked by 96 collisions between FRLG and Emerald variable IDs. Do not import all FRLG scripts or create aliases blindly. The beta uses Emerald as its foundation. SaveBlock3 persistence, guarded warp preparation, Pallet Town/Route 1 maps and trainer objects are now authored; compile and emulator verification remain required. Next, wire the travel guide to an interactive destination menu, complete the Oak starter/lab sequence, add the next Kanto city, and verify the save migration. Do not import all FRLG scripts or create aliases blindly.
+The experimental FRLG hybrid is blocked by 96 collisions between FRLG and Emerald variable IDs. Do not import all FRLG scripts or create aliases blindly. The beta uses Emerald as its foundation. SaveBlock3 persistence, guarded warp preparation, Pallet Town/Route 1 maps and trainer objects are now authored; the new-game entry point now starts in Pallet Town. The maps still use temporary Emerald layouts; compile and emulator verification remain required. Next, wire the travel guide to an interactive destination menu, complete the Oak starter/lab sequence, add the next Kanto city, and verify the save migration. Do not import all FRLG scripts or create aliases blindly.
