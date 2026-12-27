@@ -8,7 +8,7 @@ The beta patch series now contains five project-specific patches: an eight-regio
 
 - Your own legally obtained compatible Pokémon Emerald USA Rev 1 base ROM.
 - Its SHA-256 verified against a trusted compatibility reference. Do not guess or reuse a hash from another revision.
-- The pinned upstream checkout at commit 2821e2c716f1052d1b58e3e8180cd43a30b8b103.
+- The pinned upstream checkout at commit 2055c608d21511b5937f73c437a899497ea6ff08.
 - The ARM build dependencies listed in UPSTREAM-BUILD-REQUIREMENTS.md.
 - At least one reviewed project engine patch listed in patches/beta/series.
 
