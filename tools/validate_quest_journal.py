@@ -9,7 +9,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 FILE = ROOT / "data" / "systems" / "quest-journal.json"
 REGIONS = {"kanto", "johto", "hoenn"}
-REWARD_KINDS = {"pokemon", "item", "key_item", "currency", "unlock"}
+REWARD_KINDS = {"pokemon", "item", "key_item", "currency", "unlock", "mega_stone"}
 
 def validate(data: Any) -> list[str]:
     errors: list[str] = []
@@ -83,6 +83,11 @@ def validate(data: Any) -> list[str]:
                 if not isinstance(reward, dict) or reward.get("kind") not in REWARD_KINDS:
                     errors.append(f"{qid}: invalid reward")
                     continue
+                if reward.get("kind") == "mega_stone":
+                    if not reward.get("form_id") or not reward.get("item_id"):
+                        errors.append(f"{qid}: mega stone rewards need form_id and item_id")
+                    if reward.get("exclusive_to_side_quest") is not True:
+                        errors.append(f"{qid}: optional mega stone rewards must be side-quest exclusive")
                 if reward.get("kind") == "pokemon":
                     if not reward.get("project_species_id") or not reward.get("form_id"):
                         errors.append(f"{qid}: Pokémon rewards need project_species_id and form_id")
