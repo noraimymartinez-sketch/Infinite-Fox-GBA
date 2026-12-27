@@ -1,0 +1,715 @@
+{
+  "schema_version": 1,
+  "system_id": "infinite_regions_mega_stone_catalog",
+  "display_name_es": "Catálogo de megapiedras originales de Infinite Regions",
+  "implementation_status": "design_only",
+  "rules": {
+    "one_stone_per_mega_form": true,
+    "unique_stones_per_save": true,
+    "no_early_shop_access": true,
+    "player_unlock_required": true,
+    "endgame_exchange_completes_missing_stones": true,
+    "original_wave": "original_mega_wave_3",
+    "regional_sources_are_research_archives": true,
+    "all_rewards_claimed_once": true
+  },
+  "mega_stones": [
+    {
+      "stone_id": "KANTONITE",
+      "display_name_es": "Megapiedra de Sandslash (Infinite Regions)",
+      "mega_form_id": "mega_sandslash_ir2",
+      "compatible_species_id": "SANDSLASH",
+      "region_origin": "kanto",
+      "unlock_stage": "kanto_late",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "kanto_research_archive",
+        "prerequisites": [
+          "main_kanto_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "GOLDUCKITE",
+      "display_name_es": "Megapiedra de Golduck (Infinite Regions)",
+      "mega_form_id": "mega_golduck_ir2",
+      "compatible_species_id": "GOLDUCK",
+      "region_origin": "kanto",
+      "unlock_stage": "kanto_late",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "kanto_research_archive",
+        "prerequisites": [
+          "main_kanto_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "ARCANINITE",
+      "display_name_es": "Megapiedra de Arcanine (Infinite Regions)",
+      "mega_form_id": "mega_arcanine_ir2",
+      "compatible_species_id": "ARCANINE",
+      "region_origin": "kanto",
+      "unlock_stage": "kanto_late",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "kanto_research_archive",
+        "prerequisites": [
+          "main_kanto_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "SLOWKINGITE",
+      "display_name_es": "Megapiedra de Slowking (Infinite Regions)",
+      "mega_form_id": "mega_slowking_ir2",
+      "compatible_species_id": "SLOWKING",
+      "region_origin": "johto",
+      "unlock_stage": "johto_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "johto_research_archive",
+        "prerequisites": [
+          "main_johto_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "XATUITE",
+      "display_name_es": "Megapiedra de Xatu (Infinite Regions)",
+      "mega_form_id": "mega_xatu_ir2",
+      "compatible_species_id": "XATU",
+      "region_origin": "johto",
+      "unlock_stage": "johto_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "johto_research_archive",
+        "prerequisites": [
+          "main_johto_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "JUMPLUFFITE",
+      "display_name_es": "Megapiedra de Jumpluff (Infinite Regions)",
+      "mega_form_id": "mega_jumpluff_ir2",
+      "compatible_species_id": "JUMPLUFF",
+      "region_origin": "johto",
+      "unlock_stage": "johto_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "johto_research_archive",
+        "prerequisites": [
+          "main_johto_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "MIGHTYENITE",
+      "display_name_es": "Megapiedra de Mightyena (Infinite Regions)",
+      "mega_form_id": "mega_mightyena_ir2",
+      "compatible_species_id": "MIGHTYENA",
+      "region_origin": "hoenn",
+      "unlock_stage": "hoenn_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "hoenn_research_archive",
+        "prerequisites": [
+          "main_hoenn_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "LUDICOLOITE",
+      "display_name_es": "Megapiedra de Ludicolo (Infinite Regions)",
+      "mega_form_id": "mega_ludicolo_ir2",
+      "compatible_species_id": "LUDICOLO",
+      "region_origin": "hoenn",
+      "unlock_stage": "hoenn_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "hoenn_research_archive",
+        "prerequisites": [
+          "main_hoenn_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "SHIFTRITE",
+      "display_name_es": "Megapiedra de Shiftry (Infinite Regions)",
+      "mega_form_id": "mega_shiftry_ir2",
+      "compatible_species_id": "SHIFTRY",
+      "region_origin": "hoenn",
+      "unlock_stage": "hoenn_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "hoenn_research_archive",
+        "prerequisites": [
+          "main_hoenn_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "TORKOALITE",
+      "display_name_es": "Megapiedra de Torkoal (Infinite Regions)",
+      "mega_form_id": "mega_torkoal_ir2",
+      "compatible_species_id": "TORKOAL",
+      "region_origin": "hoenn",
+      "unlock_stage": "hoenn_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "hoenn_research_archive",
+        "prerequisites": [
+          "main_hoenn_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "LUXRAYITE",
+      "display_name_es": "Megapiedra de Luxray (Infinite Regions)",
+      "mega_form_id": "mega_luxray_ir2",
+      "compatible_species_id": "LUXRAY",
+      "region_origin": "sinnoh",
+      "unlock_stage": "sinnoh_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "sinnoh_research_archive",
+        "prerequisites": [
+          "main_sinnoh_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "ROSERADITE",
+      "display_name_es": "Megapiedra de Roserade (Infinite Regions)",
+      "mega_form_id": "mega_roserade_ir2",
+      "compatible_species_id": "ROSERADE",
+      "region_origin": "sinnoh",
+      "unlock_stage": "sinnoh_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "sinnoh_research_archive",
+        "prerequisites": [
+          "main_sinnoh_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "FLOATZELITE",
+      "display_name_es": "Megapiedra de Floatzel (Infinite Regions)",
+      "mega_form_id": "mega_floatzel_ir2",
+      "compatible_species_id": "FLOATZEL",
+      "region_origin": "sinnoh",
+      "unlock_stage": "sinnoh_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "sinnoh_research_archive",
+        "prerequisites": [
+          "main_sinnoh_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "MISMAGITE",
+      "display_name_es": "Megapiedra de Mismagius (Infinite Regions)",
+      "mega_form_id": "mega_mismagius_ir2",
+      "compatible_species_id": "MISMAGIUS",
+      "region_origin": "sinnoh",
+      "unlock_stage": "sinnoh_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "sinnoh_research_archive",
+        "prerequisites": [
+          "main_sinnoh_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "KROOKODILITE",
+      "display_name_es": "Megapiedra de Krookodile (Infinite Regions)",
+      "mega_form_id": "mega_krookodile_ir2",
+      "compatible_species_id": "KROOKODILE",
+      "region_origin": "unova",
+      "unlock_stage": "unova_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "unova_research_archive",
+        "prerequisites": [
+          "main_unova_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "ZOROARKITE",
+      "display_name_es": "Megapiedra de Zoroark (Infinite Regions)",
+      "mega_form_id": "mega_zoroark_ir2",
+      "compatible_species_id": "ZOROARK",
+      "region_origin": "unova",
+      "unlock_stage": "unova_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "unova_research_archive",
+        "prerequisites": [
+          "main_unova_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "HAXORITE",
+      "display_name_es": "Megapiedra de Haxorus (Infinite Regions)",
+      "mega_form_id": "mega_haxorus_ir2",
+      "compatible_species_id": "HAXORUS",
+      "region_origin": "unova",
+      "unlock_stage": "unova_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "unova_research_archive",
+        "prerequisites": [
+          "main_unova_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "GOLURKITE",
+      "display_name_es": "Megapiedra de Golurk (Infinite Regions)",
+      "mega_form_id": "mega_golurk_ir2",
+      "compatible_species_id": "GOLURK",
+      "region_origin": "unova",
+      "unlock_stage": "unova_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "unova_research_archive",
+        "prerequisites": [
+          "main_unova_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "TALONFLAMITE",
+      "display_name_es": "Megapiedra de Talonflame (Infinite Regions)",
+      "mega_form_id": "mega_talonflame_ir2",
+      "compatible_species_id": "TALONFLAME",
+      "region_origin": "kalos",
+      "unlock_stage": "kalos_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "kalos_research_archive",
+        "prerequisites": [
+          "main_kalos_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "AEGISLASHITE",
+      "display_name_es": "Megapiedra de Aegislash (Infinite Regions)",
+      "mega_form_id": "mega_aegislash_ir2",
+      "compatible_species_id": "AEGISLASH",
+      "region_origin": "kalos",
+      "unlock_stage": "kalos_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "kalos_research_archive",
+        "prerequisites": [
+          "main_kalos_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "GOODRAITE",
+      "display_name_es": "Megapiedra de Goodra (Infinite Regions)",
+      "mega_form_id": "mega_goodra_ir2",
+      "compatible_species_id": "GOODRA",
+      "region_origin": "kalos",
+      "unlock_stage": "kalos_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "kalos_research_archive",
+        "prerequisites": [
+          "main_kalos_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "PANGORITE",
+      "display_name_es": "Megapiedra de Pangoro (Infinite Regions)",
+      "mega_form_id": "mega_pangoro_ir2",
+      "compatible_species_id": "PANGORO",
+      "region_origin": "kalos",
+      "unlock_stage": "kalos_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "kalos_research_archive",
+        "prerequisites": [
+          "main_kalos_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "DECIDUYEITE",
+      "display_name_es": "Megapiedra de Decidueye (Infinite Regions)",
+      "mega_form_id": "mega_decidueye_ir2",
+      "compatible_species_id": "DECIDUEYE",
+      "region_origin": "alola",
+      "unlock_stage": "alola_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "alola_research_archive",
+        "prerequisites": [
+          "main_alola_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "VIKAVOLITE",
+      "display_name_es": "Megapiedra de Vikavolt (Infinite Regions)",
+      "mega_form_id": "mega_vikavolt_ir2",
+      "compatible_species_id": "VIKAVOLT",
+      "region_origin": "alola",
+      "unlock_stage": "alola_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "alola_research_archive",
+        "prerequisites": [
+          "main_alola_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "MIMIKYITE",
+      "display_name_es": "Megapiedra de Mimikyu (Infinite Regions)",
+      "mega_form_id": "mega_mimikyu_ir2",
+      "compatible_species_id": "MIMIKYU",
+      "region_origin": "alola",
+      "unlock_stage": "alola_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "alola_research_archive",
+        "prerequisites": [
+          "main_alola_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "TSAREENITE",
+      "display_name_es": "Megapiedra de Tsareena (Infinite Regions)",
+      "mega_form_id": "mega_tsareena_ir2",
+      "compatible_species_id": "TSAREENA",
+      "region_origin": "alola",
+      "unlock_stage": "alola_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "alola_research_archive",
+        "prerequisites": [
+          "main_alola_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "MUDSDALEITE",
+      "display_name_es": "Megapiedra de Mudsdale (Infinite Regions)",
+      "mega_form_id": "mega_mudsdale_ir2",
+      "compatible_species_id": "MUDSDALE",
+      "region_origin": "alola",
+      "unlock_stage": "alola_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "alola_research_archive",
+        "prerequisites": [
+          "main_alola_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "CACTURNITE",
+      "display_name_es": "Megapiedra de Cacturne (Infinite Regions)",
+      "mega_form_id": "mega_cacturne_ir2",
+      "compatible_species_id": "CACTURNE",
+      "region_origin": "hoenn",
+      "unlock_stage": "hoenn_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "hoenn_research_archive",
+        "prerequisites": [
+          "main_hoenn_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "WALREINITE",
+      "display_name_es": "Megapiedra de Walrein (Infinite Regions)",
+      "mega_form_id": "mega_walrein_ir2",
+      "compatible_species_id": "WALREIN",
+      "region_origin": "hoenn",
+      "unlock_stage": "hoenn_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "hoenn_research_archive",
+        "prerequisites": [
+          "main_hoenn_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    },
+    {
+      "stone_id": "BRAVIARITE",
+      "display_name_es": "Megapiedra de Braviary (Infinite Regions)",
+      "mega_form_id": "mega_braviary_ir2",
+      "compatible_species_id": "BRAVIARY",
+      "region_origin": "unova",
+      "unlock_stage": "unova_postgame",
+      "acquisition": {
+        "primary_source": "regional_mega_research_exchange",
+        "source_location_key": "unova_research_archive",
+        "prerequisites": [
+          "main_unova_champion_arc"
+        ],
+        "guaranteed_once": true
+      },
+      "completion_source": {
+        "source": "champion_endgame_research_exchange",
+        "prerequisite": "main_champions",
+        "allows_missing_collection_completion": true,
+        "duplicate_policy": "convert_to_research_tokens"
+      },
+      "implementation_status": "design_only"
+    }
+  ],
+  "integration_notes_es": [
+    "Este catálogo cubre exclusivamente las 30 megaevoluciones originales de la oleada 3.",
+    "Los identificadores son claves de diseño, no constantes ITEM_ del motor. No deben usarse en código C hasta comprobar el catálogo real de objetos de la revisión fijada.",
+    "Las fuentes regionales y los requisitos de historia son claves de progresión. Aún deben conectarse a mapas, NPC, eventos y persistencia de la partida.",
+    "El intercambio final permite completar las megapiedras faltantes sin duplicar objetos únicos.",
+    "No existe todavía una integración funcional en la ROM."
+  ]
+}
