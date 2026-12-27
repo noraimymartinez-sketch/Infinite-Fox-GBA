@@ -38,3 +38,14 @@ Dynamax/Gigamax y Teracristalización son especialmente grandes para el motor GB
 ## Estado de integración
 
 Todo lo añadido en esta fase es diseño JSON, validadores y pruebas Python. No crea pantallas, misiones, recompensas ni transformaciones dentro de una ROM. Las entradas oficiales requieren todavía datos de forma, megapiedras, estadísticas, habilidades, gráficos y código de batalla compatibles con el motor. El workflow comprueba la coherencia de los contratos, no su ejecución en un emulador.
+
+
+## Islas Sete (Sevii Islands)
+
+Las Islas Sete son una región postgame propia, desbloqueada después de la Liga de Kanto. La campaña secundaria incluye Isla 1 (faro), Isla 2 (mercado y artesanos), Isla 3 (bosque), Isla 4 (caverna helada), Isla 5 (prado y pilares), Isla 6 (ruinas y cámaras), Isla 7 (valle antiguo y almacenes), además de Cueva Punteada, Bosque Baya, Laberinto Acuático, Torre de Entrenadores y el centro de comunicaciones. Una segunda trama investiga los restos del Team Rocket.
+
+Se añaden 18 misiones secundarias específicas de las Islas Sete y 6 desafíos de megaevolución adicionales en Kanto, Johto y Hoenn. Cada misión tiene objetivos y una recompensa explícita; las megapiedras son recompensas opcionales únicas. Las localizaciones son claves de diseño que deberán enlazarse con mapas reales durante la integración.
+
+## Nuevas megaevoluciones originales
+
+Se añaden 12 propuestas originales: Mega Ninetales, Mega Butterfree, Mega Marowak, Mega Aerodactyl (variante de proyecto), Mega Arbok, Mega Pinsir (variante de proyecto), Mega Tauros, Mega Kingdra, Mega Flygon, Mega Milotic, Mega Vileplume y Mega Donphan. Son conceptos originales de Infinite Regions, no megaevoluciones oficiales anunciadas. Sus estadísticas, habilidades, movimientos, sprites y balance siguen pendientes.
