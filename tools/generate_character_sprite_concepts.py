@@ -51,7 +51,22 @@ def main():
         for side in ("front","back"):
             sprite(who,"kanto","player",side,64).save(folder/f"battle-{side}.png",transparency=0)
         sprite(who,"kanto","player","front",32).save(folder/"overworld.png",transparency=0)
-        assets.append({"id":who,"name_es":who.replace("_"," ").title(),"region":"kanto","battle_front":f"{who}/battle-front.png","battle_back":f"{who}/battle-back.png","overworld":f"{who}/overworld.png","status":"concept_placeholder"})
-    (out/"character-index.json").write_text(json.dumps({"status":"original_character_concepts_not_final_or_engine_integrated","trainer_class_count":len(catalog["archetypes"]),"player_concept_count":2,"assets":assets},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        assets.append({"id":who,"name_es":who.replace("_"," ").title(),"region":"kanto","category":"protagonist","battle_front":f"{who}/battle-front.png","battle_back":f"{who}/battle-back.png","overworld":f"{who}/overworld.png","status":"concept_placeholder"})
+    npc_roles=[
+      ("profesor_kanto","Profesor de laboratorio","kanto","research"),("guardabosques_kanto","Guardabosques","kanto","ranger"),
+      ("archivera_johto","Archivista de leyendas","johto","scholar"),("artesano_johto","Artesano de objetos","johto","artisan"),
+      ("meteorologa_hoenn","Meteoróloga","hoenn","research"),("buzo_hoenn","Buzo explorador","hoenn","diver"),
+      ("capitana_sete","Capitana de ferry","sevii_islands","sailor"),("conservador_sete","Conservador de arrecifes","sevii_islands","ranger"),
+      ("arqueologo_sinnoh","Arqueólogo","sinnoh","scholar"),("guia_sinnoh","Guía de montaña","sinnoh","ranger"),
+      ("periodista_unova","Periodista","unova","reporter"),("tecnico_unova","Técnico ferroviario","unova","engineer"),
+      ("investigadora_kalos","Investigadora","kalos","research"),("florista_kalos","Florista","kalos","artisan"),
+      ("capitana_alola","Capitana insular","alola","sailor"),("sanadora_alola","Sanadora de arrecife","alola","healer")]
+    for who,name,region,role in npc_roles:
+        folder=out/who;folder.mkdir(parents=True,exist_ok=True)
+        for side in ("front","back"):
+            sprite(who,region,role,side,64).save(folder/f"battle-{side}.png",transparency=0)
+        sprite(who,region,role,"front",32).save(folder/"overworld.png",transparency=0)
+        assets.append({"id":who,"name_es":name,"region":region,"category":"npc","battle_front":f"{who}/battle-front.png","battle_back":f"{who}/battle-back.png","overworld":f"{who}/overworld.png","status":"concept_placeholder"})
+    (out/"character-index.json").write_text(json.dumps({"status":"original_character_concepts_not_final_or_engine_integrated","trainer_class_count":len(catalog["archetypes"]),"player_concept_count":2,"npc_concept_count":16,"assets":assets},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Created {len(catalog['archetypes'])} trainer class and 2 protagonist concept sets.")
 if __name__=="__main__":main()
