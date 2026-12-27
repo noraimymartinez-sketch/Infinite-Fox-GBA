@@ -24,7 +24,9 @@ Se evaluará **pokeemerald-expansion** como base de código de desarrollo. Esta 
 
 ## Estado real
 
-Este repositorio contiene por ahora la especificación inicial del proyecto. Todavía no contiene una ROM compilada, un parche BPS, ni una integración funcional del motor.
+El repositorio contiene configuración, catálogos/esquemas, validadores, pruebas, prototipos de reglas y documentación técnica. La auditoría del upstream encontró 417 entradas de mapas FRLG agrupadas en 41 grupos, pero su compatibilidad con la compilación Emerald todavía debe demostrarse. Todavía no contiene una ROM compilada, un parche BPS ni una integración funcional de Kanto/Johto/Hoenn en el motor.
+
+Consulta [IMPLEMENTATION-STATUS.md](docs/IMPLEMENTATION-STATUS.md) para el estado por función, [KANTO-ASSET-AUDIT.md](docs/KANTO-ASSET-AUDIT.md) para los recursos de Kanto encontrados y [UPSTREAM-BUILD-REQUIREMENTS.md](docs/UPSTREAM-BUILD-REQUIREMENTS.md) para preparar la compilación.
 
 ## Hoja de ruta
 
