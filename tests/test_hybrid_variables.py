@@ -30,7 +30,7 @@ class HybridVariableAuditTests(unittest.TestCase):
 """
         frlg = """
 #define VAR_STARTER_MON 0x4031
-#define VAR_MAP_SCENE_PALLET 0x4050
+#define VAR_MAP_SCENE_PALLET 0x4023
 #define VAR_SHARED 0x4024
 """
         report = audit_variable_sources(
@@ -39,7 +39,7 @@ class HybridVariableAuditTests(unittest.TestCase):
             {"PalletTown_Frlg/scripts.inc": "setvar VAR_MAP_SCENE_PALLET, 1"},
         )
         self.assertEqual(report["frlg_symbols_missing_from_emerald"], ["VAR_MAP_SCENE_PALLET"])
-        self.assertEqual(report["numeric_slot_collisions"][0]["id"], "0x4024")
+        self.assertEqual(report["numeric_slot_collisions"][0]["id"], "0x4023")
         self.assertFalse(report["safe_to_compile_all_frlg_scripts"])
 
     def test_unknown_reference_is_reported(self):
