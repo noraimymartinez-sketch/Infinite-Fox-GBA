@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "region": "kanto",
+  "locality_id": "pallet_town",
+  "implementation_status": "design_only",
+  "language": "es",
+  "characters": [
+    {
+      "id": "professor_lirio",
+      "role": "professor",
+      "display_name": "Profesor Lirio",
+      "map_anchor": "research_lab"
+    },
+    {
+      "id": "rival",
+      "role": "rival",
+      "display_name": "Nilo",
+      "map_anchor": "research_lab"
+    }
+  ],
+  "starter_choices": [
+    {
+      "species": "BULBASAUR",
+      "type": "GRASS",
+      "level": 5
+    },
+    {
+      "species": "CHARMANDER",
+      "type": "FIRE",
+      "level": 5
+    },
+    {
+      "species": "SQUIRTLE",
+      "type": "WATER",
+      "level": 5
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "arrival",
+      "speaker": "narrator",
+      "text": "Pueblo Paleta. El comienzo de una aventura que te llevará más allá de lo que imaginas."
+    },
+    {
+      "id": "professor_greeting",
+      "speaker": "professor_lirio",
+      "text": "¡Bienvenido! Soy el profesor Lirio. Hoy comienza tu viaje como entrenador. Antes de partir, elige con cuidado a tu primer compañero."
+    },
+    {
+      "id": "rival_challenge",
+      "speaker": "rival",
+      "text": "¡No pienso quedarme atrás! Cuando hayas elegido, veremos quién está mejor preparado para comenzar esta aventura."
+    },
+    {
+      "id": "starter_prompt",
+      "speaker": "professor_lirio",
+      "text": "Los tres Pokémon tienen cualidades distintas. No existe una elección equivocada: el vínculo que construyas será lo más importante."
+    },
+    {
+      "id": "battle_win",
+      "speaker": "rival",
+      "text": "¡Vaya, tienes talento! Esto solo acaba de empezar. ¡Nos veremos en la próxima ruta!"
+    },
+    {
+      "id": "battle_loss",
+      "speaker": "rival",
+      "text": "¡Ha sido un buen combate! Entrenaremos y volveremos a intentarlo."
+    },
+    {
+      "id": "route_unlocked",
+      "speaker": "professor_lirio",
+      "text": "La Ruta 1 ya está abierta. Explora con prudencia y recuerda cuidar de tu equipo."
+    }
+  ],
+  "battle": {
+    "id": "pallet_rival_first_battle",
+    "trigger_event": "choose_starter",
+    "completion_event": "rival_battle_complete",
+    "opponent": "rival",
+    "opponent_party_rule": "one_level_5_starter_with_type_advantage_over_player_choice",
+    "rewards": [],
+    "unlocks": "route1_access_granted"
+  },
+  "map_requirements": {
+    "map_key": "kanto_pallet_town",
+    "required_areas": [
+      "player_house_exterior",
+      "professor_lab_exterior",
+      "professor_lab_interior",
+      "route_1_exit"
+    ],
+    "required_warps": [
+      "player_house_door",
+      "professor_lab_door",
+      "route_1_exit"
+    ],
+    "npc_anchors": [
+      "professor_lirio",
+      "rival"
+    ]
+  },
+  "notes": [
+    "All dialogue is original project text and not copied from an existing Pokémon game.",
+    "Starter species identifiers must resolve against the final project species catalog.",
+    "The opponent party is selected at runtime based on the player's starter; this file does not implement battle logic.",
+    "This scene remains design_only until map, NPC, battle, event-state and save integration compile and pass emulator tests."
+  ]
+}
