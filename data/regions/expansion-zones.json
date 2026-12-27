@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "system_id": "regional_exploration_zones_expansion",
+  "implementation_status": "design_only",
+  "rules": {
+    "new_zones_are_optional": true,
+    "each_zone_supports_multiple_quest_hooks": true,
+    "unlock_policy": "region_access_and_local_story_flags",
+    "map_status": "concept_only_not_compiled"
+  },
+  "regions": [
+    {
+      "region_key": "kanto",
+      "region_name_es": "Kanto",
+      "new_zones": [
+        {
+          "zone_key": "kanto_expansion_zone_1",
+          "name_es": "Bosque de los Susurros",
+          "biome": "forest_or_grove",
+          "recommended_level_band": [
+            12,
+            24
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "kanto_expansion_zone_2",
+          "name_es": "Acantilados Celestes",
+          "biome": "mountain_or_cavern",
+          "recommended_level_band": [
+            28,
+            42
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "kanto_expansion_zone_3",
+          "name_es": "Caverna del Eco Antiguo",
+          "biome": "coastal_or_ruins",
+          "recommended_level_band": [
+            45,
+            65
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        }
+      ]
+    },
+    {
+      "region_key": "johto",
+      "region_name_es": "Johto",
+      "new_zones": [
+        {
+          "zone_key": "johto_expansion_zone_1",
+          "name_es": "Pantano de la Luna Roja",
+          "biome": "forest_or_grove",
+          "recommended_level_band": [
+            12,
+            24
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "johto_expansion_zone_2",
+          "name_es": "Jardines de Cristal",
+          "biome": "mountain_or_cavern",
+          "recommended_level_band": [
+            28,
+            42
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "johto_expansion_zone_3",
+          "name_es": "Paso del Dragón Dormido",
+          "biome": "coastal_or_ruins",
+          "recommended_level_band": [
+            45,
+            65
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        }
+      ]
+    },
+    {
+      "region_key": "hoenn",
+      "region_name_es": "Hoenn",
+      "new_zones": [
+        {
+          "zone_key": "hoenn_expansion_zone_1",
+          "name_es": "Arrecife de las Mareas Altas",
+          "biome": "forest_or_grove",
+          "recommended_level_band": [
+            12,
+            24
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "hoenn_expansion_zone_2",
+          "name_es": "Selva de Ceniza Azul",
+          "biome": "mountain_or_cavern",
+          "recommended_level_band": [
+            28,
+            42
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "hoenn_expansion_zone_3",
+          "name_es": "Meseta de los Vientos",
+          "biome": "coastal_or_ruins",
+          "recommended_level_band": [
+            45,
+            65
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        }
+      ]
+    },
+    {
+      "region_key": "sevii_islands",
+      "region_name_es": "Islas Sete",
+      "new_zones": [
+        {
+          "zone_key": "sevii_islands_expansion_zone_1",
+          "name_es": "Atolón de las Luciérnagas",
+          "biome": "forest_or_grove",
+          "recommended_level_band": [
+            12,
+            24
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "sevii_islands_expansion_zone_2",
+          "name_es": "Gruta Coralina Profunda",
+          "biome": "mountain_or_cavern",
+          "recommended_level_band": [
+            28,
+            42
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "sevii_islands_expansion_zone_3",
+          "name_es": "Jardín de las Mareas",
+          "biome": "coastal_or_ruins",
+          "recommended_level_band": [
+            45,
+            65
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        }
+      ]
+    },
+    {
+      "region_key": "sinnoh",
+      "region_name_es": "Sinnoh",
+      "new_zones": [
+        {
+          "zone_key": "sinnoh_expansion_zone_1",
+          "name_es": "Bosque de los Espejos",
+          "biome": "forest_or_grove",
+          "recommended_level_band": [
+            12,
+            24
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "sinnoh_expansion_zone_2",
+          "name_es": "Cráter de la Aurora",
+          "biome": "mountain_or_cavern",
+          "recommended_level_band": [
+            28,
+            42
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "sinnoh_expansion_zone_3",
+          "name_es": "Biblioteca Subterránea",
+          "biome": "coastal_or_ruins",
+          "recommended_level_band": [
+            45,
+            65
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        }
+      ]
+    },
+    {
+      "region_key": "unova",
+      "region_name_es": "Teselia",
+      "new_zones": [
+        {
+          "zone_key": "unova_expansion_zone_1",
+          "name_es": "Cañón de los Ideales",
+          "biome": "forest_or_grove",
+          "recommended_level_band": [
+            12,
+            24
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "unova_expansion_zone_2",
+          "name_es": "Pradera de la Verdad",
+          "biome": "mountain_or_cavern",
+          "recommended_level_band": [
+            28,
+            42
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "unova_expansion_zone_3",
+          "name_es": "Ruinas del Relámpago",
+          "biome": "coastal_or_ruins",
+          "recommended_level_band": [
+            45,
+            65
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        }
+      ]
+    },
+    {
+      "region_key": "kalos",
+      "region_name_es": "Kalos",
+      "new_zones": [
+        {
+          "zone_key": "kalos_expansion_zone_1",
+          "name_es": "Valle de las Hadas",
+          "biome": "forest_or_grove",
+          "recommended_level_band": [
+            12,
+            24
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "kalos_expansion_zone_2",
+          "name_es": "Ciénaga del Ocaso",
+          "biome": "mountain_or_cavern",
+          "recommended_level_band": [
+            28,
+            42
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "kalos_expansion_zone_3",
+          "name_es": "Jardín de los Megalitos",
+          "biome": "coastal_or_ruins",
+          "recommended_level_band": [
+            45,
+            65
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        }
+      ]
+    },
+    {
+      "region_key": "alola",
+      "region_name_es": "Alola",
+      "new_zones": [
+        {
+          "zone_key": "alola_expansion_zone_1",
+          "name_es": "Jardín de la Niebla",
+          "biome": "forest_or_grove",
+          "recommended_level_band": [
+            12,
+            24
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "alola_expansion_zone_2",
+          "name_es": "Costa del Sol Poniente",
+          "biome": "mountain_or_cavern",
+          "recommended_level_band": [
+            28,
+            42
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        },
+        {
+          "zone_key": "alola_expansion_zone_3",
+          "name_es": "Cráter de la Noche Estrellada",
+          "biome": "coastal_or_ruins",
+          "recommended_level_band": [
+            45,
+            65
+          ],
+          "quest_capacity": 3,
+          "encounter_profile": "regional_dex_mix",
+          "map_status": "design_only"
+        }
+      ]
+    }
+  ]
+}
