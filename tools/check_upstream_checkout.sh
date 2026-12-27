@@ -18,6 +18,7 @@ done
 [[ -d "$UPSTREAM_DIR/.git" ]] || fail "No existe un checkout Git en: $UPSTREAM_DIR. Ejecuta primero tools/prepare_upstream.sh."
 ACTUAL_COMMIT="$(git -C "$UPSTREAM_DIR" rev-parse HEAD)"
 [[ "$ACTUAL_COMMIT" == "$EXPECTED_COMMIT" ]] || fail "Commit incorrecto. Esperado $EXPECTED_COMMIT; encontrado $ACTUAL_COMMIT."
+python3 "$(dirname "$0")/audit_upstream_source.py" --upstream-dir "$UPSTREAM_DIR" --commit "$ACTUAL_COMMIT" || fail "La auditoría del código fuente upstream no pasó."
 [[ -f "$UPSTREAM_DIR/Makefile" ]] || fail "No se encuentra Makefile en el checkout."
 [[ -f "$UPSTREAM_DIR/config.mk" ]] || fail "No se encuentra config.mk en el checkout."
 echo "OK: repositorio, commit, Makefile y config.mk verificados."
