@@ -38,6 +38,10 @@ class RegionCatalogTests(unittest.TestCase):
         bad = [dict(REGIONS[1], unlock="start")]
         self.assertTrue(any("postgame region" in e for e in MODULE.validate_catalog({"schema_version":1,"regions":bad})))
 
+    def test_malformed_role_type_is_reported_not_crash(self):
+        bad = [dict(REGIONS[0], role=[])]
+        self.assertTrue(any(".role is invalid" in e for e in MODULE.validate_catalog({"schema_version":1,"regions":bad})))
+
     def test_boolean_is_not_valid_order(self):
         bad = [dict(REGIONS[0], gameplay_order=True)]
         self.assertTrue(any("positive integer" in e for e in MODULE.validate_catalog({"schema_version":1,"regions":bad})))
