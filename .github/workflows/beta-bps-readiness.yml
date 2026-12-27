@@ -12,6 +12,8 @@ on:
       - "data/regions/kanto/first-beta-content.json"
       - "tools/validate_kanto_beta_content.py"
       - "tests/test_kanto_beta_content.py"
+      - "tests/region_state_stubs/**"
+      - "tests/region_state_harness.c"
       - "tests/test_create_bps_patch.py"
 permissions:
   contents: read
@@ -53,6 +55,10 @@ jobs:
           done < "$GITHUB_WORKSPACE/patches/beta/series"
       - name: Validate Kanto beta content contract
         run: python -m unittest discover -s tests -p 'test_kanto_beta_content.py' -v
+      - name: Test regional save migration and persistence in native C harness
+        run: |
+          gcc -std=c99 -Wall -Wextra -Werror -I "$GITHUB_WORKSPACE/tests/region_state_stubs" upstream/src/infinite_regions/region_state.c tests/region_state_harness.c -o /tmp/region-state-test
+          /tmp/region-state-test
       - name: Compile Infinite Regions beta engine (Emerald base)
         run: make -C upstream -j2
       - name: Verify beta engine build output
