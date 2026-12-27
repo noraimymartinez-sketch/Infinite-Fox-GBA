@@ -45,6 +45,17 @@ int main(void)
     assert(InfiniteRegions_IsRegionUnlocked(INFINITE_REGIONS_REGION_JOHTO));
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, 3));
 
+    /* Migrate a save created by regional schema version zero. */
+    memset(&gTestSaveBlock, 0, sizeof(gTestSaveBlock));
+    gTestSaveBlock.infiniteRegionsMagic = 0x4952;
+    gTestSaveBlock.infiniteRegionsVersion = 0;
+    gTestSaveBlock.infiniteRegionsCurrent = INFINITE_REGIONS_REGION_JOHTO;
+    gTestSaveBlock.infiniteRegionsUnlockedMask = 3;
+    InfiniteRegions_Init();
+    assert(gTestSaveBlock.infiniteRegionsVersion == 1);
+    assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_JOHTO);
+    assert(InfiniteRegions_IsRegionUnlocked(INFINITE_REGIONS_REGION_JOHTO));
+
     /* Invalid data is sanitized without touching unrelated Emerald fields. */
     gTestSaveBlock.infiniteRegionsCurrent = 99;
     gTestSaveBlock.infiniteRegionsUnlockedMask = 0xFF;
