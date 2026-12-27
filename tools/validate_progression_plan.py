@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the draft regional progression graph."""
+"""Validate the eight-region campaign progression draft."""
 from __future__ import annotations
 import json
 import sys
@@ -8,7 +8,8 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 PLAN = ROOT / "data" / "regions" / "progression-plan.json"
-ALLOWED_KINDS = {"start", "milestone", "league", "unlock", "postgame"}
+REGIONS = {"kanto", "johto", "hoenn", "sevii_islands", "sinnoh", "unova", "kalos", "alola"}
+ALLOWED_KINDS = {"start", "milestone", "league", "unlock", "postgame", "finale"}
 
 def validate_plan(data: Any) -> list[str]:
     errors: list[str] = []
@@ -25,7 +26,7 @@ def validate_plan(data: Any) -> list[str]:
         return errors + ["'progression' must be a non-empty list"]
     ids: set[str] = set()
     kinds: list[str] = []
-    unlock_step_seen = False
+    seen_unlocks: set[str] = set()
     for i, step in enumerate(steps):
         label = f"progression[{i}]"
         if not isinstance(step, dict):
@@ -42,8 +43,8 @@ def validate_plan(data: Any) -> list[str]:
         else:
             ids.add(step_id)
         region = step.get("region")
-        if not isinstance(region, str) or region not in {"kanto", "johto", "hoenn"}:
-            errors.append(f"{label}.region must be kanto, johto or hoenn")
+        if not isinstance(region, str) or region not in REGIONS:
+            errors.append(f"{label}.region must be one of the eight campaign regions")
         kind = step.get("kind")
         if not isinstance(kind, str) or kind not in ALLOWED_KINDS:
             errors.append(f"{label}.kind is invalid")
@@ -54,23 +55,32 @@ def validate_plan(data: Any) -> list[str]:
         if not isinstance(step.get("description_es"), str) or not step["description_es"].strip():
             errors.append(f"{label}.description_es must be non-empty")
         if kind == "unlock":
-            unlock_step_seen = True
             unlocks = step.get("unlocks")
-            if not isinstance(unlocks, list) or any(not isinstance(x, str) for x in unlocks) or set(unlocks) != {"johto", "hoenn"}:
-                errors.append(f"{label}.unlocks must contain johto and hoenn")
-        if isinstance(region, str) and region in {"johto", "hoenn"} and kind == "postgame" and not unlock_step_seen:
-            errors.append(f"{label}: postgame region appears before the unlock step")
+            if not isinstance(unlocks, list) or not unlocks or any(not isinstance(x, str) or x not in REGIONS for x in unlocks):
+                errors.append(f"{label}.unlocks must be a non-empty list of known region keys")
+            elif len(set(unlocks)) != len(unlocks):
+                errors.append(f"{label}.unlocks must not contain duplicates")
+            else:
+                seen_unlocks.update(unlocks)
     if kinds and kinds[0] != "start":
         errors.append("The first progression step must be start")
-    if kinds.count("league") != 1:
-        errors.append("Progression must contain exactly one league step")
-    if kinds.count("unlock") != 1:
-        errors.append("Progression must contain exactly one unlock step")
-    if kinds and kinds[-1] != "postgame":
-        errors.append("The final progression step must be postgame")
+    if kinds.count("start") != 1:
+        errors.append("Progression must contain exactly one start step")
+    if "league" not in kinds:
+        errors.append("Progression must contain at least one league step")
+    if "unlock" not in kinds:
+        errors.append("Progression must contain at least one unlock step")
+    if kinds.count("finale") != 1:
+        errors.append("Progression must contain exactly one final finale step")
+    if kinds and kinds[-1] != "finale":
+        errors.append("The final progression step must be finale")
     regions = {s.get("region") for s in steps if isinstance(s, dict) and isinstance(s.get("region"), str)}
-    if not {"kanto", "johto", "hoenn"}.issubset(regions):
-        errors.append("Progression must include Kanto, Johto and Hoenn")
+    if not REGIONS.issubset(regions):
+        missing = sorted(REGIONS - regions)
+        errors.append("Progression must include all eight regions; missing: " + ", ".join(missing))
+    if not {"johto", "hoenn", "sevii_islands", "sinnoh", "unova", "kalos", "alola"}.issubset(seen_unlocks):
+        missing = sorted({"johto", "hoenn", "sevii_islands", "sinnoh", "unova", "kalos", "alola"} - seen_unlocks)
+        errors.append("Unlock steps must make every postgame region reachable; missing: " + ", ".join(missing))
     return errors
 
 def main() -> None:
@@ -84,7 +94,7 @@ def main() -> None:
         for error in errors:
             print(f"ERROR: {error}", file=sys.stderr)
         raise SystemExit(1)
-    print(f"Regional progression draft: OK ({len(data['progression'])} steps; not engine implementation)")
+    print(f"Eight-region progression draft: OK ({len(data['progression'])} steps; not engine implementation)")
 
 if __name__ == "__main__":
     main()
