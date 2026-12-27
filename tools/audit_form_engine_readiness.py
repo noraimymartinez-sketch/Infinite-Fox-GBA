@@ -14,7 +14,8 @@ def load(relative: str):
 
 def audit(forms_doc, species_doc, battle_doc, assets_doc):
     species_by_key = {item["species_key"]: item for item in species_doc["species"]}
-    assets_by_form = {item["form_key"]: item for item in assets_doc["assets"] if item.get("form_key")}
+    assets_by_form_key = {item["form_key"]: item for item in assets_doc["assets"] if item.get("form_key")}
+    assets_by_form_id = {item["form_id"]: item for item in assets_doc["assets"] if item.get("form_id")}
     alternates = [
         item for item in forms_doc["forms"]
         if item.get("form_kind") in {"regional", "convergent"}
@@ -54,13 +55,9 @@ def audit(forms_doc, species_doc, battle_doc, assets_doc):
             mega_missing_stone.append(item["form_id"])
 
     missing_assets = sorted(
-        key for key in [x["form_key"] for x in alternates] + [x["form_id"] for x in megas]
-        if (
-            assets_by_form.get(key, {}).get("production_status") != "created"
-            and not any(a.get("form_key") == key and a.get("production_status") == "created" for a in assets_doc["assets"])
-        )
+        [x["form_key"] for x in alternates if assets_by_form_key.get(x["form_key"], {}).get("production_status") != "created"]
+        + [x["form_id"] for x in megas if assets_by_form_id.get(x["form_id"], {}).get("production_status") != "created"]
     )
-    # Mega assets use the mega form ID as their form_key in this project manifest.
     total_expected = len(alternates) + len(megas)
     return {
         "counts": {
