@@ -3,6 +3,7 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from tools.prepare_frgl_hidden_items import PINNED_COMMIT, prepare
 
@@ -20,8 +21,10 @@ class FrlgHiddenItemPreparationTests(unittest.TestCase):
         (root / "data/maps/PalletTown_Frlg/map.json").write_text(json.dumps(payload), encoding="utf-8")
         subprocess.run(["git", "-C", str(root), "add", "."], check=True)
         subprocess.run(["git", "-C", str(root), "commit", "-qm", "fixture"], check=True)
-        subprocess.run(["git", "-C", str(root), "tag", PINNED_COMMIT], check=True)
-        subprocess.run(["git", "-C", str(root), "checkout", "-q", PINNED_COMMIT], check=True)
+
+    def prepare_as_pinned(self, root: Path, apply: bool = False):
+        with patch("tools.prepare_frgl_hidden_items.subprocess.check_output", return_value=PINNED_COMMIT + "\n"):
+            return prepare(root, apply=apply)
 
     def test_preview_does_not_modify_source(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -29,7 +32,7 @@ class FrlgHiddenItemPreparationTests(unittest.TestCase):
             self.make_checkout(root)
             path = root / "data/maps/PalletTown_Frlg/map.json"
             before = path.read_text(encoding="utf-8")
-            report = prepare(root, apply=False)
+            report = self.prepare_as_pinned(root)
             self.assertEqual(report["hidden_items_omitted"], 1)
             self.assertEqual(path.read_text(encoding="utf-8"), before)
 
@@ -37,7 +40,7 @@ class FrlgHiddenItemPreparationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             self.make_checkout(root)
-            report = prepare(root, apply=True)
+            report = self.prepare_as_pinned(root, apply=True)
             path = root / "data/maps/PalletTown_Frlg/map.json"
             data = json.loads(path.read_text(encoding="utf-8"))
             self.assertEqual(report["files_changed"], 1)
@@ -47,9 +50,9 @@ class FrlgHiddenItemPreparationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             self.make_checkout(root)
-            subprocess.run(["git", "-C", str(root), "checkout", "--detach", "HEAD^"], check=True, capture_output=True)
-            with self.assertRaises(ValueError):
-                prepare(root, apply=False)
+            with patch("tools.prepare_frgl_hidden_items.subprocess.check_output", return_value="not-the-pinned-commit\n"):
+                with self.assertRaises(ValueError):
+                    prepare(root, apply=False)
 
 
 if __name__ == "__main__":
