@@ -30,7 +30,8 @@ def validate_policy(data: Any) -> list[str]:
     else:
         if type(iv["all_six_stats"]) is not int or iv["all_six_stats"] != 31:
             errors.append("iv_policy.all_six_stats must be integer 31")
-        if set(iv["applies_to"]) if isinstance(iv["applies_to"], list) else set() != EXPECTED_ACTORS:
+        actors = iv["applies_to"]
+        if not isinstance(actors, list) or set(actors) != EXPECTED_ACTORS:
             errors.append("iv_policy.applies_to must include player and opponent")
         routes = iv["creation_routes"]
         if not isinstance(routes, list) or set(routes) != EXPECTED_ROUTES:
