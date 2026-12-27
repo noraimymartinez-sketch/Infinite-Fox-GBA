@@ -248,3 +248,12 @@ También se elimina el límite de 24 arquetipos de entrenadores: la plantilla de
 El catálogo de entrenadores se amplió de 64 a **96 arquetipos** (12 por cada una de las ocho regiones). Se añadieron `data/trainers/trainer-team-presets.json` con **288 variantes** (Normal, Difícil y Experto para cada arquetipo), el validador `tools/validate_trainer_teams.py` y pruebas `tests/test_trainer_teams.py`. Los equipos incluyen tamaño escalado por progresión, candidatos de movimientos/habilidades, naturaleza, EV, objetos y rol. Las reglas EV se contrastan con `data/project/ev-iv-policy.json`.
 
 Se añadió el contrato `data/project/elite-redux-inspired-feature-policy.json` para orientar el diseño hacia habilidades múltiples, equipos personalizados, IA táctica, opciones de calidad de vida y una interfaz de información de combate inspiradas en Elite Redux. Son especificaciones y datos de diseño: las habilidades adicionales, IA, editores, UI, equipos y movimientos aún requieren validación de legalidad e integración C. No se declara ninguna de estas funciones como jugable todavía.
+
+
+## Editor gratuito de naturalezas desde el menú Pokémon (2026-12-27)
+
+Se añadió `data/project/nature-editor-policy.json` con las 25 naturalezas estándar y el flujo «Pokémon → Cambiar naturaleza». El cambio es gratuito, no consume mentas ni objetos, no tiene límite diario y puede aplicarse a Pokémon propios del equipo o de la caja fuera de combate. Se especifica confirmación, recálculo inmediato de estadísticas, persistencia al guardar/cargar y conservación del PID para no alterar identidad variocolor, género u otras propiedades ligadas a la personalidad.
+
+Se añadió `tools/nature_editor_rules.py` como prototipo independiente, junto con validadores y pruebas automatizadas. El prototipo cubre las 25 naturalezas, los modificadores de +10 % / -10 %, HP sin modificación y la preservación del valor de personalidad. La función también quedó registrada en la política de calidad de vida inspirada en Elite Redux.
+
+**Estado real:** diseño y prototipo Python; todavía no existe la opción C dentro del menú Pokémon ni un campo persistente de naturaleza en el guardado GBA. La integración debe añadir un override de naturaleza independiente del PID, conectar la consulta de naturaleza y el cálculo de estadísticas, crear los menús y probar guardado/carga en emulador. No se afirma que ya sea seleccionable en una ROM.
