@@ -29,7 +29,7 @@ def _keys(catalog: Any, collection: str, key_field: str, label: str, errors: lis
 def validate_links(species: Any, forms: Any, abilities: Any, regions: Any) -> list[str]:
     errors: list[str] = []
     species_keys = _keys(species, "species", "species_key", "species", errors)
-    ability_keys = _keys(abilities, "abilities", "ability_key", "abilities", errors)
+    ability_keys = _keys(abilities, "abilities", "ability_id", "abilities", errors)
     region_keys = _keys(regions, "regions", "region_key", "regions", errors)
     if not isinstance(species, dict) or not isinstance(species.get("species"), list):
         return errors
