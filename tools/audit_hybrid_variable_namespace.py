@@ -81,7 +81,7 @@ def analyze(root: Path) -> dict:
     common = sorted(name for name in used if name in emerald and name in frlg)
     missing_in_emerald = sorted(name for name in used if name in frlg and name not in emerald)
     unknown = sorted(name for name in used if name not in emerald and name not in frlg)
-    value_conflicts = sorted(
+    value_conflicts = [
         {
             "name": name,
             "emerald": emerald[name],
@@ -89,7 +89,8 @@ def analyze(root: Path) -> dict:
         }
         for name in common
         if emerald[name] != frlg[name]
-    , key=lambda item: item["name"])
+    ]
+    value_conflicts.sort(key=lambda item: item["name"])
     return {
         "script_file_count": len(files),
         "used_var_count": len(used),
