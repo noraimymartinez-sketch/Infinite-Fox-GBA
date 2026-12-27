@@ -28,6 +28,34 @@
       "role": "postgame",
       "gameplay_order": 4,
       "unlock": "postgame"
+    },
+    {
+      "region_key": "sinnoh",
+      "name_es": "Sinnoh",
+      "role": "postgame",
+      "gameplay_order": 5,
+      "unlock": "postgame"
+    },
+    {
+      "region_key": "unova",
+      "name_es": "Teselia",
+      "role": "postgame",
+      "gameplay_order": 6,
+      "unlock": "postgame"
+    },
+    {
+      "region_key": "kalos",
+      "name_es": "Kalos",
+      "role": "postgame",
+      "gameplay_order": 7,
+      "unlock": "postgame"
+    },
+    {
+      "region_key": "alola",
+      "name_es": "Alola",
+      "role": "postgame",
+      "gameplay_order": 8,
+      "unlock": "postgame"
     }
   ]
 }
