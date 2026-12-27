@@ -44,7 +44,7 @@ Todo lo añadido en esta fase es diseño JSON, validadores y pruebas Python. No 
 
 Las Islas Sete son una región postgame propia, desbloqueada después de la Liga de Kanto. La campaña secundaria incluye Isla 1 (faro), Isla 2 (mercado y artesanos), Isla 3 (bosque), Isla 4 (caverna helada), Isla 5 (prado y pilares), Isla 6 (ruinas y cámaras), Isla 7 (valle antiguo y almacenes), además de Cueva Punteada, Bosque Baya, Laberinto Acuático, Torre de Entrenadores y el centro de comunicaciones. Una segunda trama investiga los restos del Team Rocket.
 
-Se añaden 18 misiones secundarias específicas de las Islas Sete y 6 desafíos de megaevolución adicionales en Kanto, Johto y Hoenn. Cada misión tiene objetivos y una recompensa explícita; las megapiedras son recompensas opcionales únicas. Las localizaciones son claves de diseño que deberán enlazarse con mapas reales durante la integración.
+Se añaden 19 misiones secundarias específicas de las Islas Sete y 6 desafíos de megaevolución adicionales en Kanto, Johto y Hoenn. Cada misión tiene objetivos y una recompensa explícita; las megapiedras son recompensas opcionales únicas. Las localizaciones son claves de diseño que deberán enlazarse con mapas reales durante la integración.
 
 ## Nuevas megaevoluciones originales
 
