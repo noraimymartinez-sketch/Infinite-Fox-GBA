@@ -21,6 +21,13 @@
       "role": "postgame",
       "gameplay_order": 3,
       "unlock": "postgame"
+    },
+    {
+      "region_key": "sevii_islands",
+      "name_es": "Islas Sete",
+      "role": "postgame",
+      "gameplay_order": 4,
+      "unlock": "postgame"
     }
   ]
 }
