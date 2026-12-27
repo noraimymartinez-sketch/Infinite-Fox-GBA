@@ -210,7 +210,7 @@
       "difficulty_tier": "postgame",
       "unlock_gate": "after_kanto_league",
       "signature_props": [
-        "carta_n nautica",
+        "carta_nautica",
         "silbato_marino"
       ],
       "ai_plan_es": "Alterna atacantes y cubre debilidades del equipo.",
