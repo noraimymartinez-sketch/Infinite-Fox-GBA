@@ -518,6 +518,506 @@
         "persistence": "save_on_each_objective_event",
         "duplicate_policy": "never_reactivate_completed_objective"
       }
+    },
+    {
+      "id": "main_kanto_lost_observatory",
+      "region": "kanto",
+      "title_es": "El observatorio de las rutas",
+      "description_es": "Investiga señales extrañas en los antiguos observatorios y descubre por qué varios Pokémon migran fuera de temporada.",
+      "prerequisites": [
+        "main_kanto_team_rocket"
+      ],
+      "completion_event": "observatory_signal_network_restored",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_team_rocket",
+        "required_completed_objectives": [
+          "main_kanto_team_rocket"
+        ],
+        "activation_event": "activate_main_kanto_lost_observatory",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_observatory_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "observatory_signal_network_restored",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_kanto_champions_trial",
+      "region": "kanto",
+      "title_es": "La prueba de los ocho estilos",
+      "description_es": "Supera combates temáticos organizados por antiguos líderes y demuestra que puedes adaptarte a estrategias distintas.",
+      "prerequisites": [
+        "main_kanto_league"
+      ],
+      "completion_event": "kanto_eight_styles_trial_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_league",
+        "required_completed_objectives": [
+          "main_kanto_league"
+        ],
+        "activation_event": "activate_main_kanto_champions_trial",
+        "activation_type": "story_event",
+        "start_location_key": "kanto_champions_hall",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "kanto_eight_styles_trial_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_sevii_tidal_compass",
+      "region": "sevii_islands",
+      "title_es": "La brújula de las corrientes",
+      "description_es": "Reconstruye una brújula antigua que revela rutas marítimas ocultas y refugios naturales.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "completion_event": "sevii_tidal_compass_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "activate_main_sevii_tidal_compass",
+        "activation_type": "story_event",
+        "start_location_key": "sevii_one_island_harbor",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "sevii_tidal_compass_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_sevii_warden_pact",
+      "region": "sevii_islands",
+      "title_es": "El pacto de los guardianes isleños",
+      "description_es": "Une a los guardianes de los hábitats y detén una extracción ilegal que amenaza especies únicas.",
+      "prerequisites": [
+        "main_sevii_tidal_compass"
+      ],
+      "completion_event": "sevii_warden_pact_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_tidal_compass",
+        "required_completed_objectives": [
+          "main_sevii_tidal_compass"
+        ],
+        "activation_event": "activate_main_sevii_warden_pact",
+        "activation_type": "story_event",
+        "start_location_key": "sevii_three_island_village",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "sevii_warden_pact_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_johto_memory_lanterns",
+      "region": "johto",
+      "title_es": "Las linternas de la memoria",
+      "description_es": "Investiga luces en antiguas rutas y reconstruye los recuerdos de un santuario olvidado.",
+      "prerequisites": [
+        "main_johto_guardians"
+      ],
+      "completion_event": "johto_memory_lanterns_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_guardians",
+        "required_completed_objectives": [
+          "main_johto_guardians"
+        ],
+        "activation_event": "activate_main_johto_memory_lanterns",
+        "activation_type": "story_event",
+        "start_location_key": "johto_sacred_grove",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "johto_memory_lanterns_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_johto_silver_covenant",
+      "region": "johto",
+      "title_es": "El juramento de plata",
+      "description_es": "Resuelve el conflicto entre dos escuelas de guardianes y descubre una energía que altera los movimientos Z.",
+      "prerequisites": [
+        "main_johto_memory_lanterns"
+      ],
+      "completion_event": "johto_silver_covenant_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto_memory_lanterns",
+        "required_completed_objectives": [
+          "main_johto_memory_lanterns"
+        ],
+        "activation_event": "activate_main_johto_silver_covenant",
+        "activation_type": "story_event",
+        "start_location_key": "johto_silver_cloister",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "johto_silver_covenant_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_hoenn_deep_current",
+      "region": "hoenn",
+      "title_es": "La corriente abisal",
+      "description_es": "Explora estaciones oceánicas y evita que una anomalía submarina desestabilice los arrecifes.",
+      "prerequisites": [
+        "main_hoenn_crisis"
+      ],
+      "completion_event": "hoenn_deep_current_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_crisis",
+        "required_completed_objectives": [
+          "main_hoenn_crisis"
+        ],
+        "activation_event": "activate_main_hoenn_deep_current",
+        "activation_type": "story_event",
+        "start_location_key": "hoenn_oceanic_station",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "hoenn_deep_current_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_hoenn_sky_archive",
+      "region": "hoenn",
+      "title_es": "El archivo del cielo",
+      "description_es": "Recupera registros meteorológicos y enfrenta a una expedición que pretende controlar el clima.",
+      "prerequisites": [
+        "main_hoenn_deep_current"
+      ],
+      "completion_event": "hoenn_sky_archive_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_deep_current",
+        "required_completed_objectives": [
+          "main_hoenn_deep_current"
+        ],
+        "activation_event": "activate_main_hoenn_sky_archive",
+        "activation_type": "story_event",
+        "start_location_key": "hoenn_sky_pillar_outpost",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "hoenn_sky_archive_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_sinnoh_lake_accord",
+      "region": "sinnoh",
+      "title_es": "El acuerdo de los tres lagos",
+      "description_es": "Protege los santuarios y reúne pruebas sobre memoria, emoción y conocimiento.",
+      "prerequisites": [
+        "main_interregional_frontier"
+      ],
+      "completion_event": "sinnoh_lake_accord_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_interregional_frontier",
+        "required_completed_objectives": [
+          "main_interregional_frontier"
+        ],
+        "activation_event": "activate_main_sinnoh_lake_accord",
+        "activation_type": "story_event",
+        "start_location_key": "sinnoh_lake_verity",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "sinnoh_lake_accord_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_sinnoh_galactic_residue",
+      "region": "sinnoh",
+      "title_es": "Cenizas del Equipo Galaxia",
+      "description_es": "Detén una célula que intenta reactivar un proyecto de distorsión.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "completion_event": "sinnoh_galactic_residue_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "activate_main_sinnoh_galactic_residue",
+        "activation_type": "story_event",
+        "start_location_key": "sinnoh_eterna_research_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "sinnoh_galactic_residue_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_sinnoh_spear_pillar",
+      "region": "sinnoh",
+      "title_es": "El umbral de la lanza",
+      "description_es": "Reúne reliquias para acceder al santuario de la cima y resolver el misterio de Sinnoh.",
+      "prerequisites": [
+        "main_sinnoh_galactic_residue"
+      ],
+      "completion_event": "sinnoh_spear_pillar_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_galactic_residue",
+        "required_completed_objectives": [
+          "main_sinnoh_galactic_residue"
+        ],
+        "activation_event": "activate_main_sinnoh_spear_pillar",
+        "activation_type": "story_event",
+        "start_location_key": "sinnoh_celestic_archive",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "sinnoh_spear_pillar_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_unova_two_truths",
+      "region": "unova",
+      "title_es": "Dos verdades, una región",
+      "description_es": "Investiga testimonios opuestos y reconcilia a dos comunidades sin imponer una sola visión.",
+      "prerequisites": [
+        "main_sinnoh_spear_pillar"
+      ],
+      "completion_event": "unova_two_truths_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_spear_pillar",
+        "required_completed_objectives": [
+          "main_sinnoh_spear_pillar"
+        ],
+        "activation_event": "activate_main_unova_two_truths",
+        "activation_type": "story_event",
+        "start_location_key": "unova_nacrene_forum",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "unova_two_truths_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_unova_relic_network",
+      "region": "unova",
+      "title_es": "La red de reliquias",
+      "description_es": "Rastrea piezas históricas robadas y descubre una red clandestina en las ruinas.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "completion_event": "unova_relic_network_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "activate_main_unova_relic_network",
+        "activation_type": "story_event",
+        "start_location_key": "unova_relic_lab",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "unova_relic_network_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_unova_dragon_concord",
+      "region": "unova",
+      "title_es": "El pacto de los dragones",
+      "description_es": "Resuelve una disputa sobre el legado de los dragones legendarios.",
+      "prerequisites": [
+        "main_unova_relic_network"
+      ],
+      "completion_event": "unova_dragon_concord_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_relic_network",
+        "required_completed_objectives": [
+          "main_unova_relic_network"
+        ],
+        "activation_event": "activate_main_unova_dragon_concord",
+        "activation_type": "story_event",
+        "start_location_key": "unova_dragonspiral_camp",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "unova_dragon_concord_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_kalos_megalith_circuit",
+      "region": "kalos",
+      "title_es": "El circuito de los megalitos",
+      "description_es": "Examina monumentos y supera pruebas que explican los límites de la megaevolución.",
+      "prerequisites": [
+        "main_unova_dragon_concord"
+      ],
+      "completion_event": "kalos_megalith_circuit_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_dragon_concord",
+        "required_completed_objectives": [
+          "main_unova_dragon_concord"
+        ],
+        "activation_event": "activate_main_kalos_megalith_circuit",
+        "activation_type": "story_event",
+        "start_location_key": "kalos_geosenge_lab",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "kalos_megalith_circuit_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_kalos_lumiose_network",
+      "region": "kalos",
+      "title_es": "La red de Luminalia",
+      "description_es": "Coordina técnicos, artistas y entrenadores para detener fallos en la red energética.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "completion_event": "kalos_lumiose_network_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "activate_main_kalos_lumiose_network",
+        "activation_type": "story_event",
+        "start_location_key": "kalos_lumiose_power_hub",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "kalos_lumiose_network_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_kalos_life_balance",
+      "region": "kalos",
+      "title_es": "El equilibrio de la vida",
+      "description_es": "Protege hábitats ante un fenómeno que una organización intenta explotar.",
+      "prerequisites": [
+        "main_kalos_lumiose_network"
+      ],
+      "completion_event": "kalos_life_balance_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_lumiose_network",
+        "required_completed_objectives": [
+          "main_kalos_lumiose_network"
+        ],
+        "activation_event": "activate_main_kalos_life_balance",
+        "activation_type": "story_event",
+        "start_location_key": "kalos_terminus_garden",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "kalos_life_balance_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_alola_island_pledge",
+      "region": "alola",
+      "title_es": "El compromiso de las cuatro islas",
+      "description_es": "Completa las pruebas principales y ayuda a los capitanes a proteger las tradiciones insulares.",
+      "prerequisites": [
+        "main_kalos_life_balance"
+      ],
+      "completion_event": "alola_island_pledge_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_life_balance",
+        "required_completed_objectives": [
+          "main_kalos_life_balance"
+        ],
+        "activation_event": "activate_main_alola_island_pledge",
+        "activation_type": "story_event",
+        "start_location_key": "alola_melemele_plaza",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "alola_island_pledge_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_alola_ultra_frontier",
+      "region": "alola",
+      "title_es": "La frontera de los Ultraumbrales",
+      "description_es": "Investiga aperturas inestables y evita que criaturas desplazadas queden atrapadas entre mundos.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "completion_event": "alola_ultra_frontier_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "activate_main_alola_ultra_frontier",
+        "activation_type": "story_event",
+        "start_location_key": "alola_ether_observatory",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "alola_ultra_frontier_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
+    },
+    {
+      "id": "main_alola_guardian_council",
+      "region": "alola",
+      "title_es": "El consejo de los guardianes",
+      "description_es": "Reúne a los Kahunas y guardianes para afrontar una amenaza común y preparar el torneo regional.",
+      "prerequisites": [
+        "main_alola_ultra_frontier"
+      ],
+      "completion_event": "alola_guardian_council_complete",
+      "activation": {
+        "policy": "automatic_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_ultra_frontier",
+        "required_completed_objectives": [
+          "main_alola_ultra_frontier"
+        ],
+        "activation_event": "activate_main_alola_guardian_council",
+        "activation_type": "story_event",
+        "start_location_key": "alola_poni_council",
+        "start_interaction": "story_scene_or_required_npc",
+        "availability_state": "available",
+        "completion_event": "alola_guardian_council_complete",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_objective"
+      }
     }
   ],
   "side_quests": [
@@ -6249,6 +6749,2310 @@
         "accept_event": "accept_side_legendary_eevee",
         "reward_event": "complete_side_legendary_eevee",
         "capture_required": false
+      }
+    },
+    {
+      "id": "side_kanto_el_mapa_que_nadie_termino",
+      "title_es": "El mapa que nadie terminó",
+      "region": "kanto",
+      "location_key": "kanto_field_station",
+      "category": "research",
+      "description_es": "Una historia local sobre cartografía urbana. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kanto_pallet"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En cartografía urbana, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kanto_el_mapa_que_nadie_termino_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kanto_el_mapa_que_nadie_termino_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_pallet",
+        "required_completed_objectives": [
+          "main_kanto_pallet"
+        ],
+        "activation_event": "accept_side_kanto_el_mapa_que_nadie_termino",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_field_station",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_el_mapa_que_nadie_termino",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kanto_un_museo_para_pequenos_hallazgos",
+      "title_es": "Un museo para pequeños hallazgos",
+      "region": "kanto",
+      "location_key": "kanto_old_square",
+      "category": "exploration",
+      "description_es": "Una historia local sobre restauración de hábitats. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kanto_pallet"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En restauración de hábitats, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kanto_un_museo_para_pequenos_hallazgos_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kanto_un_museo_para_pequenos_hallazgos_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 8000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_pallet",
+        "required_completed_objectives": [
+          "main_kanto_pallet"
+        ],
+        "activation_event": "accept_side_kanto_un_museo_para_pequenos_hallazgos",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_old_square",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_un_museo_para_pequenos_hallazgos",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kanto_turno_de_noche_en_el_puerto",
+      "title_es": "Turno de noche en el puerto",
+      "region": "kanto",
+      "location_key": "kanto_coastal_path",
+      "category": "conservation",
+      "description_es": "Una historia local sobre tecnología de campo. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kanto_pallet"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En tecnología de campo, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kanto_turno_de_noche_en_el_puerto_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kanto_turno_de_noche_en_el_puerto_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_pallet",
+        "required_completed_objectives": [
+          "main_kanto_pallet"
+        ],
+        "activation_event": "accept_side_kanto_turno_de_noche_en_el_puerto",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_coastal_path",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_turno_de_noche_en_el_puerto",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kanto_el_puente_de_los_mensajes_perdidos",
+      "title_es": "El puente de los mensajes perdidos",
+      "region": "kanto",
+      "location_key": "kanto_research_garden",
+      "category": "delivery",
+      "description_es": "Una historia local sobre duelos de estrategia. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kanto_pallet"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En duelos de estrategia, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kanto_el_puente_de_los_mensajes_perdidos_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kanto_el_puente_de_los_mensajes_perdidos_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_pallet",
+        "required_completed_objectives": [
+          "main_kanto_pallet"
+        ],
+        "activation_event": "accept_side_kanto_el_puente_de_los_mensajes_perdidos",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_research_garden",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_el_puente_de_los_mensajes_perdidos",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kanto_la_patrulla_de_los_tejados",
+      "title_es": "La patrulla de los tejados",
+      "region": "kanto",
+      "location_key": "kanto_heritage_site",
+      "category": "challenge",
+      "description_es": "Una historia local sobre arqueología local. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kanto_pallet"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En arqueología local, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kanto_la_patrulla_de_los_tejados_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kanto_la_patrulla_de_los_tejados_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_pallet",
+        "required_completed_objectives": [
+          "main_kanto_pallet"
+        ],
+        "activation_event": "accept_side_kanto_la_patrulla_de_los_tejados",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_heritage_site",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_la_patrulla_de_los_tejados",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kanto_el_vivero_de_las_rutas",
+      "title_es": "El vivero de las rutas",
+      "region": "kanto",
+      "location_key": "kanto_route_camp",
+      "category": "community",
+      "description_es": "Una historia local sobre rescate Pokémon. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kanto_pallet"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En rescate Pokémon, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kanto_el_vivero_de_las_rutas_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kanto_el_vivero_de_las_rutas_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kanto_pallet",
+        "required_completed_objectives": [
+          "main_kanto_pallet"
+        ],
+        "activation_event": "accept_side_kanto_el_vivero_de_las_rutas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kanto_route_camp",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kanto_el_vivero_de_las_rutas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_johto_la_campana_que_no_suena",
+      "title_es": "La campana que no suena",
+      "region": "johto",
+      "location_key": "johto_field_station",
+      "category": "research",
+      "description_es": "Una historia local sobre folclore de las torres. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En folclore de las torres, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_johto_la_campana_que_no_suena_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_johto_la_campana_que_no_suena_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 8000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "accept_side_johto_la_campana_que_no_suena",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_field_station",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_la_campana_que_no_suena",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_johto_taller_de_amuletos_antiguos",
+      "title_es": "Taller de amuletos antiguos",
+      "region": "johto",
+      "location_key": "johto_old_square",
+      "category": "exploration",
+      "description_es": "Una historia local sobre artesanía tradicional. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En artesanía tradicional, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_johto_taller_de_amuletos_antiguos_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_johto_taller_de_amuletos_antiguos_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "accept_side_johto_taller_de_amuletos_antiguos",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_old_square",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_taller_de_amuletos_antiguos",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_johto_sombras_en_el_sendero",
+      "title_es": "Sombras en el sendero",
+      "region": "johto",
+      "location_key": "johto_coastal_path",
+      "category": "conservation",
+      "description_es": "Una historia local sobre rutas nocturnas. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En rutas nocturnas, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_johto_sombras_en_el_sendero_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_johto_sombras_en_el_sendero_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "accept_side_johto_sombras_en_el_sendero",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_coastal_path",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_sombras_en_el_sendero",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_johto_el_herbario_de_la_abuela",
+      "title_es": "El herbario de la abuela",
+      "region": "johto",
+      "location_key": "johto_research_garden",
+      "category": "delivery",
+      "description_es": "Una historia local sobre conservación forestal. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En conservación forestal, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_johto_el_herbario_de_la_abuela_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_johto_el_herbario_de_la_abuela_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "accept_side_johto_el_herbario_de_la_abuela",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_research_garden",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_el_herbario_de_la_abuela",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_johto_la_carrera_de_mensajeros",
+      "title_es": "La carrera de mensajeros",
+      "region": "johto",
+      "location_key": "johto_heritage_site",
+      "category": "challenge",
+      "description_es": "Una historia local sobre investigación de movimientos. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En investigación de movimientos, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_johto_la_carrera_de_mensajeros_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_johto_la_carrera_de_mensajeros_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "accept_side_johto_la_carrera_de_mensajeros",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_heritage_site",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_la_carrera_de_mensajeros",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_johto_un_farol_para_cada_viajero",
+      "title_es": "Un farol para cada viajero",
+      "region": "johto",
+      "location_key": "johto_route_camp",
+      "category": "community",
+      "description_es": "Una historia local sobre patrimonio rural. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En patrimonio rural, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_johto_un_farol_para_cada_viajero_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_johto_un_farol_para_cada_viajero_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_johto",
+        "required_completed_objectives": [
+          "main_johto"
+        ],
+        "activation_event": "accept_side_johto_un_farol_para_cada_viajero",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "johto_route_camp",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_johto_un_farol_para_cada_viajero",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_hoenn_bitacora_de_un_buzo",
+      "title_es": "Bitácora de un buzo",
+      "region": "hoenn",
+      "location_key": "hoenn_field_station",
+      "category": "research",
+      "description_es": "Una historia local sobre buceo científico. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En buceo científico, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_hoenn_bitacora_de_un_buzo_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_hoenn_bitacora_de_un_buzo_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_hoenn_bitacora_de_un_buzo",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_field_station",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_bitacora_de_un_buzo",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_hoenn_la_estacion_del_viento",
+      "title_es": "La estación del viento",
+      "region": "hoenn",
+      "location_key": "hoenn_old_square",
+      "category": "exploration",
+      "description_es": "Una historia local sobre clima extremo. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En clima extremo, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_hoenn_la_estacion_del_viento_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_hoenn_la_estacion_del_viento_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_hoenn_la_estacion_del_viento",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_old_square",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_la_estacion_del_viento",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_hoenn_un_arrecife_sin_colores",
+      "title_es": "Un arrecife sin colores",
+      "region": "hoenn",
+      "location_key": "hoenn_coastal_path",
+      "category": "conservation",
+      "description_es": "Una historia local sobre arrecifes. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En arrecifes, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_hoenn_un_arrecife_sin_colores_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_hoenn_un_arrecife_sin_colores_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_hoenn_un_arrecife_sin_colores",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_coastal_path",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_un_arrecife_sin_colores",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_hoenn_el_horno_de_la_montana",
+      "title_es": "El horno de la montaña",
+      "region": "hoenn",
+      "location_key": "hoenn_research_garden",
+      "category": "delivery",
+      "description_es": "Una historia local sobre volcanes. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En volcanes, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_hoenn_el_horno_de_la_montana_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_hoenn_el_horno_de_la_montana_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_hoenn_el_horno_de_la_montana",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_research_garden",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_el_horno_de_la_montana",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_hoenn_mensajes_desde_las_nubes",
+      "title_es": "Mensajes desde las nubes",
+      "region": "hoenn",
+      "location_key": "hoenn_heritage_site",
+      "category": "challenge",
+      "description_es": "Una historia local sobre rutas aéreas. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En rutas aéreas, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_hoenn_mensajes_desde_las_nubes_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_hoenn_mensajes_desde_las_nubes_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_hoenn_mensajes_desde_las_nubes",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_heritage_site",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_mensajes_desde_las_nubes",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_hoenn_la_boya_desaparecida",
+      "title_es": "La boya desaparecida",
+      "region": "hoenn",
+      "location_key": "hoenn_route_camp",
+      "category": "community",
+      "description_es": "Una historia local sobre conservación marina. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En conservación marina, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_hoenn_la_boya_desaparecida_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_hoenn_la_boya_desaparecida_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 8000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn",
+        "required_completed_objectives": [
+          "main_hoenn"
+        ],
+        "activation_event": "accept_side_hoenn_la_boya_desaparecida",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_route_camp",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_la_boya_desaparecida",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sevii_islands_cartas_desde_isla_prima",
+      "title_es": "Cartas desde Isla Prima",
+      "region": "sevii_islands",
+      "location_key": "sevii_field_station",
+      "category": "research",
+      "description_es": "Una historia local sobre navegación isleña. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En navegación isleña, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sevii_islands_cartas_desde_isla_prima_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sevii_islands_cartas_desde_isla_prima_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_islands_cartas_desde_isla_prima",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_field_station",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_islands_cartas_desde_isla_prima",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sevii_islands_el_faro_de_los_navegantes",
+      "title_es": "El faro de los navegantes",
+      "region": "sevii_islands",
+      "location_key": "sevii_old_square",
+      "category": "exploration",
+      "description_es": "Una historia local sobre rescate costero. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En rescate costero, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sevii_islands_el_faro_de_los_navegantes_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sevii_islands_el_faro_de_los_navegantes_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_islands_el_faro_de_los_navegantes",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_old_square",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_islands_el_faro_de_los_navegantes",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sevii_islands_el_vivero_de_isla_tera",
+      "title_es": "El vivero de Isla Tera",
+      "region": "sevii_islands",
+      "location_key": "sevii_coastal_path",
+      "category": "conservation",
+      "description_es": "Una historia local sobre especies endémicas. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En especies endémicas, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sevii_islands_el_vivero_de_isla_tera_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sevii_islands_el_vivero_de_isla_tera_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_islands_el_vivero_de_isla_tera",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_coastal_path",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_islands_el_vivero_de_isla_tera",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sevii_islands_la_cueva_de_los_ecos",
+      "title_es": "La cueva de los ecos",
+      "region": "sevii_islands",
+      "location_key": "sevii_research_garden",
+      "category": "delivery",
+      "description_es": "Una historia local sobre restauración de ruinas. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En restauración de ruinas, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sevii_islands_la_cueva_de_los_ecos_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sevii_islands_la_cueva_de_los_ecos_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_islands_la_cueva_de_los_ecos",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_research_garden",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_islands_la_cueva_de_los_ecos",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sevii_islands_la_red_de_pescadores",
+      "title_es": "La red de pescadores",
+      "region": "sevii_islands",
+      "location_key": "sevii_heritage_site",
+      "category": "challenge",
+      "description_es": "Una historia local sobre guardianes del bosque. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En guardianes del bosque, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sevii_islands_la_red_de_pescadores_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sevii_islands_la_red_de_pescadores_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 8000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_islands_la_red_de_pescadores",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_heritage_site",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_islands_la_red_de_pescadores",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sevii_islands_el_observatorio_de_mareas",
+      "title_es": "El observatorio de mareas",
+      "region": "sevii_islands",
+      "location_key": "sevii_route_camp",
+      "category": "community",
+      "description_es": "Una historia local sobre rutas marítimas. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sevii_islands"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En rutas marítimas, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sevii_islands_el_observatorio_de_mareas_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sevii_islands_el_observatorio_de_mareas_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_islands",
+        "required_completed_objectives": [
+          "main_sevii_islands"
+        ],
+        "activation_event": "accept_side_sevii_islands_el_observatorio_de_mareas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_route_camp",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_islands_el_observatorio_de_mareas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_la_estacion_de_nieve_tardia",
+      "title_es": "La estación de nieve tardía",
+      "region": "sinnoh",
+      "location_key": "sinnoh_field_station",
+      "category": "research",
+      "description_es": "Una historia local sobre glaciología. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En glaciología, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sinnoh_la_estacion_de_nieve_tardia_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sinnoh_la_estacion_de_nieve_tardia_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_la_estacion_de_nieve_tardia",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_field_station",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_la_estacion_de_nieve_tardia",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_el_diario_de_los_tres_lagos",
+      "title_es": "El diario de los tres lagos",
+      "region": "sinnoh",
+      "location_key": "sinnoh_old_square",
+      "category": "exploration",
+      "description_es": "Una historia local sobre mitos de los lagos. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En mitos de los lagos, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sinnoh_el_diario_de_los_tres_lagos_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sinnoh_el_diario_de_los_tres_lagos_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_el_diario_de_los_tres_lagos",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_old_square",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_el_diario_de_los_tres_lagos",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_la_cantera_silenciosa",
+      "title_es": "La cantera silenciosa",
+      "region": "sinnoh",
+      "location_key": "sinnoh_coastal_path",
+      "category": "conservation",
+      "description_es": "Una historia local sobre minería responsable. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En minería responsable, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sinnoh_la_cantera_silenciosa_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sinnoh_la_cantera_silenciosa_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_la_cantera_silenciosa",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_coastal_path",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_la_cantera_silenciosa",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_la_ruta_de_los_alpinistas",
+      "title_es": "La ruta de los alpinistas",
+      "region": "sinnoh",
+      "location_key": "sinnoh_research_garden",
+      "category": "delivery",
+      "description_es": "Una historia local sobre expediciones alpinas. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En expediciones alpinas, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sinnoh_la_ruta_de_los_alpinistas_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sinnoh_la_ruta_de_los_alpinistas_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 8000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_la_ruta_de_los_alpinistas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_research_garden",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_la_ruta_de_los_alpinistas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_la_biblioteca_bajo_el_hielo",
+      "title_es": "La biblioteca bajo el hielo",
+      "region": "sinnoh",
+      "location_key": "sinnoh_heritage_site",
+      "category": "challenge",
+      "description_es": "Una historia local sobre arqueología. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En arqueología, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sinnoh_la_biblioteca_bajo_el_hielo_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sinnoh_la_biblioteca_bajo_el_hielo_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_la_biblioteca_bajo_el_hielo",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_heritage_site",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_la_biblioteca_bajo_el_hielo",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_constelaciones_sobre_el_monte",
+      "title_es": "Constelaciones sobre el monte",
+      "region": "sinnoh",
+      "location_key": "sinnoh_route_camp",
+      "category": "community",
+      "description_es": "Una historia local sobre observación astronómica. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En observación astronómica, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_sinnoh_constelaciones_sobre_el_monte_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_sinnoh_constelaciones_sobre_el_monte_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_constelaciones_sobre_el_monte",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_route_camp",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_constelaciones_sobre_el_monte",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_la_noticia_que_faltaba",
+      "title_es": "La noticia que faltaba",
+      "region": "unova",
+      "location_key": "unova_field_station",
+      "category": "research",
+      "description_es": "Una historia local sobre periodismo de investigación. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En periodismo de investigación, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_unova_la_noticia_que_faltaba_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_unova_la_noticia_que_faltaba_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_la_noticia_que_faltaba",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_field_station",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_la_noticia_que_faltaba",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_un_jardin_sobre_el_asfalto",
+      "title_es": "Un jardín sobre el asfalto",
+      "region": "unova",
+      "location_key": "unova_old_square",
+      "category": "exploration",
+      "description_es": "Una historia local sobre restauración industrial. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En restauración industrial, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_unova_un_jardin_sobre_el_asfalto_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_unova_un_jardin_sobre_el_asfalto_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_un_jardin_sobre_el_asfalto",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_old_square",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_un_jardin_sobre_el_asfalto",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_el_mural_de_los_recuerdos",
+      "title_es": "El mural de los recuerdos",
+      "region": "unova",
+      "location_key": "unova_coastal_path",
+      "category": "conservation",
+      "description_es": "Una historia local sobre arte urbano. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En arte urbano, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_unova_el_mural_de_los_recuerdos_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_unova_el_mural_de_los_recuerdos_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 8000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_el_mural_de_los_recuerdos",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_coastal_path",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_el_mural_de_los_recuerdos",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_el_tren_de_las_buenas_acciones",
+      "title_es": "El tren de las buenas acciones",
+      "region": "unova",
+      "location_key": "unova_research_garden",
+      "category": "delivery",
+      "description_es": "Una historia local sobre ferrocarriles. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En ferrocarriles, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_unova_el_tren_de_las_buenas_acciones_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_unova_el_tren_de_las_buenas_acciones_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_el_tren_de_las_buenas_acciones",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_research_garden",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_el_tren_de_las_buenas_acciones",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_el_inventario_de_las_ruinas",
+      "title_es": "El inventario de las ruinas",
+      "region": "unova",
+      "location_key": "unova_heritage_site",
+      "category": "challenge",
+      "description_es": "Una historia local sobre reliquias históricas. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En reliquias históricas, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_unova_el_inventario_de_las_ruinas_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_unova_el_inventario_de_las_ruinas_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_el_inventario_de_las_ruinas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_heritage_site",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_el_inventario_de_las_ruinas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_la_asamblea_de_los_barrios",
+      "title_es": "La asamblea de los barrios",
+      "region": "unova",
+      "location_key": "unova_route_camp",
+      "category": "community",
+      "description_es": "Una historia local sobre mediación comunitaria. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En mediación comunitaria, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_unova_la_asamblea_de_los_barrios_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_unova_la_asamblea_de_los_barrios_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_la_asamblea_de_los_barrios",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_route_camp",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_la_asamblea_de_los_barrios",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_el_desfile_de_los_pokemon",
+      "title_es": "El desfile de los Pokémon",
+      "region": "kalos",
+      "location_key": "kalos_field_station",
+      "category": "research",
+      "description_es": "Una historia local sobre diseño y moda. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En diseño y moda, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kalos_el_desfile_de_los_pokemon_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kalos_el_desfile_de_los_pokemon_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_el_desfile_de_los_pokemon",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_field_station",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_el_desfile_de_los_pokemon",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_el_megalito_cubierto_de_musgo",
+      "title_es": "El megalito cubierto de musgo",
+      "region": "kalos",
+      "location_key": "kalos_old_square",
+      "category": "exploration",
+      "description_es": "Una historia local sobre arqueología megalítica. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En arqueología megalítica, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kalos_el_megalito_cubierto_de_musgo_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kalos_el_megalito_cubierto_de_musgo_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 8000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_el_megalito_cubierto_de_musgo",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_old_square",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_el_megalito_cubierto_de_musgo",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_jardines_sin_polinizadores",
+      "title_es": "Jardines sin polinizadores",
+      "region": "kalos",
+      "location_key": "kalos_coastal_path",
+      "category": "conservation",
+      "description_es": "Una historia local sobre jardines históricos. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En jardines históricos, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kalos_jardines_sin_polinizadores_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kalos_jardines_sin_polinizadores_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_jardines_sin_polinizadores",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_coastal_path",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_jardines_sin_polinizadores",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_una_ciudad_con_energia_limpia",
+      "title_es": "Una ciudad con energía limpia",
+      "region": "kalos",
+      "location_key": "kalos_research_garden",
+      "category": "delivery",
+      "description_es": "Una historia local sobre energía sostenible. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En energía sostenible, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kalos_una_ciudad_con_energia_limpia_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kalos_una_ciudad_con_energia_limpia_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_una_ciudad_con_energia_limpia",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_research_garden",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_una_ciudad_con_energia_limpia",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_el_album_de_las_rutas",
+      "title_es": "El álbum de las rutas",
+      "region": "kalos",
+      "location_key": "kalos_heritage_site",
+      "category": "challenge",
+      "description_es": "Una historia local sobre fotografía natural. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En fotografía natural, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kalos_el_album_de_las_rutas_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kalos_el_album_de_las_rutas_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_el_album_de_las_rutas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_heritage_site",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_el_album_de_las_rutas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_la_piedra_que_late",
+      "title_es": "La piedra que late",
+      "region": "kalos",
+      "location_key": "kalos_route_camp",
+      "category": "community",
+      "description_es": "Una historia local sobre investigación de megaenergía. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En investigación de megaenergía, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_kalos_la_piedra_que_late_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_kalos_la_piedra_que_late_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_la_piedra_que_late",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_route_camp",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_la_piedra_que_late",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_la_fiesta_de_las_cuatro_islas",
+      "title_es": "La fiesta de las cuatro islas",
+      "region": "alola",
+      "location_key": "alola_field_station",
+      "category": "research",
+      "description_es": "Una historia local sobre tradición insular. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En tradición insular, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_alola_la_fiesta_de_las_cuatro_islas_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_alola_la_fiesta_de_las_cuatro_islas_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 8000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_la_fiesta_de_las_cuatro_islas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_field_station",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_la_fiesta_de_las_cuatro_islas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_guardianes_del_arrecife",
+      "title_es": "Guardianes del arrecife",
+      "region": "alola",
+      "location_key": "alola_old_square",
+      "category": "exploration",
+      "description_es": "Una historia local sobre protección de arrecifes. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En protección de arrecifes, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_alola_guardianes_del_arrecife_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_alola_guardianes_del_arrecife_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_guardianes_del_arrecife",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_old_square",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_guardianes_del_arrecife",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_el_sendero_de_lava_fria",
+      "title_es": "El sendero de lava fría",
+      "region": "alola",
+      "location_key": "alola_coastal_path",
+      "category": "conservation",
+      "description_es": "Una historia local sobre volcanología. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En volcanología, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_alola_el_sendero_de_lava_fria_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_alola_el_sendero_de_lava_fria_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_el_sendero_de_lava_fria",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_coastal_path",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_el_sendero_de_lava_fria",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_la_canoa_de_exploradores",
+      "title_es": "La canoa de exploradores",
+      "region": "alola",
+      "location_key": "alola_research_garden",
+      "category": "delivery",
+      "description_es": "Una historia local sobre navegación. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En navegación, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_alola_la_canoa_de_exploradores_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_alola_la_canoa_de_exploradores_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_la_canoa_de_exploradores",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_research_garden",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_la_canoa_de_exploradores",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_senales_en_el_cielo_nocturno",
+      "title_es": "Señales en el cielo nocturno",
+      "region": "alola",
+      "location_key": "alola_heritage_site",
+      "category": "challenge",
+      "description_es": "Una historia local sobre observación de Ultraumbrales. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En observación de Ultraumbrales, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_alola_senales_en_el_cielo_nocturno_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_alola_senales_en_el_cielo_nocturno_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_senales_en_el_cielo_nocturno",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_heritage_site",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_senales_en_el_cielo_nocturno",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_el_refugio_de_visitantes",
+      "title_es": "El refugio de visitantes",
+      "region": "alola",
+      "location_key": "alola_route_camp",
+      "category": "community",
+      "description_es": "Una historia local sobre rescate de fauna. Ayuda a sus protagonistas, resuelve el problema sin dañar a los Pokémon y deja un registro útil para la región.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "field_work",
+          "description_es": "En rescate de fauna, localiza las pistas, reúne información y ayuda a sus habitantes.",
+          "completion_event": "objective_side_alola_el_refugio_de_visitantes_field_work_completed"
+        },
+        {
+          "id": "resolution",
+          "description_es": "Resuelve el problema, devuelve los hallazgos y presenta tus conclusiones.",
+          "completion_event": "objective_side_alola_el_refugio_de_visitantes_resolution_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_el_refugio_de_visitantes",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_route_camp",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_el_refugio_de_visitantes",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
       }
     }
   ],
