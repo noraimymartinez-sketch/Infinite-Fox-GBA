@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "region": "kanto",
+  "locality_id": "pallet_town",
+  "map_key": "kanto_pallet_town",
+  "map_source": "upstream_frlg_asset_candidate_requires_adaptation",
+  "entry_event": "pallet_town_arrival",
+  "implementation_status": "design_only",
+  "events": [
+    {
+      "id": "pallet_town_arrival",
+      "prerequisites": [],
+      "requires_flags": [],
+      "sets_flags": [
+        "player_arrived"
+      ]
+    },
+    {
+      "id": "meet_professor",
+      "prerequisites": [
+        "pallet_town_arrival"
+      ],
+      "requires_flags": [
+        "player_arrived"
+      ],
+      "sets_flags": [
+        "met_professor"
+      ]
+    },
+    {
+      "id": "choose_starter",
+      "prerequisites": [
+        "meet_professor"
+      ],
+      "requires_flags": [
+        "met_professor"
+      ],
+      "sets_flags": [
+        "starter_chosen"
+      ]
+    },
+    {
+      "id": "rival_battle_complete",
+      "prerequisites": [
+        "choose_starter"
+      ],
+      "requires_flags": [
+        "starter_chosen"
+      ],
+      "sets_flags": [
+        "rival_battle_complete"
+      ]
+    },
+    {
+      "id": "route1_access_granted",
+      "prerequisites": [
+        "rival_battle_complete"
+      ],
+      "requires_flags": [
+        "rival_battle_complete"
+      ],
+      "sets_flags": [
+        "route1_access"
+      ]
+    }
+  ],
+  "notes": [
+    "This is a project-owned event design, not an imported FRLG script.",
+    "Event and flag keys are stored under the Kanto namespace in the proposed regional state contract.",
+    "No Emerald/FRLG VAR_* numeric IDs, global flag offsets, or save offsets are assigned.",
+    "Map asset, NPC, dialogue, battle, warp, and save serialization integration remain engine tasks."
+  ]
+}
