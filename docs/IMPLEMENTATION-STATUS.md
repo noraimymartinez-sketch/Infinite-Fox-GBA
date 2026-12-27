@@ -120,3 +120,12 @@ El validador `tools/validate_kanto_route1_scene.py` y seis pruebas unitarias com
 Se añadió `data/regions/kanto-route1-encounters.json` con una tabla de diseño para encuentros de hierba: Pidgey, Rattata, Caterpie, Weedle y Pikachu, niveles 2–5 y pesos relativos que suman 100. Se incorporó `tools/validate_kanto_route1_encounters.py`, cinco pruebas unitarias y su ejecución en `.github/workflows/project-data-check.yml`.
 
 La ejecución `52056587292` terminó correctamente con **162 pruebas automatizadas**. La tabla sigue marcada `design_only`: aún no está conectada al sistema de encuentros del motor, y las especies deben estar presentes en el catálogo definitivo para compilarla. No representa contenido jugable todavía.
+
+
+## Variedad generacional de encuentros y DexNav (2026-12-27)
+
+Se amplió la tabla de encuentros de Ruta 1 para representar especies de las generaciones 1 a 9, con pesos relativos que suman 100, niveles tempranos y rarezas diferenciadas. Hoothoot se reserva para encuentros nocturnos. Las formas regionales y especies originales del proyecto se incorporarán en rutas adecuadas a sus hábitats, sin forzarlas artificialmente en cada zona.
+
+Se añadió `data/systems/dexnav.json` como contrato de diseño del DexNav: índice de especies por ruta, generación, formas, rareza, vistos/capturados, búsqueda dirigida, rango de búsqueda y captura directa sin combate. La captura directa requiere y consume un objeto, tiene probabilidad limitada y puede fallar; no se garantiza una captura.
+
+Se añadieron `tools/validate_dexnav.py`, seis pruebas y un paso de CI. Todo permanece `design_only`: todavía no existe interfaz DexNav, búsqueda en tiempo real ni captura directa dentro del motor GBA. La integración requiere conectar las tablas reales de encuentros, datos de captura, inventario, interfaz y guardado, además de pruebas en emulador.
