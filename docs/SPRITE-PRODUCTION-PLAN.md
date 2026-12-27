@@ -42,3 +42,9 @@ El workflow publica el paquete de conceptos, la lámina y las fichas como artefa
 ## Especificación de animaciones de combate
 
 Se añadió `data/visuals/battle-sprite-animation-spec.json` con seis estados requeridos por criatura: entrada, reposo, ataque, daño, debilitamiento y retorno. Define número de fotogramas, duración, bucle, lienzo, paleta y controles de aprobación. Es una especificación de producción: los fotogramas siguen sin existir. El workflow valida su consistencia antes de publicar el paquete conceptual.
+
+## Personajes, entrenadores y gráficos de combate
+
+Se añadió `data/visuals/trainer-and-character-graphics-spec.json` como inventario de producción para protagonistas, clases de entrenadores, NPC, personajes del mapa e interfaz/efectos de combate. Es una especificación pendiente; no se han creado todavía esos sprites. Los tamaños de mapa indicados son objetivos iniciales que deberán confirmarse contra el motor.
+
+También se añadió `tools/validate_sprite_asset_manifest.py`, que cruza el inventario de 80 sprites con los registros de formas y Mega Evoluciones, comprueba 50 + 30 entradas y exige 240 rutas únicas para 160 PNG y 80 paletas. El workflow ejecuta esta comprobación antes de publicar el paquete conceptual.
