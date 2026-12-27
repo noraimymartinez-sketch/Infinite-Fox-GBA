@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "status": "design_policy_not_engine_integrated",
+  "difficulty_modes": {
+    "normal": {
+      "description_es": "Campaña accesible con equipos temáticos de menor tamaño, IA estándar y sin EV competitivos para los rivales.",
+      "opponent_evs": "none",
+      "ai": "standard",
+      "team_size": "story_scaled",
+      "battle_style": "set",
+      "bag_use": false
+    },
+    "dificil": {
+      "description_es": "Combates exigentes con EV orientados al rol, objetos competitivos, más integrantes y cambios tácticos.",
+      "opponent_evs": "competitive_role_spreads",
+      "ai": "advanced_switching_and_synergy",
+      "team_size": "story_scaled_plus_one",
+      "battle_style": "set",
+      "bag_use": false,
+      "sleep_clause": true
+    },
+    "experto": {
+      "description_es": "Desafío máximo justo: equipos completos según progreso, predicción, coberturas, sinergias y jefes especialmente diseñados.",
+      "opponent_evs": "optimized_role_spreads",
+      "ai": "expert_prediction_damage_and_switching",
+      "team_size": "story_scaled_plus_two",
+      "battle_style": "set",
+      "bag_use": false,
+      "sleep_clause": true,
+      "ability_progression": "unlocked_by_story_and_gym_progress"
+    }
+  },
+  "modifiers": {
+    "nuzlocke": {
+      "description_es": "Reglas opcionales de captura y equipo que se superponen a Normal, Difícil o Experto.",
+      "modifies_selected_difficulty": true
+    },
+    "randomizer": {
+      "description_es": "Aleatorización opcional de encuentros, habilidades o equipos con filtros de legalidad y progresión.",
+      "modifies_selected_difficulty": true
+    }
+  },
+  "elite_redux_inspired_targets": {
+    "multi_ability": {
+      "switchable_max": 3,
+      "innate_max": 3,
+      "implementation_status": "design_target"
+    },
+    "trainer_teams": "manual_custom_sets_for_every_trainer_and_rematch",
+    "ai": [
+      "damage_estimation",
+      "type_immunities",
+      "priority_and_speed",
+      "switch_scoring",
+      "weather_and_terrain",
+      "hazard_management",
+      "ability_and_item_synergy"
+    ],
+    "quality_of_life": [
+      "party_summary_ev_editor",
+      "nature_editor",
+      "ability_editor",
+      "default_31_ivs",
+      "level_cap_and_fast_leveling",
+      "optional_auto_heal",
+      "retain_held_items_after_battle",
+      "expanded_dexnav",
+      "move_teaching_from_party"
+    ],
+    "battle_information_ui": [
+      "move_power_accuracy_type_priority",
+      "speed_order",
+      "damage_estimate",
+      "ability_and_item_modifiers",
+      "enemy_move_and_ko_warning"
+    ]
+  },
+  "fairness_rules": [
+    "El rival no utiliza mecánicas, habilidades u objetos que el jugador aún no pueda desbloquear, salvo encuentros de historia anunciados y contrarrestables.",
+    "La dificultad aumenta la calidad de los equipos y la IA, no estadísticas ilegales ni ventajas imposibles.",
+    "Todos los equipos respetan los límites EV del proyecto y deben superar auditorías de movimientos, habilidades, objetos y formas.",
+    "Los equipos de revancha son diferentes de los equipos de campaña.",
+    "La dificultad puede reducirse desde opciones sin reiniciar."
+  ]
+}
