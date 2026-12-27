@@ -8,6 +8,10 @@ on:
       - "docs/UPSTREAM-BUILD-REQUIREMENTS.md"
       - "tools/audit_hybrid_map_assets.py"
       - "tools/audit_iv_ev_writers.py"
+      - "data/project/upstream-species-symbol-map.json"
+      - "data/project/custom-species-id-allocation.json"
+      - "docs/UPSTREAM-SPECIES-RESOLUTION.md"
+      - "docs/CUSTOM-SPECIES-ID-ALLOCATION.md"
 
 permissions:
   contents: read
