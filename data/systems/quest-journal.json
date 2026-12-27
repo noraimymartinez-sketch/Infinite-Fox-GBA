@@ -2191,7 +2191,7 @@
           "project_species_id": "pokemon_ho_oh",
           "form_id": "legendary_ho_oh",
           "exclusive_to_side_quest": true,
-          "held_item_id": "ASCua_SAGRADA",
+          "held_item_id": "ASCUA_SAGRADA",
           "awakening_form_id": "awakening_ho_oh"
         },
         {
@@ -2201,7 +2201,7 @@
         },
         {
           "kind": "item",
-          "item_id": "ASCua_SAGRADA",
+          "item_id": "ASCUA_SAGRADA",
           "quantity": 1,
           "unique": true,
           "description_es": "Objeto de despertar de Ho-Oh; el ejemplar entregado lo lleva equipado."
@@ -2876,7 +2876,7 @@
       "region": "unova",
       "location_key": "unova_origin_spire",
       "category": "legendary",
-      "description_es": "Reúne las reliquias de la verdad, los ideales y el vacío. Supera las pruebas de Reshiram, Zekrom y Kyurem; en el altar final, Kyurem absorberá simultáneamente la energía de ambos dragones y dará origen a Dracósmico. Durante el combate final, la reliquia despierta el poder ancestral del guardián. Al completar la misión recibirás el Pokémon correspondiente con la reliquia equipada.",
+      "description_es": "Reúne los sellos de la verdad, los ideales y el vacío. Supera las pruebas de Reshiram, Zekrom y Kyurem; en el altar final, Kyurem absorberá simultáneamente la energía de ambos dragones y dará origen a Dracósmico. No existe una elección entre dos fusiones: la tríada completa es el único desenlace. Durante el combate final, el Núcleo Dracónico despierta la forma suprema.",
       "prerequisites": [
         "main_postgame_legendary_atlas"
       ],
@@ -2899,7 +2899,7 @@
         },
         {
           "id": "side_legendary_dracosmico_step_5",
-          "description_es": "Activa el altar de la tríada: Kyurem se fusiona con Reshiram y Zekrom a la vez; derrota a Dracósmico y completa el pacto."
+          "description_es": "Activa el altar de la tríada: Kyurem se fusiona simultáneamente con Reshiram y Zekrom; derrota a Dracósmico en su Forma Dragón Supremo."
         }
       ],
       "rewards": [
@@ -2927,6 +2927,17 @@
         "awakening_form_id": "awakening_dracosmico",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
+      },
+      "fusion_contract": {
+        "participants": [
+          "pokemon_reshiram",
+          "pokemon_kyurem",
+          "pokemon_zekrom"
+        ],
+        "fusion_rule": "kyurem_fuses_with_reshiram_and_zekrom_simultaneously",
+        "fusion_result": "pokemon_dracosmico",
+        "choice_required": false,
+        "post_battle_reward": "pokemon_dracosmico_holding_NUCLEO_DRACONICO"
       }
     },
     {
