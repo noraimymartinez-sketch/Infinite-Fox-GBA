@@ -13,6 +13,7 @@ def validate(root: Path = ROOT) -> list[str]:
     map_patch = (root / "patches/beta/0004-kanto-pallet-town-and-route1.patch").read_text(encoding="utf-8")
     compatibility_patch = (root / "patches/beta/0005-emerald-kanto-map-blockout-compatibility.patch").read_text(encoding="utf-8")
     trainers = (root / "patches/beta/0003-kanto-trainer-parties.patch").read_text(encoding="utf-8")
+    expansion = (root / "patches/beta/0006-viridian-lab-and-regional-travel-menu.patch").read_text(encoding="utf-8")
     errors = []
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
         errors.append("Kanto beta must start in Pallet Town.")
@@ -27,7 +28,7 @@ def validate(root: Path = ROOT) -> list[str]:
     for trainer_id in expected_trainers:
         if trainer_id not in trainers:
             errors.append(f"Trainer party patch is missing {trainer_id}.")
-    for patch_name in ("0001-region-state-foundation.patch", "0002-persistent-regional-progression.patch", "0003-kanto-trainer-parties.patch", "0004-kanto-pallet-town-and-route1.patch", "0005-emerald-kanto-map-blockout-compatibility.patch"):
+    for patch_name in ("0001-region-state-foundation.patch", "0002-persistent-regional-progression.patch", "0003-kanto-trainer-parties.patch", "0004-kanto-pallet-town-and-route1.patch", "0005-emerald-kanto-map-blockout-compatibility.patch", "0006-viridian-lab-and-regional-travel-menu.patch"):
         if patch_name not in series:
             errors.append(f"Beta patch series is missing {patch_name}.")
     for token in ("infiniteRegionsMagic", "infiniteRegionsUnlockedMask", "InfiniteRegions_PrepareTravel", "SetWarpDestination", "InfiniteRegions_SetEventFlag"):
@@ -36,6 +37,9 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("MAP_INFINITE_REGIONS_PALLET_TOWN", "MAP_INFINITE_REGIONS_ROUTE1", "WarpToTruck", "InfiniteRegions_Init", "ProfessorLirio", "trainerbattle_single", "TRAINER_TOMAS_KANTO_ROUTE1", "TRAINER_MIGUEL_KANTO_ROUTE1"):
         if token not in map_patch:
             errors.append(f"Kanto map patch is missing {token}.")
+    for token in ("MAP_INFINITE_REGIONS_VIRIDIAN_CITY", "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB", "Special_InfiniteRegionsTravel", "givepokemon SPECIES_BULBASAUR, 5", "givepokemon SPECIES_CHARMANDER, 5", "givepokemon SPECIES_SQUIRTLE, 5"):
+        if token not in expansion:
+            errors.append(f"Kanto expansion patch is missing {token}.")
     for token in ('region == "REGION_KANTO"', 'map_name.find("_InfiniteRegions")', "LAYOUT_LITTLEROOT_TOWN", "LAYOUT_ROUTE104"):
         if token not in compatibility_patch:
             errors.append(f"Emerald map compatibility patch is missing {token}.")
