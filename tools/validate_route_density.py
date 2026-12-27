@@ -13,7 +13,7 @@ def validate(d):
  if normal.get("min_trainers")!=2:e.append("normal routes must retain at least two trainers")
  optional=d.get("route_classes",{}).get("optional",{})
  if optional.get("max_target_trainers")!=3:e.append("optional routes should not exceed three planned trainers")
- if not any("distinct character" in x for x in d.get("placement_rules",[])):e.append("must permit repeated archetypes with distinct characters")
+ if not any("nombre propio" in x and "arquetipo" in x for x in d.get("placement_rules",[])):e.append("must permit repeated archetypes with distinct named characters")
  return e
 def main():
  try:d=json.loads(PATH.read_text(encoding="utf-8"))
