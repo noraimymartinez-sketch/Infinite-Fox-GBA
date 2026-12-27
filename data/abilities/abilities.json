@@ -203,6 +203,276 @@
       "description_es": "Aumenta la potencia de los movimientos que coinciden con sus tipos.",
       "effect_key": "adaptability",
       "generation": 3
+    },
+    {
+      "ability_id": "burrow_guard",
+      "name_es": "Burrow Guard",
+      "description_es": "Defensa reforzada y control de hazards; sus púas forman una coraza segmentada.",
+      "effect_key": "burrow_guard",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "tidal_focus",
+      "name_es": "Tidal Focus",
+      "description_es": "Ataques especiales ganan precisión bajo lluvia; controla ondas psíquicas.",
+      "effect_key": "tidal_focus",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "guardian_flame",
+      "name_es": "Guardian Flame",
+      "description_es": "Reduce daño de movimientos de prioridad; llama protectora.",
+      "effect_key": "guardian_flame",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "royal_insight",
+      "name_es": "Royal Insight",
+      "description_es": "Al entrar, revela la estrategia rival y refuerza defensa especial.",
+      "effect_key": "royal_insight",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "future_sight",
+      "name_es": "Future Sight",
+      "description_es": "Potencia movimientos de apoyo y protege frente a cambios de clima.",
+      "effect_key": "future_sight",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "wind_courier",
+      "name_es": "Wind Courier",
+      "description_es": "Velocidad aumentada y apoyo de campo con viento favorable.",
+      "effect_key": "wind_courier",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "pack_tactics",
+      "name_es": "Pack Tactics",
+      "description_es": "Mejora movimientos de equipo y castiga cambios repetidos.",
+      "effect_key": "pack_tactics",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "rain_carnival",
+      "name_es": "Rain Carnival",
+      "description_es": "Recupera una pequeña cantidad de energía bajo lluvia.",
+      "effect_key": "rain_carnival",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "gale_reaper",
+      "name_es": "Gale Reaper",
+      "description_es": "Aumenta movilidad durante clima ventoso.",
+      "effect_key": "gale_reaper",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "caldera_core",
+      "name_es": "Caldera Core",
+      "description_es": "Refuerza defensa y potencia fuego bajo sol.",
+      "effect_key": "caldera_core",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "prism_gaze",
+      "name_es": "Prism Gaze",
+      "description_es": "Sus ataques eléctricos ignoran pequeñas penalizaciones de precisión.",
+      "effect_key": "prism_gaze",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "thorn_ballet",
+      "name_es": "Thorn Ballet",
+      "description_es": "Mejora efectos secundarios de movimientos de polen.",
+      "effect_key": "thorn_ballet",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "rapid_current",
+      "name_es": "Rapid Current",
+      "description_es": "La velocidad aumenta tras usar un movimiento de agua.",
+      "effect_key": "rapid_current",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "witchlight",
+      "name_es": "Witchlight",
+      "description_es": "Potencia movimientos de estado y protección espectral.",
+      "effect_key": "witchlight",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "dune_tyrant",
+      "name_es": "Dune Tyrant",
+      "description_es": "Golpes eficaces contra rivales debilitados.",
+      "effect_key": "dune_tyrant",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "mirage_engine",
+      "name_es": "Mirage Engine",
+      "description_es": "Al entrar crea una ilusión táctica sin alterar reglas de daño.",
+      "effect_key": "mirage_engine",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "adamant_edge",
+      "name_es": "Adamant Edge",
+      "description_es": "Aumenta potencia de ataques de contacto, con menor defensa especial.",
+      "effect_key": "adamant_edge",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "ancient_reactor",
+      "name_es": "Ancient Reactor",
+      "description_es": "Refuerza movimientos físicos y resiste retroceso.",
+      "effect_key": "ancient_reactor",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "thermal_draft",
+      "name_es": "Thermal Draft",
+      "description_es": "Gana velocidad al entrar si no hay clima extremo.",
+      "effect_key": "thermal_draft",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "royal_bastion",
+      "name_es": "Royal Bastion",
+      "description_es": "Alterna enfoque defensivo/ofensivo con reglas limitadas por turno.",
+      "effect_key": "royal_bastion",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "mucous_bulwark",
+      "name_es": "Mucous Bulwark",
+      "description_es": "Reduce daño especial recibido tras protegerse.",
+      "effect_key": "mucous_bulwark",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "iron_resolve",
+      "name_es": "Iron Resolve",
+      "description_es": "Evita reducción de ataque una vez por combate.",
+      "effect_key": "iron_resolve",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "spectral_archer",
+      "name_es": "Spectral Archer",
+      "description_es": "Flechas espectrales atraviesan sustitutos, no protección total.",
+      "effect_key": "spectral_archer",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "capacitor_wing",
+      "name_es": "Capacitor Wing",
+      "description_es": "Carga energía al resistir un ataque.",
+      "effect_key": "capacitor_wing",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "shattered_veil",
+      "name_es": "Shattered Veil",
+      "description_es": "Su velo mitiga una vez un golpe, con potencia equilibrada.",
+      "effect_key": "shattered_veil",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "royal_heel",
+      "name_es": "Royal Heel",
+      "description_es": "Potencia patadas y protege aliados de prioridad.",
+      "effect_key": "royal_heel",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "iron_hoof",
+      "name_es": "Iron Hoof",
+      "description_es": "Aumenta defensa tras recibir daño físico.",
+      "effect_key": "iron_hoof",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "night_harvest",
+      "name_es": "Night Harvest",
+      "description_es": "Mejora ataques en tormenta de arena.",
+      "effect_key": "night_harvest",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "glacial_armor",
+      "name_es": "Glacial Armor",
+      "description_es": "Reduce daño de ataques de contacto y gana resistencia al hielo.",
+      "effect_key": "glacial_armor",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
+    },
+    {
+      "ability_id": "liberty_heart",
+      "name_es": "Liberty Heart",
+      "description_es": "Aumenta ataque al superar una prueba de resistencia.",
+      "effect_key": "liberty_heart",
+      "generation": 9,
+      "implementation_status": "design_only",
+      "activation_scope": "mega_form_only"
     }
   ]
 }
