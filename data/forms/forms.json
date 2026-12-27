@@ -70,6 +70,178 @@
       "form_kind": "regional",
       "region_key": "sevii_islands",
       "name_es": "Lapras glaciar de las Islas Sete"
+    },
+    {
+      "form_key": "awakening_regigigas",
+      "species_key": "regigigas",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Titánica",
+      "types": [
+        "normal"
+      ],
+      "base_stats": {
+        "hp": 120,
+        "attack": 180,
+        "defense": 150,
+        "sp_attack": 100,
+        "sp_defense": 150,
+        "speed": 100
+      },
+      "ability_id": "colossus_engine",
+      "signature_move_id": "golpe_tectonico",
+      "awakening_item_id": "RELIQUIA_COLOSO",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "regigigas_titanic",
+      "animation_set_key": "anim_awakening_regigigas"
+    },
+    {
+      "form_key": "awakening_solgaleo",
+      "species_key": "solgaleo",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Corona Solar",
+      "types": [
+        "psychic",
+        "steel"
+      ],
+      "base_stats": {
+        "hp": 137,
+        "attack": 157,
+        "defense": 127,
+        "sp_attack": 143,
+        "sp_defense": 99,
+        "speed": 117
+      },
+      "ability_id": "solar_lance",
+      "signature_move_id": "lanza_del_zenit",
+      "awakening_item_id": "RELIQUIA_SOLAR",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "solgaleo_solar_crown",
+      "animation_set_key": "anim_awakening_solgaleo"
+    },
+    {
+      "form_key": "awakening_lunala",
+      "species_key": "lunala",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Eclipse Lunar",
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "base_stats": {
+        "hp": 137,
+        "attack": 123,
+        "defense": 99,
+        "sp_attack": 157,
+        "sp_defense": 127,
+        "speed": 117
+      },
+      "ability_id": "lunar_eclipse",
+      "signature_move_id": "marea_del_eclipse",
+      "awakening_item_id": "RELIQUIA_LUNAR",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "lunala_lunar_eclipse",
+      "animation_set_key": "anim_awakening_lunala"
+    },
+    {
+      "form_key": "awakening_xerneas",
+      "species_key": "xerneas",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Árbol de Vida",
+      "types": [
+        "fairy"
+      ],
+      "base_stats": {
+        "hp": 136,
+        "attack": 141,
+        "defense": 115,
+        "sp_attack": 151,
+        "sp_defense": 118,
+        "speed": 109
+      },
+      "ability_id": "life_sanctuary",
+      "signature_move_id": "pulso_de_la_vida",
+      "awakening_item_id": "RELIQUIA_VITAL",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "xerneas_tree_of_life",
+      "animation_set_key": "anim_awakening_xerneas"
+    },
+    {
+      "form_key": "awakening_yveltal",
+      "species_key": "yveltal",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Ala del Ocaso",
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "base_stats": {
+        "hp": 136,
+        "attack": 151,
+        "defense": 105,
+        "sp_attack": 151,
+        "sp_defense": 108,
+        "speed": 119
+      },
+      "ability_id": "dusk_reaper",
+      "signature_move_id": "ala_del_ocaso",
+      "awakening_item_id": "RELIQUIA_CREPUSCULAR",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "yveltal_dusk_wing",
+      "animation_set_key": "anim_awakening_yveltal"
+    },
+    {
+      "form_key": "awakening_cresselia",
+      "species_key": "cresselia",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Sueño Astral",
+      "types": [
+        "psychic"
+      ],
+      "base_stats": {
+        "hp": 130,
+        "attack": 90,
+        "defense": 140,
+        "sp_attack": 105,
+        "sp_defense": 150,
+        "speed": 105
+      },
+      "ability_id": "astral_dream",
+      "signature_move_id": "sueno_de_luz_estelar",
+      "awakening_item_id": "RELIQUIA_ONIRICA",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "cresselia_astral_dream",
+      "animation_set_key": "anim_awakening_cresselia"
+    },
+    {
+      "form_key": "awakening_dracosmico",
+      "species_key": "dracosmico",
+      "form_kind": "special",
+      "region_key": null,
+      "name_es": "Forma Dragón Supremo",
+      "types": [
+        "dragon",
+        "fire"
+      ],
+      "base_stats": {
+        "hp": 135,
+        "attack": 160,
+        "defense": 130,
+        "sp_attack": 160,
+        "sp_defense": 130,
+        "speed": 125
+      },
+      "ability_id": "triune_dragon_core",
+      "signature_move_id": "convergencia_draconica",
+      "awakening_item_id": "NUCLEO_DRACONICO",
+      "boss_activation": "automatic_on_boss_intro",
+      "visual_asset_key": "dracosmico_supreme",
+      "animation_set_key": "anim_awakening_dracosmico"
     }
   ]
 }
