@@ -139,6 +139,10 @@ jobs:
         run: python -m json.tool data/regions/progression-plan.json > /dev/null
       - name: Validate cross-catalog references
         run: python tools/validate_catalog_links.py
+      - name: Test upstream source audit
+        run: python -m unittest discover -s tests -p 'test_upstream_source_audit.py' -v
+      - name: Check upstream source audit CLI
+        run: python tools/audit_upstream_source.py --help
       - name: Check upstream preparation script syntax
         run: bash -n tools/prepare_upstream.sh
       - name: Check upstream checkout script syntax
