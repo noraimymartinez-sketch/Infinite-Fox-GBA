@@ -63,6 +63,27 @@
       "description_es": "Combina la verdad, los ideales y el vacío: potencia los ataques de Dragón y Fuego y evita que su forma suprema sea anulada durante el combate de origen.",
       "effect_key": "triune_dragon_core",
       "generation": 9
+    },
+    {
+      "ability_id": "turboblaze",
+      "name_es": "Turbollama",
+      "description_es": "Su energía abrasadora atraviesa habilidades que normalmente impedirían el efecto de sus movimientos.",
+      "effect_key": "turboblaze",
+      "generation": 5
+    },
+    {
+      "ability_id": "teravolt",
+      "name_es": "Terravoltaje",
+      "description_es": "Su energía eléctrica atraviesa habilidades que normalmente impedirían el efecto de sus movimientos.",
+      "effect_key": "teravolt",
+      "generation": 5
+    },
+    {
+      "ability_id": "pressure",
+      "name_es": "Presión",
+      "description_es": "Al enfrentarse a este Pokémon, los movimientos del rival consumen más energía.",
+      "effect_key": "pressure",
+      "generation": 3
     }
   ]
 }
