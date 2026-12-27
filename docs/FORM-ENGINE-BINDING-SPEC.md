@@ -26,7 +26,7 @@ Referencia técnica: https://github.com/rh-hideout/pokeemerald-expansion/blob/ma
 
 1. No hay constantes de especie asignadas para estas formas en el código C del proyecto.
 2. No se han generado registros `SpeciesInfo` ni tablas de formas/cambio de forma.
-3. No existen los 70 conjuntos gráficos requeridos por el inventario actual.
+3. Existe un paquete de 80 conceptos gráficos (160 PNG y 80 paletas RGB555) generado por CI, pero no son ilustraciones finales, no contienen animaciones y aún no están instalados en el árbol `graphics/pokemon/` del motor.
 4. No se han escrito pruebas de batalla dentro del motor para estas formas.
 5. El repositorio todavía no contiene una ROM compilada ni un parche BPS.
 
