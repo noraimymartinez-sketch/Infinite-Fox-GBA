@@ -2869,6 +2869,347 @@
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
       }
+    },
+    {
+      "id": "side_legendary_dracosmico",
+      "title_es": "El dragón supremo: la tríada original",
+      "region": "unova",
+      "location_key": "unova_origin_spire",
+      "category": "legendary",
+      "description_es": "Reúne las reliquias de la verdad, los ideales y el vacío. Supera las pruebas de Reshiram, Zekrom y Kyurem; en el altar final, Kyurem absorberá simultáneamente la energía de ambos dragones y dará origen a Dracósmico. Durante el combate final, la reliquia despierta el poder ancestral del guardián. Al completar la misión recibirás el Pokémon correspondiente con la reliquia equipada.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "side_legendary_dracosmico_step_1",
+          "description_es": "Investiga las leyendas de Reshiram y Zekrom y recupera sus dos sellos gemelos."
+        },
+        {
+          "id": "side_legendary_dracosmico_step_2",
+          "description_es": "Supera la prueba de Reshiram y recibe el Sello de la Verdad."
+        },
+        {
+          "id": "side_legendary_dracosmico_step_3",
+          "description_es": "Supera la prueba de Zekrom y recibe el Sello de los Ideales."
+        },
+        {
+          "id": "side_legendary_dracosmico_step_4",
+          "description_es": "Encuentra a Kyurem y supera su prueba en la cámara del vacío."
+        },
+        {
+          "id": "side_legendary_dracosmico_step_5",
+          "description_es": "Activa el altar de la tríada: Kyurem se fusiona con Reshiram y Zekrom a la vez; derrota a Dracósmico y completa el pacto."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_dracosmico",
+          "form_id": "legendary_dracosmico",
+          "exclusive_to_side_quest": true,
+          "held_item_id": "NUCLEO_DRACONICO",
+          "awakening_form_id": "awakening_dracosmico"
+        },
+        {
+          "kind": "item",
+          "item_id": "NUCLEO_DRACONICO",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Núcleo Dracónico; el Pokémon entregado lo lleva equipado."
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "dracosmico",
+      "location_name_es": "Aguja del Origen de Teselia",
+      "boss_power_up": {
+        "awakening_item_id": "NUCLEO_DRACONICO",
+        "awakening_form_id": "awakening_dracosmico",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
+    },
+    {
+      "id": "side_legendary_regigigas",
+      "title_es": "La reliquia de Regigigas",
+      "region": "sinnoh",
+      "location_key": "sinnoh_temple_of_giants",
+      "category": "legendary",
+      "description_es": "Restaura los seis mecanismos del templo y demuestra que puedes soportar el despertar del titán que movió los continentes. Durante el combate final, la reliquia despierta el poder ancestral del guardián. Al completar la misión recibirás el Pokémon correspondiente con la reliquia equipada.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "side_legendary_regigigas_step_1",
+          "description_es": "Activa los seis pedestales de los gigantes."
+        },
+        {
+          "id": "side_legendary_regigigas_step_2",
+          "description_es": "Supera la prueba de fuerza y despierta a Regigigas."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_regigigas",
+          "form_id": "legendary_regigigas",
+          "exclusive_to_side_quest": true,
+          "held_item_id": "RELIQUIA_COLOSO",
+          "awakening_form_id": "awakening_regigigas"
+        },
+        {
+          "kind": "item",
+          "item_id": "RELIQUIA_COLOSO",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Reliquia del Coloso; el Pokémon entregado lo lleva equipado."
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "regigigas",
+      "location_name_es": "Templo de Puntaneva",
+      "boss_power_up": {
+        "awakening_item_id": "RELIQUIA_COLOSO",
+        "awakening_form_id": "awakening_regigigas",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
+    },
+    {
+      "id": "side_legendary_solgaleo",
+      "title_es": "La reliquia de Solgaleo",
+      "region": "alola",
+      "location_key": "alola_sun_altar",
+      "category": "legendary",
+      "description_es": "Sigue la luz que atraviesa el Ultraumbral y recupera la reliquia solar que permite a Solgaleo liberar su energía ancestral. Durante el combate final, la reliquia despierta el poder ancestral del guardián. Al completar la misión recibirás el Pokémon correspondiente con la reliquia equipada.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "side_legendary_solgaleo_step_1",
+          "description_es": "Investiga la anomalía del Ultraumbral."
+        },
+        {
+          "id": "side_legendary_solgaleo_step_2",
+          "description_es": "Recupera la reliquia solar y supera el combate del altar."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_solgaleo",
+          "form_id": "legendary_solgaleo",
+          "exclusive_to_side_quest": true,
+          "held_item_id": "RELIQUIA_SOLAR",
+          "awakening_form_id": "awakening_solgaleo"
+        },
+        {
+          "kind": "item",
+          "item_id": "RELIQUIA_SOLAR",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Reliquia Solar; el Pokémon entregado lo lleva equipado."
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "solgaleo",
+      "location_name_es": "Altar del Sol",
+      "boss_power_up": {
+        "awakening_item_id": "RELIQUIA_SOLAR",
+        "awakening_form_id": "awakening_solgaleo",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
+    },
+    {
+      "id": "side_legendary_lunala",
+      "title_es": "La reliquia de Lunala",
+      "region": "alola",
+      "location_key": "alola_moon_altar",
+      "category": "legendary",
+      "description_es": "Sigue el rastro nocturno del Ultraumbral y recupera la reliquia lunar que permite a Lunala liberar su energía ancestral. Durante el combate final, la reliquia despierta el poder ancestral del guardián. Al completar la misión recibirás el Pokémon correspondiente con la reliquia equipada.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "side_legendary_lunala_step_1",
+          "description_es": "Investiga las señales nocturnas del Ultraumbral."
+        },
+        {
+          "id": "side_legendary_lunala_step_2",
+          "description_es": "Recupera la reliquia lunar y supera el combate del altar."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_lunala",
+          "form_id": "legendary_lunala",
+          "exclusive_to_side_quest": true,
+          "held_item_id": "RELIQUIA_LUNAR",
+          "awakening_form_id": "awakening_lunala"
+        },
+        {
+          "kind": "item",
+          "item_id": "RELIQUIA_LUNAR",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Reliquia Lunar; el Pokémon entregado lo lleva equipado."
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "lunala",
+      "location_name_es": "Altar de la Luna",
+      "boss_power_up": {
+        "awakening_item_id": "RELIQUIA_LUNAR",
+        "awakening_form_id": "awakening_lunala",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
+    },
+    {
+      "id": "side_legendary_xerneas",
+      "title_es": "La reliquia de Xerneas",
+      "region": "kalos",
+      "location_key": "kalos_life_grotto",
+      "category": "legendary",
+      "description_es": "Reúne los brotes de energía vital y restaura el santuario del bosque para que Xerneas manifieste el poder de su reliquia. Durante el combate final, la reliquia despierta el poder ancestral del guardián. Al completar la misión recibirás el Pokémon correspondiente con la reliquia equipada.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "side_legendary_xerneas_step_1",
+          "description_es": "Recupera tres semillas de energía vital."
+        },
+        {
+          "id": "side_legendary_xerneas_step_2",
+          "description_es": "Restaura el santuario y supera la prueba de Xerneas."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_xerneas",
+          "form_id": "legendary_xerneas",
+          "exclusive_to_side_quest": true,
+          "held_item_id": "RELIQUIA_VITAL",
+          "awakening_form_id": "awakening_xerneas"
+        },
+        {
+          "kind": "item",
+          "item_id": "RELIQUIA_VITAL",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Reliquia Vital; el Pokémon entregado lo lleva equipado."
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "xerneas",
+      "location_name_es": "Gruta de la Vida",
+      "boss_power_up": {
+        "awakening_item_id": "RELIQUIA_VITAL",
+        "awakening_form_id": "awakening_xerneas",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
+    },
+    {
+      "id": "side_legendary_yveltal",
+      "title_es": "La reliquia de Yveltal",
+      "region": "kalos",
+      "location_key": "kalos_dusk_crater",
+      "category": "legendary",
+      "description_es": "Estabiliza el cráter donde se acumula la energía del ocaso y demuestra que puedes acercarte a Yveltal sin romper el equilibrio natural. Durante el combate final, la reliquia despierta el poder ancestral del guardián. Al completar la misión recibirás el Pokémon correspondiente con la reliquia equipada.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "side_legendary_yveltal_step_1",
+          "description_es": "Estabiliza los tres sellos del cráter."
+        },
+        {
+          "id": "side_legendary_yveltal_step_2",
+          "description_es": "Supera la prueba de Yveltal y sella la energía del ocaso."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_yveltal",
+          "form_id": "legendary_yveltal",
+          "exclusive_to_side_quest": true,
+          "held_item_id": "RELIQUIA_CREpusCULAR",
+          "awakening_form_id": "awakening_yveltal"
+        },
+        {
+          "kind": "item",
+          "item_id": "RELIQUIA_CREpusCULAR",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Reliquia Crepuscular; el Pokémon entregado lo lleva equipado."
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "yveltal",
+      "location_name_es": "Cráter del Ocaso",
+      "boss_power_up": {
+        "awakening_item_id": "RELIQUIA_CREpusCULAR",
+        "awakening_form_id": "awakening_yveltal",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
+    },
+    {
+      "id": "side_legendary_cresselia",
+      "title_es": "La reliquia de Cresselia",
+      "region": "sinnoh",
+      "location_key": "sinnoh_lunar_sanctuary",
+      "category": "legendary",
+      "description_es": "Sigue el rastro de luz de la isla creciente y recupera la reliquia que permite a Cresselia desplegar su poder onírico ancestral. Durante el combate final, la reliquia despierta el poder ancestral del guardián. Al completar la misión recibirás el Pokémon correspondiente con la reliquia equipada.",
+      "prerequisites": [
+        "main_postgame_legendary_atlas"
+      ],
+      "objectives": [
+        {
+          "id": "side_legendary_cresselia_step_1",
+          "description_es": "Reúne los fragmentos de luz lunar."
+        },
+        {
+          "id": "side_legendary_cresselia_step_2",
+          "description_es": "Purifica el santuario y supera la prueba de Cresselia."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "pokemon_cresselia",
+          "form_id": "legendary_cresselia",
+          "exclusive_to_side_quest": true,
+          "held_item_id": "RELIQUIA_ONIRICA",
+          "awakening_form_id": "awakening_cresselia"
+        },
+        {
+          "kind": "item",
+          "item_id": "RELIQUIA_ONIRICA",
+          "quantity": 1,
+          "unique": true,
+          "description_es": "Reliquia Onírica; el Pokémon entregado lo lleva equipado."
+        }
+      ],
+      "repeatable": false,
+      "legendary_target": "cresselia",
+      "location_name_es": "Santuario Lunar",
+      "boss_power_up": {
+        "awakening_item_id": "RELIQUIA_ONIRICA",
+        "awakening_form_id": "awakening_cresselia",
+        "trigger": "legendary_sanctum_boss_battle",
+        "duration": "entire_boss_battle"
+      }
     }
   ],
   "reward_rules": {
