@@ -10,6 +10,7 @@ on:
       - "data/forms/**"
       - "data/systems/**"
       - "data/regions/**"
+      - "data/trainers/**"
       - "tools/**"
       - "tests/**"
       - ".github/workflows/project-data-check.yml"
@@ -62,6 +63,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_legendary_awakening_catalog.py' -v
       - name: Validate region catalog
         run: python tools/validate_regions_data.py
+      - name: Validate regional trainer archetypes
+        run: python tools/validate_trainer_archetypes.py
+      - name: Test regional trainer archetypes
+        run: python -m unittest discover -s tests -p 'test_trainer_archetypes.py' -v
       - name: Validate Sevii Islands regional plan
         run: python tools/validate_sevii_islands.py
       - name: Validate rival battle-phenomena progression
