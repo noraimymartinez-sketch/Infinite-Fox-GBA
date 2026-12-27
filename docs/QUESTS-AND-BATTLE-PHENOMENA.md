@@ -8,7 +8,7 @@ Se han creado cuatro ejemplos de misiones secundarias:
 - Kanto: investigación de una especie convergente del bosque.
 - Johto: conservación que recompensa una forma regional nocturna.
 - Hoenn: exploración que recompensa una especie convergente marina.
-- Postgame interregional: prueba opcional que recompensa un legendario regional original.
+- Hoenn y postgame interregional: misiones opcionales que recompensan un legendario regional original y un legendario convergente original.
 
 Los IDs de proyecto y de forma son reservas de diseño. Antes de crear encuentros o entregar Pokémon, deberán existir entradas completas en los catálogos de especies/formas, con estadísticas, tipos, habilidades, movimientos, sprites y validación de referencias. No se han añadido todavía esos Pokémon al motor.
 
