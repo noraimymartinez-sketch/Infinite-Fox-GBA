@@ -45,7 +45,7 @@ jobs:
             git -C upstream apply --verbose "../patches/beta/$patch"
           done < patches/beta/series
       - name: Validate Kanto beta content contract
-        run: python -m json.tool data/regions/kanto/first-beta-content.json > /dev/null
+        run: python -m unittest discover -s tests -p 'test_kanto_beta_content.py' -v
       - name: Compile Infinite Regions beta engine (Emerald base)
         run: make -C upstream -j2
       - name: Verify beta engine build output
