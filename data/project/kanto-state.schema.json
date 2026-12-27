@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Infinite Regions isolated regional event state",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "regions"],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "regions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kanto", "johto", "hoenn"],
+      "properties": {
+        "kanto": { "$ref": "#/$defs/region_state" },
+        "johto": { "$ref": "#/$defs/region_state" },
+        "hoenn": { "$ref": "#/$defs/region_state" }
+      }
+    }
+  },
+  "$defs": {
+    "region_state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["completed_events", "flags"],
+      "properties": {
+        "completed_events": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "uniqueItems": true
+        },
+        "flags": {
+          "type": "object",
+          "propertyNames": { "pattern": "^[a-z0-9_]+$" },
+          "additionalProperties": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}
