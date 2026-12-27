@@ -1,0 +1,161 @@
+diff --git a/include/global.h b/include/global.h
+--- a/include/global.h
++++ b/include/global.h
+@@ -310,2 +310,6 @@
+ #endif // OW_ALLOW_SAFARI_SAVING
++    u8 infiniteRegionsVersion;
++    u8 infiniteRegionsCurrent;
++    u8 infiniteRegionsUnlockedMask;
++    u8 infiniteRegionsEventFlags[8];
+ }; /* max size 1624 bytes */
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+--- a/include/infinite_regions/region_state.h
++++ b/include/infinite_regions/region_state.h
+@@ -1,25 +1,36 @@
+ #ifndef GUARD_INFINITE_REGIONS_REGION_STATE_H
+ #define GUARD_INFINITE_REGIONS_REGION_STATE_H
+ 
++#include "global.h"
++
+ enum InfiniteRegionsRegion
+ {
+@@ -17,9 +19,20 @@
+ bool8 InfiniteRegions_UnlockRegion(u8 region);
+ bool8 InfiniteRegions_SetCurrentRegion(u8 region);
++bool8 InfiniteRegions_TravelToRegion(u8 region, s8 mapGroup, s8 mapNum, s8 warpId);
+ u8 InfiniteRegions_GetCurrentRegion(void);
+ u8 InfiniteRegions_GetUnlockedRegionMask(void);
++bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag);
++bool8 InfiniteRegions_GetEventFlag(u8 region, u8 flag);
+ 
+ #endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
+diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
+--- a/src/infinite_regions/region_state.c
++++ b/src/infinite_regions/region_state.c
+@@ -1,67 +1,101 @@
+ #include "global.h"
+ #include "infinite_regions/region_state.h"
++#include "overworld.h"
+ 
+-// This first beta keeps region progression in runtime memory only.
+-// A later save-format milestone will move these fields into a versioned save block.
+-static EWRAM_DATA u8 sCurrentRegion = INFINITE_REGIONS_REGION_KANTO;
+-static EWRAM_DATA u8 sUnlockedRegionMask = (1 << INFINITE_REGIONS_REGION_KANTO);
+-static EWRAM_DATA bool8 sInitialized = FALSE;
++#define INFINITE_REGIONS_SAVE_VERSION 1
++#define INFINITE_REGIONS_VALID_MASK ((1 << INFINITE_REGIONS_REGION_COUNT) - 1)
+ 
+ void InfiniteRegions_Init(void)
+ {
+-    if (sInitialized)
++    if (gSaveBlock3Ptr == NULL)
+         return;
+ 
+-    sCurrentRegion = INFINITE_REGIONS_REGION_KANTO;
+-    sUnlockedRegionMask = (1 << INFINITE_REGIONS_REGION_KANTO);
+-    sInitialized = TRUE;
++    // Version zero is an older Emerald save or a newly cleared SaveBlock3.
++    // Initialize only our appended fields; never clear unrelated Emerald data.
++    if (gSaveBlock3Ptr->infiniteRegionsVersion != INFINITE_REGIONS_SAVE_VERSION)
++    {
++        gSaveBlock3Ptr->infiniteRegionsVersion = INFINITE_REGIONS_SAVE_VERSION;
++        gSaveBlock3Ptr->infiniteRegionsCurrent = INFINITE_REGIONS_REGION_KANTO;
++        gSaveBlock3Ptr->infiniteRegionsUnlockedMask = (1 << INFINITE_REGIONS_REGION_KANTO);
++        memset(gSaveBlock3Ptr->infiniteRegionsEventFlags, 0, sizeof(gSaveBlock3Ptr->infiniteRegionsEventFlags));
++        return;
++    }
++
++    gSaveBlock3Ptr->infiniteRegionsUnlockedMask &= INFINITE_REGIONS_VALID_MASK;
++    gSaveBlock3Ptr->infiniteRegionsUnlockedMask |= (1 << INFINITE_REGIONS_REGION_KANTO);
++    if (gSaveBlock3Ptr->infiniteRegionsCurrent >= INFINITE_REGIONS_REGION_COUNT
++        || !(gSaveBlock3Ptr->infiniteRegionsUnlockedMask & (1 << gSaveBlock3Ptr->infiniteRegionsCurrent)))
++        gSaveBlock3Ptr->infiniteRegionsCurrent = INFINITE_REGIONS_REGION_KANTO;
+ }
+ 
+ bool8 InfiniteRegions_IsRegionValid(u8 region)
+@@ -30,43 +64,69 @@
+ bool8 InfiniteRegions_IsRegionUnlocked(u8 region)
+ {
+     InfiniteRegions_Init();
+ 
+-    if (!InfiniteRegions_IsRegionValid(region))
++    if (gSaveBlock3Ptr == NULL || !InfiniteRegions_IsRegionValid(region))
+         return FALSE;
+ 
+-    return (sUnlockedRegionMask & (1 << region)) != 0;
++    return (gSaveBlock3Ptr->infiniteRegionsUnlockedMask & (1 << region)) != 0;
+ }
+ 
+ bool8 InfiniteRegions_UnlockRegion(u8 region)
+ {
+     InfiniteRegions_Init();
+ 
+-    if (!InfiniteRegions_IsRegionValid(region))
++    if (gSaveBlock3Ptr == NULL || !InfiniteRegions_IsRegionValid(region))
+         return FALSE;
+ 
+-    sUnlockedRegionMask |= (1 << region);
++    gSaveBlock3Ptr->infiniteRegionsUnlockedMask |= (1 << region);
+     return TRUE;
+ }
+ 
+ bool8 InfiniteRegions_SetCurrentRegion(u8 region)
+ {
+     InfiniteRegions_Init();
+ 
+     if (!InfiniteRegions_IsRegionUnlocked(region))
+         return FALSE;
+ 
+-    sCurrentRegion = region;
++    gSaveBlock3Ptr->infiniteRegionsCurrent = region;
+     return TRUE;
+ }
+ 
++bool8 InfiniteRegions_TravelToRegion(u8 region, s8 mapGroup, s8 mapNum, s8 warpId)
++{
++    if (!InfiniteRegions_IsRegionUnlocked(region))
++        return FALSE;
++
++    // Destination map IDs are supplied by the caller so each region can be
++    // wired to its own compiled map table without hard-coded cross-region IDs.
++    SetWarpDestination(mapGroup, mapNum, warpId, -1, -1);
++    if (!InfiniteRegions_SetCurrentRegion(region))
++        return FALSE;
++    WarpIntoMap();
++    return TRUE;
++}
++
+ u8 InfiniteRegions_GetCurrentRegion(void)
+ {
+     InfiniteRegions_Init();
+-    return sCurrentRegion;
++    if (gSaveBlock3Ptr == NULL)
++        return INFINITE_REGIONS_REGION_KANTO;
++    return gSaveBlock3Ptr->infiniteRegionsCurrent;
+ }
+ 
+ u8 InfiniteRegions_GetUnlockedRegionMask(void)
+ {
+     InfiniteRegions_Init();
+-    return sUnlockedRegionMask;
++    if (gSaveBlock3Ptr == NULL)
++        return (1 << INFINITE_REGIONS_REGION_KANTO);
++    return gSaveBlock3Ptr->infiniteRegionsUnlockedMask;
+ }
++
++bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag)
++{
++    InfiniteRegions_Init();
++    if (gSaveBlock3Ptr == NULL || !InfiniteRegions_IsRegionValid(region) || flag >= 8)
++        return FALSE;
++    gSaveBlock3Ptr->infiniteRegionsEventFlags[region] |= (1 << flag);
++    return TRUE;
++}
++
++bool8 InfiniteRegions_GetEventFlag(u8 region, u8 flag)
++{
++    InfiniteRegions_Init();
++    if (gSaveBlock3Ptr == NULL || !InfiniteRegions_IsRegionValid(region) || flag >= 8)
++        return FALSE;
++    return (gSaveBlock3Ptr->infiniteRegionsEventFlags[region] & (1 << flag)) != 0;
++}
