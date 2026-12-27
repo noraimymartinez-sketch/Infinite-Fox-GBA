@@ -242,3 +242,9 @@ Se aprobó el alcance de cobertura global en `docs/CONTENT-COVERAGE-AND-ROUTE-TR
 También se elimina el límite de 24 arquetipos de entrenadores: la plantilla deberá crecer según las necesidades de las ocho regiones y sus expansiones. Cada ruta normal/explorable debe tener varios entrenadores repartidos en distintos tramos; quedan exentas únicamente las zonas cuyo acceso dependa realmente de una misión, donde el contenido se diseña alrededor de esa misión.
 
 **Estado real:** se ha registrado y versionado el requisito, pero no se ha ampliado todavía el catálogo completo de especies ni el número de entrenadores integrados. El catálogo actual de 49 especies sigue siendo parcial. No existen aún mapas y scripts de todas las rutas ni una auditoría automática de cobertura global. La aceptación exige catálogo completo, recursos, IDs, datos de motor, entrenadores colocados en mapas, pruebas y compilación.
+
+## Expansión competitiva de entrenadores (2026-12-27)
+
+El catálogo de entrenadores se amplió de 64 a **96 arquetipos** (12 por cada una de las ocho regiones). Se añadieron `data/trainers/trainer-team-presets.json` con **288 variantes** (Normal, Difícil y Experto para cada arquetipo), el validador `tools/validate_trainer_teams.py` y pruebas `tests/test_trainer_teams.py`. Los equipos incluyen tamaño escalado por progresión, candidatos de movimientos/habilidades, naturaleza, EV, objetos y rol. Las reglas EV se contrastan con `data/project/ev-iv-policy.json`.
+
+Se añadió el contrato `data/project/elite-redux-inspired-feature-policy.json` para orientar el diseño hacia habilidades múltiples, equipos personalizados, IA táctica, opciones de calidad de vida y una interfaz de información de combate inspiradas en Elite Redux. Son especificaciones y datos de diseño: las habilidades adicionales, IA, editores, UI, equipos y movimientos aún requieren validación de legalidad e integración C. No se declara ninguna de estas funciones como jugable todavía.
