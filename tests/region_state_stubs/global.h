@@ -12,6 +12,10 @@ typedef u8 bool8;
 #define TRUE 1
 #define FALSE 0
 #define EWRAM_DATA
+#define MAP_INFINITE_REGIONS_PALLET_TOWN 1
+#define MAP_GROUP(map) ((s8)2)
+#define MAP_NUM(map) ((s8)7)
+#define WARP_ID_NONE ((s8)-1)
 struct SaveBlock3
 {
     u32 unrelatedEmeraldField;
