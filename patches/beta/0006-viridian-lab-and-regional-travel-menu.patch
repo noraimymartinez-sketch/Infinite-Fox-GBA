@@ -54,6 +54,15 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +    if (InfiniteRegions_PrepareTravel(region, mapGroup, mapNum, WARP_ID_NONE))
 +        WarpIntoMap();
 +}
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+--- a/include/infinite_regions/region_state.h
++++ b/include/infinite_regions/region_state.h
+@@ -28,6 +28,7 @@
+ bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag);
+ bool8 InfiniteRegions_GetEventFlag(u8 region, u8 flag);
++void Special_InfiniteRegionsTravel(void);
+ 
+ #endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
 diff --git a/data/maps/PalletTown_InfiniteRegions/map.json b/data/maps/PalletTown_InfiniteRegions/map.json
 --- a/data/maps/PalletTown_InfiniteRegions/map.json
 +++ b/data/maps/PalletTown_InfiniteRegions/map.json
