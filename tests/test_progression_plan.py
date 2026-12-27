@@ -46,6 +46,18 @@ class ProgressionPlanTests(unittest.TestCase):
         bad["progression"][2]["unlocks"] = ["johto"]
         self.assertTrue(any("unlocks must contain" in e for e in MODULE.validate_plan(bad)))
 
+    def test_malformed_region_type_is_reported_not_crash(self):
+        bad = dict(VALID)
+        bad["progression"] = [dict(x) for x in VALID["progression"]]
+        bad["progression"][0]["region"] = []
+        self.assertTrue(any("region must be" in e for e in MODULE.validate_plan(bad)))
+
+    def test_malformed_unlock_list_is_reported_not_crash(self):
+        bad = dict(VALID)
+        bad["progression"] = [dict(x) for x in VALID["progression"]]
+        bad["progression"][2]["unlocks"] = [[]]
+        self.assertTrue(any("unlocks must contain" in e for e in MODULE.validate_plan(bad)))
+
     def test_first_step_must_be_start(self):
         bad = dict(VALID)
         bad["progression"] = VALID["progression"][1:] + VALID["progression"][:1]
