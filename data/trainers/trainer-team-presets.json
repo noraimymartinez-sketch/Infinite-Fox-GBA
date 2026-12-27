@@ -8714,7 +8714,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "electrium_z",
+              "held_item": "lunalium_z",
               "moves": [
                 "moongeist_beam",
                 "psychic",
@@ -8859,7 +8859,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "kommonium_z",
+              "held_item": "mimikium_z",
               "moves": [
                 "play_rough",
                 "shadow_claw",
