@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "system_id": "infinite_regions_quest_journal",
+  "display_name_es": "Diario de aventuras",
+  "implementation_status": "design_only",
+  "menu": {
+    "menu_label_es": "Diario",
+    "sections": [
+      {
+        "id": "main_story",
+        "label_es": "Objetivos de la historia principal",
+        "sort_order": 1
+      },
+      {
+        "id": "side_quests",
+        "label_es": "Misiones secundarias",
+        "sort_order": 2
+      },
+      {
+        "id": "completed",
+        "label_es": "Misiones completadas",
+        "sort_order": 3
+      }
+    ],
+    "objective_states": [
+      "locked",
+      "available",
+      "active",
+      "completed"
+    ],
+    "show_progress": true,
+    "show_region_and_location": true,
+    "show_prerequisites": true,
+    "show_reward_preview": true,
+    "track_multiple_side_quests": true
+  },
+  "main_story_objectives": [
+    {
+      "id": "main_kanto_pallet",
+      "region": "kanto",
+      "title_es": "Comienza tu viaje",
+      "description_es": "Conoce al Profesor Lirio, elige tu primer Pokémon y supera el primer combate con Nilo.",
+      "prerequisites": [],
+      "completion_event": "route1_access_granted"
+    },
+    {
+      "id": "main_kanto_badges",
+      "region": "kanto",
+      "title_es": "Insignias de Kanto",
+      "description_es": "Consigue las ocho insignias y abre el camino a la Liga Pokémon.",
+      "prerequisites": [
+        "main_kanto_pallet"
+      ],
+      "completion_event": "kanto_eight_badges"
+    },
+    {
+      "id": "main_kanto_league",
+      "region": "kanto",
+      "title_es": "Campeonato de Kanto",
+      "description_es": "Supera el desafío de la Liga de Kanto.",
+      "prerequisites": [
+        "main_kanto_badges"
+      ],
+      "completion_event": "kanto_league_complete"
+    },
+    {
+      "id": "main_johto",
+      "region": "johto",
+      "title_es": "Una nueva aventura en Johto",
+      "description_es": "Explora Johto después de completar la Liga de Kanto.",
+      "prerequisites": [
+        "main_kanto_league"
+      ],
+      "completion_event": "johto_postgame_complete"
+    },
+    {
+      "id": "main_hoenn",
+      "region": "hoenn",
+      "title_es": "Ecos de Hoenn",
+      "description_es": "Desbloquea y completa la aventura posterior de Hoenn.",
+      "prerequisites": [
+        "main_kanto_league"
+      ],
+      "completion_event": "hoenn_postgame_complete"
+    }
+  ],
+  "side_quests": [
+    {
+      "id": "side_kanto_echoes_of_the_forest",
+      "title_es": "Ecos del bosque antiguo",
+      "region": "kanto",
+      "location_key": "viridian_forest",
+      "category": "research",
+      "description_es": "Investiga rastros extraños y ayuda a una investigadora a documentar una especie convergente adaptada al bosque.",
+      "prerequisites": [
+        "main_kanto_pallet"
+      ],
+      "objectives": [
+        {
+          "id": "find_tracks",
+          "description_es": "Encuentra tres rastros en el bosque."
+        },
+        {
+          "id": "report_research",
+          "description_es": "Entrega tus hallazgos a la investigadora."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_convergent_mossling",
+          "form_id": "convergent_mossling_forest",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_johto_moonlit_migration",
+      "title_es": "Migración bajo la luna",
+      "region": "johto",
+      "location_key": "johto_moonlit_marsh",
+      "category": "conservation",
+      "description_es": "Protege un hábitat nocturno y registra una forma regional que solo aparece durante la migración.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "objectives": [
+        {
+          "id": "restore_wetland",
+          "description_es": "Ayuda a restaurar el humedal."
+        },
+        {
+          "id": "record_migration",
+          "description_es": "Completa el registro de la migración."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_regional_noctowl",
+          "form_id": "noctowl_moonlit",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_hoenn_prism_of_the_tides",
+      "title_es": "El prisma de las mareas",
+      "region": "hoenn",
+      "location_key": "hoenn_tidal_shrine",
+      "category": "exploration",
+      "description_es": "Resuelve un antiguo enigma costero y descubre una forma convergente ligada a las corrientes marinas.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "solve_tide_puzzle",
+          "description_es": "Resuelve el mecanismo de las mareas."
+        },
+        {
+          "id": "calm_current",
+          "description_es": "Estabiliza el santuario."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_convergent_reefwarden",
+          "form_id": "convergent_reefwarden_tide",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_world_regional_legend",
+      "title_es": "El guardián de los tres horizontes",
+      "region": "kanto",
+      "location_key": "hidden_interregional_sanctum",
+      "category": "legendary",
+      "description_es": "Reúne pruebas de las tres regiones y supera una investigación opcional sobre un guardián legendario de origen regional.",
+      "prerequisites": [
+        "main_kanto_league",
+        "main_johto",
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "collect_regional_seals",
+          "description_es": "Consigue los tres sellos regionales."
+        },
+        {
+          "id": "complete_sanctum_trial",
+          "description_es": "Supera la prueba del santuario."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_legendary_horizon_wyrm",
+          "form_id": "legendary_horizon_regional",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    }
+  ],
+  "reward_rules": {
+    "side_quest_only_species_must_not_be_required_by_main_story": true,
+    "legendary_rewards_are_optional": true,
+    "unique_pokemon_reward_once_per_save": true,
+    "claim_requires_quest_completion": true,
+    "no_reward_species_is_granted_before_prerequisites": true
+  },
+  "integration_notes_es": [
+    "Los identificadores project_species_id y form_id son reservas de diseño, no especies ya añadidas al catálogo.",
+    "Las misiones y objetivos deben persistirse en un estado de guardado versionado separado por región.",
+    "El menú es una especificación de navegación; todavía no existe una pantalla jugable dentro de la ROM.",
+    "Las misiones no deben bloquear la historia principal ni exigir recompensas opcionales."
+  ]
+}
