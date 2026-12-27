@@ -138,7 +138,8 @@
         "side_sevii_mega_tauros",
         "side_sevii_water_labyrinth",
         "side_sevii_convergent_tidepool",
-        "side_sevii_regional_corsola"
+        "side_sevii_regional_corsola",
+        "side_sevii_ancient_archive"
       ],
       "habitats": [
         "ruins",
@@ -211,7 +212,7 @@
       "id": "sevii_exploration",
       "name_es": "Exploración del archipiélago",
       "objective": "main_sevii_islands",
-      "quest_count": 21,
+      "quest_count": 22,
       "quest_ids": [
         "side_sevii_one_island_lighthouse",
         "side_sevii_mega_lapras",
@@ -231,6 +232,7 @@
         "side_sevii_water_labyrinth",
         "side_sevii_convergent_tidepool",
         "side_sevii_regional_corsola",
+        "side_sevii_ancient_archive",
         "side_sevii_seven_island_mega_aerodactyl",
         "side_sevii_trainer_tower",
         "side_sevii_legendary_shrine"
@@ -252,5 +254,5 @@
     "Cada zona necesitará mapas, conexiones, encuentros, scripts y pruebas propias.",
     "Las misiones opcionales tienen recompensas explícitas y no bloquean la campaña principal."
   ],
-  "total_side_quests": 23
+  "total_side_quests": 24
 }
