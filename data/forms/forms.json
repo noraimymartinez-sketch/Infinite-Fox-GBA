@@ -6,70 +6,130 @@
       "species_key": "raichu",
       "form_kind": "regional",
       "region_key": "kanto",
-      "name_es": "Raichu de Kanto"
+      "name_es": "Raichu de Kanto",
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "copy_from_base_species"
+      }
     },
     {
       "form_key": "growlithe_johto_ash",
       "species_key": "growlithe",
       "form_kind": "regional",
       "region_key": "johto",
-      "name_es": "Growlithe de Johto"
+      "name_es": "Growlithe de Johto",
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "copy_from_base_species"
+      }
     },
     {
       "form_key": "vulpix_hoenn_rainforest",
       "species_key": "vulpix",
       "form_kind": "regional",
       "region_key": "hoenn",
-      "name_es": "Vulpix de Hoenn"
+      "name_es": "Vulpix de Hoenn",
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "copy_from_base_species"
+      }
     },
     {
       "form_key": "corsola_sevii_sunlit",
       "species_key": "corsola",
       "form_kind": "regional",
       "region_key": "sevii_islands",
-      "name_es": "Corsola de las Islas Sete"
+      "name_es": "Corsola de las Islas Sete",
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "copy_from_base_species"
+      }
     },
     {
       "form_key": "magnemite_kanto_industrial",
       "species_key": "magnemite",
       "form_kind": "regional",
       "region_key": "kanto",
-      "name_es": "Magnemite industrial de Kanto"
+      "name_es": "Magnemite industrial de Kanto",
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "copy_from_base_species"
+      }
     },
     {
       "form_key": "phanpy_johto_highland",
       "species_key": "phanpy",
       "form_kind": "regional",
       "region_key": "johto",
-      "name_es": "Phanpy de las tierras altas de Johto"
+      "name_es": "Phanpy de las tierras altas de Johto",
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "copy_from_base_species"
+      }
     },
     {
       "form_key": "slugma_hoenn_volcanic",
       "species_key": "slugma",
       "form_kind": "regional",
       "region_key": "hoenn",
-      "name_es": "Slugma volcánico de Hoenn"
+      "name_es": "Slugma volcánico de Hoenn",
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "copy_from_base_species"
+      }
     },
     {
       "form_key": "noctowl_johto_dusk",
       "species_key": "noctowl",
       "form_kind": "regional",
       "region_key": "johto",
-      "name_es": "Noctowl crepuscular de Johto"
+      "name_es": "Noctowl crepuscular de Johto",
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "copy_from_base_species"
+      }
     },
     {
       "form_key": "shinx_sevii_tropic",
       "species_key": "shinx",
       "form_kind": "regional",
       "region_key": "sevii_islands",
-      "name_es": "Shinx tropical de las Islas Sete"
+      "name_es": "Shinx tropical de las Islas Sete",
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "copy_from_base_species"
+      }
     },
     {
       "form_key": "lapras_sevii_glacier",
       "species_key": "lapras",
       "form_kind": "regional",
       "region_key": "sevii_islands",
-      "name_es": "Lapras glaciar de las Islas Sete"
+      "name_es": "Lapras glaciar de las Islas Sete",
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "copy_from_base_species"
+      }
     },
     {
       "form_key": "awakening_regigigas",
@@ -495,7 +555,12 @@
       ],
       "habitat_key": "kanto_rattata_habitat",
       "design_note_es": "Riberas urbanas y callejones; nocturno y oportunista.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "paras_kanto_regional_ir",
@@ -509,7 +574,12 @@
       ],
       "habitat_key": "kanto_paras_habitat",
       "design_note_es": "Se alimenta de minerales en cuevas calizas.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "ponyta_kanto_regional_ir",
@@ -523,7 +593,12 @@
       ],
       "habitat_key": "kanto_ponyta_habitat",
       "design_note_es": "Corre por llanuras tormentosas y acumula electricidad estática.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "ledyba_johto_regional_ir",
@@ -537,7 +612,12 @@
       ],
       "habitat_key": "johto_ledyba_habitat",
       "design_note_es": "Polinizador de bosques de flores luminosas.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "mareep_johto_regional_ir",
@@ -551,7 +631,12 @@
       ],
       "habitat_key": "johto_mareep_habitat",
       "design_note_es": "Su lana aislante almacena energía de las ventiscas.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "sneasel_johto_regional_ir",
@@ -565,7 +650,12 @@
       ],
       "habitat_key": "johto_sneasel_habitat",
       "design_note_es": "Cazador de riscos helados con garras para escalar.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "cacnea_hoenn_regional_ir",
@@ -579,7 +669,12 @@
       ],
       "habitat_key": "hoenn_cacnea_habitat",
       "design_note_es": "Cactus de manglares que almacena agua salobre.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "numel_hoenn_regional_ir",
@@ -593,7 +688,12 @@
       ],
       "habitat_key": "hoenn_numel_habitat",
       "design_note_es": "Volcánico, con placas minerales que retienen calor.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "spheal_hoenn_regional_ir",
@@ -607,7 +707,12 @@
       ],
       "habitat_key": "hoenn_spheal_habitat",
       "design_note_es": "Habita costas cálidas y rompe conchas con su cuerpo.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "dunsparce_sevii_islands_regional_ir",
@@ -621,7 +726,12 @@
       ],
       "habitat_key": "sevii_islands_dunsparce_habitat",
       "design_note_es": "Excava túneles entre raíces y ruinas insulares.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "wingull_sevii_islands_regional_ir",
@@ -635,7 +745,12 @@
       ],
       "habitat_key": "sevii_islands_wingull_habitat",
       "design_note_es": "Planea sobre corrientes tropicales y bancos de niebla.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "stantler_sinnoh_regional_ir",
@@ -649,7 +764,12 @@
       ],
       "habitat_key": "sinnoh_stantler_habitat",
       "design_note_es": "Sus astas refractan auroras y distorsionan la percepción.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "burmy_sinnoh_regional_ir",
@@ -663,7 +783,12 @@
       ],
       "habitat_key": "sinnoh_burmy_habitat",
       "design_note_es": "Construye caparazones con limaduras de hierro de las minas.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "buizel_sinnoh_regional_ir",
@@ -677,7 +802,12 @@
       ],
       "habitat_key": "sinnoh_buizel_habitat",
       "design_note_es": "Usa corrientes eléctricas de lagos geotérmicos.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "trubbish_unova_regional_ir",
@@ -691,7 +821,12 @@
       ],
       "habitat_key": "unova_trubbish_habitat",
       "design_note_es": "Se adapta a plantas de reciclaje y absorbe metales.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "yamask_unova_regional_ir",
@@ -705,7 +840,12 @@
       ],
       "habitat_key": "unova_yamask_habitat",
       "design_note_es": "Vinculado a máscaras de arcilla de antiguas ciudades.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "flabebe_kalos_regional_ir",
@@ -719,7 +859,12 @@
       ],
       "habitat_key": "kalos_flabebe_habitat",
       "design_note_es": "Vive en jardines de piedra y flores alpinas.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "skiddo_kalos_regional_ir",
@@ -733,7 +878,12 @@
       ],
       "habitat_key": "kalos_skiddo_habitat",
       "design_note_es": "Escala terrazas montañosas y se nutre de líquenes.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "yungoos_alola_regional_ir",
@@ -747,7 +897,12 @@
       ],
       "habitat_key": "alola_yungoos_habitat",
       "design_note_es": "Cazador diurno de matorrales volcánicos.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "mareanie_alola_regional_ir",
@@ -761,7 +916,12 @@
       ],
       "habitat_key": "alola_mareanie_habitat",
       "design_note_es": "Se refugia en arrecifes de coral negro.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "engine_data_policy": {
+        "base_stats": "copy_from_base_species",
+        "abilities": "copy_from_base_species",
+        "types": "use_form_types"
+      }
     },
     {
       "form_key": "sandshrew_kanto_convergent_ir",
