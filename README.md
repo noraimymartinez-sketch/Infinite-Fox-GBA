@@ -20,7 +20,7 @@ Crear una aventura Pokémon en español que conecte Kanto, Johto, Hoenn, las Isl
 
 ## Base técnica propuesta
 
-La base de desarrollo es **pokeemerald-expansion** fijada al commit 2821e2c716f1052d1b58e3e8180cd43a30b8b103. La serie beta aplica parches originales sobre un checkout externo; no se modifica ni se distribuye una ROM comercial.
+La base de desarrollo es **pokeemerald-expansion** fijada al commit 2055c608d21511b5937f73c437a899497ea6ff08. La serie beta aplica parches originales sobre un checkout externo; no se modifica ni se distribuye una ROM comercial.
 
 ## Estado real
 
