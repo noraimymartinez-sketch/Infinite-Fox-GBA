@@ -33,6 +33,10 @@ on:
       - "tools/validate_upstream_species_symbol_map.py"
       - "tests/test_upstream_species_symbol_map.py"
       - "docs/UPSTREAM-SPECIES-RESOLUTION.md"
+      - "data/project/custom-species-id-allocation.json"
+      - "tools/build_custom_species_id_allocation.py"
+      - "tests/test_custom_species_id_allocation.py"
+      - "docs/CUSTOM-SPECIES-ID-ALLOCATION.md"
       - ".github/workflows/generate-concept-sprites.yml"
   workflow_dispatch:
 
@@ -87,6 +91,10 @@ jobs:
         run: python tools/validate_upstream_species_symbol_map.py
       - name: Test upstream species symbol map
         run: python -m unittest discover -s tests -p 'test_upstream_species_symbol_map.py' -v
+      - name: Verify custom species ID allocation proposal
+        run: python tools/build_custom_species_id_allocation.py --check
+      - name: Test custom species ID allocation proposal
+        run: python -m unittest discover -s tests -p 'test_custom_species_id_allocation.py' -v
       - name: Upload generated sprite pack
         uses: actions/upload-artifact@v4
         with:
@@ -139,5 +147,13 @@ jobs:
         with:
           name: infinite-regions-upstream-species-resolution
           path: data/project/upstream-species-symbol-map.json
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload custom species ID allocation proposal
+        uses: actions/upload-artifact@v4
+        with:
+          name: infinite-regions-custom-species-id-allocation
+          path: data/project/custom-species-id-allocation.json
           if-no-files-found: error
           retention-days: 30
