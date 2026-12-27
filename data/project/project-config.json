@@ -1,0 +1,18 @@
+{
+  "project": "Pokemon Infinite Regions",
+  "version": "0.1.0-dev",
+  "base_game": "Pokemon Emerald",
+  "target_revision": "USA Rev 1",
+  "language": "es",
+  "regions": {
+    "main": ["Kanto"],
+    "postgame": ["Johto", "Hoenn"]
+  },
+  "gameplay_rules": {
+    "perfect_ivs": true,
+    "ev_cap_per_stat": 252,
+    "ev_max_nonzero_stats": 3,
+    "ev_total_cap": 756
+  },
+  "status": "design-and-tooling"
+}
