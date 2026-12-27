@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "implementation_status": "design_only_engine_integration_pending",
+  "access": {
+    "entry_point": "pokemon_party_menu",
+    "menu_label_es": "Cambiar naturaleza",
+    "available_outside_battle": true,
+    "available_during_battle": false,
+    "allowed_targets": ["owned_party_pokemon", "owned_pc_pokemon"],
+    "excluded_targets": ["eggs", "rental_pokemon", "opponent_pokemon"]
+  },
+  "cost": {
+    "consumes_item": false,
+    "requires_mint": false,
+    "consumes_money": false,
+    "daily_limit": null,
+    "confirmation_required": true
+  },
+  "behavior": {
+    "selectable_natures": [
+      ["hardy", "Fuerte", "attack", "attack"],
+      ["lonely", "Huraña", "attack", "defense"],
+      ["brave", "Audaz", "attack", "speed"],
+      ["adamant", "Firme", "attack", "sp_attack"],
+      ["naughty", "Pícara", "attack", "sp_defense"],
+      ["bold", "Osada", "defense", "attack"],
+      ["docile", "Dócil", "defense", "defense"],
+      ["relaxed", "Plácida", "defense", "speed"],
+      ["impish", "Agitada", "defense", "sp_attack"],
+      ["lax", "Floja", "defense", "sp_defense"],
+      ["timid", "Miedosa", "speed", "attack"],
+      ["hasty", "Activa", "speed", "defense"],
+      ["serious", "Seria", "speed", "speed"],
+      ["jolly", "Alegre", "speed", "sp_attack"],
+      ["naive", "Ingenua", "speed", "sp_defense"],
+      ["modest", "Modesta", "sp_attack", "attack"],
+      ["mild", "Afable", "sp_attack", "defense"],
+      ["quiet", "Mansa", "sp_attack", "speed"],
+      ["bashful", "Tímida", "sp_attack", "sp_attack"],
+      ["rash", "Alocada", "sp_attack", "sp_defense"],
+      ["calm", "Serena", "sp_defense", "attack"],
+      ["gentle", "Amable", "sp_defense", "defense"],
+      ["sassy", "Grosera", "sp_defense", "speed"],
+      ["careful", "Cauta", "sp_defense", "sp_attack"],
+      ["quirky", "Rara", "sp_defense", "sp_defense"]
+    ],
+    "raised_stat_multiplier": 1.1,
+    "lowered_stat_multiplier": 0.9,
+    "hp_is_unchanged": true,
+    "recompute_stats_immediately": true,
+    "preserve_personality_value": true,
+    "preserve_gender_and_shiny_identity": true,
+    "preserve_ability_and_form": true,
+    "persist_after_save_load": true
+  },
+  "ui_flow": [
+    "Abrir el menú Pokémon",
+    "Seleccionar un Pokémon propio",
+    "Elegir Cambiar naturaleza",
+    "Consultar los efectos de la naturaleza",
+    "Elegir una de las 25 naturalezas",
+    "Confirmar el cambio gratuito"
+  ],
+  "safeguards": [
+    "No altera IV ni EV",
+    "No altera el valor de personalidad del Pokémon",
+    "No cambia género, variocolor, habilidad ni forma",
+    "El cambio se conserva al guardar y cargar"
+  ],
+  "engine_requirements": [
+    "Guardar una naturaleza elegida independiente del PID",
+    "Hacer que la consulta de naturaleza y el cálculo de estadísticas lean ese override",
+    "Añadir una opción y pantalla de selección al menú Pokémon",
+    "Añadir textos españoles y pruebas de guardado/carga"
+  ]
+}
