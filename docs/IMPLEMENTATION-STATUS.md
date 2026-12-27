@@ -9,15 +9,15 @@ Este archivo diferencia lo que está realmente guardado en el repositorio de lo 
 | Auditoría IV/EV del motor | Puntos de creación y estructura de datos inspeccionados en el upstream fijado | `docs/ENGINE-IV-EV-INTEGRATION-AUDIT.md`; se identificaron rutas adicionales que sobrescriben IV después de la creación; no hay parche de motor aplicado |
 | IV perfectos | Especificación | Falta implementar inicialización en todos los generadores |
 | Catálogos Pokémon/movimientos/habilidades/formas | Catálogos de proyecto ampliados y validados como datos; incluye especies legendarias nuevas, habilidades, movimientos y formas especiales | `data/pokedex/species.json`, `data/abilities/abilities.json`, `data/moves/moves.json`, `data/forms/forms.json`; falta integrar los registros en las tablas C del motor, asignar índices internos y probar encuentros/combates |
-| Estado regional en C | Primer parche C preparado y listado en la serie beta | patches/beta/0001-region-state-foundation.patch añade ocho IDs regionales, Kanto desbloqueado inicialmente y API para consultar/desbloquear/cambiar región. Estado solo en RAM; falta guardado persistente, integración con mapas/eventos y compilación CI del parche. |
-| Progresión regional | Rutas de diseño para los ocho gimnasios de Kanto, Johto y Hoenn; validadores automáticos y pruebas de progresión añadidos | `data/regions/*-route-plan.json`, `tools/validate_*_route_plan.py`; los workflows comprueban los tres planes. Falta integrar mapas, conexiones, eventos, equipos y pruebas dentro del juego |
-| Mapas Kanto upstream | Auditor estático y prototipo de modo híbrido añadidos | `tools/audit_hybrid_map_assets.py` revisa mapas/layouts/conexiones/warps; `tools/prepare_hybrid_mapjson.py` parchea el generador solo en el checkout externo; compilación experimental pendiente |
-| Motor upstream | Compilación limpia del upstream fijado confirmada por GitHub Actions | `pokeemerald.gba` generado y verificado; SHA-256 `583d23dd3a6d11f49e4d0506eefc61115c411e271c89fd74041a46c3cb507496`; es el motor original sin cambios de Infinite Regions |
+| Estado regional y guardado C | Parche de registro y extensión SaveBlock3 añadidos a la serie beta | `0001-region-state-foundation.patch` y `0002-persistent-regional-progression.patch`: ocho regiones, Kanto inicial, máscara de desbloqueos, banderas regionales, firma/versión de guardado y migración inicial de SaveBlock3. Compilación y prueba real de guardar/cargar pendientes. |
+| Viajes entre regiones | API C de preparación de viajes añadida | `InfiniteRegions_PrepareTravel` valida desbloqueo y mapa destino, fija la región activa en SaveBlock3 y prepara el warp estándar de Emerald. Falta conectar un menú/NPC de destinos y probar transiciones reales; las rutas regionales siguen siendo planes. |
+| Pueblo Paleta y Ruta 1 | Mapas iniciales y scripts añadidos a la serie beta | `0004-kanto-pallet-town-and-route1.patch` registra ambos mapas, conexiones, diálogos del Profesor Lirio y guía regional, cartel y dos objetos de entrenador. Reutiliza layouts FRLG; hay que validar sus tilesets en la compilación Emerald. No incluye aún casas, laboratorio ni Ciudad Verde. |
+| Motor Emerald + Infinite Regions | Serie de cuatro parches preparada; compilación de la serie pendiente | `patches/beta/series` aplica los parches 0001–0004 sobre el commit fijado. La compilación vanilla anterior no valida estos cambios. |
 | MO olvidables y uso de campo | Política y prototipo Python validados como datos/reglas | `data/systems/move-teaching-menu.json`, `data/systems/hm-field-usage.json`, `tools/move_teaching_rules.py`; las MO se olvidan sin Quitamovimientos y sus acciones de campo solo requieren haber obtenido la MO. Falta integrar banderas, menú y scripts en C/mapas. |
 | Auditoría de movimientos de entrenadores | Metadatos de 4.999 slots contrastados con `moves_info.h` del upstream fijado; 0 símbolos desconocidos; categorías: 1.935 físicos, 1.688 especiales y 1.376 de estado. Señales para revisión: 161 miembros con EV de Ataque pero sin movimiento físico y 94 con EV de Ataque Especial pero sin movimiento especial; 274 slots con precisión inferior a 85%. | `data/trainers/trainer-moveset-strategy-audit.json`, `tools/validate_trainer_moveset_audit.py`; es auditoría estática, no simulación: no confirma cobertura por tipos, daño, STAB, sinergia completa con habilidades/objetos ni legalidad de learnsets. |
 | Auditoría de objetos y habilidades de entrenadores | Auditoría de símbolos upstream | `data/trainers/trainer-equipment-ability-review.json`; 30/30 objetos y 54/59 habilidades candidatas tienen símbolo upstream; 5 habilidades personalizadas requieren handlers. Falta validar compatibilidad por especie/forma y progresión. |
 | Traducción española | Objetivo definido | Falta traducir y probar textos del juego |
-| Parche BPS | No creado | Requiere una ROM construida y una base compatible verificada |
+| Parche BPS | No creado | Requiere que compile la serie beta y que el usuario genere localmente contra su propia ROM compatible con SHA-256 verificado. No se suben ROMs al repositorio. |
 
 ## Criterio para declarar una función implementada
 
@@ -395,3 +395,15 @@ Se añadieron los parches beta 0002-persistent-regional-progress.patch y 0003-ka
 - **Pruebas:** tools/validate_kanto_beta_content.py y tests/test_kanto_beta_content.py verifican que el contrato y la serie de parches no pierdan referencias. Esta prueba no sustituye la compilación del motor ni las pruebas de guardado/carga en emulador.
 
 **Estado de beta:** el workflow Beta BPS readiness debe aplicar los tres parches y compilar el motor antes de declarar esta versión compilable. Aún no se ha generado BPS. Para ello también se necesita una ROM base Emerald compatible aportada localmente y su SHA-256 verificado; no se sube ni se distribuye la ROM.
+
+
+## Primera beta Kanto sobre Emerald (2026-12-27)
+
+Se amplió la serie beta a cuatro parches revisables:
+
+1. `0001-region-state-foundation.patch`: registro de las ocho regiones e inicialización de Kanto desde el menú principal.
+2. `0002-persistent-regional-progression.patch`: campos regionales con firma y versión en SaveBlock3, máscara de desbloqueos, ocho bytes de banderas regionales y API `InfiniteRegions_PrepareTravel`, que valida la región desbloqueada y la existencia del mapa destino antes de preparar el warp estándar.
+3. `0003-kanto-trainer-parties.patch`: equipos iniciales de Tomás (Pidgey Nv. 4) y Miguel (Rattata Nv. 4).
+4. `0004-kanto-pallet-town-and-route1.patch`: grupo de mapas propio, Pueblo Paleta, Ruta 1, diálogos originales, conexiones y objetos de ambos entrenadores.
+
+El mapa de Pueblo Paleta usa el layout Kanto ya presente en el upstream; la compatibilidad de sus tilesets con el objetivo Emerald debe quedar demostrada por la compilación. El menú interactivo de viajes todavía no está conectado, y el mapa no incluye aún las casas, el laboratorio, selección de iniciales ni Ciudad Verde. La serie necesita compilación CI y pruebas en emulador (inicio, guardado/carga, transiciones y combates) antes de crear el BPS. El BPS solo puede generarse localmente con una ROM base compatible aportada por el usuario y un SHA-256 confirmado; no se subirá ninguna ROM.
