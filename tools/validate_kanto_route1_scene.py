@@ -61,6 +61,20 @@ def validate(data):
         errors.append("trainer battle must reference a declared character")
     if not isinstance(battle, dict) or battle.get("party_status") != "pending_catalog":
         errors.append("trainer party must remain pending catalog validation")
+    additional = data.get("additional_trainer_battles", [])
+    if not isinstance(additional, list):
+        errors.append("additional_trainer_battles must be a list")
+        additional = []
+    all_battles = ([battle] if isinstance(battle, dict) else []) + additional
+    trainer_ids = {x.get("id") for x in characters if isinstance(x, dict) and x.get("role") == "trainer"}
+    opponents = [x.get("opponent") for x in all_battles if isinstance(x, dict)]
+    if len(trainer_ids) < 2:
+        errors.append("short Route 1 must contain two trainers in separate sectors")
+    if set(opponents) != trainer_ids or len(opponents) != len(set(opponents)):
+        errors.append("each route trainer must have exactly one distinct battle record")
+    for extra in additional:
+        if not isinstance(extra, dict) or extra.get("party_status") != "pending_catalog":
+            errors.append("additional trainer parties must remain pending catalog validation")
     requirements = data.get("map_requirements")
     if not isinstance(requirements, dict) or requirements.get("map_key") != "kanto_route_1":
         errors.append("map requirements must target kanto_route_1")
