@@ -9,6 +9,7 @@ def valid_entry():
         "dex_id": 1,
         "species_key": "sample_species",
         "name_es": "Especie de prueba",
+        "description_es": "Descripción suficientemente larga para validar la ficha.",
         "generation": 1,
         "types": ["grass", "poison"],
         "base_stats": {
@@ -35,6 +36,16 @@ class SpeciesCatalogTests(unittest.TestCase):
         second = valid_entry()
         second["dex_id"] = 2
         self.assertTrue(validate_catalog({"schema_version": 1, "species": [valid_entry(), second]}))
+
+    def test_missing_spanish_description_is_rejected(self):
+        entry = valid_entry()
+        del entry["description_es"]
+        self.assertTrue(validate_catalog({"schema_version": 1, "species": [entry]}))
+
+    def test_short_spanish_description_is_rejected(self):
+        entry = valid_entry()
+        entry["description_es"] = "Corta"
+        self.assertTrue(validate_catalog({"schema_version": 1, "species": [entry]}))
 
     def test_invalid_type_is_rejected(self):
         entry = valid_entry()
