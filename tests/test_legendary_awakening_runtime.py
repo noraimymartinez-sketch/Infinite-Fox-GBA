@@ -26,3 +26,10 @@ class LegendaryAwakeningRuntimeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_ability_effects_have_reference_behavior(self):
+        from tools.legendary_awakening_runtime import apply_awakening_ability
+        state = apply_awakening_ability({}, "dusk_reaper", damage_dealt=80)
+        self.assertEqual(state["healing_from_damage"], 10)
+        state = apply_awakening_ability({}, "solar_lance", weather="sun")
+        self.assertEqual(state["sunlight_damage_multiplier"], 1.2)
