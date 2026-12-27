@@ -19,3 +19,12 @@ Este archivo diferencia lo que está realmente guardado en el repositorio de lo 
 ## Criterio para declarar una función implementada
 
 Una función solo se marcará como implementada cuando exista código dentro del motor, compile en el objetivo seleccionado y tenga pruebas funcionales o evidencia reproducible. Los esquemas, documentos y prototipos no cuentan como integración en la ROM.
+
+
+## Última corrección de compilación híbrida (2026-12-27)
+
+La compilación experimental anterior llegó al enlazador y falló por símbolos `*_MapScripts` no definidos en mapas FRLG. El motivo localizado fue que `data/event_scripts.s` mantiene el bloque de scripts FRLG detrás de `.if IS_FRLG`, que no se activa al compilar el ejecutable Emerald híbrido.
+
+Se añadieron `tools/prepare_hybrid_script_includes.py` y `tests/test_hybrid_script_includes.py`. El parche externo y guardado define `HYBRID=1` en `ASFLAGS` para `MAP_VERSION=hybrid` y activa la lista de scripts FRLG. El workflow experimental ahora aplica esta corrección antes del enlace.
+
+Validación del repositorio: 91 pruebas automatizadas superadas en ejecución `52052164470`. La nueva compilación híbrida `52052171214` está en curso; todavía no se ha confirmado su resultado. La corrección puede revelar incompatibilidades posteriores y no equivale a una ROM jugable.
