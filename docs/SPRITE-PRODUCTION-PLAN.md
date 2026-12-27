@@ -1,0 +1,40 @@
+# Producción de sprites — Infinite Regions
+
+## Estado real
+
+El paquete de CI genera 80 conjuntos conceptuales: 50 formas regionales/convergentes y 30 Mega formas originales. Cada conjunto tiene PNG frontal y trasero de 64×64, indexado a 16 entradas con índice 0 transparente, y una paleta RGB555 de 16 colores.
+
+Estos PNG siguen siendo bocetos geométricos genéricos. No deben instalarse como sprites finales ni confundirse con ilustraciones fieles a cada especie. No contienen animaciones de batalla y todavía no están enlazados al motor.
+
+## Qué añade el flujo de revisión
+
+1. Genera PNG y paletas desde el inventario visual.
+2. Construye una lámina frontal/trasera para revisar todos los diseños juntos.
+3. Produce `sprite-art-review.json` con ficha por activo: especie, forma, región, tipos, rutas, límites de silueta, colores usados y métricas de píxeles opacos.
+4. Produce `SPRITE-ART-REVIEW.md` con guías de silueta y dirección artística para cada entrada.
+5. Valida que los 80 registros coincidan exactamente con los 160 PNG y 80 paletas; detecta archivos faltantes, sobrantes, duplicados de clave, errores de transparencia y fichas incompletas.
+
+## Criterios de aprobación artística
+
+Cada sprite definitivo debe pasar revisión humana para:
+
+- Reconocimiento inmediato de la especie y rasgos anatómicos propios.
+- Diferencia visible respecto a la forma base sin perder su identidad.
+- Coherencia entre frontal y trasero: volumen, extremidades, marcas y accesorios.
+- Lectura de la silueta a tamaño real de batalla.
+- Paleta limitada y consistente; índice 0 reservado a transparencia.
+- Contorno limpio, sin píxeles sueltos ni recortes en los bordes.
+- Pruebas en fondo de batalla claro y oscuro.
+
+## Animaciones y recursos aún pendientes
+
+- Animaciones de entrada, reposo, ataque, daño, derrota y retorno.
+- Fotogramas y anclajes específicos por especie; no basta con desplazar el PNG.
+- Sprites de entrenadores, protagonistas, NPC y criaturas del mapa.
+- Iconos de equipo, objetos, estados, Mega Evolución y efectos de combate.
+- Conversión a los formatos exactos del motor fijado y asociación con sus tablas.
+- Pruebas de compilación y visualización en emulador.
+
+## Artefactos
+
+El workflow publica el paquete de conceptos, la lámina y las fichas como artefacto de GitHub Actions. Un resultado verde certifica las comprobaciones automáticas del paquete conceptual, no la calidad artística final ni su integración en una ROM.
