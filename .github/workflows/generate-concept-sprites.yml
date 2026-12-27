@@ -29,6 +29,10 @@ on:
       - "tools/build_form_integration_readiness.py"
       - "tests/test_form_integration_readiness.py"
       - "docs/FORM-INTEGRATION-READINESS.md"
+      - "data/project/upstream-species-symbol-map.json"
+      - "tools/validate_upstream_species_symbol_map.py"
+      - "tests/test_upstream_species_symbol_map.py"
+      - "docs/UPSTREAM-SPECIES-RESOLUTION.md"
       - ".github/workflows/generate-concept-sprites.yml"
   workflow_dispatch:
 
@@ -79,6 +83,10 @@ jobs:
         run: python tools/build_form_integration_readiness.py --output build/form-integration-readiness
       - name: Test form integration readiness audit
         run: python -m unittest discover -s tests -p 'test_form_integration_readiness.py' -v
+      - name: Validate upstream species symbol map
+        run: python tools/validate_upstream_species_symbol_map.py
+      - name: Test upstream species symbol map
+        run: python -m unittest discover -s tests -p 'test_upstream_species_symbol_map.py' -v
       - name: Upload generated sprite pack
         uses: actions/upload-artifact@v4
         with:
@@ -123,5 +131,13 @@ jobs:
         with:
           name: infinite-regions-form-integration-readiness
           path: build/form-integration-readiness/
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload upstream species resolution map
+        uses: actions/upload-artifact@v4
+        with:
+          name: infinite-regions-upstream-species-resolution
+          path: data/project/upstream-species-symbol-map.json
           if-no-files-found: error
           retention-days: 30
