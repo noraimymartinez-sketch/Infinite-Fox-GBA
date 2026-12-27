@@ -1001,7 +1001,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_sandslash_ir2/palette.pal",
       "animation_set_key": "anim_mega_sandslash_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "burrow_guard",
+      "mega_stone": "KANTONITE"
     },
     {
       "asset_key": "sprite_mega_golduck_ir2",
@@ -1025,7 +1027,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_golduck_ir2/palette.pal",
       "animation_set_key": "anim_mega_golduck_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "tidal_focus",
+      "mega_stone": "GOLDUCKITE"
     },
     {
       "asset_key": "sprite_mega_arcanine_ir2",
@@ -1049,7 +1053,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_arcanine_ir2/palette.pal",
       "animation_set_key": "anim_mega_arcanine_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "guardian_flame",
+      "mega_stone": "ARCANINITE"
     },
     {
       "asset_key": "sprite_mega_slowking_ir2",
@@ -1073,7 +1079,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_slowking_ir2/palette.pal",
       "animation_set_key": "anim_mega_slowking_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "royal_insight",
+      "mega_stone": "SLOWKINGITE"
     },
     {
       "asset_key": "sprite_mega_xatu_ir2",
@@ -1097,7 +1105,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_xatu_ir2/palette.pal",
       "animation_set_key": "anim_mega_xatu_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "future_sight",
+      "mega_stone": "XATUITE"
     },
     {
       "asset_key": "sprite_mega_jumpluff_ir2",
@@ -1121,7 +1131,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_jumpluff_ir2/palette.pal",
       "animation_set_key": "anim_mega_jumpluff_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "wind_courier",
+      "mega_stone": "JUMPLUFFITE"
     },
     {
       "asset_key": "sprite_mega_mightyena_ir2",
@@ -1145,7 +1157,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_mightyena_ir2/palette.pal",
       "animation_set_key": "anim_mega_mightyena_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "pack_tactics",
+      "mega_stone": "MIGHTYENITE"
     },
     {
       "asset_key": "sprite_mega_ludicolo_ir2",
@@ -1169,7 +1183,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_ludicolo_ir2/palette.pal",
       "animation_set_key": "anim_mega_ludicolo_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "rain_carnival",
+      "mega_stone": "LUDICOLOITE"
     },
     {
       "asset_key": "sprite_mega_shiftry_ir2",
@@ -1193,7 +1209,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_shiftry_ir2/palette.pal",
       "animation_set_key": "anim_mega_shiftry_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "gale_reaper",
+      "mega_stone": "SHIFTRITE"
     },
     {
       "asset_key": "sprite_mega_torkoal_ir2",
@@ -1217,7 +1235,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_torkoal_ir2/palette.pal",
       "animation_set_key": "anim_mega_torkoal_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "caldera_core",
+      "mega_stone": "TORKOALITE"
     },
     {
       "asset_key": "sprite_mega_luxray_ir2",
@@ -1241,7 +1261,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_luxray_ir2/palette.pal",
       "animation_set_key": "anim_mega_luxray_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "prism_gaze",
+      "mega_stone": "LUXRAYITE"
     },
     {
       "asset_key": "sprite_mega_roserade_ir2",
@@ -1265,7 +1287,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_roserade_ir2/palette.pal",
       "animation_set_key": "anim_mega_roserade_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "thorn_ballet",
+      "mega_stone": "ROSERADITE"
     },
     {
       "asset_key": "sprite_mega_floatzel_ir2",
@@ -1289,7 +1313,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_floatzel_ir2/palette.pal",
       "animation_set_key": "anim_mega_floatzel_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "rapid_current",
+      "mega_stone": "FLOATZELITE"
     },
     {
       "asset_key": "sprite_mega_mismagius_ir2",
@@ -1313,7 +1339,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_mismagius_ir2/palette.pal",
       "animation_set_key": "anim_mega_mismagius_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "witchlight",
+      "mega_stone": "MISMAGITE"
     },
     {
       "asset_key": "sprite_mega_krookodile_ir2",
@@ -1337,7 +1365,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_krookodile_ir2/palette.pal",
       "animation_set_key": "anim_mega_krookodile_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "dune_tyrant",
+      "mega_stone": "KROOKODILITE"
     },
     {
       "asset_key": "sprite_mega_zoroark_ir2",
@@ -1361,7 +1391,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_zoroark_ir2/palette.pal",
       "animation_set_key": "anim_mega_zoroark_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "mirage_engine",
+      "mega_stone": "ZOROARKITE"
     },
     {
       "asset_key": "sprite_mega_haxorus_ir2",
@@ -1385,7 +1417,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_haxorus_ir2/palette.pal",
       "animation_set_key": "anim_mega_haxorus_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "adamant_edge",
+      "mega_stone": "HAXORITE"
     },
     {
       "asset_key": "sprite_mega_golurk_ir2",
@@ -1409,7 +1443,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_golurk_ir2/palette.pal",
       "animation_set_key": "anim_mega_golurk_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "ancient_reactor",
+      "mega_stone": "GOLURKITE"
     },
     {
       "asset_key": "sprite_mega_talonflame_ir2",
@@ -1433,7 +1469,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_talonflame_ir2/palette.pal",
       "animation_set_key": "anim_mega_talonflame_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "thermal_draft",
+      "mega_stone": "TALONFLAMITE"
     },
     {
       "asset_key": "sprite_mega_aegislash_ir2",
@@ -1457,7 +1495,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_aegislash_ir2/palette.pal",
       "animation_set_key": "anim_mega_aegislash_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "royal_bastion",
+      "mega_stone": "AEGISLASHITE"
     },
     {
       "asset_key": "sprite_mega_goodra_ir2",
@@ -1481,7 +1521,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_goodra_ir2/palette.pal",
       "animation_set_key": "anim_mega_goodra_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "mucous_bulwark",
+      "mega_stone": "GOODRAITE"
     },
     {
       "asset_key": "sprite_mega_pangoro_ir2",
@@ -1505,7 +1547,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_pangoro_ir2/palette.pal",
       "animation_set_key": "anim_mega_pangoro_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "iron_resolve",
+      "mega_stone": "PANGORITE"
     },
     {
       "asset_key": "sprite_mega_decidueye_ir2",
@@ -1529,7 +1573,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_decidueye_ir2/palette.pal",
       "animation_set_key": "anim_mega_decidueye_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "spectral_archer",
+      "mega_stone": "DECIDUYEITE"
     },
     {
       "asset_key": "sprite_mega_vikavolt_ir2",
@@ -1553,7 +1599,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_vikavolt_ir2/palette.pal",
       "animation_set_key": "anim_mega_vikavolt_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "capacitor_wing",
+      "mega_stone": "VIKAVOLITE"
     },
     {
       "asset_key": "sprite_mega_mimikyu_ir2",
@@ -1577,7 +1625,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_mimikyu_ir2/palette.pal",
       "animation_set_key": "anim_mega_mimikyu_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "shattered_veil",
+      "mega_stone": "MIMIKYITE"
     },
     {
       "asset_key": "sprite_mega_tsareena_ir2",
@@ -1601,7 +1651,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_tsareena_ir2/palette.pal",
       "animation_set_key": "anim_mega_tsareena_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "royal_heel",
+      "mega_stone": "TSAREENITE"
     },
     {
       "asset_key": "sprite_mega_mudsdale_ir2",
@@ -1625,7 +1677,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_mudsdale_ir2/palette.pal",
       "animation_set_key": "anim_mega_mudsdale_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "iron_hoof",
+      "mega_stone": "MUDSDALEITE"
     },
     {
       "asset_key": "sprite_mega_cacturne_ir2",
@@ -1649,7 +1703,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_cacturne_ir2/palette.pal",
       "animation_set_key": "anim_mega_cacturne_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "night_harvest",
+      "mega_stone": "CACTURNITE"
     },
     {
       "asset_key": "sprite_mega_walrein_ir2",
@@ -1673,7 +1729,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_walrein_ir2/palette.pal",
       "animation_set_key": "anim_mega_walrein_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "glacial_armor",
+      "mega_stone": "WALREINITE"
     },
     {
       "asset_key": "sprite_mega_braviary_ir2",
@@ -1697,7 +1755,9 @@
       },
       "palette_path": "graphics/pokemon/mega/mega_braviary_ir2/palette.pal",
       "animation_set_key": "anim_mega_braviary_ir2",
-      "production_status": "not_created"
+      "production_status": "not_created",
+      "ability_id": "liberty_heart",
+      "mega_stone": "BRAVIARITE"
     }
   ],
   "animation_contract": {
