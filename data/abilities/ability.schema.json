@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pokémon Infinite Regions ability catalog",
+  "type": "object",
+  "required": ["schema_version", "abilities"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "abilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ability_id", "name_es", "description_es", "effect_key"],
+        "properties": {
+          "ability_id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+          "name_es": {"type": "string", "minLength": 1},
+          "description_es": {"type": "string", "minLength": 1},
+          "effect_key": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+          "generation": {"type": "integer", "minimum": 1, "maximum": 9}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
