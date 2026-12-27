@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "status": "design_draft_not_engine_implementation",
+  "region": "kanto",
+  "design_notes_es": [
+    "Este archivo define el orden de progresión previsto; no crea mapas, scripts ni eventos dentro de la ROM.",
+    "Los identificadores de mapas se dejan pendientes hasta confirmar los nombres y constantes reales del objetivo Emerald híbrido.",
+    "Cada puerta de historia debe comprobarse mediante eventos del motor y pruebas de partida, no solo mediante este archivo."
+  ],
+  "start": {
+    "id": "kanto_start",
+    "location": "Pueblo Paleta",
+    "requirements": [],
+    "unlocks": ["Ciudad Verde", "Ruta 1"]
+  },
+  "gyms": [
+    {
+      "order": 1,
+      "id": "kanto_gym_01",
+      "city": "Ciudad Plateada",
+      "leader": "Brock",
+      "type": "Roca",
+      "badge": "Medalla Roca",
+      "prerequisites": ["kanto_start"],
+      "story_gate": "Abrir el acceso hacia el este después de obtener la primera medalla."
+    },
+    {
+      "order": 2,
+      "id": "kanto_gym_02",
+      "city": "Ciudad Celeste",
+      "leader": "Misty",
+      "type": "Agua",
+      "badge": "Medalla Cascada",
+      "prerequisites": ["kanto_gym_01"],
+      "story_gate": "Permitir el avance hacia la Ruta 5 y el área de Ciudad Carmín."
+    },
+    {
+      "order": 3,
+      "id": "kanto_gym_03",
+      "city": "Ciudad Carmín",
+      "leader": "Lt. Surge",
+      "type": "Eléctrico",
+      "badge": "Medalla Trueno",
+      "prerequisites": ["kanto_gym_02"],
+      "story_gate": "Habilitar el acceso a los siguientes sectores de Kanto."
+    },
+    {
+      "order": 4,
+      "id": "kanto_gym_04",
+      "city": "Ciudad Azulona",
+      "leader": "Erika",
+      "type": "Planta",
+      "badge": "Medalla Arcoíris",
+      "prerequisites": ["kanto_gym_03"],
+      "story_gate": "Completar el evento del Centro Comercial y el acceso narrativo al gimnasio."
+    },
+    {
+      "order": 5,
+      "id": "kanto_gym_05",
+      "city": "Ciudad Fucsia",
+      "leader": "Koga",
+      "type": "Veneno",
+      "badge": "Medalla Alma",
+      "prerequisites": ["kanto_gym_04"],
+      "story_gate": "Completar el acceso a la Zona Safari o su sustituto original antes del desafío."
+    },
+    {
+      "order": 6,
+      "id": "kanto_gym_06",
+      "city": "Ciudad Azafrán",
+      "leader": "Sabrina",
+      "type": "Psíquico",
+      "badge": "Medalla Pantano",
+      "prerequisites": ["kanto_gym_05"],
+      "story_gate": "Resolver el conflicto narrativo de la ciudad y abrir el gimnasio."
+    },
+    {
+      "order": 7,
+      "id": "kanto_gym_07",
+      "city": "Isla Canela",
+      "leader": "Blaine",
+      "type": "Fuego",
+      "badge": "Medalla Volcán",
+      "prerequisites": ["kanto_gym_06"],
+      "story_gate": "Abrir el acceso a la isla y completar el evento de la Mansión Pokémon."
+    },
+    {
+      "order": 8,
+      "id": "kanto_gym_08",
+      "city": "Ciudad Verde",
+      "leader": "Giovanni",
+      "type": "Tierra",
+      "badge": "Medalla Tierra",
+      "prerequisites": ["kanto_gym_07"],
+      "story_gate": "Abrir el gimnasio final después de resolver el arco principal del Team Rocket."
+    }
+  ],
+  "league": {
+    "id": "kanto_league",
+    "location": "Meseta Añil",
+    "prerequisites": ["kanto_gym_01", "kanto_gym_02", "kanto_gym_03", "kanto_gym_04", "kanto_gym_05", "kanto_gym_06", "kanto_gym_07", "kanto_gym_08"],
+    "completion_unlocks": ["johto_postgame", "hoenn_postgame"]
+  },
+  "postgame": [
+    {
+      "id": "johto_postgame",
+      "region": "johto",
+      "status": "route_design_pending",
+      "entry_requirement": "kanto_league"
+    },
+    {
+      "id": "hoenn_postgame",
+      "region": "hoenn",
+      "status": "route_design_pending",
+      "entry_requirement": "kanto_league"
+    }
+  ],
+  "implementation_checklist": [
+    "Mapear cada localidad a un mapa real del upstream o a un mapa nuevo autorizado.",
+    "Definir las conexiones físicas, puertas, barcos y puntos de viaje.",
+    "Asignar flags y variables únicas después de auditar los rangos del motor.",
+    "Implementar los ocho eventos de medalla y sus bloqueos.",
+    "Verificar que las ocho medallas habilitan la Liga y que la Liga habilita ambas regiones postgame.",
+    "Probar guardado, reinicio y viaje de ida y vuelta en emulador."
+  ]
+}
