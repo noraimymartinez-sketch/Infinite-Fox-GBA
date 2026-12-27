@@ -52,5 +52,7 @@ jobs:
         run: python tools/validate_regions_data.py
       - name: Validate cross-catalog references
         run: python tools/validate_catalog_links.py
+      - name: Check base ROM verifier CLI
+        run: python tools/verify_base_rom.py --help
       - name: Run automated tests
         run: python -m unittest discover -s tests -v
