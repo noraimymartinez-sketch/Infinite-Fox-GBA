@@ -40,10 +40,10 @@ jobs:
         env:
           UPSTREAM_COMMIT: 2821e2c716f1052d1b58e3e8180cd43a30b8b103
         run: |
-          git clone https://github.com/rh-hideout/pokeemerald-expansion.git upstream
+          git clone --branch master --single-branch https://github.com/rh-hideout/pokeemerald-expansion.git upstream
           ACTUAL="$(git -C upstream rev-parse HEAD)"
           test "$ACTUAL" = "$UPSTREAM_COMMIT"
-          printf '%s\\n' "$UPSTREAM_COMMIT" > upstream/.infinite-regions-upstream-commit
+          printf '%s\n' "$UPSTREAM_COMMIT" > upstream/.infinite-regions-upstream-commit
           while IFS= read -r patch; do
             [[ -z "$patch" || "$patch" == \\#* ]] && continue
             echo "Checking beta patch: $patch"
