@@ -37,10 +37,11 @@
       "kind": "unlock",
       "required": true,
       "unlocks": [
+        "sevii_islands",
         "johto",
         "hoenn"
       ],
-      "description_es": "Desbloqueo del contenido posterior y acceso a las regiones adicionales."
+      "description_es": "Tras la Liga de Kanto se abre el postgame: el archipiélago de las Islas Sete y las campañas regionales de Johto y Hoenn."
     },
     {
       "id": "johto_postgame",
@@ -55,6 +56,88 @@
       "kind": "postgame",
       "required": false,
       "description_es": "Aventura posterior en Hoenn; se ha definido una ruta de ocho gimnasios y una Liga basada en Esmeralda en un documento de diseño validado automáticamente. Falta implementar mapas y eventos en el motor."
+    },
+    {
+      "id": "sevii_islands_postgame",
+      "region": "sevii_islands",
+      "kind": "postgame",
+      "required": false,
+      "description_es": "Expedición opcional por las siete islas, con el arco de los últimos restos del Team Rocket y misiones propias."
+    },
+    {
+      "id": "johto_hoenn_convergence",
+      "region": "kanto",
+      "kind": "unlock",
+      "required": false,
+      "unlocks": [
+        "sinnoh"
+      ],
+      "description_es": "Al completar las campañas principales de Johto y Hoenn se abre la expedición a Sinnoh."
+    },
+    {
+      "id": "sinnoh_postgame",
+      "region": "sinnoh",
+      "kind": "postgame",
+      "required": false,
+      "description_es": "Campaña regional posterior con ocho gimnasios, Liga, investigación del trío de los lagos y arco del equilibrio espacio-temporal."
+    },
+    {
+      "id": "sinnoh_to_unova",
+      "region": "sinnoh",
+      "kind": "unlock",
+      "required": false,
+      "unlocks": [
+        "unova"
+      ],
+      "description_es": "La Liga de Sinnoh habilita el viaje a Teselia y la investigación de sus leyendas."
+    },
+    {
+      "id": "unova_postgame",
+      "region": "unova",
+      "kind": "postgame",
+      "required": false,
+      "description_es": "Campaña de Teselia con ocho gimnasios, Liga y conflicto original alrededor de ideales, verdad y dragones legendarios."
+    },
+    {
+      "id": "unova_to_kalos",
+      "region": "unova",
+      "kind": "unlock",
+      "required": false,
+      "unlocks": [
+        "kalos"
+      ],
+      "description_es": "La Liga de Teselia abre la expedición a Kalos y sus investigaciones sobre megaevolución."
+    },
+    {
+      "id": "kalos_postgame",
+      "region": "kalos",
+      "kind": "postgame",
+      "required": false,
+      "description_es": "Campaña de Kalos con ocho gimnasios, Liga, misterios de los megalitos y misiones de megaevolución."
+    },
+    {
+      "id": "kalos_to_alola",
+      "region": "kalos",
+      "kind": "unlock",
+      "required": false,
+      "unlocks": [
+        "alola"
+      ],
+      "description_es": "La Liga de Kalos permite viajar a Alola y participar en sus desafíos insulares."
+    },
+    {
+      "id": "alola_postgame",
+      "region": "alola",
+      "kind": "postgame",
+      "required": false,
+      "description_es": "Campaña de Alola con cuatro grandes pruebas insulares, Kahunas, Gran Prueba final, investigación de Ultraumbrales y torneo de campeones."
+    },
+    {
+      "id": "eight_region_champions_circuit",
+      "region": "alola",
+      "kind": "finale",
+      "required": false,
+      "description_es": "Desafío final opcional que reúne a campeones, rivales y especialistas de las ocho regiones."
     }
   ],
   "implementation_gates": [
