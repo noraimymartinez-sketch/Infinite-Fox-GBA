@@ -44,3 +44,26 @@ Este documento es una decisión de arquitectura y una lista de puertas de implem
 ## Criterio de aceptación
 
 El prototipo solo se considerará integrado cuando el código del motor compile y las pruebas de guardado/carga demuestren que los estados de Kanto y Emerald permanecen independientes. Este documento, por sí solo, no crea mapas ni una ROM jugable.
+
+## Auditoría adicional del sistema de guardado upstream
+
+Referencia consultada: `include/global.h`, `include/save.h`, `src/save.c` y `src/load_save.c` en el commit upstream fijado `2821e2c716f1052d1b58e3b8180cd43a30b8b103`.
+
+Hallazgos del diseño de guardado:
+
+- `SaveBlock3` se almacena mediante fragmentos de 116 bytes por sector de guardado; el máximo estructural documentado es 1.624 bytes (14 fragmentos).
+- `src/save.c` contiene una aserción de compilación que exige que `sizeof(struct SaveBlock3)` no supere ese máximo.
+- El mismo código copia fragmentos de SaveBlock3 a cada sector al guardar y los restaura al cargar. Por tanto, ampliar SaveBlock3 cambia el formato persistente que usa la compilación y debe evaluarse con la configuración exacta.
+- `SaveBlock3` ya contiene campos condicionales según opciones de compilación. El espacio libre real no se puede deducir del máximo teórico; hay que medir `sizeof(struct SaveBlock3)` en el build de configuración elegido y comprobar las opciones habilitadas.
+- No se debe reservar ni escribir un offset fijo dentro del bloque a ciegas. El estado Kanto debe añadirse como campo tipado, inicializarse explícitamente y mantenerse dentro de la aserción de tamaño.
+
+### Puertas nuevas para elegir almacenamiento
+
+- [ ] Medir el tamaño real de SaveBlock3 en la configuración final y registrar el margen restante.
+- [ ] Confirmar que el campo nuevo no desplaza datos incompatibles ni excede los 116 bytes por sector agregado.
+- [ ] Implementar inicialización/migración versionada para partidas nuevas y existentes.
+- [ ] Probar guardado normal, carga, guardado alterno y recuperación de una copia previa.
+- [ ] Probar que el progreso Emerald y el resto de SaveBlock3 no cambian al escribir estado Kanto.
+- [ ] Verificar la compilación con todas las opciones de SaveBlock3 activas que vaya a usar el proyecto.
+
+Esta auditoría reduce la incertidumbre sobre dónde persiste SaveBlock3, pero no demuestra que exista espacio libre suficiente ni que el estado Kanto esté integrado. No se ha modificado el formato de guardado del motor.
