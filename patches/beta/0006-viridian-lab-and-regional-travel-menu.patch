@@ -1,0 +1,379 @@
+diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
+--- a/data/maps/map_groups.json
++++ b/data/maps/map_groups.json
+@@ -1163,6 +1163,8 @@
+   "gMapGroup_InfiniteRegionsKanto": [
+     "PalletTown_InfiniteRegions",
+-    "Route1_InfiniteRegions"
++    "Route1_InfiniteRegions",
++    "ViridianCity_InfiniteRegions",
++    "PalletTown_Lab_InfiniteRegions"
+   ]
+ }
+diff --git a/data/event_scripts.s b/data/event_scripts.s
+--- a/data/event_scripts.s
++++ b/data/event_scripts.s
+@@ -1745,2 +1745,4 @@
+ 	.include "data/maps/PalletTown_InfiniteRegions/scripts.inc"
+ 	.include "data/maps/Route1_InfiniteRegions/scripts.inc"
++	.include "data/maps/ViridianCity_InfiniteRegions/scripts.inc"
++	.include "data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc"
+diff --git a/data/specials.inc b/data/specials.inc
+--- a/data/specials.inc
++++ b/data/specials.inc
+@@ -999,1 +999,2 @@
+ 	def_special CheckAddCoins
++	def_special Special_InfiniteRegionsTravel, waitstate=1
+diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
+--- a/src/infinite_regions/region_state.c
++++ b/src/infinite_regions/region_state.c
+@@ -1,5 +1,6 @@
+ #include "global.h"
+ #include "infinite_regions/region_state.h"
+ #include "overworld.h"
++#include "script.h"
+ 
+ #define INFINITE_REGIONS_SAVE_MAGIC 0x4952
+@@ -109,3 +110,20 @@
+     return (gSaveBlock3Ptr->infiniteRegionsEventFlags[region] & (1 << flag)) != 0;
+ }
++
++// Script special used by regional travel guides. VAR_0x8004 contains the
++// destination region. Kanto is the only available destination in this beta.
++void Special_InfiniteRegionsTravel(void)
++{
++    u8 region = gSpecialVar_0x8004;
++    s8 mapGroup;
++    s8 mapNum;
++
++    if (region != INFINITE_REGIONS_REGION_KANTO)
++        return;
++
++    mapGroup = MAP_GROUP(MAP_INFINITE_REGIONS_PALLET_TOWN);
++    mapNum = MAP_NUM(MAP_INFINITE_REGIONS_PALLET_TOWN);
++    if (InfiniteRegions_PrepareTravel(region, mapGroup, mapNum, WARP_ID_NONE))
++        WarpIntoMap();
++}
+diff --git a/data/maps/PalletTown_InfiniteRegions/map.json b/data/maps/PalletTown_InfiniteRegions/map.json
+--- a/data/maps/PalletTown_InfiniteRegions/map.json
++++ b/data/maps/PalletTown_InfiniteRegions/map.json
+@@ -57,7 +57,16 @@
+-  "warp_events": [],
++  "warp_events": [
++    {
++      "x": 7,
++      "y": 16,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB",
++      "dest_warp_id": "0"
++    }
++  ],
+   "coord_events": [],
+diff --git a/data/maps/Route1_InfiniteRegions/map.json b/data/maps/Route1_InfiniteRegions/map.json
+--- a/data/maps/Route1_InfiniteRegions/map.json
++++ b/data/maps/Route1_InfiniteRegions/map.json
+@@ -18,7 +18,12 @@
+   "connections": [
+     {
+       "map": "MAP_INFINITE_REGIONS_PALLET_TOWN",
+       "offset": 0,
+       "direction": "down"
++    },
++    {
++      "map": "MAP_INFINITE_REGIONS_VIRIDIAN_CITY",
++      "offset": 0,
++      "direction": "up"
+     }
+   ],
+diff --git a/data/maps/PalletTown_InfiniteRegions/scripts.inc b/data/maps/PalletTown_InfiniteRegions/scripts.inc
+--- a/data/maps/PalletTown_InfiniteRegions/scripts.inc
++++ b/data/maps/PalletTown_InfiniteRegions/scripts.inc
+@@ -10,8 +10,21 @@
+ PalletTown_InfiniteRegions_EventScript_RegionGuide::
+-	msgbox PalletTown_InfiniteRegions_Text_RegionGuide, MSGBOX_NPC
+-	end
++	lock
++	faceplayer
++	msgbox PalletTown_InfiniteRegions_Text_RegionGuide, MSGBOX_DEFAULT
++	msgbox PalletTown_InfiniteRegions_Text_TravelPrompt, MSGBOX_YESNO
++	goto_if_eq VAR_RESULT, YES, PalletTown_InfiniteRegions_EventScript_TravelToKanto
++	release
++	end
++
++PalletTown_InfiniteRegions_EventScript_TravelToKanto::
++	setvar VAR_0x8004, 0
++	special Special_InfiniteRegionsTravel
++	waitstate
++	end
+@@ -27,6 +40,10 @@
+ PalletTown_InfiniteRegions_Text_RegionGuide:
+ 	.string "KANTO es la primera region de tu\n"
+ 	.string "viaje. Otras regiones se abriran\n"
+ 	.string "cuando avances en la aventura.$"
++
++PalletTown_InfiniteRegions_Text_TravelPrompt:
++	.string "Destino disponible: KANTO.\n"
++	.string "Las demas regiones estan bloqueadas.\p"
++	.string "Quieres viajar a KANTO?$"
+diff --git a/data/maps/ViridianCity_InfiniteRegions/map.json b/data/maps/ViridianCity_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/ViridianCity_InfiniteRegions/map.json
+@@ -0,0 +1,59 @@
++{
++  "id": "MAP_INFINITE_REGIONS_VIRIDIAN_CITY",
++  "name": "ViridianCity_InfiniteRegions",
++  "layout": "LAYOUT_OLDALE_TOWN",
++  "music": "MUS_OLDALE",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_VIRIDIAN_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_TOWN",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_ROUTE1",
++      "offset": 0,
++      "direction": "down"
++    }
++  ],
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_BOY_2",
++      "x": 8,
++      "y": 8,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "ViridianCity_InfiniteRegions_EventScript_TravelGuide",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [],
++  "coord_events": [],
++  "bg_events": [
++    {
++      "type": "sign",
++      "x": 10,
++      "y": 12,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "ViridianCity_InfiniteRegions_EventScript_Sign"
++    }
++  ]
++}
+diff --git a/data/maps/ViridianCity_InfiniteRegions/scripts.inc b/data/maps/ViridianCity_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/ViridianCity_InfiniteRegions/scripts.inc
+@@ -0,0 +1,28 @@
++ViridianCity_InfiniteRegions_MapScripts::
++	.byte 0
++
++ViridianCity_InfiniteRegions_EventScript_TravelGuide::
++	lock
++	faceplayer
++	msgbox ViridianCity_InfiniteRegions_Text_Guide, MSGBOX_DEFAULT
++	msgbox ViridianCity_InfiniteRegions_Text_TravelPrompt, MSGBOX_YESNO
++	goto_if_eq VAR_RESULT, YES, ViridianCity_InfiniteRegions_EventScript_TravelToKanto
++	release
++	end
++
++ViridianCity_InfiniteRegions_EventScript_TravelToKanto::
++	setvar VAR_0x8004, 0
++	special Special_InfiniteRegionsTravel
++	waitstate
++	end
++
++ViridianCity_InfiniteRegions_EventScript_Sign::
++	msgbox ViridianCity_InfiniteRegions_Text_Sign, MSGBOX_SIGN
++	end
++
++ViridianCity_InfiniteRegions_Text_Guide:
++	.string "VIRIDIAN es una de las primeras\n"
++	.string "paradas de tu viaje por KANTO.$"
++ViridianCity_InfiniteRegions_Text_TravelPrompt:
++	.string "Destino disponible: KANTO.\n"
++	.string "Otras regiones siguen bloqueadas.\p"
++	.string "Quieres viajar a KANTO?$"
++ViridianCity_InfiniteRegions_Text_Sign:
++	.string "CIUDAD VERDE\n"
++	.string "La naturaleza abraza la ciudad.$"
+diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/map.json b/data/maps/PalletTown_Lab_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PalletTown_Lab_InfiniteRegions/map.json
+@@ -0,0 +1,85 @@
++{
++  "id": "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB",
++  "name": "PalletTown_Lab_InfiniteRegions",
++  "layout": "LAYOUT_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB",
++  "music": "MUS_BIRCH_LAB",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_PALLET_TOWN",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_PROF_BIRCH",
++      "x": 6,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "PalletTown_Lab_InfiniteRegions_EventScript_ProfessorLirio",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
++      "x": 6,
++      "y": 8,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "PalletTown_Lab_InfiniteRegions_EventScript_Bulbasaur",
++      "flag": "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CHIKORITA"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
++      "x": 8,
++      "y": 8,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "PalletTown_Lab_InfiniteRegions_EventScript_Charmander",
++      "flag": "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CYNDAQUIL"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
++      "x": 10,
++      "y": 8,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 0,
++      "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "PalletTown_Lab_InfiniteRegions_EventScript_Squirtle",
++      "flag": "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_TOTODILE"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 6,
++      "y": 12,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_PALLET_TOWN",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 7,
++      "y": 12,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_PALLET_TOWN",
++      "dest_warp_id": "0"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
+@@ -0,0 +1,63 @@
++PalletTown_Lab_InfiniteRegions_MapScripts::
++	.byte 0
++
++PalletTown_Lab_InfiniteRegions_EventScript_ProfessorLirio::
++	lock
++	faceplayer
++	msgbox PalletTown_Lab_InfiniteRegions_Text_Professor, MSGBOX_NPC
++	release
++	end
++
++PalletTown_Lab_InfiniteRegions_EventScript_Bulbasaur::
++	lock
++	faceplayer
++	showmonpic SPECIES_BULBASAUR, 10, 3
++	msgbox PalletTown_Lab_InfiniteRegions_Text_Bulbasaur, MSGBOX_YESNO
++	goto_if_eq VAR_RESULT, NO, PalletTown_Lab_InfiniteRegions_EventScript_Cancel
++	givepokemon SPECIES_BULBASAUR, 5
++	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
++	end
++
++PalletTown_Lab_InfiniteRegions_EventScript_Charmander::
++	lock
++	faceplayer
++	showmonpic SPECIES_CHARMANDER, 10, 3
++	msgbox PalletTown_Lab_InfiniteRegions_Text_Charmander, MSGBOX_YESNO
++	goto_if_eq VAR_RESULT, NO, PalletTown_Lab_InfiniteRegions_EventScript_Cancel
++	givepokemon SPECIES_CHARMANDER, 5
++	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
++	end
++
++PalletTown_Lab_InfiniteRegions_EventScript_Squirtle::
++	lock
++	faceplayer
++	showmonpic SPECIES_SQUIRTLE, 10, 3
++	msgbox PalletTown_Lab_InfiniteRegions_Text_Squirtle, MSGBOX_YESNO
++	goto_if_eq VAR_RESULT, NO, PalletTown_Lab_InfiniteRegions_EventScript_Cancel
++	givepokemon SPECIES_SQUIRTLE, 5
++	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
++	end
++
++PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen::
++	setflag FLAG_SYS_POKEMON_GET
++	setflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CHIKORITA
++	setflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CYNDAQUIL
++	setflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_TOTODILE
++	hidemonpic
++	msgbox PalletTown_Lab_InfiniteRegions_Text_Received, MSGBOX_DEFAULT
++	releaseall
++	end
++
++PalletTown_Lab_InfiniteRegions_EventScript_Cancel::
++	showmonpic SPECIES_NONE, 0, 0
++	release
++	end
++
++PalletTown_Lab_InfiniteRegions_Text_Professor:
++	.string "Soy el PROFESOR LIRIO.\n"
++	.string "Elige uno de estos tres POKEMON\n"
++	.string "para comenzar tu aventura.$"
++PalletTown_Lab_InfiniteRegions_Text_Bulbasaur:
++	.string "BULBASAUR, el POKEMON semilla.\n"
++	.string "Quieres elegirlo?$"
++PalletTown_Lab_InfiniteRegions_Text_Charmander:
++	.string "CHARMANDER, el POKEMON lagartija.\n"
++	.string "Quieres elegirlo?$"
++PalletTown_Lab_InfiniteRegions_Text_Squirtle:
++	.string "SQUIRTLE, el POKEMON tortuguita.\n"
++	.string "Quieres elegirlo?$"
++PalletTown_Lab_InfiniteRegions_Text_Received:
++	.string "Has elegido a tu primer compañero.\n"
++	.string "Cuida de el en tu viaje por KANTO.$"
