@@ -6,6 +6,7 @@ Este archivo diferencia lo que está realmente guardado en el repositorio de lo 
 |---|---|---|
 | Configuración del proyecto | Implementada como datos | `data/project/project-config.json` |
 | Reglas EV | Prototipo Python independiente | `tools/ev_rules.py`; falta integrar con datos de Pokémon, guardado y combate |
+| Auditoría IV/EV del motor | Puntos de creación y estructura de datos inspeccionados en el upstream fijado | `docs/ENGINE-IV-EV-INTEGRATION-AUDIT.md`; se identificaron rutas adicionales que sobrescriben IV después de la creación; no hay parche de motor aplicado |
 | IV perfectos | Especificación | Falta implementar inicialización en todos los generadores |
 | Catálogos Pokémon/movimientos/habilidades/formas | Esquemas y catálogos vacíos | Poblar y validar con fuentes y permisos adecuados |
 | Regiones Kanto/Johto/Hoenn | Configuración y validador | Falta integrar progresión al motor |
