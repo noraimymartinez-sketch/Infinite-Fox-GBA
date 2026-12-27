@@ -35,6 +35,16 @@
         "form_id": "legendary_dracosmico",
         "held_item_id": "NUCLEO_DRACONICO",
         "exclusive_to_side_quest": true
+      },
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "accept_event": "accept_side_legendary_dracosmico",
+        "boss_start_event": "begin_side_legendary_dracosmico_boss_battle",
+        "awakening_event": "automatic_on_boss_intro",
+        "awakening_duration": "entire_boss_battle",
+        "reward_event": "complete_side_legendary_dracosmico",
+        "reward_once": true,
+        "capture_required": false
       }
     },
     {
@@ -62,6 +72,16 @@
         "form_id": "legendary_regigigas",
         "held_item_id": "RELIQUIA_COLOSO",
         "exclusive_to_side_quest": true
+      },
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "accept_event": "accept_side_legendary_regigigas",
+        "boss_start_event": "begin_side_legendary_regigigas_boss_battle",
+        "awakening_event": "automatic_on_boss_intro",
+        "awakening_duration": "entire_boss_battle",
+        "reward_event": "complete_side_legendary_regigigas",
+        "reward_once": true,
+        "capture_required": false
       }
     },
     {
@@ -89,6 +109,16 @@
         "form_id": "legendary_solgaleo",
         "held_item_id": "RELIQUIA_SOLAR",
         "exclusive_to_side_quest": true
+      },
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "accept_event": "accept_side_legendary_solgaleo",
+        "boss_start_event": "begin_side_legendary_solgaleo_boss_battle",
+        "awakening_event": "automatic_on_boss_intro",
+        "awakening_duration": "entire_boss_battle",
+        "reward_event": "complete_side_legendary_solgaleo",
+        "reward_once": true,
+        "capture_required": false
       }
     },
     {
@@ -116,6 +146,16 @@
         "form_id": "legendary_lunala",
         "held_item_id": "RELIQUIA_LUNAR",
         "exclusive_to_side_quest": true
+      },
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "accept_event": "accept_side_legendary_lunala",
+        "boss_start_event": "begin_side_legendary_lunala_boss_battle",
+        "awakening_event": "automatic_on_boss_intro",
+        "awakening_duration": "entire_boss_battle",
+        "reward_event": "complete_side_legendary_lunala",
+        "reward_once": true,
+        "capture_required": false
       }
     },
     {
@@ -143,6 +183,16 @@
         "form_id": "legendary_xerneas",
         "held_item_id": "RELIQUIA_VITAL",
         "exclusive_to_side_quest": true
+      },
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "accept_event": "accept_side_legendary_xerneas",
+        "boss_start_event": "begin_side_legendary_xerneas_boss_battle",
+        "awakening_event": "automatic_on_boss_intro",
+        "awakening_duration": "entire_boss_battle",
+        "reward_event": "complete_side_legendary_xerneas",
+        "reward_once": true,
+        "capture_required": false
       }
     },
     {
@@ -170,6 +220,16 @@
         "form_id": "legendary_yveltal",
         "held_item_id": "RELIQUIA_CREPUSCULAR",
         "exclusive_to_side_quest": true
+      },
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "accept_event": "accept_side_legendary_yveltal",
+        "boss_start_event": "begin_side_legendary_yveltal_boss_battle",
+        "awakening_event": "automatic_on_boss_intro",
+        "awakening_duration": "entire_boss_battle",
+        "reward_event": "complete_side_legendary_yveltal",
+        "reward_once": true,
+        "capture_required": false
       }
     },
     {
@@ -197,6 +257,16 @@
         "form_id": "legendary_cresselia",
         "held_item_id": "RELIQUIA_ONIRICA",
         "exclusive_to_side_quest": true
+      },
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "accept_event": "accept_side_legendary_cresselia",
+        "boss_start_event": "begin_side_legendary_cresselia_boss_battle",
+        "awakening_event": "automatic_on_boss_intro",
+        "awakening_duration": "entire_boss_battle",
+        "reward_event": "complete_side_legendary_cresselia",
+        "reward_once": true,
+        "capture_required": false
       }
     }
   ]
