@@ -28,7 +28,18 @@
       "location_name_es": "Islas Espuma",
       "quest_id": "side_legendary_articuno",
       "optional": true,
-      "reward_species": "pokemon_articuno"
+      "reward_species": "pokemon_articuno",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Islas Espuma",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_articuno",
+        "boss_start_event": "begin_side_legendary_articuno_boss_battle",
+        "reward_event": "complete_side_legendary_articuno",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "zapdos",
@@ -37,7 +48,18 @@
       "location_name_es": "Central de Energía",
       "quest_id": "side_legendary_zapdos",
       "optional": true,
-      "reward_species": "pokemon_zapdos"
+      "reward_species": "pokemon_zapdos",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Central de Energía",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_zapdos",
+        "boss_start_event": "begin_side_legendary_zapdos_boss_battle",
+        "reward_event": "complete_side_legendary_zapdos",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "moltres",
@@ -46,7 +68,18 @@
       "location_name_es": "Camino de la Victoria",
       "quest_id": "side_legendary_moltres",
       "optional": true,
-      "reward_species": "pokemon_moltres"
+      "reward_species": "pokemon_moltres",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Camino de la Victoria",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_moltres",
+        "boss_start_event": "begin_side_legendary_moltres_boss_battle",
+        "reward_event": "complete_side_legendary_moltres",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "mew",
@@ -55,7 +88,18 @@
       "location_name_es": "Selva Espejismo",
       "quest_id": "side_legendary_mew",
       "optional": true,
-      "reward_species": "pokemon_mew"
+      "reward_species": "pokemon_mew",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Selva Espejismo",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_mew",
+        "boss_start_event": "begin_side_legendary_mew_boss_battle",
+        "reward_event": "complete_side_legendary_mew",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "lugia",
@@ -64,7 +108,18 @@
       "location_name_es": "Islas Remolino",
       "quest_id": "side_legendary_lugia",
       "optional": true,
-      "reward_species": "pokemon_lugia"
+      "reward_species": "pokemon_lugia",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Islas Remolino",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_lugia",
+        "boss_start_event": "begin_side_legendary_lugia_boss_battle",
+        "reward_event": "complete_side_legendary_lugia",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "ho_oh",
@@ -73,7 +128,18 @@
       "location_name_es": "Torre Hojalata",
       "quest_id": "side_legendary_ho_oh",
       "optional": true,
-      "reward_species": "pokemon_ho_oh"
+      "reward_species": "pokemon_ho_oh",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Torre Hojalata",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_ho_oh",
+        "boss_start_event": "begin_side_legendary_ho_oh_boss_battle",
+        "reward_event": "complete_side_legendary_ho_oh",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "raikou",
@@ -82,7 +148,18 @@
       "location_name_es": "Llanuras del Trueno",
       "quest_id": "side_legendary_raikou",
       "optional": true,
-      "reward_species": "pokemon_raikou"
+      "reward_species": "pokemon_raikou",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Llanuras del Trueno",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_raikou",
+        "boss_start_event": "begin_side_legendary_raikou_boss_battle",
+        "reward_event": "complete_side_legendary_raikou",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "entei",
@@ -91,7 +168,18 @@
       "location_name_es": "Monte Ascuas",
       "quest_id": "side_legendary_entei",
       "optional": true,
-      "reward_species": "pokemon_entei"
+      "reward_species": "pokemon_entei",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Monte Ascuas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_entei",
+        "boss_start_event": "begin_side_legendary_entei_boss_battle",
+        "reward_event": "complete_side_legendary_entei",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "suicune",
@@ -100,7 +188,18 @@
       "location_name_es": "Torre Quemada y rutas lacustres",
       "quest_id": "side_legendary_suicune",
       "optional": true,
-      "reward_species": "pokemon_suicune"
+      "reward_species": "pokemon_suicune",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Torre Quemada y rutas lacustres",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_suicune",
+        "boss_start_event": "begin_side_legendary_suicune_boss_battle",
+        "reward_event": "complete_side_legendary_suicune",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "celebi",
@@ -109,7 +208,18 @@
       "location_name_es": "Bosque Encinar",
       "quest_id": "side_legendary_celebi",
       "optional": true,
-      "reward_species": "pokemon_celebi"
+      "reward_species": "pokemon_celebi",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Bosque Encinar",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_celebi",
+        "boss_start_event": "begin_side_legendary_celebi_boss_battle",
+        "reward_event": "complete_side_legendary_celebi",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "regirock",
@@ -118,7 +228,18 @@
       "location_name_es": "Ruinas del Desierto",
       "quest_id": "side_legendary_regirock",
       "optional": true,
-      "reward_species": "pokemon_regirock"
+      "reward_species": "pokemon_regirock",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Ruinas del Desierto",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_regirock",
+        "boss_start_event": "begin_side_legendary_regirock_boss_battle",
+        "reward_event": "complete_side_legendary_regirock",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "regice",
@@ -127,7 +248,18 @@
       "location_name_es": "Cueva Insular",
       "quest_id": "side_legendary_regice",
       "optional": true,
-      "reward_species": "pokemon_regice"
+      "reward_species": "pokemon_regice",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Cueva Insular",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_regice",
+        "boss_start_event": "begin_side_legendary_regice_boss_battle",
+        "reward_event": "complete_side_legendary_regice",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "registeel",
@@ -136,7 +268,18 @@
       "location_name_es": "Tumba Antigua",
       "quest_id": "side_legendary_registeel",
       "optional": true,
-      "reward_species": "pokemon_registeel"
+      "reward_species": "pokemon_registeel",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Tumba Antigua",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_registeel",
+        "boss_start_event": "begin_side_legendary_registeel_boss_battle",
+        "reward_event": "complete_side_legendary_registeel",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "latias",
@@ -145,7 +288,18 @@
       "location_name_es": "Isla del Sur",
       "quest_id": "side_legendary_latias",
       "optional": true,
-      "reward_species": "pokemon_latias"
+      "reward_species": "pokemon_latias",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Isla del Sur",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_latias",
+        "boss_start_event": "begin_side_legendary_latias_boss_battle",
+        "reward_event": "complete_side_legendary_latias",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "latios",
@@ -154,7 +308,18 @@
       "location_name_es": "Isla del Sur",
       "quest_id": "side_legendary_latios",
       "optional": true,
-      "reward_species": "pokemon_latios"
+      "reward_species": "pokemon_latios",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Isla del Sur",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_latios",
+        "boss_start_event": "begin_side_legendary_latios_boss_battle",
+        "reward_event": "complete_side_legendary_latios",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "jirachi",
@@ -163,7 +328,18 @@
       "location_name_es": "Cascada Meteoro",
       "quest_id": "side_legendary_jirachi",
       "optional": true,
-      "reward_species": "pokemon_jirachi"
+      "reward_species": "pokemon_jirachi",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Cascada Meteoro",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_jirachi",
+        "boss_start_event": "begin_side_legendary_jirachi_boss_battle",
+        "reward_event": "complete_side_legendary_jirachi",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "deoxys",
@@ -172,7 +348,18 @@
       "location_name_es": "Isla Origen",
       "quest_id": "side_legendary_deoxys",
       "optional": true,
-      "reward_species": "pokemon_deoxys"
+      "reward_species": "pokemon_deoxys",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Isla Origen",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_deoxys",
+        "boss_start_event": "begin_side_legendary_deoxys_boss_battle",
+        "reward_event": "complete_side_legendary_deoxys",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "groudon",
@@ -181,7 +368,18 @@
       "location_name_es": "Cueva Terrena",
       "quest_id": "side_legendary_groudon",
       "optional": true,
-      "reward_species": "pokemon_groudon"
+      "reward_species": "pokemon_groudon",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Cueva Terrena",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_groudon",
+        "boss_start_event": "begin_side_legendary_groudon_boss_battle",
+        "reward_event": "complete_side_legendary_groudon",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "kyogre",
@@ -190,7 +388,18 @@
       "location_name_es": "Caverna Abisal",
       "quest_id": "side_legendary_kyogre",
       "optional": true,
-      "reward_species": "pokemon_kyogre"
+      "reward_species": "pokemon_kyogre",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Caverna Abisal",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_kyogre",
+        "boss_start_event": "begin_side_legendary_kyogre_boss_battle",
+        "reward_event": "complete_side_legendary_kyogre",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "rayquaza",
@@ -199,7 +408,18 @@
       "location_name_es": "Pilar Celeste",
       "quest_id": "side_legendary_rayquaza",
       "optional": true,
-      "reward_species": "pokemon_rayquaza"
+      "reward_species": "pokemon_rayquaza",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Pilar Celeste",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_rayquaza",
+        "boss_start_event": "begin_side_legendary_rayquaza_boss_battle",
+        "reward_event": "complete_side_legendary_rayquaza",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "regigigas",
@@ -208,7 +428,18 @@
       "location_name_es": "Templo de Puntaneva",
       "quest_id": "side_legendary_regigigas",
       "optional": true,
-      "reward_species": "pokemon_regigigas"
+      "reward_species": "pokemon_regigigas",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Templo de Puntaneva",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_regigigas",
+        "boss_start_event": "begin_side_legendary_regigigas_boss_battle",
+        "reward_event": "complete_side_legendary_regigigas",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "solgaleo",
@@ -217,7 +448,18 @@
       "location_name_es": "Altar del Sol",
       "quest_id": "side_legendary_solgaleo",
       "optional": true,
-      "reward_species": "pokemon_solgaleo"
+      "reward_species": "pokemon_solgaleo",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Altar del Sol",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_solgaleo",
+        "boss_start_event": "begin_side_legendary_solgaleo_boss_battle",
+        "reward_event": "complete_side_legendary_solgaleo",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "lunala",
@@ -226,7 +468,18 @@
       "location_name_es": "Altar de la Luna",
       "quest_id": "side_legendary_lunala",
       "optional": true,
-      "reward_species": "pokemon_lunala"
+      "reward_species": "pokemon_lunala",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Altar de la Luna",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_lunala",
+        "boss_start_event": "begin_side_legendary_lunala_boss_battle",
+        "reward_event": "complete_side_legendary_lunala",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "xerneas",
@@ -235,7 +488,18 @@
       "location_name_es": "Gruta de la Vida",
       "quest_id": "side_legendary_xerneas",
       "optional": true,
-      "reward_species": "pokemon_xerneas"
+      "reward_species": "pokemon_xerneas",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Gruta de la Vida",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_xerneas",
+        "boss_start_event": "begin_side_legendary_xerneas_boss_battle",
+        "reward_event": "complete_side_legendary_xerneas",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "yveltal",
@@ -244,7 +508,18 @@
       "location_name_es": "Cráter del Ocaso",
       "quest_id": "side_legendary_yveltal",
       "optional": true,
-      "reward_species": "pokemon_yveltal"
+      "reward_species": "pokemon_yveltal",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Cráter del Ocaso",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_yveltal",
+        "boss_start_event": "begin_side_legendary_yveltal_boss_battle",
+        "reward_event": "complete_side_legendary_yveltal",
+        "capture_required": false,
+        "reward_once": true
+      }
     },
     {
       "id": "cresselia",
@@ -253,7 +528,18 @@
       "location_name_es": "Santuario Lunar",
       "quest_id": "side_legendary_cresselia",
       "optional": true,
-      "reward_species": "pokemon_cresselia"
+      "reward_species": "pokemon_cresselia",
+      "activation": {
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "unlock_policy": "all_prerequisites_completed",
+        "discovery_location": "Santuario Lunar",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_cresselia",
+        "boss_start_event": "begin_side_legendary_cresselia_boss_battle",
+        "reward_event": "complete_side_legendary_cresselia",
+        "capture_required": false,
+        "reward_once": true
+      }
     }
   ],
   "design_constraints_es": [
@@ -914,5 +1200,17 @@
         "pokemon_dracosmico"
       ]
     }
-  ]
+  ],
+  "activation_contract": {
+    "unlock_only_after": "main_postgame_legendary_atlas",
+    "all_expeditions_optional": true,
+    "availability": "show_clue_marker_only_when_all_prerequisites_complete",
+    "start": "player_interacts_with_clue_or_sanctum_in_listed_location",
+    "accept_event": "accept_<quest_id>",
+    "boss_start": "begin_<quest_id>_boss_battle",
+    "boss_awaken": "automatic_on_boss_intro_after_all_investigation_objectives",
+    "capture_optional": true,
+    "quest_completion": "complete_all_objectives_and_defeat_boss; capture_not_required",
+    "unique_reward_guard": "grant_once_per_save_slot"
+  }
 }
