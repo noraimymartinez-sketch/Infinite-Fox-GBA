@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "base_engine_commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103",
+  "status": "design_proposal_only",
+  "note": "All numerical values and triggers below are proposed balancing rules, not approved canon or working engine code.",
+  "entries": [
+    {
+      "ability_id": "moonlight_guard",
+      "name_es": "Guardia lunar",
+      "description_es": "Refuerza la resistencia del Pokémon bajo la luz de la luna.",
+      "effect_key": "moonlight_guard",
+      "generation": 9,
+      "holders": [
+        {
+          "species_key": "ir_convergent_moonhare",
+          "name_es": "Lunale"
+        }
+      ],
+      "upstream_symbol_status": "not_present_in_pinned_engine_enum",
+      "proposed_behavior": {
+        "trigger": "while the holder is in battle at night; battle-time night detection must be confirmed in the target engine",
+        "effect": "reduce damage from super-effective moves by 25%",
+        "duration": "while the battle-time night condition is active",
+        "limits": "does not stack with other damage-reduction effects; rounding uses engine damage order",
+        "status": "proposal_requires_design_approval"
+      },
+      "engine_handler_symbol": null,
+      "engine_handler_status": "not_implemented",
+      "tests_status": "not_written"
+    },
+    {
+      "ability_id": "colossus_engine",
+      "name_es": "Motor del Coloso",
+      "description_es": "Al despertar, ignora la reducción de sus estadísticas y refuerza sus movimientos físicos una vez por combate.",
+      "effect_key": "colossus_engine",
+      "generation": 9,
+      "holders": [
+        {
+          "species_key": "pokemon_regigigas",
+          "name_es": "Regigigas"
+        }
+      ],
+      "upstream_symbol_status": "not_present_in_pinned_engine_enum",
+      "proposed_behavior": {
+        "trigger": "the first time an opposing effect would lower one of the holder's stats in a battle",
+        "effect": "prevent that stat reduction and raise the holder's Attack by one stage",
+        "duration": "once per battle",
+        "limits": "does not trigger on self-inflicted reductions or stat resets",
+        "status": "proposal_requires_design_approval"
+      },
+      "engine_handler_symbol": null,
+      "engine_handler_status": "not_implemented",
+      "tests_status": "not_written"
+    },
+    {
+      "ability_id": "solar_lance",
+      "name_es": "Lanza Solar",
+      "description_es": "La luz solar fortalece sus ataques de tipo Fuego y Acero durante su despertar.",
+      "effect_key": "solar_lance",
+      "generation": 9,
+      "holders": [
+        {
+          "species_key": "pokemon_solgaleo",
+          "name_es": "Solgaleo"
+        }
+      ],
+      "upstream_symbol_status": "not_present_in_pinned_engine_enum",
+      "proposed_behavior": {
+        "trigger": "while harsh sunlight is active and the holder is in its awakening form",
+        "effect": "increase the power of Fire- and Steel-type moves used by the holder by 20%",
+        "duration": "while both conditions remain true",
+        "limits": "multiplicative modifier applied once; does not change move type",
+        "status": "proposal_requires_design_approval"
+      },
+      "engine_handler_symbol": null,
+      "engine_handler_status": "not_implemented",
+      "tests_status": "not_written"
+    },
+    {
+      "ability_id": "lunar_eclipse",
+      "name_es": "Eclipse Lunar",
+      "description_es": "Bajo su despertar, los ataques especiales ignoran parcialmente las barreras defensivas del rival.",
+      "effect_key": "lunar_eclipse",
+      "generation": 9,
+      "holders": [
+        {
+          "species_key": "pokemon_lunala",
+          "name_es": "Lunala"
+        }
+      ],
+      "upstream_symbol_status": "not_present_in_pinned_engine_enum",
+      "proposed_behavior": {
+        "trigger": "while the holder is in its awakening form",
+        "effect": "special moves used by the holder ignore 25% of the target's Special Defense for damage calculation",
+        "duration": "while the awakening form is active",
+        "limits": "does not bypass Protect, type immunity, or move-specific protection",
+        "status": "proposal_requires_design_approval"
+      },
+      "engine_handler_symbol": null,
+      "engine_handler_status": "not_implemented",
+      "tests_status": "not_written"
+    },
+    {
+      "ability_id": "life_sanctuary",
+      "name_es": "Santuario Vital",
+      "description_es": "Al despertar, crea un campo de energía que protege al equipo de cambios de estado durante unos turnos.",
+      "effect_key": "life_sanctuary",
+      "generation": 9,
+      "holders": [
+        {
+          "species_key": "pokemon_xerneas",
+          "name_es": "Xerneas"
+        }
+      ],
+      "upstream_symbol_status": "not_present_in_pinned_engine_enum",
+      "proposed_behavior": {
+        "trigger": "when the holder enters battle in its awakening form",
+        "effect": "protect the holder's side from new major status conditions",
+        "duration": "3 turns",
+        "limits": "does not cure existing status; does not prevent volatile status or field effects",
+        "status": "proposal_requires_design_approval"
+      },
+      "engine_handler_symbol": null,
+      "engine_handler_status": "not_implemented",
+      "tests_status": "not_written"
+    },
+    {
+      "ability_id": "dusk_reaper",
+      "name_es": "Segador del Ocaso",
+      "description_es": "Al despertar, recupera una pequeña parte de su energía al causar daño con movimientos ofensivos.",
+      "effect_key": "dusk_reaper",
+      "generation": 9,
+      "holders": [
+        {
+          "species_key": "pokemon_yveltal",
+          "name_es": "Yveltal"
+        }
+      ],
+      "upstream_symbol_status": "not_present_in_pinned_engine_enum",
+      "proposed_behavior": {
+        "trigger": "when the holder deals direct damage with an offensive move in its awakening form",
+        "effect": "restore HP equal to 12.5% of direct damage dealt",
+        "duration": "each qualifying hit",
+        "limits": "does not activate for indirect damage, recoil, or damage dealt to substitutes",
+        "status": "proposal_requires_design_approval"
+      },
+      "engine_handler_symbol": null,
+      "engine_handler_status": "not_implemented",
+      "tests_status": "not_written"
+    },
+    {
+      "ability_id": "astral_dream",
+      "name_es": "Sueño Astral",
+      "description_es": "Su despertar refuerza sus defensas especiales y facilita la recuperación al final del turno.",
+      "effect_key": "astral_dream",
+      "generation": 9,
+      "holders": [
+        {
+          "species_key": "pokemon_cresselia",
+          "name_es": "Cresselia"
+        }
+      ],
+      "upstream_symbol_status": "not_present_in_pinned_engine_enum",
+      "proposed_behavior": {
+        "trigger": "at the end of each turn while the holder is in its awakening form",
+        "effect": "restore HP equal to 1/16 of maximum HP and raise Special Defense by one stage the first time it enters battle",
+        "duration": "healing each turn; Special Defense boost once per battle",
+        "limits": "healing is blocked by healing-prevention effects; boost does not repeat after switching",
+        "status": "proposal_requires_design_approval"
+      },
+      "engine_handler_symbol": null,
+      "engine_handler_status": "not_implemented",
+      "tests_status": "not_written"
+    }
+  ]
+}
