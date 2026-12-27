@@ -7,6 +7,8 @@ on:
       - ".github/workflows/hybrid-map-prototype.yml"
       - "tools/audit_hybrid_map_assets.py"
       - "tools/prepare_hybrid_mapjson.py"
+      - "tools/prepare_frgl_hidden_items.py"
+      - "tests/test_prepare_frgl_hidden_items.py"
       - "docs/MAP-INTEGRATION-PLAN.md"
 
 permissions:
@@ -34,10 +36,14 @@ jobs:
           git clone https://github.com/rh-hideout/pokeemerald-expansion.git upstream
           git -C upstream checkout --detach "$UPSTREAM_COMMIT"
           test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
+      - name: Run project tooling tests
+        run: python -m unittest discover -s tests -v
       - name: Audit upstream map assets
         run: python tools/audit_hybrid_map_assets.py --root upstream --json
       - name: Apply guarded hybrid mapjson patch
         run: python tools/prepare_hybrid_mapjson.py --root upstream --apply
+      - name: Omit incompatible FRLG hidden-item events for compile isolation
+        run: python tools/prepare_frgl_hidden_items.py --root upstream --apply
       - name: Compile experimental Emerald plus FRLG map tables
         run: make -C upstream MAP_VERSION=hybrid -j2
       - name: Verify experimental output
@@ -45,4 +51,5 @@ jobs:
           test -s upstream/pokeemerald.gba
           sha256sum upstream/pokeemerald.gba
           echo "Experimental hybrid map-table build completed; gameplay is not yet validated."
+          echo "FRLG hidden-item events were omitted in this compile-isolation prototype."
           echo "No ROM artifact is uploaded."
