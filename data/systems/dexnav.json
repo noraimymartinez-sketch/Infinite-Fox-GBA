@@ -23,7 +23,8 @@
     "search_rank_max": 10,
     "rank_gains_from_successful_searches": true,
     "chain_bonus": true,
-    "habitat_and_time_restrictions": true
+    "habitat_and_time_restrictions": true,
+    "chain_breaks_on_escape": true
   },
   "direct_capture": {
     "enabled": true,
@@ -34,7 +35,8 @@
       "base_percent": 30,
       "per_search_rank_percent": 5,
       "maximum_percent": 85,
-      "minimum_percent": 10
+      "minimum_percent": 10,
+      "formula_es": "30 + (rango_busqueda * 5) + min(5, floor(cadena / 5)); limitar a 85"
     },
     "modifiers": [
       "catch_rate",
@@ -44,7 +46,8 @@
     "failed_attempt": {
       "pokemon_may_escape": true,
       "base_escape_percent": 20,
-      "chain_breaks_on_escape": true
+      "chain_breaks_on_escape": true,
+      "escape_roll_percent": 20
     },
     "safeguards": [
       "No garantiza capturas.",
