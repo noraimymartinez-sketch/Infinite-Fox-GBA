@@ -74,3 +74,11 @@ La ejecución de GitHub Actions `52055212927` terminó correctamente con **127 p
 La auditoría estática híbrida `52054608803` también terminó correctamente y ejecutó **112 pruebas**. El inventario de mapas no informa archivos de mapa ni layouts ausentes, pero la auditoría de variables sigue encontrando símbolos FRLG que no existen en Emerald y colisiones de posiciones numéricas. Por eso, el resultado correcto es: auditoría ejecutada con éxito, integración híbrida bloqueada. El workflow no compila ni produce una ROM.
 
 Siguiente puerta técnica: diseñar una capa de estado regional verdaderamente aislada en el motor, y probar serialización/guardado/carga antes de importar eventos de mapas FRLG. En paralelo, las reglas IV/EV deben integrarse en las rutas reales del motor y probarse en cada categoría de Pokémon. No se ha generado todavía una ROM modificada ni un parche BPS.
+
+## Primera localidad Kanto: Pueblo Paleta (2026-12-27)
+
+Se añadió `data/regions/kanto-pallet-town-event-plan.json` con una secuencia de eventos propia del proyecto: llegada, encuentro con el profesor, elección del inicial, cierre del combate rival y desbloqueo de la Ruta 1. Los eventos usan claves lógicas de Kanto y prerrequisitos/flags explícitos; no asignan IDs numéricos de variables Emerald/FRLG ni offsets de guardado.
+
+Se añadió `tools/validate_kanto_locality_events.py`, seis pruebas unitarias y un paso dedicado en `project-data-check.yml`. El validador comprueba orden de dependencias, flags disponibles, claves únicas y que el plan permanezca marcado como `design_only`.
+
+Esto es el primer contrato de eventos aislados para una localidad, no una escena jugable. Faltan integración de NPC, diálogos, combate, mapas/warps, serialización real en el guardado y pruebas en emulador. El activo FRLG candidato aún debe adaptarse y revisarse; no se han importado sus scripts.
