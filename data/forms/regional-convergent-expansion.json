@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "system_id": "regional_and_convergent_forms_expansion",
+  "implementation_status": "design_only",
+  "rules": {
+    "regional_forms_are_alternate_adaptations": true,
+    "convergent_species_are_distinct_species": true,
+    "regional_forms_require_base_species_mapping": true,
+    "all_assets_pending": true
+  },
+  "forms": [
+    {
+      "form_key": "growlithe_kanto_cinder",
+      "region_key": "kanto",
+      "form_kind": "regional",
+      "base_or_species_name_es": "Growlithe",
+      "name_es": "Growlithe Forma Kanto",
+      "types_es": "Fuego/Roca",
+      "concept_es": "Canino de ceniza que protege hornos volcánicos.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "ir_convergent_solbloom",
+      "region_key": "kanto",
+      "form_kind": "convergent",
+      "base_or_species_name_es": "Solbloom",
+      "name_es": "Solbloom Convergente",
+      "types_es": "Planta/Hada",
+      "concept_es": "Convergente floral que almacena luz en pétalos solares.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "misdreavus_johto_wisp",
+      "region_key": "johto",
+      "form_kind": "regional",
+      "base_or_species_name_es": "Misdreavus",
+      "name_es": "Misdreavus Forma Johto",
+      "types_es": "Fantasma/Hada",
+      "concept_es": "Forma de los santuarios brumosos.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "ir_convergent_wispine",
+      "region_key": "johto",
+      "form_kind": "convergent",
+      "base_or_species_name_es": "Wispine",
+      "name_es": "Wispine Convergente",
+      "types_es": "Fantasma/Planta",
+      "concept_es": "Convergente vegetal que imita fuegos fatuos.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "trapinch_hoenn_dune",
+      "region_key": "hoenn",
+      "form_kind": "regional",
+      "base_or_species_name_es": "Trapinch",
+      "name_es": "Trapinch Forma Hoenn",
+      "types_es": "Tierra/Bicho",
+      "concept_es": "Forma excavadora de dunas cálidas.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "ir_convergent_embermole",
+      "region_key": "hoenn",
+      "form_kind": "convergent",
+      "base_or_species_name_es": "Embermole",
+      "name_es": "Embermole Convergente",
+      "types_es": "Fuego/Tierra",
+      "concept_es": "Convergente subterráneo que calienta túneles.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "corsola_sevii_moonreef",
+      "region_key": "sevii_islands",
+      "form_kind": "regional",
+      "base_or_species_name_es": "Corsola",
+      "name_es": "Corsola Forma Islas Sete",
+      "types_es": "Agua/Hada",
+      "concept_es": "Forma coralina luminosa de arrecifes nocturnos.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "ir_convergent_coralisk",
+      "region_key": "sevii_islands",
+      "form_kind": "convergent",
+      "base_or_species_name_es": "Coralisk",
+      "name_es": "Coralisk Convergente",
+      "types_es": "Agua/Roca",
+      "concept_es": "Convergente pétreo que forma arrecifes vivientes.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "sneasel_sinnoh_glacier",
+      "region_key": "sinnoh",
+      "form_kind": "regional",
+      "base_or_species_name_es": "Sneasel",
+      "name_es": "Sneasel Forma Sinnoh",
+      "types_es": "Hielo/Lucha",
+      "concept_es": "Forma de alta montaña y ventiscas.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "ir_convergent_moonhare",
+      "region_key": "sinnoh",
+      "form_kind": "convergent",
+      "base_or_species_name_es": "Moonhare",
+      "name_es": "Moonhare Convergente",
+      "types_es": "Hada/Siniestro",
+      "concept_es": "Convergente nocturno que sigue ciclos lunares.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "zorua_unova_mirage",
+      "region_key": "unova",
+      "form_kind": "regional",
+      "base_or_species_name_es": "Zorua",
+      "name_es": "Zorua Forma Teselia",
+      "types_es": "Psíquico/Siniestro",
+      "concept_es": "Forma ilusionista de llanuras eléctricas.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "ir_convergent_skyray",
+      "region_key": "unova",
+      "form_kind": "convergent",
+      "base_or_species_name_es": "Skyray",
+      "name_es": "Skyray Convergente",
+      "types_es": "Volador/Eléctrico",
+      "concept_es": "Convergente planeador que cabalga tormentas.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "flabebe_kalos_royal",
+      "region_key": "kalos",
+      "form_kind": "regional",
+      "base_or_species_name_es": "Flabébé",
+      "name_es": "Flabébé Forma Kalos",
+      "types_es": "Hada/Planta",
+      "concept_es": "Forma vinculada a jardines antiguos.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "ir_convergent_mossling",
+      "region_key": "kalos",
+      "form_kind": "convergent",
+      "base_or_species_name_es": "Mossling",
+      "name_es": "Mossling Convergente",
+      "types_es": "Planta/Roca",
+      "concept_es": "Convergente musgoso que habita menhires.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "rockruff_alola_tidal",
+      "region_key": "alola",
+      "form_kind": "regional",
+      "base_or_species_name_es": "Rockruff",
+      "name_es": "Rockruff Forma Alola",
+      "types_es": "Agua/Roca",
+      "concept_es": "Forma costera adaptada a mareas y acantilados.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    },
+    {
+      "form_key": "ir_convergent_tideclaw",
+      "region_key": "alola",
+      "form_kind": "convergent",
+      "base_or_species_name_es": "Tideclaw",
+      "name_es": "Tideclaw Convergente",
+      "types_es": "Agua/Lucha",
+      "concept_es": "Convergente crustáceo de arrecifes volcánicos.",
+      "dexnav_profile": "regional_biome_pool",
+      "visual_asset_status": "not_created"
+    }
+  ]
+}
