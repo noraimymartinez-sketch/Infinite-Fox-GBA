@@ -47,12 +47,15 @@ jobs:
           ACTUAL="$(git -C upstream rev-parse HEAD)"
           test "$ACTUAL" = "$UPSTREAM_COMMIT"
           printf '%s\n' "$UPSTREAM_COMMIT" > upstream/.infinite-regions-upstream-commit
+          PATCH_COUNT="$(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series | wc -l)"
+          test "$PATCH_COUNT" -eq 6
           while IFS= read -r patch; do
             case "$patch" in ""|"#"*) continue ;; esac
             echo "Checking beta patch: $patch"
             git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
             git -C upstream apply --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
           done < "$GITHUB_WORKSPACE/patches/beta/series"
+          git -C upstream diff --check
       - name: Validate Kanto beta content contract
         run: python -m unittest discover -s tests -p 'test_kanto_beta_content.py' -v
       - name: Test regional save migration and persistence in native C harness
