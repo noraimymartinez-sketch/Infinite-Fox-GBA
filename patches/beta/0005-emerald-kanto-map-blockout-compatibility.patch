@@ -1,0 +1,34 @@
+diff --git a/tools/mapjson/mapjson.cpp b/tools/mapjson/mapjson.cpp
+--- a/tools/mapjson/mapjson.cpp
++++ b/tools/mapjson/mapjson.cpp
+@@ -762,6 +762,7 @@
+         string map_name = json_to_string(map_data, "name");
++        bool is_infinite_regions_kanto_map = (region == "REGION_KANTO" && map_name.find("_InfiniteRegions") != string::npos);
+ 
+-        if ((version == "emerald" && region != "REGION_HOENN")
++        if ((version == "emerald" && region != "REGION_HOENN" && !is_infinite_regions_kanto_map)
+          || (version == "firered" && region != "REGION_KANTO")) {
+             invalid_maps.push_back(map_name);
+         }
+diff --git a/data/maps/PalletTown_InfiniteRegions/map.json b/data/maps/PalletTown_InfiniteRegions/map.json
+--- a/data/maps/PalletTown_InfiniteRegions/map.json
++++ b/data/maps/PalletTown_InfiniteRegions/map.json
+@@ -2,7 +2,7 @@
+   "id": "MAP_INFINITE_REGIONS_PALLET_TOWN",
+   "name": "PalletTown_InfiniteRegions",
+-  "layout": "LAYOUT_PALLET_TOWN",
++  "layout": "LAYOUT_LITTLEROOT_TOWN",
+   "music": "MUS_LITTLEROOT",
+   "region": "REGION_KANTO",
+   "region_map_section": "MAPSEC_PALLET_TOWN",
+diff --git a/data/maps/Route1_InfiniteRegions/map.json b/data/maps/Route1_InfiniteRegions/map.json
+--- a/data/maps/Route1_InfiniteRegions/map.json
++++ b/data/maps/Route1_InfiniteRegions/map.json
+@@ -2,7 +2,7 @@
+   "id": "MAP_INFINITE_REGIONS_ROUTE1",
+   "name": "Route1_InfiniteRegions",
+-  "layout": "LAYOUT_ROUTE1",
++  "layout": "LAYOUT_ROUTE104",
+   "music": "MUS_ROUTE101",
+   "region": "REGION_KANTO",
+   "region_map_section": "MAPSEC_ROUTE_1",
