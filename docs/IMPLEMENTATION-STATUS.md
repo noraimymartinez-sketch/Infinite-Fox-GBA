@@ -102,3 +102,7 @@ Se añadió `data/regions/kanto-pallet-town-scene.json` con personajes originale
 ## Auditoría automatizada de rutas IV/EV (2026-12-27)
 
 Se añadió `tools/audit_iv_ev_writers.py` para inventariar sitios probables de escritura y creación de IV/EV en `src/` e `include/` del upstream fijado. El workflow de compilación upstream ejecuta el inventario antes de compilar. Tiene pruebas con archivos de ejemplo. La auditoría requiere revisión manual y no demuestra cobertura exhaustiva ni aplica cambios al motor.
+
+## CI de contenido y auditorías más reciente (2026-12-27)
+
+La ejecución `52056140272` terminó correctamente con **151 pruebas automatizadas**. El log confirma la validación del contenido de Pueblo Paleta y la simulación del estado regional. El workflow de auditoría/compilación upstream `52056087133` está pendiente de ejecución en la cola de GitHub Actions; la ejecución anterior `52056071674` corresponde a un commit intermedio que añadió el paso antes de que el script de auditoría estuviera presente, por lo que falló por archivo ausente. No se considera una validación del inventario nuevo.
