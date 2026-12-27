@@ -10,6 +10,7 @@ class HybridMapjsonPatchTests(unittest.TestCase):
         self.assertIn("HYBRID_MAPJSON_PATCH", patched)
         for _, replacement in REPLACEMENTS:
             self.assertIn(replacement, patched)
+        self.assertIn('map_name.find("_Frlg")', patched)
 
     def test_patch_is_idempotent(self):
         source = "\n".join(old for old, _ in REPLACEMENTS)
