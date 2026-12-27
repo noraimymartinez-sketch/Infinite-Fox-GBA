@@ -71,7 +71,7 @@ jobs:
       - name: Export provisional engine source sprite drafts
         run: python tools/export_engine_sprite_sources.py --source build/concept-sprites --output build/engine-source-drafts
       - name: Test engine source sprite exporter
-        run: python -m unittest tests.test_engine_sprite_export -v
+        run: python -m unittest discover -s tests -p 'test_engine_sprite_export.py' -v
       - name: Upload generated sprite pack
         uses: actions/upload-artifact@v4
         with:
