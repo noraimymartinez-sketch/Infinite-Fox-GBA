@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "catalog_id": "trainer_team_move_symbol_audit",
+  "status": "symbol_validation_only_species_learnset_and_progression_not_yet_verified",
+  "upstream_commit": "2821e2c716f1052d1b58e3b8180cd43a30b8b103",
+  "team_catalog_path": "data/trainers/trainer-team-presets.json",
+  "move_registry_path": "data/project/upstream-move-symbol-registry.json",
+  "metrics": {
+    "archetypes": 96,
+    "difficulty_variants": 288,
+    "team_members": 1335,
+    "move_slots": 4999,
+    "distinct_move_keys": 139,
+    "upstream_move_symbols": 956,
+    "unknown_move_keys": 0
+  },
+  "unknown_move_keys": [],
+  "limitations": [
+    "This checks that each move key exists in the pinned upstream move enum.",
+    "It does not prove a Pokémon can learn the move, that the move is available at that story point, or that the set is strategically optimal.",
+    "Custom project species, forms, abilities, and items require separate project-to-engine bindings."
+  ]
+}
