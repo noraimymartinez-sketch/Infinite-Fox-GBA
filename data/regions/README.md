@@ -1,7 +1,14 @@
-# Region catalog
+# Catálogo y campaña regional
 
-The project starts in Kanto. Johto and Hoenn are planned as postgame regions. This catalog records intended progression only; maps, events, encounters, travel and unlock logic must still be implemented in the game engine.
+El proyecto está diseñado como una aventura continua de ocho regiones: Kanto, Johto, Hoenn, Islas Sete, Sinnoh, Teselia, Kalos y Alola.
 
-Each region has a stable `region_key`, Spanish display name, role, progression order and unlock condition. Keys are internal identifiers and should not be translated.
+- `regions.json`: catálogo y orden regional.
+- `progression-plan.json`: hitos y puertas de desbloqueo.
+- `eight-region-campaign-plan.json`: estructura narrativa y orden de campaña.
+- `expansion-zones.json`: zonas opcionales propuestas para las ocho regiones.
+- `sevii-islands-plan.json`: diseño específico del archipiélago de las Islas Sete.
+- `*-route-plan.json`: planes de ruta y gimnasios actualmente detallados para Kanto, Johto y Hoenn.
 
-Run `python tools/validate_regions_data.py` to validate the catalog.
+Todo lo anterior es diseño y datos validados. Los mapas, ciudades, interiores, encuentros, NPC, entrenadores, scripts, medallas, viajes y eventos de las ocho regiones todavía deben integrarse en el motor y probarse en una ROM.
+
+Ejecuta `python tools/validate_regions_data.py` y `python tools/validate_progression_plan.py` para validar el catálogo y la progresión.
