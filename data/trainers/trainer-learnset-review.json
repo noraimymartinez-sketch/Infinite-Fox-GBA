@@ -1,0 +1,1333 @@
+{
+  "schema_version": 1,
+  "catalog_id": "trainer_learnset_compatibility_review",
+  "status": "review_candidates_only_not_legality_verdict",
+  "upstream": {
+    "repository": "rh-hideout/pokeemerald-expansion",
+    "branch": "master",
+    "commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103",
+    "source_paths": [
+      "src/data/pokemon/level_up_learnsets/gen_1.h",
+      "src/data/pokemon/level_up_learnsets/gen_2.h",
+      "src/data/pokemon/level_up_learnsets/gen_3.h",
+      "src/data/pokemon/level_up_learnsets/gen_4.h",
+      "src/data/pokemon/level_up_learnsets/gen_5.h",
+      "src/data/pokemon/level_up_learnsets/gen_6.h",
+      "src/data/pokemon/level_up_learnsets/gen_7.h",
+      "src/data/pokemon/level_up_learnsets/gen_8.h",
+      "src/data/pokemon/level_up_learnsets/gen_9.h"
+    ]
+  },
+  "method_es": "Se compararon los movimientos de cada miembro con la unión de los learnsets de nivel de las nueve generaciones. Una ausencia aquí NO significa ilegalidad: el movimiento puede proceder de MT/MO, tutor, huevo, recordador, evento o compatibilidad especial de forma. Estos casos quedan pendientes de cruzar con los registros de teachables y learnsets completos.",
+  "totals": {
+    "archetypes": 96,
+    "difficulty_variants": 288,
+    "checked_species_move_pairs": 3679,
+    "not_in_any_level_up_learnset_pairs": 1751,
+    "distinct_species_move_candidates": 133,
+    "unresolved_species_symbols": 27
+  },
+  "unresolved_species_symbols": [
+    "ir_convergent_coralisk",
+    "ir_convergent_embermole",
+    "ir_convergent_moonhare",
+    "ir_convergent_skyray",
+    "ir_convergent_solbloom",
+    "ir_convergent_tideclaw",
+    "ir_convergent_wispine",
+    "ir_legendary_horizon_wyrm",
+    "landorus_therian",
+    "pokemon_coralwood",
+    "pokemon_dracosmico",
+    "pokemon_frostfern",
+    "pokemon_lunala",
+    "pokemon_marshadow",
+    "pokemon_mossbuck",
+    "pokemon_psylynx",
+    "pokemon_reefola",
+    "pokemon_regigigas",
+    "pokemon_shellbyte",
+    "pokemon_solgaleo",
+    "pokemon_terrashrew",
+    "pokemon_tyranitar",
+    "pokemon_uxie",
+    "pokemon_voltick",
+    "pokemon_xerneas",
+    "pokemon_zekrom",
+    "rotom_wash"
+  ],
+  "review_candidates": [
+    {
+      "species_key": "aerodactyl",
+      "move_key": "dual_wingbeat",
+      "occurrences": 1,
+      "difficulties": [
+        "experto"
+      ]
+    },
+    {
+      "species_key": "aerodactyl",
+      "move_key": "earthquake",
+      "occurrences": 1,
+      "difficulties": [
+        "experto"
+      ]
+    },
+    {
+      "species_key": "aerodactyl",
+      "move_key": "roost",
+      "occurrences": 1,
+      "difficulties": [
+        "experto"
+      ]
+    },
+    {
+      "species_key": "amoonguss",
+      "move_key": "pollen_puff",
+      "occurrences": 21,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "arcanine_hisui",
+      "move_key": "close_combat",
+      "occurrences": 12,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "arctozolt",
+      "move_key": "low_kick",
+      "occurrences": 4,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "barraskewda",
+      "move_key": "close_combat",
+      "occurrences": 12,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "barraskewda",
+      "move_key": "flip_turn",
+      "occurrences": 10,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "barraskewda",
+      "move_key": "psychic_fangs",
+      "occurrences": 12,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "baxcalibur",
+      "move_key": "dragon_dance",
+      "occurrences": 8,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "baxcalibur",
+      "move_key": "earthquake",
+      "occurrences": 9,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "cetitan",
+      "move_key": "belly_drum",
+      "occurrences": 4,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "cetitan",
+      "move_key": "earthquake",
+      "occurrences": 5,
+      "difficulties": [
+        "experto",
+        "dificil",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "cetitan",
+      "move_key": "icicle_crash",
+      "occurrences": 5,
+      "difficulties": [
+        "experto",
+        "dificil",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "charizard",
+      "move_key": "hurricane",
+      "occurrences": 13,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "charizard",
+      "move_key": "roost",
+      "occurrences": 8,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "charizard",
+      "move_key": "solar_beam",
+      "occurrences": 13,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "clefable",
+      "move_key": "calm_mind",
+      "occurrences": 32,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "clefable",
+      "move_key": "flamethrower",
+      "occurrences": 23,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "clefable",
+      "move_key": "soft_boiled",
+      "occurrences": 32,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "clodsire",
+      "move_key": "recover",
+      "occurrences": 8,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "clodsire",
+      "move_key": "spikes",
+      "occurrences": 7,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "corviknight",
+      "move_key": "body_press",
+      "occurrences": 41,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "corviknight",
+      "move_key": "roost",
+      "occurrences": 56,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "corviknight",
+      "move_key": "u_turn",
+      "occurrences": 56,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "cresselia",
+      "move_key": "ice_beam",
+      "occurrences": 15,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "diancie",
+      "move_key": "earth_power",
+      "occurrences": 2,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "dragapult",
+      "move_key": "flamethrower",
+      "occurrences": 49,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "dragapult",
+      "move_key": "shadow_ball",
+      "occurrences": 64,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "dragonite",
+      "move_key": "dragon_claw",
+      "occurrences": 26,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "dragonite",
+      "move_key": "earthquake",
+      "occurrences": 27,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "excadrill",
+      "move_key": "iron_head",
+      "occurrences": 2,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "farigiraf",
+      "move_key": "helping_hand",
+      "occurrences": 3,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "farigiraf",
+      "move_key": "hyper_voice",
+      "occurrences": 4,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "farigiraf",
+      "move_key": "trick_room",
+      "occurrences": 4,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "ferrothorn",
+      "move_key": "leech_seed",
+      "occurrences": 8,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "ferrothorn",
+      "move_key": "stealth_rock",
+      "occurrences": 6,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "garchomp",
+      "move_key": "earthquake",
+      "occurrences": 23,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "garchomp",
+      "move_key": "stealth_rock",
+      "occurrences": 23,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "garchomp",
+      "move_key": "swords_dance",
+      "occurrences": 17,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "gardevoir",
+      "move_key": "focus_blast",
+      "occurrences": 2,
+      "difficulties": [
+        "normal",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "gardevoir",
+      "move_key": "trick",
+      "occurrences": 1,
+      "difficulties": [
+        "experto"
+      ]
+    },
+    {
+      "species_key": "garganacl",
+      "move_key": "body_press",
+      "occurrences": 12,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "gengar",
+      "move_key": "focus_blast",
+      "occurrences": 28,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "gengar",
+      "move_key": "sludge_bomb",
+      "occurrences": 28,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "glimmora",
+      "move_key": "earth_power",
+      "occurrences": 17,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "gliscor",
+      "move_key": "roost",
+      "occurrences": 47,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "gliscor",
+      "move_key": "toxic",
+      "occurrences": 47,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "great_tusk",
+      "move_key": "ice_spinner",
+      "occurrences": 41,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "grimmsnarl",
+      "move_key": "light_screen",
+      "occurrences": 14,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "grimmsnarl",
+      "move_key": "reflect",
+      "occurrences": 21,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "grimmsnarl",
+      "move_key": "thunder_wave",
+      "occurrences": 21,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "hatterene",
+      "move_key": "mystical_fire",
+      "occurrences": 3,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "hatterene",
+      "move_key": "trick_room",
+      "occurrences": 4,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "heatran",
+      "move_key": "flash_cannon",
+      "occurrences": 9,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "heatran",
+      "move_key": "stealth_rock",
+      "occurrences": 6,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "hydreigon",
+      "move_key": "dark_pulse",
+      "occurrences": 10,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "hydreigon",
+      "move_key": "draco_meteor",
+      "occurrences": 10,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "hydreigon",
+      "move_key": "flamethrower",
+      "occurrences": 10,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "hydreigon",
+      "move_key": "u_turn",
+      "occurrences": 7,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "incineroar",
+      "move_key": "fake_out",
+      "occurrences": 17,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "incineroar",
+      "move_key": "knock_off",
+      "occurrences": 12,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "incineroar",
+      "move_key": "parting_shot",
+      "occurrences": 17,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "indeedee_f",
+      "move_key": "dazzling_gleam",
+      "occurrences": 19,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "indeedee_f",
+      "move_key": "expanding_force",
+      "occurrences": 19,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "indeedee_f",
+      "move_key": "protect",
+      "occurrences": 13,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "iron_hands",
+      "move_key": "drain_punch",
+      "occurrences": 4,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "iron_hands",
+      "move_key": "swords_dance",
+      "occurrences": 3,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "iron_valiant",
+      "move_key": "thunderbolt",
+      "occurrences": 45,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "kingambit",
+      "move_key": "sucker_punch",
+      "occurrences": 13,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "kingdra",
+      "move_key": "draco_meteor",
+      "occurrences": 12,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "kingdra",
+      "move_key": "flip_turn",
+      "occurrences": 9,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "kingdra",
+      "move_key": "hurricane",
+      "occurrences": 12,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "klefki",
+      "move_key": "reflect",
+      "occurrences": 7,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "klefki",
+      "move_key": "thunder_wave",
+      "occurrences": 8,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "kommo_o",
+      "move_key": "flamethrower",
+      "occurrences": 2,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "lycanroc_dusk",
+      "move_key": "close_combat",
+      "occurrences": 2,
+      "difficulties": [
+        "normal",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "lycanroc_dusk",
+      "move_key": "swords_dance",
+      "occurrences": 1,
+      "difficulties": [
+        "experto"
+      ]
+    },
+    {
+      "species_key": "metagross",
+      "move_key": "earthquake",
+      "occurrences": 2,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "mimikyu",
+      "move_key": "swords_dance",
+      "occurrences": 2,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "ninetales_alola",
+      "move_key": "moonblast",
+      "occurrences": 6,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "pelipper",
+      "move_key": "scald",
+      "occurrences": 12,
+      "difficulties": [
+        "experto",
+        "dificil",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "pelipper",
+      "move_key": "u_turn",
+      "occurrences": 12,
+      "difficulties": [
+        "experto",
+        "dificil",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "pincurchin",
+      "move_key": "rising_voltage",
+      "occurrences": 4,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "pincurchin",
+      "move_key": "scald",
+      "occurrences": 4,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "pincurchin",
+      "move_key": "spikes",
+      "occurrences": 4,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "primarina",
+      "move_key": "flip_turn",
+      "occurrences": 12,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "primarina",
+      "move_key": "psychic",
+      "occurrences": 16,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "raichu_alola",
+      "move_key": "rising_voltage",
+      "occurrences": 3,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "raichu_alola",
+      "move_key": "surf",
+      "occurrences": 3,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "rillaboom",
+      "move_key": "fake_out",
+      "occurrences": 9,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "rillaboom",
+      "move_key": "grassy_glide",
+      "occurrences": 14,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "rillaboom",
+      "move_key": "u_turn",
+      "occurrences": 14,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "sableye",
+      "move_key": "recover",
+      "occurrences": 8,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "sableye",
+      "move_key": "taunt",
+      "occurrences": 5,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "sableye",
+      "move_key": "will_o_wisp",
+      "occurrences": 8,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "scizor",
+      "move_key": "close_combat",
+      "occurrences": 22,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "scizor",
+      "move_key": "u_turn",
+      "occurrences": 32,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "seismitoad",
+      "move_key": "earth_power",
+      "occurrences": 13,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "seismitoad",
+      "move_key": "knock_off",
+      "occurrences": 8,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "seismitoad",
+      "move_key": "scald",
+      "occurrences": 13,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "seismitoad",
+      "move_key": "stealth_rock",
+      "occurrences": 13,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "skarmory",
+      "move_key": "body_press",
+      "occurrences": 11,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "skarmory",
+      "move_key": "roost",
+      "occurrences": 11,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "skarmory",
+      "move_key": "whirlwind",
+      "occurrences": 8,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "slowking_galar",
+      "move_key": "sludge_bomb",
+      "occurrences": 12,
+      "difficulties": [
+        "experto",
+        "dificil",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "tapu_koko",
+      "move_key": "dazzling_gleam",
+      "occurrences": 6,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "tapu_koko",
+      "move_key": "thunderbolt",
+      "occurrences": 6,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "tapu_koko",
+      "move_key": "u_turn",
+      "occurrences": 5,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "tapu_koko",
+      "move_key": "volt_switch",
+      "occurrences": 6,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "torkoal",
+      "move_key": "stealth_rock",
+      "occurrences": 12,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "toxapex",
+      "move_key": "haze",
+      "occurrences": 24,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "toxapex",
+      "move_key": "scald",
+      "occurrences": 24,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "tyranitar",
+      "move_key": "knock_off",
+      "occurrences": 15,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "tyranitar",
+      "move_key": "stealth_rock",
+      "occurrences": 15,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "ursaluna",
+      "move_key": "facade",
+      "occurrences": 4,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "ursaluna",
+      "move_key": "protect",
+      "occurrences": 3,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "ursaluna",
+      "move_key": "swords_dance",
+      "occurrences": 4,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "urshifu_rapid_strike",
+      "move_key": "u_turn",
+      "occurrences": 4,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "venusaur",
+      "move_key": "earth_power",
+      "occurrences": 9,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "venusaur",
+      "move_key": "giga_drain",
+      "occurrences": 13,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "venusaur",
+      "move_key": "sludge_bomb",
+      "occurrences": 13,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "volcarona",
+      "move_key": "giga_drain",
+      "occurrences": 6,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "walking_wake",
+      "move_key": "draco_meteor",
+      "occurrences": 12,
+      "difficulties": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "walking_wake",
+      "move_key": "flip_turn",
+      "occurrences": 7,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "weavile",
+      "move_key": "icicle_crash",
+      "occurrences": 6,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "weavile",
+      "move_key": "knock_off",
+      "occurrences": 6,
+      "difficulties": [
+        "experto",
+        "normal",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "weavile",
+      "move_key": "low_kick",
+      "occurrences": 5,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "whimsicott",
+      "move_key": "encore",
+      "occurrences": 6,
+      "difficulties": [
+        "dificil",
+        "experto",
+        "normal"
+      ]
+    },
+    {
+      "species_key": "whimsicott",
+      "move_key": "u_turn",
+      "occurrences": 5,
+      "difficulties": [
+        "dificil",
+        "experto"
+      ]
+    },
+    {
+      "species_key": "zapdos",
+      "move_key": "hurricane",
+      "occurrences": 13,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "zapdos",
+      "move_key": "thunderbolt",
+      "occurrences": 13,
+      "difficulties": [
+        "normal",
+        "experto",
+        "dificil"
+      ]
+    },
+    {
+      "species_key": "zapdos",
+      "move_key": "volt_switch",
+      "occurrences": 8,
+      "difficulties": [
+        "experto",
+        "dificil"
+      ]
+    }
+  ]
+}
