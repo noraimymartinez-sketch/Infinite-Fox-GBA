@@ -31,7 +31,16 @@ def validate(journal,plan,catalog,species_data):
   if set(fusion.get("participants",[]))!={"RESHIRAM","KYUREM","ZEKROM"}: errors.append("Fusion must include Reshiram, Kyurem and Zekrom")
   if fusion.get("fusion_rule")!="kyurem_fuses_with_reshiram_and_zekrom_simultaneously" or fusion.get("choice_required") is not False: errors.append("Kyurem must fuse with both dragons simultaneously, without a choice")
   if fusion.get("fusion_result")!="pokemon_dracosmico": errors.append("Fusion result must be Dracósmico")
- if "pokemon_dracosmico" not in {x.get("species_key") for x in species_data.get("species",[])}: errors.append("Dracósmico missing from species catalog")
+ species_keys={x.get("species_key") for x in species_data.get("species",[])}
+ if "pokemon_dracosmico" not in species_keys: errors.append("Dracósmico missing from species catalog")
+ for participant in ("pokemon_reshiram","pokemon_kyurem","pokemon_zekrom"):
+  if participant not in species_keys: errors.append(f"Fusion participant missing from species catalog: {participant}")
+ quest=quests.get("side_legendary_dracosmico")
+ contract=(quest or {}).get("fusion_contract",{})
+ if set(contract.get("participants",[]))!={"pokemon_reshiram","pokemon_kyurem","pokemon_zekrom"}: errors.append("Dracósmico quest must reference all three canonical fusion participants")
+ if contract.get("fusion_rule")!="kyurem_fuses_with_reshiram_and_zekrom_simultaneously" or contract.get("choice_required") is not False: errors.append("Dracósmico quest must enforce one simultaneous fusion with no branching choice")
+ if contract.get("fusion_result")!="pokemon_dracosmico": errors.append("Dracósmico quest must resolve to the canonical fusion species")
+ if not any(x.get("event")=="simultaneous_triad_fusion" for x in fusion.get("scene_sequence",[])) if fusion else True: errors.append("Fusion arc must document the simultaneous fusion scene")
  return errors
 def main():
  data=[json.loads(p.read_text(encoding="utf-8")) for p in (JOURNAL,PLAN,CATALOG,SPECIES)]
