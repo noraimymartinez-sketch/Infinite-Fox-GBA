@@ -7,7 +7,7 @@
     "team_variants": 288,
     "member_occurrences": 1335,
     "unique_species": 118,
-    "unique_damaging_moves_used": 934
+    "unique_damaging_moves_used": 95
   },
   "source": {
     "repository": "rh-hideout/pokeemerald-expansion",
@@ -63,7 +63,7 @@
     "member_occurrences_with_damaging_stab": 1309,
     "member_occurrences_without_damaging_stab": 26,
     "team_variants_with_at_least_one_member_without_stab": 26,
-    "unique_damaging_moves_used": 934,
+    "unique_damaging_moves_used": 95,
     "missing_species": [],
     "missing_moves": [],
     "defensive_types": 18,
