@@ -87,6 +87,11 @@ def validate(data: Any) -> list[str]:
             obj_ids = [x.get("id") for x in objectives if isinstance(x, dict)]
             if len(obj_ids) != len(set(obj_ids)) or len(obj_ids) != len(objectives):
                 errors.append(f"{qid}: objective IDs must be unique")
+            event_ids = [x.get("completion_event") for x in objectives if isinstance(x, dict)]
+            if len(event_ids) != len(objectives) or any(not isinstance(x, str) or not x for x in event_ids):
+                errors.append(f"{qid}: every objective needs a completion_event")
+            elif len(event_ids) != len(set(event_ids)):
+                errors.append(f"{qid}: objective completion events must be unique")
         rewards = quest.get("rewards")
         if not isinstance(rewards, list) or not rewards:
             errors.append(f"{qid}: at least one reward is required")
