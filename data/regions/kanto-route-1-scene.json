@@ -20,6 +20,12 @@
       "role": "trainer",
       "display_name": "Tomás",
       "map_anchor": "east_grass_edge"
+    },
+    {
+      "id": "scientist_miguel",
+      "role": "trainer",
+      "display_name": "Científico Miguel",
+      "map_anchor": "west_trail_turn"
     }
   ],
   "dialogue": [
@@ -47,6 +53,16 @@
       "id": "viridian_arrival",
       "speaker": "narrator",
       "text": "A lo lejos aparecen las primeras casas de Ciudad Verde. La aventura continúa."
+    },
+    {
+      "id": "scientist_intro",
+      "speaker": "scientist_miguel",
+      "text": "Soy Miguel, estudio cómo se adaptan los Pokémon a esta ruta. ¡Veamos cómo responde tu equipo a un pequeño desafío!"
+    },
+    {
+      "id": "scientist_after",
+      "speaker": "scientist_miguel",
+      "text": "Interesante combate. Cada Pokémon puede sorprendernos si entendemos bien sus movimientos."
     }
   ],
   "encounter_design": {
@@ -76,7 +92,8 @@
     "required_warps": [],
     "npc_anchors": [
       "guide_ina",
-      "young_trainer_tomas"
+      "young_trainer_tomas",
+      "scientist_miguel"
     ],
     "grass_areas": [
       "route1_grass_a",
@@ -86,6 +103,21 @@
   "notes": [
     "All dialogue is original project text.",
     "No Pokémon species, moves, items, rewards, map coordinates, event-variable IDs or save offsets are invented.",
-    "This file is a content design only; it does not add runtime maps, encounters, NPCs or battles."
+    "This file is a content design only; it does not add runtime maps, encounters, NPCs or battles.",
+    "Ruta corta: dos entrenadores en sectores separados (Tomás y Científico Miguel), sin añadir combates adicionales que saturen el recorrido."
+  ],
+  "additional_trainer_battles": [
+    {
+      "id": "route1_scientist_miguel_battle",
+      "opponent": "scientist_miguel",
+      "party_status": "pending_catalog",
+      "rematch_policy": "not_defined",
+      "team_archetype_id": "urban_cartographer",
+      "difficulty_profiles": [
+        "normal",
+        "dificil",
+        "experto"
+      ]
+    }
   ]
 }
