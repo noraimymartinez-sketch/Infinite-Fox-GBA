@@ -54,26 +54,6 @@
       "completion_event": "kanto_eight_badges"
     },
     {
-      "id": "main_johto",
-      "region": "johto",
-      "title_es": "Una nueva aventura en Johto",
-      "description_es": "Explora Johto después de completar la Liga de Kanto.",
-      "prerequisites": [
-        "main_kanto_league"
-      ],
-      "completion_event": "johto_postgame_complete"
-    },
-    {
-      "id": "main_hoenn",
-      "region": "hoenn",
-      "title_es": "Ecos de Hoenn",
-      "description_es": "Desbloquea y completa la aventura posterior de Hoenn.",
-      "prerequisites": [
-        "main_kanto_league"
-      ],
-      "completion_event": "hoenn_postgame_complete"
-    },
-    {
       "id": "main_kanto_team_rocket",
       "region": "kanto",
       "title_es": "Sombras sobre Kanto",
