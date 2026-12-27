@@ -10,6 +10,8 @@ on:
       - "tools/prepare_upstream.sh"
       - "patches/beta/**"
       - "data/regions/kanto/first-beta-content.json"
+      - "tools/validate_kanto_beta_content.py"
+      - "tests/test_kanto_beta_content.py"
       - "tests/test_create_bps_patch.py"
 permissions:
   contents: read
