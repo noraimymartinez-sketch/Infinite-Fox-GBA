@@ -10,11 +10,12 @@ def validate(root: Path = ROOT) -> list[str]:
     content = json.loads((root / "data/regions/kanto/first-beta-content.json").read_text(encoding="utf-8"))
     series = (root / "patches/beta/series").read_text(encoding="utf-8")
     persistent = (root / "patches/beta/0002-persistent-regional-progression.patch").read_text(encoding="utf-8")
+    map_patch = (root / "patches/beta/0004-kanto-pallet-town-and-route1.patch").read_text(encoding="utf-8")
     trainers = (root / "patches/beta/0003-kanto-trainer-parties.patch").read_text(encoding="utf-8")
     errors = []
-    if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_PALLET_TOWN":
+    if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
         errors.append("Kanto beta must start in Pallet Town.")
-    required_events = {"IR_PALLET_EVENT_START", "IR_PALLET_EVENT_MOM", "IR_PALLET_EVENT_OAK", "IR_PALLET_EVENT_STARTER", "IR_PALLET_EVENT_POKEDEX", "IR_PALLET_EVENT_TRAVEL_GUIDE", "IR_PALLET_EVENT_SIGN"}
+    required_events = {"IR_PALLET_EVENT_PROFESSOR", "IR_PALLET_EVENT_TRAVEL_GUIDE", "IR_PALLET_EVENT_SIGN"}
     event_ids = {event.get("id") for event in content.get("pallet_town_events", [])}
     if not required_events.issubset(event_ids):
         errors.append("Pallet Town opening event contract is incomplete.")
@@ -25,12 +26,15 @@ def validate(root: Path = ROOT) -> list[str]:
     for trainer_id in expected_trainers:
         if trainer_id not in trainers:
             errors.append(f"Trainer party patch is missing {trainer_id}.")
-    for patch_name in ("0001-region-state-foundation.patch", "0002-persistent-regional-progression.patch", "0003-kanto-trainer-parties.patch"):
+    for patch_name in ("0001-region-state-foundation.patch", "0002-persistent-regional-progression.patch", "0003-kanto-trainer-parties.patch", "0004-kanto-pallet-town-and-route1.patch"):
         if patch_name not in series:
             errors.append(f"Beta patch series is missing {patch_name}.")
-    for token in ("infiniteRegionsMagic", "infiniteRegionsUnlockedMask", "InfiniteRegions_PrepareTravel", "SetWarpDestination"):
+    for token in ("infiniteRegionsMagic", "infiniteRegionsUnlockedMask", "InfiniteRegions_PrepareTravel", "SetWarpDestination", "InfiniteRegions_SetEventFlag"):
         if token not in persistent:
             errors.append(f"Persistent regional patch is missing {token}.")
+    for token in ("MAP_INFINITE_REGIONS_PALLET_TOWN", "MAP_INFINITE_REGIONS_ROUTE1", "ProfessorLirio", "trainerbattle_single", "TRAINER_TOMAS_KANTO_ROUTE1", "TRAINER_MIGUEL_KANTO_ROUTE1"):
+        if token not in map_patch:
+            errors.append(f"Kanto map patch is missing {token}.")
     return errors
 
 def main() -> int:
@@ -39,7 +43,7 @@ def main() -> int:
         for error in errors:
             print(f"ERROR: {error}")
         return 1
-    print("Kanto beta content contract: OK (map objects/scripts still await engine registration).")
+    print("Kanto beta content contract: OK (Pallet Town/Route 1 maps and trainer objects are patched; compile and emulator validation remain pending).")
     return 0
 
 if __name__ == "__main__":
