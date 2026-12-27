@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "catalog_id": "infinite_regions_trainer_archetypes",
+  "status": "design_only_not_engine_integrated",
+  "language": "es",
+  "design_rules": {
+    "avoid_reusing_legacy_generic_classes_as_primary_identity": true,
+    "each_archetype_has_distinct_role_and_tactics": true,
+    "region_identity_matters": true,
+    "phenomena_locked_until_player_unlocks": true,
+    "trainer_battle_difficulty_scales_by_story_progress": true,
+    "optional_trainers_do_not_block_main_story": true
+  },
+  "archetypes": [
+    {
+      "id": "urban_cartographer",
+      "region": "kanto",
+      "name_es": "Cartógrafo urbano",
+      "identity_es": "Mapea atajos y controla el terreno con cambios de posición.",
+      "battle_role": "terrain_control",
+      "difficulty_tier": "early_game",
+      "unlock_gate": "before_badge_2",
+      "signature_props": [
+        "mapa_ruta",
+        "señalizador"
+      ],
+      "ai_plan_es": "Usa cambios de estado y Pokémon veloces para forzar rutas de combate.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "habitat_restorer",
+      "region": "kanto",
+      "name_es": "Restaurador de hábitats",
+      "identity_es": "Combate para proteger especies y mantener condiciones de campo favorables.",
+      "battle_role": "weather_support",
+      "difficulty_tier": "early_game",
+      "unlock_gate": "before_badge_3",
+      "signature_props": [
+        "kit_de_campo",
+        "semillas"
+      ],
+      "ai_plan_es": "Prioriza clima, recuperación y sinergias de tipo planta.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "signal_engineer",
+      "region": "kanto",
+      "name_es": "Ingeniero de señales",
+      "identity_es": "Coordina parejas mediante señales y turnos preparados.",
+      "battle_role": "pivoting",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "after_badge_4",
+      "signature_props": [
+        "emisor_portatil",
+        "bobina"
+      ],
+      "ai_plan_es": "Alterna Pokémon para acumular ventajas y castigar cambios previsibles.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "tower_storykeeper",
+      "region": "johto",
+      "name_es": "Custodio de relatos de torre",
+      "identity_es": "Utiliza equipos defensivos y tácticas de desgaste inspiradas en leyendas locales.",
+      "battle_role": "status_control",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "after_kanto_league",
+      "signature_props": [
+        "campana_antigua",
+        "pergamino"
+      ],
+      "ai_plan_es": "Combina protección, estados y presión gradual.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "artisan_duelist",
+      "region": "johto",
+      "name_es": "Artesano duelista",
+      "identity_es": "Prepara equipos con objetos y combinaciones poco habituales.",
+      "battle_role": "item_synergy",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "after_kanto_league",
+      "signature_props": [
+        "estuche_artesano",
+        "herramientas"
+      ],
+      "ai_plan_es": "Aprovecha objetos equipados y cambios tácticos.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "night_route_guide",
+      "region": "johto",
+      "name_es": "Guía de rutas nocturnas",
+      "identity_es": "Especialista en velocidad, precisión y encuentros de baja visibilidad.",
+      "battle_role": "speed_control",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "after_kanto_league",
+      "signature_props": [
+        "farol",
+        "brujula"
+      ],
+      "ai_plan_es": "Usa velocidad y movimientos de prioridad con cautela.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "deep_sea_surveyor",
+      "region": "hoenn",
+      "name_es": "Explorador abisal",
+      "identity_es": "Adapta su equipo a combates acuáticos y presión sostenida.",
+      "battle_role": "rain_synergy",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "after_kanto_league",
+      "signature_props": [
+        "sonda_marina",
+        "tanque_oxigeno"
+      ],
+      "ai_plan_es": "Activa lluvia cuando la mecánica de clima esté disponible.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "volcanic_geologist",
+      "region": "hoenn",
+      "name_es": "Geólogo volcánico",
+      "identity_es": "Combina resistencia, rocas y presión de terreno.",
+      "battle_role": "hazard_control",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "after_kanto_league",
+      "signature_props": [
+        "martillo_geologico",
+        "muestra_roca"
+      ],
+      "ai_plan_es": "Coloca peligros y utiliza Pokémon resistentes.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "sky_weather_reader",
+      "region": "hoenn",
+      "name_es": "Intérprete del cielo",
+      "identity_es": "Lee patrones climáticos y cambia el ritmo del combate.",
+      "battle_role": "weather_rotation",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_hoenn_badge_5",
+      "signature_props": [
+        "barometro",
+        "cuaderno_meteorologico"
+      ],
+      "ai_plan_es": "Rota clima y aprovecha habilidades compatibles.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "island_current_pilot",
+      "region": "sevii_islands",
+      "name_es": "Piloto de corrientes isleñas",
+      "identity_es": "Utiliza equipos móviles y estrategias de cambio para dominar el ritmo.",
+      "battle_role": "pivoting",
+      "difficulty_tier": "postgame",
+      "unlock_gate": "after_kanto_league",
+      "signature_props": [
+        "carta_n nautica",
+        "silbato_marino"
+      ],
+      "ai_plan_es": "Alterna atacantes y cubre debilidades del equipo.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "reef_conservator",
+      "region": "sevii_islands",
+      "name_es": "Conservador de arrecifes",
+      "identity_es": "Protege hábitats mediante defensas, curación y estados controlados.",
+      "battle_role": "support",
+      "difficulty_tier": "postgame",
+      "unlock_gate": "after_kanto_league",
+      "signature_props": [
+        "registro_arrecife",
+        "kit_rescate"
+      ],
+      "ai_plan_es": "Prioriza soporte y combate sostenible.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "ruin_cipherkeeper",
+      "region": "sevii_islands",
+      "name_es": "Descifrador de ruinas",
+      "identity_es": "Resuelve patrones de combate y usa equipos de cobertura inusual.",
+      "battle_role": "coverage",
+      "difficulty_tier": "postgame",
+      "unlock_gate": "after_kanto_league",
+      "signature_props": [
+        "placa_rúnica",
+        "lupa"
+      ],
+      "ai_plan_es": "Castiga equipos monotipo con cobertura equilibrada.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "glacier_expedition_lead",
+      "region": "sinnoh",
+      "name_es": "Jefe de expedición glaciar",
+      "identity_es": "Aprovecha resistencia, nieve y control de velocidad.",
+      "battle_role": "snow_synergy",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_sinnoh_access",
+      "signature_props": [
+        "crampones",
+        "brujula_termica"
+      ],
+      "ai_plan_es": "Usa clima de nieve y defensas coordinadas.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "lake_myth_researcher",
+      "region": "sinnoh",
+      "name_es": "Investigador de mitos lacustres",
+      "identity_es": "Construye equipos equilibrados alrededor de roles mentales y tácticos.",
+      "battle_role": "calm_mind",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_sinnoh_access",
+      "signature_props": [
+        "archivo_lacustre",
+        "sensor_psiquico"
+      ],
+      "ai_plan_es": "Alterna preparación y ataques especiales.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "cave_cartographer",
+      "region": "sinnoh",
+      "name_es": "Cartógrafo de cavernas",
+      "identity_es": "Domina trampas de terreno y cambios de estado.",
+      "battle_role": "hazard_control",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_sinnoh_access",
+      "signature_props": [
+        "sonar_cavernario",
+        "tiza"
+      ],
+      "ai_plan_es": "Controla el campo antes de buscar el golpe decisivo.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "investigative_reporter",
+      "region": "unova",
+      "name_es": "Periodista de investigación",
+      "identity_es": "Revela patrones del equipo rival y cambia de estrategia durante el combate.",
+      "battle_role": "adaptive_ai",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_unova_access",
+      "signature_props": [
+        "grabadora",
+        "archivo_prensa"
+      ],
+      "ai_plan_es": "Cambia de plan según las debilidades que detecta.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "urban_muralist",
+      "region": "unova",
+      "name_es": "Muralista urbano",
+      "identity_es": "Combina estilos y tipos inesperados con ataques de cobertura.",
+      "battle_role": "mixed_coverage",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_unova_access",
+      "signature_props": [
+        "pinturas",
+        "bocetos"
+      ],
+      "ai_plan_es": "No repite una única combinación de tipos.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "rail_network_dispatcher",
+      "region": "unova",
+      "name_es": "Coordinador ferroviario",
+      "identity_es": "Utiliza velocidad, relevos y presión por turnos.",
+      "battle_role": "tempo_control",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_unova_access",
+      "signature_props": [
+        "silbato_ferroviario",
+        "horario"
+      ],
+      "ai_plan_es": "Acelera el ritmo mediante cambios y prioridad.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "megalith_archivist",
+      "region": "kalos",
+      "name_es": "Archivista de megalitos",
+      "identity_es": "Estudia la megaenergía y desafía al jugador con una megaevolución cuando ya está desbloqueada.",
+      "battle_role": "mega_evolution",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_player_mega_unlock",
+      "signature_props": [
+        "fragmento_megalito",
+        "archivo_mega"
+      ],
+      "ai_plan_es": "Puede megaevolucionar una sola vez y solo tras el desbloqueo del jugador.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "sustainable_energy_technician",
+      "region": "kalos",
+      "name_es": "Técnico de energía sostenible",
+      "identity_es": "Utiliza equipos que se apoyan mutuamente y controlan recursos.",
+      "battle_role": "resource_control",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_kalos_access",
+      "signature_props": [
+        "medidor_energia",
+        "guantes_aislantes"
+      ],
+      "ai_plan_es": "Protege sus apoyos y castiga el gasto precipitado de turnos.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "runway_strategist",
+      "region": "kalos",
+      "name_es": "Estratega de pasarela",
+      "identity_es": "Combina velocidad, señuelos y cambios de ritmo.",
+      "battle_role": "feint_and_tempo",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_kalos_access",
+      "signature_props": [
+        "libreta_estilos",
+        "cronometro"
+      ],
+      "ai_plan_es": "Utiliza señuelos y cobertura para romper predicciones.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "island_trial_captain",
+      "region": "alola",
+      "name_es": "Capitán de prueba insular",
+      "identity_es": "Propone pruebas temáticas y un combate final que puede usar un movimiento Z ya desbloqueado.",
+      "battle_role": "z_move",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_player_z_move_unlock",
+      "signature_props": [
+        "tótem_de_prueba",
+        "cristal_de_prueba"
+      ],
+      "ai_plan_es": "Solo ejecuta un movimiento Z si el jugador ya desbloqueó esa mecánica.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "ultra_rift_observer",
+      "region": "alola",
+      "name_es": "Observador de Ultraumbrales",
+      "identity_es": "Estudia amenazas extradimensionales y equipos de gran cobertura.",
+      "battle_role": "adaptive_ai",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_alola_access",
+      "signature_props": [
+        "visor_ultra",
+        "registro_umbral"
+      ],
+      "ai_plan_es": "Cambia su equipo de apoyo según el entorno.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "reef_wayfinder",
+      "region": "alola",
+      "name_es": "Guía de arrecifes",
+      "identity_es": "Usa sinergias acuáticas y protección de aliados.",
+      "battle_role": "rain_synergy",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "after_alola_access",
+      "signature_props": [
+        "mapa_arrecife",
+        "concha_guia"
+      ],
+      "ai_plan_es": "Aprovecha lluvia y recuperación, sin depender de una sola especie.",
+      "team_rules": {
+        "team_size": "scale_with_badges_or_trials",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_battle_tier",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    }
+  ]
+}
