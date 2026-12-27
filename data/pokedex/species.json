@@ -201,7 +201,7 @@
     },
     {
       "dex_id": 9031,
-      "species_key": "regigigas",
+      "species_key": "pokemon_regigigas",
       "name_es": "Regigigas",
       "generation": 4,
       "types": [
@@ -221,7 +221,7 @@
     },
     {
       "dex_id": 9032,
-      "species_key": "solgaleo",
+      "species_key": "pokemon_solgaleo",
       "name_es": "Solgaleo",
       "generation": 4,
       "types": [
@@ -242,7 +242,7 @@
     },
     {
       "dex_id": 9033,
-      "species_key": "lunala",
+      "species_key": "pokemon_lunala",
       "name_es": "Lunala",
       "generation": 4,
       "types": [
@@ -263,7 +263,7 @@
     },
     {
       "dex_id": 9034,
-      "species_key": "xerneas",
+      "species_key": "pokemon_xerneas",
       "name_es": "Xerneas",
       "generation": 4,
       "types": [
@@ -283,7 +283,7 @@
     },
     {
       "dex_id": 9035,
-      "species_key": "yveltal",
+      "species_key": "pokemon_yveltal",
       "name_es": "Yveltal",
       "generation": 4,
       "types": [
@@ -304,7 +304,7 @@
     },
     {
       "dex_id": 9036,
-      "species_key": "cresselia",
+      "species_key": "pokemon_cresselia",
       "name_es": "Cresselia",
       "generation": 4,
       "types": [
@@ -320,27 +320,6 @@
       },
       "abilities": [
         "astral_dream"
-      ]
-    },
-    {
-      "dex_id": 9037,
-      "species_key": "dracosmico",
-      "name_es": "Dracósmico",
-      "generation": 9,
-      "types": [
-        "dragon",
-        "fire"
-      ],
-      "base_stats": {
-        "hp": 130,
-        "attack": 150,
-        "defense": 120,
-        "sp_attack": 150,
-        "sp_defense": 120,
-        "speed": 130
-      },
-      "abilities": [
-        "triune_dragon_core"
       ]
     }
   ]
