@@ -50,3 +50,7 @@ No se incluirán ROM comerciales ni archivos de juego con copyright en este repo
 ## Nota sobre el nombre del repositorio
 
 El repositorio conserva el nombre **Infinite-Fox-GBA** elegido anteriormente. El contenido de este README documenta el proyecto **Pokémon Infinite Regions** solicitado en la conversación.
+
+## Seguimiento de integración del motor
+
+El mapa `data/project/engine-integration-map.json` registra los puntos de extensión del motor para las 30 nuevas megaformas y las 40 formas regionales/convergentes. El validador correspondiente se ejecuta en CI. El mapa mantiene todas estas formas marcadas como no integradas hasta que existan registros C, gráficos GBA y pruebas reales.
