@@ -334,7 +334,7 @@ new file mode 100644
 +	showmonpic SPECIES_BULBASAUR, 10, 3
 +	msgbox PalletTown_Lab_InfiniteRegions_Text_Bulbasaur, MSGBOX_YESNO
 +	goto_if_eq VAR_RESULT, NO, PalletTown_Lab_InfiniteRegions_EventScript_Cancel
-+	givepokemon SPECIES_BULBASAUR, 5
++	givemon SPECIES_BULBASAUR, 5
 +	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
 +	end
 +
@@ -344,7 +344,7 @@ new file mode 100644
 +	showmonpic SPECIES_CHARMANDER, 10, 3
 +	msgbox PalletTown_Lab_InfiniteRegions_Text_Charmander, MSGBOX_YESNO
 +	goto_if_eq VAR_RESULT, NO, PalletTown_Lab_InfiniteRegions_EventScript_Cancel
-+	givepokemon SPECIES_CHARMANDER, 5
++	givemon SPECIES_CHARMANDER, 5
 +	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
 +	end
 +
@@ -354,7 +354,7 @@ new file mode 100644
 +	showmonpic SPECIES_SQUIRTLE, 10, 3
 +	msgbox PalletTown_Lab_InfiniteRegions_Text_Squirtle, MSGBOX_YESNO
 +	goto_if_eq VAR_RESULT, NO, PalletTown_Lab_InfiniteRegions_EventScript_Cancel
-+	givepokemon SPECIES_SQUIRTLE, 5
++	givemon SPECIES_SQUIRTLE, 5
 +	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
 +	end
 +
