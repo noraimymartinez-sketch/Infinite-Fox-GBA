@@ -147,3 +147,12 @@ El sistema de combate documenta Megaevolución, movimientos Z, Dynamax, Gigamax 
 Se añadieron validadores y pruebas automatizadas para ambos contratos, y el workflow de datos ahora los ejecuta y se activa ante cambios en `data/systems/**`.
 
 **Estado real:** son especificaciones JSON y validaciones Python, no menús ni funciones implementadas en el motor. Los IDs de Pokémon y formas de recompensa son reservas de diseño y aún deben crearse en los catálogos. Las megaevoluciones necesitan datos, piedras, habilidades, sprites y animaciones. Los cinco fenómenos requieren programación de batalla; Dynamax/Gigamax y Teracristalización necesitan además un estudio de memoria y compatibilidad del motor GBA. No se ha generado una ROM jugable ni un parche BPS con estos cambios.
+
+
+## Ampliación de misiones y registro oficial de megaevoluciones (2026-12-26)
+
+Se amplió `data/systems/quest-journal.json`: la historia principal ahora contempla los arcos de Kanto, el Equipo Rocket, Johto, Hoenn y el cierre interregional. Se añadieron diez misiones secundarias con recompensas que incluyen formas regionales, especies convergentes, legendarios opcionales y megapiedras. El validador admite ahora recompensas `mega_stone` y exige que sean opcionales y exclusivas de la misión.
+
+Se amplió `data/systems/battle_mechanics.json` con el registro de 26 megaevoluciones nuevas del juego base de Pokémon Legends: Z-A y 21 entradas de Mega Dimension, diferenciando variantes X/Y/Z y formas alternativas. Se separó Mega Venusaur como megaevolución oficial que regresa y se conservaron tres propuestas originales del proyecto (Noctowl, Mossling y Horizon Wyrm). Se añadieron pruebas para la cobertura del registro oficial y los identificadores de formas Z.
+
+**Estado real:** son datos de diseño, no transformaciones implementadas en el motor GBA. Los nombres y referencias de especies deben verificarse contra el catálogo final; faltan megapiedras funcionales, estadísticas, habilidades, sprites/animaciones, rutinas de batalla, menú de misiones y persistencia del progreso. La compatibilidad de las formas oficiales de Legends: Z-A con el motor Emerald no está probada. No se ha generado una ROM jugable ni un parche BPS.
