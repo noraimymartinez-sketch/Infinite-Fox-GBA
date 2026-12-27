@@ -28,3 +28,9 @@ La compilación experimental anterior llegó al enlazador y falló por símbolos
 Se añadieron `tools/prepare_hybrid_script_includes.py` y `tests/test_hybrid_script_includes.py`. El parche externo y guardado define `HYBRID=1` en `ASFLAGS` para `MAP_VERSION=hybrid` y activa la lista de scripts FRLG. El workflow experimental ahora aplica esta corrección antes del enlace.
 
 Validación del repositorio: 91 pruebas automatizadas superadas en ejecución `52052164470`. La nueva compilación híbrida `52052171214` está en curso; todavía no se ha confirmado su resultado. La corrección puede revelar incompatibilidades posteriores y no equivale a una ROM jugable.
+
+## Corrección de referencias entre catálogos (2026-12-27)
+
+La prueba de referencias detectó que el validador buscaba `ability_key`, mientras que el catálogo de habilidades define `ability_id`. Se corrigieron `tools/validate_catalog_links.py` y el fixture de `tests/test_catalog_links.py`. La ejecución posterior `52052560564` terminó correctamente con todas las pruebas automatizadas superadas.
+
+La compilación híbrida `52052171214` ya completó la instalación, clonación del upstream fijado, pruebas, auditoría y aplicación de los tres parches experimentales. En la última consulta seguía ejecutando `make -C upstream MAP_VERSION=hybrid -j2`; no se había alcanzado la verificación del archivo ROM. Esta compilación experimental no acredita jugabilidad ni genera un parche BPS.
