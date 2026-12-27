@@ -382,3 +382,16 @@ Se añadió el parche patches/beta/0001-region-state-foundation.patch y se incor
 - Inicialización idempotente desde la inicialización del menú principal de Emerald.
 
 **Límite deliberado de esta primera beta:** el estado se conserva solo en RAM. Todavía no se escribe en el guardado, no cambia mapas ni crea viajes entre regiones, y no integra misiones. El parche requiere pasar la compilación CI y pruebas de ejecución antes de declararse validado. El primer BPS sigue pendiente.
+
+
+## Beta regional Kanto: persistencia, viajes y primeros entrenadores (2026-12-27)
+
+Se añadieron los parches beta 0002-persistent-regional-progress.patch y 0003-kanto-trainer-parties.patch, junto con data/regions/kanto/first-beta-content.json y su validador automatizado.
+
+- **Guardado regional:** el parche amplía SaveBlock3 con marca, versión, región actual y máscara de regiones desbloqueadas. El estado queda dentro del bloque que Emerald guarda normalmente. Kanto se fuerza como región inicial y se repara un estado inválido al inicializar.
+- **Viajes:** InfiniteRegions_PrepareTravel rechaza regiones bloqueadas, actualiza la región actual y prepara el destino de warp estándar de Emerald. El script de campo que lo invoque todavía debe ejecutar la transición normal.
+- **Pueblo Paleta:** se definió el contrato de apertura con la madre, Profesor Oak, elección del inicial, Pokédex, guía regional y letreros. Todavía no están añadidos el mapa, layout, grupo de mapas, objetos ni scripts al motor.
+- **Entrenadores:** se añadieron al catálogo de equipos del motor Tomás (Pidgey Nv. 4) y Miguel (Rattata Nv. 4), ambos con IV 31. Sus objetos de entrenador y posiciones en Ruta 1 todavía no están registrados en un mapa.
+- **Pruebas:** tools/validate_kanto_beta_content.py y tests/test_kanto_beta_content.py verifican que el contrato y la serie de parches no pierdan referencias. Esta prueba no sustituye la compilación del motor ni las pruebas de guardado/carga en emulador.
+
+**Estado de beta:** el workflow Beta BPS readiness debe aplicar los tres parches y compilar el motor antes de declarar esta versión compilable. Aún no se ha generado BPS. Para ello también se necesita una ROM base Emerald compatible aportada localmente y su SHA-256 verificado; no se sube ni se distribuye la ROM.
