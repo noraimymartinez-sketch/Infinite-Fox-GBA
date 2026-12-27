@@ -53,11 +53,11 @@ def validate(data: Any) -> list[str]:
     metadata = data.get("mega_registry_metadata", {})
     if metadata.get("official_legends_za_base_forms") != 26:
         errors.append("Expected all 26 official base-game Legends: Z-A Mega Evolutions")
-    if metadata.get("official_mega_dimension_forms") != 18:
+    if metadata.get("official_mega_dimension_forms") != 21:
         errors.append("Expected the registered Mega Dimension additions count to remain 18")
     official = [f for f in forms if isinstance(f, dict) and f.get("canon_status") == "official"]
-    if len(official) != 44:
-        errors.append("Official Legends: Z-A registry must contain 44 distinct base and Mega Dimension forms")
+    if len(official) != 47:
+        errors.append("Official Legends: Z-A registry must contain 47 distinct base and Mega Dimension forms")
     for form in official:
         if form.get("source_game") != "Pokemon Legends: Z-A" or not form.get("mega_stone"):
             errors.append(f"{form.get(chr(102)+chr(111)+chr(114)+chr(109)+chr(95)+chr(105)+chr(100))}: official form needs source and Mega Stone")
