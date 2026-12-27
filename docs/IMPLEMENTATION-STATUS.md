@@ -136,3 +136,14 @@ Se añadieron `tools/validate_dexnav.py`, seis pruebas y un paso de CI. Todo per
 Se añadió `tools/dexnav_rules.py` como prototipo Python ejecutable e independiente del motor. Construye un índice por ruta a partir de tablas de encuentros, conserva metadatos de formas y horario, incrementa el rango de búsqueda hasta 10 y calcula una probabilidad de captura directa limitada al 85 %. La fórmula de diseño es 30 % base + 5 puntos por rango + hasta 5 puntos por cadena. Cada intento consume un objeto; una captura puede tener éxito, fallar o provocar la huida del objetivo y romper la cadena. Las tiradas aleatorias se inyectan como valores para permitir pruebas deterministas.
 
 Se añadieron diez pruebas de reglas y un paso específico de CI. Este prototipo valida la lógica de datos y probabilidades, pero no está enlazado a menús, inventario, encuentros ni guardado del motor GBA; no se presenta como función ya jugable.
+
+
+## Diario de misiones y fenómenos de combate (2026-12-26)
+
+Se añadieron los contratos `data/systems/quest-journal.json` y `data/systems/battle_mechanics.json`. El diario propone apartados para objetivos de la historia principal, misiones secundarias y misiones completadas. Incluye cuatro misiones opcionales distribuidas entre Kanto, Johto, Hoenn y el postgame interregional, con recompensas de formas regionales, especies convergentes y un legendario regional original. Las recompensas especiales no son necesarias para avanzar en la historia y cada Pokémon único se entrega una sola vez.
+
+El sistema de combate documenta Megaevolución, movimientos Z, Dynamax, Gigamax y Teracristalización. Propone desbloqueos escalonados por región y limita a un fenómeno principal por combate. El registro contiene cuatro conceptos de megaevolución nueva: dos para especies existentes y dos para especies originales/convergentes.
+
+Se añadieron validadores y pruebas automatizadas para ambos contratos, y el workflow de datos ahora los ejecuta y se activa ante cambios en `data/systems/**`.
+
+**Estado real:** son especificaciones JSON y validaciones Python, no menús ni funciones implementadas en el motor. Los IDs de Pokémon y formas de recompensa son reservas de diseño y aún deben crearse en los catálogos. Las megaevoluciones necesitan datos, piedras, habilidades, sprites y animaciones. Los cinco fenómenos requieren programación de batalla; Dynamax/Gigamax y Teracristalización necesitan además un estudio de memoria y compatibilidad del motor GBA. No se ha generado una ROM jugable ni un parche BPS con estos cambios.
