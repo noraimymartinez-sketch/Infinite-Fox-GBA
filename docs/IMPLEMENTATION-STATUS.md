@@ -174,3 +174,11 @@ Se añadió `docs/QUEST-ACTIVATION.md`, un runtime de referencia `tools/quest_ac
 Se completaron campos de activación específicos para 27 misiones legendarias y se corrigió el validador del diario para admitir correctamente la lista vacía de requisitos de la primera misión principal. El workflow ejecuta ahora el archivo de pruebas del runtime.
 
 **Límite:** el runtime es un simulador Python de referencia. No activa NPC, mapas, eventos ni recompensas en la ROM y no guarda todavía en el SaveBlock3 real. La integración en C, la migración del guardado y las pruebas en emulador siguen pendientes.
+
+## Dirección artística y validación gráfica GBA (2026-12-27)
+
+Se añadió `data/visuals/gba-art-direction.json` y la guía `docs/MODERN-GBA-VISUAL-STYLE.md`. La dirección visual prioriza pixel art 16-bit refinado, escenarios por capas, HUD compacto, iconografía coherente, animaciones expresivas y legibilidad. Se respetan los límites GBA: pantalla 240x160, tiles de 8x8, sprites Pokémon 64x64 y paletas de hasta 16 colores contando transparencia.
+
+Se añadió `tools/validate_gba_visual_assets.py` y pruebas automáticas para inspeccionar PNG indexados, profundidad, dimensiones y tamaño de paleta. El validador incluye el manifiesto de despertares legendarios. El workflow de datos ejecuta el chequeo y sus pruebas.
+
+**Pendiente:** todavía no se han producido sprites PNG, tilesets, retratos, iconos ni animaciones listos para el motor. Tampoco se han convertido a los formatos binarios de pokeemerald-expansion ni se han probado en emulador. La dirección artística y el validador no equivalen a gráficos integrados.
