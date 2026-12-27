@@ -39,8 +39,8 @@ def main() -> None:
                 if 0 not in used:
                     raise SystemExit(f"Transparent index 0 is unused in {path}")
                 alpha = image.info.get("transparency")
-                if alpha is not None and alpha != 0:
-                    raise SystemExit(f"Transparency must be palette index 0 in {path}")
+                if alpha != 0:
+                    raise SystemExit(f"PNG transparency must explicitly use palette index 0 in {path}")
         palette_path = root / str(asset.get("palette"))
         if not palette_path.is_file():
             raise SystemExit(f"Missing palette for {key}: {palette_path}")
