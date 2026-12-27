@@ -8,6 +8,8 @@ on:
       - "data/systems/battle_mechanics.json"
       - "data/visuals/regional-mega-assets.json"
       - "tools/generate_concept_sprites.py"
+      - "tools/build_sprite_contact_sheet.py"
+      - "tools/validate_generated_sprite_pack.py"
       - ".github/workflows/generate-concept-sprites.yml"
   workflow_dispatch:
 
