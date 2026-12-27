@@ -44,8 +44,8 @@ class HybridMapAuditTests(unittest.TestCase):
             }), encoding="utf-8")
             (maps / "Route1" / "map.json").write_text(json.dumps({
                 "id": "MAP_ROUTE1", "name": "Route1", "region": "REGION_HOENN",
-                "layout": "LAYOUT_ROUTE1", "connections": [],
-                "warp_events": [{"dest_map": "MAP_PALLET_TOWN"}]
+                "layout": "LAYOUT_ROUTE1", "connections": None,
+                "warp_events": None
             }), encoding="utf-8")
 
             report = audit(root)
