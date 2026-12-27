@@ -2,6 +2,10 @@ name: Upstream engine build verification
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/upstream-build-verification.yml"
+      - "docs/UPSTREAM-BUILD-REQUIREMENTS.md"
 
 permissions:
   contents: read
