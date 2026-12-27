@@ -40,7 +40,7 @@ jobs:
           bash -n tools/prepare_upstream.sh
       - name: Checkout pinned upstream engine
         env:
-          UPSTREAM_COMMIT: 2821e2c716f1052d1b58e3e8180cd43a30b8b103
+          UPSTREAM_COMMIT: 2055c608d21511b5937f73c437a899497ea6ff08
         run: |
           git clone --no-checkout https://github.com/rh-hideout/pokeemerald-expansion.git upstream
           git -C upstream checkout --detach "$UPSTREAM_COMMIT"
