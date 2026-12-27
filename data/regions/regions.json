@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "regions": [
+    {
+      "region_key": "kanto",
+      "name_es": "Kanto",
+      "role": "main",
+      "gameplay_order": 1,
+      "unlock": "start"
+    },
+    {
+      "region_key": "johto",
+      "name_es": "Johto",
+      "role": "postgame",
+      "gameplay_order": 2,
+      "unlock": "postgame"
+    },
+    {
+      "region_key": "hoenn",
+      "name_es": "Hoenn",
+      "role": "postgame",
+      "gameplay_order": 3,
+      "unlock": "postgame"
+    }
+  ]
+}
