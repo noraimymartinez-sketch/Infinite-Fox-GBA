@@ -37,7 +37,7 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("MAP_INFINITE_REGIONS_PALLET_TOWN", "MAP_INFINITE_REGIONS_ROUTE1", "WarpToTruck", "InfiniteRegions_Init", "ProfessorLirio", "trainerbattle_single", "TRAINER_TOMAS_KANTO_ROUTE1", "TRAINER_MIGUEL_KANTO_ROUTE1"):
         if token not in map_patch:
             errors.append(f"Kanto map patch is missing {token}.")
-    for token in ("MAP_INFINITE_REGIONS_VIRIDIAN_CITY", "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB", "Special_InfiniteRegionsTravel", "givepokemon SPECIES_BULBASAUR, 5", "givepokemon SPECIES_CHARMANDER, 5", "givepokemon SPECIES_SQUIRTLE, 5"):
+    for token in ("MAP_INFINITE_REGIONS_VIRIDIAN_CITY", "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB", "Special_InfiniteRegionsTravel", "givemon SPECIES_BULBASAUR, 5", "givemon SPECIES_CHARMANDER, 5", "givemon SPECIES_SQUIRTLE, 5"):
         if token not in expansion:
             errors.append(f"Kanto expansion patch is missing {token}.")
     for token in ('region == "REGION_KANTO"', 'map_name.find("_InfiniteRegions")', "LAYOUT_LITTLEROOT_TOWN", "LAYOUT_ROUTE104"):
