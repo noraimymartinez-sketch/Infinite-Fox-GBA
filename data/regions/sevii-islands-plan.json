@@ -144,7 +144,8 @@
         "side_sevii_water_labyrinth",
         "side_sevii_convergent_tidepool",
         "side_sevii_regional_corsola",
-        "side_sevii_ancient_archive"
+        "side_sevii_ancient_archive",
+        "side_sevii_islands_atlas_de_formas"
       ],
       "habitats": [
         "ruins",
@@ -258,14 +259,15 @@
       "id": "sevii_island_communities",
       "name_es": "Comunidades y oficios del archipiélago",
       "objective": "main_sevii_tidal_compass",
-      "quest_count": 6,
+      "quest_count": 7,
       "quest_ids": [
         "side_sevii_islands_cartas_desde_isla_prima",
         "side_sevii_islands_el_faro_de_los_navegantes",
         "side_sevii_islands_el_vivero_de_isla_tera",
         "side_sevii_islands_la_cueva_de_los_ecos",
         "side_sevii_islands_la_red_de_pescadores",
-        "side_sevii_islands_el_observatorio_de_mareas"
+        "side_sevii_islands_el_observatorio_de_mareas",
+        "side_sevii_islands_atlas_de_formas"
       ]
     }
   ],
@@ -274,5 +276,5 @@
     "Cada zona necesitará mapas, conexiones, encuentros, scripts y pruebas propias.",
     "Las misiones opcionales tienen recompensas explícitas y no bloquean la campaña principal."
   ],
-  "total_side_quests": 30
+  "total_side_quests": 31
 }
