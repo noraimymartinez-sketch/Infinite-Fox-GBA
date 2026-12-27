@@ -656,6 +656,150 @@
       "mega_stone": "TATSUGIRINITE",
       "display_name": "Mega Tatsugiri (Stretchy Form)",
       "design_note_es": "Variante de forma oficial; compartir datos comunes de mega y conservar la forma base Stretchy."
+    },
+    {
+      "form_id": "mega_ninetales_ir",
+      "species_id": "NINETALES",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "NINETALESITE",
+      "display_name": "Mega Ninetales",
+      "design_note_es": "Proyecto original: megaevolución opcional de Ninetales."
+    },
+    {
+      "form_id": "mega_butterfree_ir",
+      "species_id": "BUTTERFREE",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "BUTTERFREEITE",
+      "display_name": "Mega Butterfree",
+      "design_note_es": "Proyecto original: megaevolución opcional de Butterfree."
+    },
+    {
+      "form_id": "mega_marowak_ir",
+      "species_id": "MAROWAK",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "MAROWAKITE",
+      "display_name": "Mega Marowak",
+      "design_note_es": "Proyecto original: megaevolución opcional de Marowak."
+    },
+    {
+      "form_id": "mega_aerodactyl_ir",
+      "species_id": "AERODACTYL",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "AERODACTYLITE",
+      "display_name": "Mega Aerodactyl (Infinite Regions)",
+      "design_note_es": "Variante de diseño original distinta de la megaevolución oficial ya existente; requiere diferenciación visual y de datos."
+    },
+    {
+      "form_id": "mega_arbok_ir",
+      "species_id": "ARBOK",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "ARBOKITE",
+      "display_name": "Mega Arbok",
+      "design_note_es": "Proyecto original: megaevolución opcional de Arbok."
+    },
+    {
+      "form_id": "mega_pinsir_ir",
+      "species_id": "PINSIR",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "PINSIRITE",
+      "display_name": "Mega Pinsir (Infinite Regions)",
+      "design_note_es": "Variante original de proyecto, separada de la forma oficial existente."
+    },
+    {
+      "form_id": "mega_tauros_ir",
+      "species_id": "TAUROS",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "TAUROSITE",
+      "display_name": "Mega Tauros",
+      "design_note_es": "Proyecto original: megaevolución opcional de Tauros."
+    },
+    {
+      "form_id": "mega_kingdra_ir",
+      "species_id": "KINGDRA",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "KINGDRAITE",
+      "display_name": "Mega Kingdra",
+      "design_note_es": "Proyecto original: megaevolución opcional de Kingdra."
+    },
+    {
+      "form_id": "mega_flygon_ir",
+      "species_id": "FLYGON",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "FLYGONITE",
+      "display_name": "Mega Flygon",
+      "design_note_es": "Proyecto original: megaevolución opcional de Flygon."
+    },
+    {
+      "form_id": "mega_milotic_ir",
+      "species_id": "MILOTIC",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "MILOTICITE",
+      "display_name": "Mega Milotic",
+      "design_note_es": "Proyecto original: megaevolución opcional de Milotic."
+    },
+    {
+      "form_id": "mega_vileplume_ir",
+      "species_id": "VILEPLUME",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "VILEPLUMITE",
+      "display_name": "Mega Vileplume",
+      "design_note_es": "Proyecto original: megaevolución opcional de Vileplume."
+    },
+    {
+      "form_id": "mega_donphan_ir",
+      "species_id": "DONPHAN",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_sevii_and_regions",
+      "mega_stone": "DONPHANITE",
+      "display_name": "Mega Donphan",
+      "design_note_es": "Proyecto original: megaevolución opcional de Donphan."
     }
   ],
   "regional_unlocks": [
@@ -695,13 +839,14 @@
   "mega_registry_metadata": {
     "official_legends_za_base_forms": 26,
     "official_mega_dimension_forms": 21,
-    "project_original_forms": 3,
+    "project_original_forms": 15,
     "notes_es": [
       "Las formas oficiales se registran para adaptación con su identidad de Legends: Z-A; el listado no incluye sprites, código o recursos extraídos del juego.",
       "Mega Raichu X/Y, Absol Z, Garchomp Z y Lucario Z se mantienen como formas diferenciadas.",
       "Tatsugiri conserva un identificador de forma de referencia; las variantes Curly, Droopy y Stretchy requieren confirmar si el motor las representa como formas separadas.",
       "La compatibilidad con Pokémon Emerald exige crear datos de forma, piedras, estadísticas, habilidades, gráficos y rutinas de batalla compatibles; este registro por sí solo no las implementa.",
-      "Mega Magearna (Original Color) y las formas Droopy/Stretchy de Mega Tatsugiri se registran separadas de sus variantes para no perder identidad de forma."
+      "Mega Magearna (Original Color) y las formas Droopy/Stretchy de Mega Tatsugiri se registran separadas de sus variantes para no perder identidad de forma.",
+      "Se añaden 12 propuestas originales adicionales para misiones opcionales de Kanto, Johto, Hoenn e Islas Sete; ninguna se atribuye a Legends: Z-A."
     ]
   }
 }
