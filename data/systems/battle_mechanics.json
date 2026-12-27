@@ -800,6 +800,102 @@
       "mega_stone": "DONPHANITE",
       "display_name": "Mega Donphan",
       "design_note_es": "Proyecto original: megaevolución opcional de Donphan."
+    },
+    {
+      "form_id": "mega_gardevoir_ir",
+      "species_id": "GARDEVOIR",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_expansion_2",
+      "mega_stone": "GARDEVOIRITE",
+      "display_name": "Mega Gardevoir (Infinite Regions)",
+      "design_note_es": "Variante original centrada en defensa psíquica y apoyo."
+    },
+    {
+      "form_id": "mega_rapidash_ir",
+      "species_id": "RAPIDASH",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_expansion_2",
+      "mega_stone": "RAPIDASHITE",
+      "display_name": "Mega Rapidash",
+      "design_note_es": "Megaevolución original de Rapidash."
+    },
+    {
+      "form_id": "mega_umbreon_ir",
+      "species_id": "UMBREON",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_expansion_2",
+      "mega_stone": "UMBREONITE",
+      "display_name": "Mega Umbreon",
+      "design_note_es": "Megaevolución original defensiva de Umbreon."
+    },
+    {
+      "form_id": "mega_lapras_ir",
+      "species_id": "LAPRAS",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_expansion_2",
+      "mega_stone": "LAPRASITE",
+      "display_name": "Mega Lapras",
+      "design_note_es": "Megaevolución original de Lapras."
+    },
+    {
+      "form_id": "mega_dragonite_ir",
+      "species_id": "DRAGONITE",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_expansion_2",
+      "mega_stone": "DRAGONINITE",
+      "display_name": "Mega Dragonite (Infinite Regions)",
+      "design_note_es": "Variante original diferenciada de otras formas."
+    },
+    {
+      "form_id": "mega_machamp_ir",
+      "species_id": "MACHAMP",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_expansion_2",
+      "mega_stone": "MACHAMPITE",
+      "display_name": "Mega Machamp",
+      "design_note_es": "Megaevolución original de Machamp."
+    },
+    {
+      "form_id": "mega_jolteon_ir",
+      "species_id": "JOLTEON",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_expansion_2",
+      "mega_stone": "JOLTEONITE",
+      "display_name": "Mega Jolteon",
+      "design_note_es": "Megaevolución original de Jolteon."
+    },
+    {
+      "form_id": "mega_flygon_storm_ir",
+      "species_id": "FLYGON",
+      "project_species_id": null,
+      "form_kind": "mega",
+      "canon_status": "project_original",
+      "source_game": "Infinite Regions",
+      "content_pack": "original_expansion_2",
+      "mega_stone": "STORMFLYGONITE",
+      "display_name": "Mega Flygon Tormenta",
+      "design_note_es": "Segunda variante original con piedra y diseño propios."
     }
   ],
   "regional_unlocks": [
@@ -834,19 +930,21 @@
     "Se permite una sola mecánica principal por combate para conservar decisiones estratégicas y evitar acumulaciones.",
     "Las entradas mega_form_registry son propuestas de diseño; no afirman que existan sprites, piedras, habilidades ni datos de especies.",
     "Dynamax y Gigamax requieren revisar el límite de turnos, escalado de PS, movimientos y compatibilidad del motor GBA.",
-    "La implementación real exige ampliar el motor, interfaces, animaciones, datos de batalla y pruebas; el JSON no activa estas funciones."
+    "La implementación real exige ampliar el motor, interfaces, animaciones, datos de batalla y pruebas; el JSON no activa estas funciones.",
+    "La IA rival consulta rival-mechanics-progression.json: no usa mecánicas antes del desbloqueo del jugador y respeta el límite de una por combate."
   ],
   "mega_registry_metadata": {
     "official_legends_za_base_forms": 26,
     "official_mega_dimension_forms": 21,
-    "project_original_forms": 15,
+    "project_original_forms": 23,
     "notes_es": [
       "Las formas oficiales se registran para adaptación con su identidad de Legends: Z-A; el listado no incluye sprites, código o recursos extraídos del juego.",
       "Mega Raichu X/Y, Absol Z, Garchomp Z y Lucario Z se mantienen como formas diferenciadas.",
       "Tatsugiri conserva un identificador de forma de referencia; las variantes Curly, Droopy y Stretchy requieren confirmar si el motor las representa como formas separadas.",
       "La compatibilidad con Pokémon Emerald exige crear datos de forma, piedras, estadísticas, habilidades, gráficos y rutinas de batalla compatibles; este registro por sí solo no las implementa.",
       "Mega Magearna (Original Color) y las formas Droopy/Stretchy de Mega Tatsugiri se registran separadas de sus variantes para no perder identidad de forma.",
-      "Se añaden 12 propuestas originales adicionales para misiones opcionales de Kanto, Johto, Hoenn e Islas Sete; ninguna se atribuye a Legends: Z-A."
+      "Se añaden 12 propuestas originales adicionales para misiones opcionales de Kanto, Johto, Hoenn e Islas Sete; ninguna se atribuye a Legends: Z-A.",
+      "Ocho propuestas originales adicionales; las variantes de especies con mega previa deben tener identidad visual, piedra y datos separados."
     ]
   }
 }
