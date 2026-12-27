@@ -1,5 +1,5 @@
 import unittest
-from tools.legendary_awakening_runtime import begin_boss_battle, end_battle, activate_player_relic
+from tools.legendary_awakening_runtime import begin_boss_battle, end_battle, activate_player_relic, apply_awakening_ability
 
 FORM = {"form_key":"awakening_regigigas","species_key":"regigigas","awakening_item_id":"RELIQUIA_COLOSO","boss_activation":"automatic_on_boss_intro","base_stats":{"hp":120,"attack":180,"defense":150,"sp_attack":100,"sp_defense":150,"speed":100},"ability_id":"colossus_engine","signature_move_id":"golpe_tectonico"}
 
@@ -23,13 +23,11 @@ class LegendaryAwakeningRuntimeTests(unittest.TestCase):
         self.assertFalse(ended["awakening_active"])
         self.assertIsNone(ended["active_form"])
         self.assertEqual(ended["active_ability"], "slow_start")
-
-if __name__ == "__main__":
-    unittest.main()
-
     def test_ability_effects_have_reference_behavior(self):
-        from tools.legendary_awakening_runtime import apply_awakening_ability
         state = apply_awakening_ability({}, "dusk_reaper", damage_dealt=80)
         self.assertEqual(state["healing_from_damage"], 10)
         state = apply_awakening_ability({}, "solar_lance", weather="sun")
         self.assertEqual(state["sunlight_damage_multiplier"], 1.2)
+
+if __name__ == "__main__":
+    unittest.main()
