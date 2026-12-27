@@ -4,12 +4,14 @@ on:
   push:
     paths:
       - "data/project/**"
-      - "tools/validate_project_data.py"
+      - "tools/**"
+      - "tests/**"
       - ".github/workflows/project-data-check.yml"
   pull_request:
     paths:
       - "data/project/**"
-      - "tools/validate_project_data.py"
+      - "tools/**"
+      - "tests/**"
       - ".github/workflows/project-data-check.yml"
   workflow_dispatch:
 
@@ -17,7 +19,7 @@ permissions:
   contents: read
 
 jobs:
-  validate-project-data:
+  validate-project:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -28,3 +30,5 @@ jobs:
           python-version: "3.12"
       - name: Validate project configuration
         run: python tools/validate_project_data.py
+      - name: Run EV rule prototype tests
+        run: python -m unittest discover -s tests -v
