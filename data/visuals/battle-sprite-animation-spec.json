@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "display_name_es": "Especificación de animaciones para sprites de combate",
+  "implementation_status": "production_specification_only",
+  "target_asset_manifest": "data/visuals/regional-mega-assets.json",
+  "target_asset_count": 80,
+  "gba_profile": {
+    "canvas_px": [
+      64,
+      64
+    ],
+    "color_depth": "4bpp_indexed",
+    "palette_entries_including_transparency": 16,
+    "transparent_index": 0,
+    "alignment_px": 8,
+    "frame_alignment": "fixed_canvas_and_consistent_ground_anchor"
+  },
+  "global_rules_es": [
+    "Todas las vistas de una misma criatura deben conservar proporciones, marcas, accesorios y paleta.",
+    "El punto de apoyo del cuerpo debe permanecer estable entre fotogramas; solo se desplazan las partes que participan en la acción.",
+    "No redimensionar ni suavizar fotogramas: conservar píxel duro y la paleta indexada.",
+    "Evitar que efectos, colas, alas o armas se recorten en los bordes del lienzo.",
+    "La animación debe poder leerse a tamaño real de batalla y no depender de detalles de un solo píxel."
+  ],
+  "animation_sets": [
+    {
+      "state": "entrada",
+      "display_name_es": "Entrada a combate",
+      "frames": 4,
+      "frame_duration_ms": [
+        100,
+        100,
+        100,
+        160
+      ],
+      "loop": false,
+      "required": true
+    },
+    {
+      "state": "reposo",
+      "display_name_es": "Reposo",
+      "frames": 2,
+      "frame_duration_ms": [
+        320,
+        320
+      ],
+      "loop": true,
+      "required": true
+    },
+    {
+      "state": "ataque",
+      "display_name_es": "Ataque",
+      "frames": 4,
+      "frame_duration_ms": [
+        80,
+        80,
+        100,
+        120
+      ],
+      "loop": false,
+      "required": true
+    },
+    {
+      "state": "daño",
+      "display_name_es": "Recibir daño",
+      "frames": 2,
+      "frame_duration_ms": [
+        80,
+        140
+      ],
+      "loop": false,
+      "required": true
+    },
+    {
+      "state": "debilitamiento",
+      "display_name_es": "Debilitamiento",
+      "frames": 4,
+      "frame_duration_ms": [
+        100,
+        100,
+        120,
+        180
+      ],
+      "loop": false,
+      "required": true
+    },
+    {
+      "state": "retorno",
+      "display_name_es": "Regreso a la Poké Ball",
+      "frames": 2,
+      "frame_duration_ms": [
+        100,
+        160
+      ],
+      "loop": false,
+      "required": true
+    }
+  ],
+  "optional_overlays": [
+    {
+      "state": "mega_activation",
+      "display_name_es": "Activación de Mega Evolución",
+      "frames": 4,
+      "status": "separate_effect_layer_required"
+    },
+    {
+      "state": "status_effects",
+      "display_name_es": "Estados alterados",
+      "frames": null,
+      "status": "shared_effects_not_per_species"
+    },
+    {
+      "state": "tera_crystal",
+      "display_name_es": "Teracristalización",
+      "frames": null,
+      "status": "shared_effects_not_per_species"
+    }
+  ],
+  "production_status_by_asset": "not_created",
+  "acceptance_gates": [
+    "frontal_y_trasero_aprobados",
+    "consistencia_de_silueta_entre_fotogramas",
+    "anclaje_de_suelo_estable",
+    "paleta_y_transparencia_validas",
+    "sin_recortes_ni_pixeles_sueltos",
+    "prueba_en_batalla_con_fondo_claro_y_oscuro",
+    "conversion_y_compilacion_en_el_motor"
+  ],
+  "note_es": "Esta especificación define qué producir; no contiene fotogramas de animación ni significa que las animaciones estén implementadas."
+}
