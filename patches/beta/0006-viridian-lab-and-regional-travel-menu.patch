@@ -57,7 +57,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
-@@ -28,6 +28,7 @@
+@@ -28,4 +28,5 @@
  bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag);
  bool8 InfiniteRegions_GetEventFlag(u8 region, u8 flag);
 +void Special_InfiniteRegionsTravel(void);
