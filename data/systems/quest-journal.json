@@ -11414,6 +11414,246 @@
         "duplicate_policy": "never_reactivate_completed_quest",
         "repeatable": false
       }
+    },
+    {
+      "id": "side_hoenn_atlas_de_formas",
+      "title_es": "El herbario de las mareas",
+      "region": "hoenn",
+      "location_key": "hoenn_field_lab_01",
+      "category": "research",
+      "description_es": "Ayuda al equipo de naturalistas a completar el atlas de formas de hoenn. Estudia Cacnea y Numel regionales, y confirma el origen independiente de Mosslot. Entrega observaciones verificables y protege los hábitats durante el estudio.",
+      "prerequisites": [
+        "main_hoenn_blue_horizon"
+      ],
+      "objectives": [
+        {
+          "id": "field_observations",
+          "description_es": "Visita los hábitats señalados, registra huellas y observa las formas regionales y convergentes sin alterar su entorno.",
+          "completion_event": "objective_side_hoenn_atlas_de_formas_field_observations_completed"
+        },
+        {
+          "id": "submit_atlas",
+          "description_es": "Compara los datos, identifica los linajes convergentes y entrega el atlas al investigador regional.",
+          "completion_event": "objective_side_hoenn_atlas_de_formas_submit_atlas_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_hoenn_blue_horizon",
+        "required_completed_objectives": [
+          "main_hoenn_blue_horizon"
+        ],
+        "activation_event": "accept_side_hoenn_atlas_de_formas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "hoenn_field_lab_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_hoenn_atlas_de_formas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sevii_islands_atlas_de_formas",
+      "title_es": "Bitácora de arrecifes imposibles",
+      "region": "sevii_islands",
+      "location_key": "sevii_field_lab_01",
+      "category": "research",
+      "description_es": "Ayuda al equipo de naturalistas a completar el atlas de formas de sevii_islands. Explora los arrecifes para registrar Corsola y Wingull regionales, además del convergente Reefola. Entrega observaciones verificables y protege los hábitats durante el estudio.",
+      "prerequisites": [
+        "main_sevii_final_beacon"
+      ],
+      "objectives": [
+        {
+          "id": "field_observations",
+          "description_es": "Visita los hábitats señalados, registra huellas y observa las formas regionales y convergentes sin alterar su entorno.",
+          "completion_event": "objective_side_sevii_islands_atlas_de_formas_field_observations_completed"
+        },
+        {
+          "id": "submit_atlas",
+          "description_es": "Compara los datos, identifica los linajes convergentes y entrega el atlas al investigador regional.",
+          "completion_event": "objective_side_sevii_islands_atlas_de_formas_submit_atlas_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sevii_final_beacon",
+        "required_completed_objectives": [
+          "main_sevii_final_beacon"
+        ],
+        "activation_event": "accept_side_sevii_islands_atlas_de_formas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sevii_field_lab_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sevii_islands_atlas_de_formas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_atlas_de_formas",
+      "title_es": "El archivo de la nieve viva",
+      "region": "sinnoh",
+      "location_key": "sinnoh_field_lab_01",
+      "category": "research",
+      "description_es": "Ayuda al equipo de naturalistas a completar el atlas de formas de sinnoh. Documenta Stantler y Burmy regionales, y distingue Frostfern de los Pokémon vegetales conocidos. Entrega observaciones verificables y protege los hábitats durante el estudio.",
+      "prerequisites": [
+        "main_sinnoh_distortion_balance"
+      ],
+      "objectives": [
+        {
+          "id": "field_observations",
+          "description_es": "Visita los hábitats señalados, registra huellas y observa las formas regionales y convergentes sin alterar su entorno.",
+          "completion_event": "objective_side_sinnoh_atlas_de_formas_field_observations_completed"
+        },
+        {
+          "id": "submit_atlas",
+          "description_es": "Compara los datos, identifica los linajes convergentes y entrega el atlas al investigador regional.",
+          "completion_event": "objective_side_sinnoh_atlas_de_formas_submit_atlas_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_distortion_balance",
+        "required_completed_objectives": [
+          "main_sinnoh_distortion_balance"
+        ],
+        "activation_event": "accept_side_sinnoh_atlas_de_formas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_field_lab_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_atlas_de_formas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_atlas_de_formas",
+      "title_es": "La frontera de los linajes",
+      "region": "unova",
+      "location_key": "unova_field_lab_01",
+      "category": "research",
+      "description_es": "Ayuda al equipo de naturalistas a completar el atlas de formas de unova. Investiga Trubbish y Yamask regionales, y reúne pruebas de que Voltick es una especie convergente. Entrega observaciones verificables y protege los hábitats durante el estudio.",
+      "prerequisites": [
+        "main_unova_united_regions"
+      ],
+      "objectives": [
+        {
+          "id": "field_observations",
+          "description_es": "Visita los hábitats señalados, registra huellas y observa las formas regionales y convergentes sin alterar su entorno.",
+          "completion_event": "objective_side_unova_atlas_de_formas_field_observations_completed"
+        },
+        {
+          "id": "submit_atlas",
+          "description_es": "Compara los datos, identifica los linajes convergentes y entrega el atlas al investigador regional.",
+          "completion_event": "objective_side_unova_atlas_de_formas_submit_atlas_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_united_regions",
+        "required_completed_objectives": [
+          "main_unova_united_regions"
+        ],
+        "activation_event": "accept_side_unova_atlas_de_formas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_field_lab_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_atlas_de_formas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_atlas_de_formas",
+      "title_es": "Flores, piedra y espejismos",
+      "region": "kalos",
+      "location_key": "kalos_field_lab_01",
+      "category": "research",
+      "description_es": "Ayuda al equipo de naturalistas a completar el atlas de formas de kalos. Registra Flabébé y Skiddo regionales, y compara los rastros de Psylynx y Relicedge. Entrega observaciones verificables y protege los hábitats durante el estudio.",
+      "prerequisites": [
+        "main_kalos_lumiose_pact"
+      ],
+      "objectives": [
+        {
+          "id": "field_observations",
+          "description_es": "Visita los hábitats señalados, registra huellas y observa las formas regionales y convergentes sin alterar su entorno.",
+          "completion_event": "objective_side_kalos_atlas_de_formas_field_observations_completed"
+        },
+        {
+          "id": "submit_atlas",
+          "description_es": "Compara los datos, identifica los linajes convergentes y entrega el atlas al investigador regional.",
+          "completion_event": "objective_side_kalos_atlas_de_formas_submit_atlas_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_lumiose_pact",
+        "required_completed_objectives": [
+          "main_kalos_lumiose_pact"
+        ],
+        "activation_event": "accept_side_kalos_atlas_de_formas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_field_lab_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_atlas_de_formas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     }
   ],
   "reward_rules": {
