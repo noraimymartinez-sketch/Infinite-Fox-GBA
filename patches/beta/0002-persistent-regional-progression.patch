@@ -23,7 +23,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 @@ -20,6 +22,9 @@
  bool8 InfiniteRegions_UnlockRegion(u8 region);
  bool8 InfiniteRegions_SetCurrentRegion(u8 region);
-+bool8 InfiniteRegions_PrepareTravel(u8 region, s8 mapGroup, s8 mapNum, s8 warpId);
++bool8 InfiniteRegions_PrepareTravel(u8 region, s8 mapGroup, s8 mapNum, s8 warpId, s16 x, s16 y);
  u8 InfiniteRegions_GetCurrentRegion(void);
  u8 InfiniteRegions_GetUnlockedRegionMask(void);
 +bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag);
@@ -123,14 +123,14 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
      return TRUE;
  }
  
-+bool8 InfiniteRegions_PrepareTravel(u8 region, s8 mapGroup, s8 mapNum, s8 warpId)
++bool8 InfiniteRegions_PrepareTravel(u8 region, s8 mapGroup, s8 mapNum, s8 warpId, s16 x, s16 y)
 +{
 +    // Changing region is allowed only after the destination is unlocked.
 +    if (!InfiniteRegions_SetCurrentRegion(region))
 +        return FALSE;
 +
 +    // The caller supplies map IDs; its field script performs the actual warp.
-+    SetWarpDestination(mapGroup, mapNum, warpId, -1, -1);
++    SetWarpDestination(mapGroup, mapNum, warpId, x, y);
 +    return TRUE;
 +}
 +
