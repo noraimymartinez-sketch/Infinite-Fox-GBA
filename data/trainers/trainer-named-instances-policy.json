@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "catalog_id": "infinite_regions_named_trainer_instances",
+  "status": "design_only_not_map_integrated",
+  "language": "es",
+  "rules": {
+    "archetypes_are_reusable": true,
+    "each_character_has_unique_trainer_id": true,
+    "same_class_can_appear_multiple_times": true,
+    "repeated_class_requires_distinct_character_name": true,
+    "each_instance_requires_individual_team_dialogue_reward": true,
+    "no_duplicate_character_name_within_same_route": true
+  },
+  "name_pool_by_region": {
+    "kanto": [
+      "Miguel",
+      "Juan",
+      "Elena",
+      "Diego",
+      "Lucía",
+      "Marcos",
+      "Sofía",
+      "Andrés",
+      "Clara",
+      "Pablo",
+      "Irene",
+      "Raúl",
+      "Marta",
+      "Iván",
+      "Nerea",
+      "Bruno"
+    ],
+    "johto": [
+      "Aarón",
+      "Noelia",
+      "Hugo",
+      "Valeria",
+      "Daniel",
+      "Alba",
+      "Mario",
+      "Carla",
+      "Adrián",
+      "Eva",
+      "Samuel",
+      "Lara"
+    ],
+    "hoenn": [
+      "Nicolás",
+      "Paula",
+      "Gabriel",
+      "Aitana",
+      "Álex",
+      "Inés",
+      "Mateo",
+      "Rocío",
+      "Leo",
+      "Candela",
+      "Dylan",
+      "Vera"
+    ],
+    "sevii_islands": [
+      "Tomás",
+      "Lidia",
+      "Joel",
+      "Marina",
+      "Eric",
+      "Ariadna",
+      "Sergio",
+      "Nora",
+      "Ian",
+      "Alicia"
+    ],
+    "sinnoh": [
+      "Martín",
+      "Jimena",
+      "Álvaro",
+      "Celia",
+      "Óscar",
+      "Ainhoa",
+      "Víctor",
+      "Elsa",
+      "Gonzalo",
+      "Mía"
+    ],
+    "unova": [
+      "Lucas",
+      "Abril",
+      "Thiago",
+      "Olivia",
+      "Emilio",
+      "Sara",
+      "Benjamín",
+      "Diana",
+      "Esteban",
+      "Luna"
+    ],
+    "kalos": [
+      "Alexandre",
+      "Amélie",
+      "Louis",
+      "Camille",
+      "Héctor",
+      "Chloé",
+      "Julián",
+      "Manon",
+      "Gael",
+      "Noémie"
+    ],
+    "alola": [
+      "Kai",
+      "Leilani",
+      "Noah",
+      "Malia",
+      "Keoni",
+      "Aroa",
+      "Iker",
+      "Moana",
+      "Liam",
+      "Nalu"
+    ]
+  },
+  "examples": [
+    {
+      "trainer_id": "kanto_scientist_miguel",
+      "archetype_id": "urban_cartographer",
+      "region": "kanto",
+      "trainer_class_es": "Científico",
+      "character_name_es": "Miguel",
+      "display_name_es": "Miguel — Científico",
+      "team_id": "urban_cartographer"
+    },
+    {
+      "trainer_id": "kanto_scientist_juan",
+      "archetype_id": "urban_cartographer",
+      "region": "kanto",
+      "trainer_class_es": "Científico",
+      "character_name_es": "Juan",
+      "display_name_es": "Juan — Científico",
+      "team_id": "urban_cartographer"
+    }
+  ],
+  "instance_generation": {
+    "variants_per_archetype": 2,
+    "trainer_id_pattern": "{region}_{archetype_id}_{name_slug}",
+    "character_name_source": "name_pool_by_region",
+    "team_variant_source": "trainer-team-presets.json",
+    "team_customization_required": true,
+    "dialogue_must_be_character_specific": true
+  }
+}
