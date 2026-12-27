@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "policy_id": "trainer_moveset_strategy_fit",
+  "status": "design_policy_audit_required_before_engine_integration",
+  "objective_es": "Cada Pokémon rival debe llevar movimientos legales y coherentes con el rol táctico del entrenador, su especie, nivel, dificultad y progreso desbloqueado.",
+  "legality_requirements": [
+    "move_exists_in_engine_registry",
+    "species_can_learn_move",
+    "move_is_unlocked_at_story_progress",
+    "move_is_available_in_selected_form",
+    "move_is_valid_for_battle_format"
+  ],
+  "difficulty_rules": {
+    "normal": {
+      "move_count": "3_or_4_by_progression",
+      "strategy_complexity": "one_clear_plan",
+      "coverage": "at_least_one_safe_coverage_option"
+    },
+    "dificil": {
+      "move_count": 4,
+      "strategy_complexity": "coherent_core_plus_pivot_or_setup",
+      "coverage": "two_answers_to_primary_weakness_when_team_size_allows"
+    },
+    "experto": {
+      "move_count": 4,
+      "strategy_complexity": "complete_role_synergy_and_counterplay",
+      "coverage": "team_level_coverage_and_switching_plan"
+    }
+  },
+  "roles": {
+    "terrain_control": [
+      "terrain_or_field_control",
+      "speed_or_status_support",
+      "reliable_stab"
+    ],
+    "weather_support": [
+      "weather_setup_or_weather_abuse",
+      "weather_synergy",
+      "reliable_stab"
+    ],
+    "pivoting": [
+      "pivot_move",
+      "switch_or_momentum_synergy",
+      "reliable_stab"
+    ],
+    "status_control": [
+      "status_move",
+      "status_synergy_or_recovery",
+      "reliable_damage"
+    ],
+    "item_synergy": [
+      "move_that_uses_or_protects_item_plan",
+      "reliable_damage",
+      "coverage"
+    ],
+    "speed_control": [
+      "speed_control_or_priority",
+      "reliable_fast_damage",
+      "coverage"
+    ],
+    "rain_synergy": [
+      "rain_setup_or_rain_abuse",
+      "water_or_electric_synergy",
+      "coverage"
+    ],
+    "hazard_control": [
+      "hazard_or_hazard_removal",
+      "pressure_or_denial",
+      "reliable_damage"
+    ],
+    "weather_rotation": [
+      "weather_move_or_weather_abuse",
+      "weather_switching",
+      "coverage"
+    ],
+    "support": [
+      "healing_or_team_support",
+      "redirection_or_protection_or_status",
+      "reliable_damage"
+    ],
+    "coverage": [
+      "two_distinct_coverage_types",
+      "reliable_stab",
+      "flex_slot"
+    ],
+    "snow_synergy": [
+      "snow_setup_or_snow_abuse",
+      "ice_synergy",
+      "defensive_or_speed_support"
+    ],
+    "calm_mind": [
+      "setup_move",
+      "special_attack_or_special_defense_payoff",
+      "reliable_damage"
+    ],
+    "adaptive_ai": [
+      "coverage_for_common_switches",
+      "pivot_or_status",
+      "reliable_damage"
+    ],
+    "mixed_coverage": [
+      "multiple_damage_types",
+      "mixed_offense_or_role_flex",
+      "reliable_damage"
+    ],
+    "tempo_control": [
+      "priority_or_speed_control",
+      "pivot_move",
+      "reliable_damage"
+    ],
+    "mega_evolution": [
+      "mega_form_compatible_stab",
+      "coverage",
+      "setup_or_protection"
+    ],
+    "resource_control": [
+      "protect_or_recovery",
+      "resource_or_field_control",
+      "reliable_damage"
+    ],
+    "feint_and_tempo": [
+      "priority_or_feint",
+      "pivot_or_speed_control",
+      "coverage"
+    ],
+    "z_move": [
+      "compatible_z_move_base_attack",
+      "reliable_stab",
+      "coverage"
+    ],
+    "bulky_offense": [
+      "recovery_or_defensive_utility",
+      "high_power_stab",
+      "coverage"
+    ],
+    "trick_room": [
+      "trick_room",
+      "low_speed_payoff",
+      "reliable_damage"
+    ],
+    "evolution_synergy": [
+      "species_signature_or_evolution_move",
+      "setup_or_support",
+      "reliable_damage"
+    ],
+    "disruption": [
+      "taunt_or_knock_off_or_status",
+      "pivot_or_field_control",
+      "reliable_damage"
+    ],
+    "sand_synergy": [
+      "sand_setup_or_sand_abuse",
+      "rock_ground_or_steel_synergy",
+      "coverage"
+    ],
+    "sun_synergy": [
+      "sun_setup_or_sun_abuse",
+      "fire_or_solar_synergy",
+      "coverage"
+    ],
+    "double_battle_support": [
+      "spread_move_or_redirection",
+      "protect_or_partner_support",
+      "reliable_damage"
+    ],
+    "adaptive_coverage": [
+      "two_distinct_coverage_types",
+      "pivot_or_setup",
+      "reliable_damage"
+    ],
+    "hail_synergy": [
+      "snow_or_hail_setup",
+      "ice_synergy",
+      "coverage"
+    ],
+    "balanced_defense": [
+      "recovery",
+      "status_or_hazard_control",
+      "reliable_damage"
+    ],
+    "special_offense": [
+      "special_setup_or_special_coverage",
+      "special_stab",
+      "coverage"
+    ],
+    "ability_synergy": [
+      "move_that_triggers_or_benefits_from_ability",
+      "reliable_stab",
+      "coverage"
+    ],
+    "physical_pressure": [
+      "physical_setup_or_priority",
+      "physical_stab",
+      "coverage"
+    ],
+    "type_synergy": [
+      "type_boost_or_stab_combo",
+      "coverage",
+      "reliable_damage"
+    ],
+    "electric_terrain": [
+      "electric_terrain_or_terrain_abuse",
+      "electric_synergy",
+      "coverage"
+    ],
+    "balanced_offense": [
+      "two_damage_categories_or_types",
+      "reliable_stab",
+      "coverage"
+    ]
+  },
+  "review_process_es": [
+    "Resolver cada movimiento contra el registro real del motor y el learnset de la especie.",
+    "Revisar que naturaleza, EV, habilidad y objeto apoyen el mismo plan.",
+    "Evitar sets con movimientos redundantes que no aporten cobertura ni sinergia.",
+    "Ajustar los equipos Normal, Difícil y Experto por separado, sin entregar a rivales movimientos aún no desbloqueados por la historia."
+  ]
+}
