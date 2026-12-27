@@ -1,17 +1,29 @@
-# Arquetipos de entrenadores
+# Entrenadores y equipos competitivos
 
-El catálogo `trainer-archetypes.json` define **64 clases de entrenador originales**, con ocho arquetipos distintos para cada una de las ocho regiones: Kanto, Johto, Hoenn, Islas Sete, Sinnoh, Teselia, Kalos y Alola. El catálogo no tiene un límite de 24; se ampliará cuando el contenido de nuevas rutas, ciudades, misiones y expansiones lo necesite.
+El catálogo `trainer-archetypes.json` contiene **96 arquetipos originales**, doce para cada una de las ocho regiones: Kanto, Johto, Hoenn, Islas Sete, Sinnoh, Teselia, Kalos y Alola. Se ha eliminado el antiguo techo de 24 y la validación exige al menos 96.
 
-Cada arquetipo tiene identidad narrativa, papel táctico, objetos característicos, nivel de dificultad, condición de desbloqueo y pauta de IA. Entre los nuevos perfiles hay pescadores costeros, restauradores de fósiles, exploradores del desierto, rastreadores de selva, patrulleros de nieve, conductores de metro, pintores duelistas y exploradores de brechas.
+Cada clase posee identidad narrativa, función táctica, progresión y pauta de IA. Los personajes se distribuyen entre especialistas de clima, terreno, estados, velocidad, dobles, objetos, Mega Evolución, movimientos Z, apoyo y control del campo.
 
-## Distribución obligatoria por rutas
+## Equipos individuales por dificultad
 
-La política `route-trainer-coverage-policy.json` exige al menos dos entrenadores por ruta normal u opcional, distribuidos en sectores diferentes. Las zonas cuyo acceso sea exclusivamente por misión quedan exentas de entrenadores normales de ruta; allí solo habrá personajes o combates especiales si la misión los justifica.
+`trainer-team-presets.json` contiene **288 variantes de equipo**: un equipo Normal, uno Difícil y uno Experto para cada uno de los 96 arquetipos. Los equipos escalan en número de integrantes con la progresión regional y cada integrante define especie, movimientos candidatos, habilidad nativa candidata, naturaleza, EV, objeto y función táctica.
 
-La política es una regla de diseño verificable. Todavía falta inventariar todas las rutas reales, asignar coordenadas y conectar equipos, IA, diálogos y recompensas con mapas y scripts del motor.
+- **Normal:** equipos temáticos más pequeños, sin EV competitivos para el rival y una IA estándar.
+- **Difícil:** más integrantes, EV orientados al rol, objetos competitivos y cambios tácticos.
+- **Experto:** equipos más completos, predicción, coberturas, sinergias y mayor profundidad táctica.
 
-## Regla de equidad
+Las variantes se diseñan para ser exigentes pero justas: no deben usar contenido bloqueado para el jugador en esa etapa. El modo Nuzlocke y el Randomizer se tratan como modificadores de partida, no como sustitutos de la dificultad elegida.
 
-Ningún entrenador puede usar Mega Evolución, movimientos Z, Dynamax, Gigamax o Teracristalización antes de que el jugador haya desbloqueado la mecánica correspondiente. También debe disponer de un Pokémon y objeto compatibles. Los equipos aumentan de complejidad con el progreso regional y el modo de dificultad.
+## Inspiración en Elite Redux
 
-**Estado:** catálogo y política de diseño. Los sprites generados son conceptos provisionales; las clases, equipos, IA, diálogos y encuentros todavía necesitan integración en el motor.
+El objetivo funcional es acercarse a la experiencia de Elite Redux sin copiar sus recursos: habilidades múltiples (hasta tres seleccionables y tres innatas como capacidad objetivo), equipos personalizados para todos los entrenadores, IA que evalúa daño/cambios/inmunidades/sinergias, editor rápido de EV/naturaleza/habilidades, IV por defecto perfectos, nivelación sin farmeo excesivo, curación opcional, DexNav ampliado e información de combate (prioridad, orden de velocidad y estimación de daño).
+
+La capacidad de seis ranuras de habilidad es una meta de diseño, no una función integrada todavía. La compatibilidad de cada movimiento, habilidad, objeto, Mega y fenómeno debe verificarse contra el registro de especies y el motor antes de usar los equipos en la ROM.
+
+## Distribución por rutas
+
+La política `route-trainer-coverage-policy.json` exige al menos dos entrenadores por ruta normal u opcional, en sectores diferentes. Las zonas accesibles exclusivamente mediante misiones no tendrán entrenadores normales de ruta; solo encuentros o guardianes que justifique esa misión.
+
+## Estado técnico
+
+Los catálogos de arquetipos y equipos son datos de diseño, no integración jugable. Los movimientos y objetos candidatos requieren auditoría de legalidad por especie y contra el motor; también faltan coordenadas, equipos conectados a mapas, scripts, diálogos, IA C y pruebas en emulador. Los sprites son conceptos provisionales.
