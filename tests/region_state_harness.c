@@ -6,6 +6,8 @@
 
 struct SaveBlock3 gTestSaveBlock;
 struct SaveBlock3 *gSaveBlock3Ptr = &gTestSaveBlock;
+u16 gSpecialVar_0x8004;
+static bool8 sWarpStarted;
 static s8 sWarpGroup, sWarpMap, sWarpId;
 static s16 sWarpX, sWarpY;
 
@@ -17,6 +19,13 @@ void SetWarpDestination(s8 mapGroup, s8 mapNum, s8 warpId, s16 x, s16 y)
     sWarpX = x;
     sWarpY = y;
 }
+
+void WarpIntoMap(void)
+{
+    sWarpStarted = TRUE;
+}
+
+void Special_InfiniteRegionsTravel(void);
 
 int main(void)
 {
@@ -73,6 +82,12 @@ int main(void)
     assert(sWarpGroup == 2 && sWarpMap == 7 && sWarpId == 0);
     assert(sWarpX == -1 && sWarpY == -1);
     assert(!InfiniteRegions_PrepareTravel(INFINITE_REGIONS_REGION_ALOLA, 4, 4, 0));
+
+    gSpecialVar_0x8004 = INFINITE_REGIONS_REGION_KANTO;
+    sWarpStarted = FALSE;
+    Special_InfiniteRegionsTravel();
+    assert(sWarpStarted);
+    assert(sWarpGroup == 2 && sWarpMap == 7 && sWarpId == -1);
 
     puts("Infinite Regions SaveBlock3 migration/persistence/travel C harness: PASS");
     return 0;
