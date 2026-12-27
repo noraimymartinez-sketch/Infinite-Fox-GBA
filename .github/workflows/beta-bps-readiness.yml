@@ -33,6 +33,7 @@ jobs:
           python tools/create_bps_patch.py --help
           python tools/verify_base_rom.py --help
           bash -n tools/build_beta_bps.sh
+          bash -n tools/prepare_upstream.sh
       - name: Prepare pinned upstream source archive
         env:
           UPSTREAM_COMMIT: 2821e2c716f1052d1b58e3e8180cd43a30b8b103
