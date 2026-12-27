@@ -54,16 +54,6 @@
       "completion_event": "kanto_eight_badges"
     },
     {
-      "id": "main_kanto_league",
-      "region": "kanto",
-      "title_es": "Campeonato de Kanto",
-      "description_es": "Supera el desafío de la Liga de Kanto.",
-      "prerequisites": [
-        "main_kanto_badges"
-      ],
-      "completion_event": "kanto_league_complete"
-    },
-    {
       "id": "main_johto",
       "region": "johto",
       "title_es": "Una nueva aventura en Johto",
@@ -82,6 +72,87 @@
         "main_kanto_league"
       ],
       "completion_event": "hoenn_postgame_complete"
+    },
+    {
+      "id": "main_kanto_team_rocket",
+      "region": "kanto",
+      "title_es": "Sombras sobre Kanto",
+      "description_es": "Investiga las operaciones del Equipo Rocket, protege varias ciudades y descubre quién dirige sus actividades.",
+      "prerequisites": [
+        "main_kanto_badges"
+      ],
+      "completion_event": "kanto_rocket_arc_complete"
+    },
+    {
+      "id": "main_kanto_league",
+      "region": "kanto",
+      "title_es": "Campeonato de Kanto",
+      "description_es": "Supera el desafío de la Liga de Kanto y resuelve el conflicto principal de la región.",
+      "prerequisites": [
+        "main_kanto_team_rocket"
+      ],
+      "completion_event": "kanto_league_complete"
+    },
+    {
+      "id": "main_johto",
+      "region": "johto",
+      "title_es": "Una nueva aventura en Johto",
+      "description_es": "Explora Johto después de completar la Liga de Kanto y descubre el misterio de las torres antiguas.",
+      "prerequisites": [
+        "main_kanto_league"
+      ],
+      "completion_event": "johto_postgame_complete"
+    },
+    {
+      "id": "main_johto_guardians",
+      "region": "johto",
+      "title_es": "El despertar de los guardianes",
+      "description_es": "Investiga los santuarios, reúne las pruebas regionales y resuelve la crisis legendaria de Johto.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "completion_event": "johto_guardian_arc_complete"
+    },
+    {
+      "id": "main_hoenn",
+      "region": "hoenn",
+      "title_es": "Ecos de Hoenn",
+      "description_es": "Desbloquea Hoenn, recorre sus rutas y descubre el conflicto entre las fuerzas del mar y la tierra.",
+      "prerequisites": [
+        "main_kanto_league"
+      ],
+      "completion_event": "hoenn_postgame_complete"
+    },
+    {
+      "id": "main_hoenn_crisis",
+      "region": "hoenn",
+      "title_es": "El equilibrio de Hoenn",
+      "description_es": "Detén la crisis regional, supera los gimnasios y restaura el equilibrio natural.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "completion_event": "hoenn_crisis_complete"
+    },
+    {
+      "id": "main_interregional",
+      "region": "kanto",
+      "title_es": "Convergencia de regiones",
+      "description_es": "Conecta las investigaciones de Kanto, Johto y Hoenn y abre el acceso a los desafíos interregionales.",
+      "prerequisites": [
+        "main_johto_guardians",
+        "main_hoenn_crisis"
+      ],
+      "completion_event": "interregional_story_unlocked"
+    },
+    {
+      "id": "main_champions",
+      "region": "kanto",
+      "title_es": "El desafío de los campeones",
+      "description_es": "Enfréntate a los entrenadores más fuertes de las tres regiones y completa el arco principal interregional.",
+      "prerequisites": [
+        "main_interregional"
+      ],
+      "completion_event": "interregional_champions_complete"
     }
   ],
   "side_quests": [
@@ -236,6 +307,310 @@
         }
       ],
       "repeatable": false
+    },
+    {
+      "id": "side_kanto_lost_cartographer",
+      "title_es": "El mapa que no debía existir",
+      "region": "kanto",
+      "location_key": "kanto_hidden_grotto",
+      "category": "Exploración",
+      "description_es": "Una forma regional de Rapidash. Encuentra los fragmentos del mapa antiguo. Reconstruye la ruta y devuelve el mapa a su dueño.",
+      "prerequisites": [
+        "main_kanto_pallet"
+      ],
+      "objectives": [
+        {
+          "id": "side_kanto_lost_cartographer_step_1",
+          "description_es": "Encuentra los fragmentos del mapa antiguo."
+        },
+        {
+          "id": "side_kanto_lost_cartographer_step_2",
+          "description_es": "Reconstruye la ruta y devuelve el mapa a su dueño."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_regional_rapidash",
+          "form_id": "rapidash_ashen_regional",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_kanto_moonlit_signal",
+      "title_es": "La señal del faro",
+      "region": "kanto",
+      "location_key": "kanto_lighthouse",
+      "category": "Investigación",
+      "description_es": "Una especie convergente costera. Repara el transmisor del faro. Sigue la señal hasta su origen.",
+      "prerequisites": [
+        "main_kanto_badges"
+      ],
+      "objectives": [
+        {
+          "id": "side_kanto_moonlit_signal_step_1",
+          "description_es": "Repara el transmisor del faro."
+        },
+        {
+          "id": "side_kanto_moonlit_signal_step_2",
+          "description_es": "Sigue la señal hasta su origen."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_convergent_lanternfin",
+          "form_id": "convergent_lanternfin_coastal",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_kanto_mega_stone_trial",
+      "title_es": "El legado de la Megapiedra",
+      "region": "kanto",
+      "location_key": "kanto_ancient_lab",
+      "category": "Desafío",
+      "description_es": "Una megapiedra oficial adaptada al proyecto. Recupera el registro de investigación. Supera la prueba del laboratorio.",
+      "prerequisites": [
+        "main_kanto_badges"
+      ],
+      "objectives": [
+        {
+          "id": "side_kanto_mega_stone_trial_step_1",
+          "description_es": "Recupera el registro de investigación."
+        },
+        {
+          "id": "side_kanto_mega_stone_trial_step_2",
+          "description_es": "Supera la prueba del laboratorio."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_dragonite",
+          "item_id": "DRAGONINITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_johto_embers_of_the_past",
+      "title_es": "Brasas de una antigua promesa",
+      "region": "johto",
+      "location_key": "johto_ember_shrine",
+      "category": "Conservación",
+      "description_es": "Una forma regional de Typhlosion. Apaga los focos de energía inestable. Ayuda a los Pokémon desplazados a regresar.",
+      "prerequisites": [
+        "main_johto"
+      ],
+      "objectives": [
+        {
+          "id": "side_johto_embers_of_the_past_step_1",
+          "description_es": "Apaga los focos de energía inestable."
+        },
+        {
+          "id": "side_johto_embers_of_the_past_step_2",
+          "description_es": "Ayuda a los Pokémon desplazados a regresar."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_regional_typhlosion",
+          "form_id": "typhlosion_twilight_regional",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_johto_sky_library",
+      "title_es": "La biblioteca del cielo",
+      "region": "johto",
+      "location_key": "johto_sky_ruins",
+      "category": "Investigación",
+      "description_es": "Una especie convergente de inspiración astral. Descifra las inscripciones antiguas. Registra el patrón estelar completo.",
+      "prerequisites": [
+        "main_johto_guardians"
+      ],
+      "objectives": [
+        {
+          "id": "side_johto_sky_library_step_1",
+          "description_es": "Descifra las inscripciones antiguas."
+        },
+        {
+          "id": "side_johto_sky_library_step_2",
+          "description_es": "Registra el patrón estelar completo."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_convergent_xatu",
+          "form_id": "convergent_xatu_celestial",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_johto_mega_duel",
+      "title_es": "El torneo de las dos voluntades",
+      "region": "johto",
+      "location_key": "johto_sacred_arena",
+      "category": "Desafío",
+      "description_es": "Meganiumite, para la megaevolución oficial de Meganium. Derrota a los dos guardianes del torneo. Completa el combate final con una estrategia distinta.",
+      "prerequisites": [
+        "main_johto_guardians"
+      ],
+      "objectives": [
+        {
+          "id": "side_johto_mega_duel_step_1",
+          "description_es": "Derrota a los dos guardianes del torneo."
+        },
+        {
+          "id": "side_johto_mega_duel_step_2",
+          "description_es": "Completa el combate final con una estrategia distinta."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_meganium",
+          "item_id": "MEGANIUMITE",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_hoenn_sunken_archive",
+      "title_es": "El archivo sumergido",
+      "region": "hoenn",
+      "location_key": "hoenn_sunken_archive",
+      "category": "Exploración",
+      "description_es": "Una forma regional de Lapras. Encuentra las tres cámaras del archivo. Activa el registro submarino.",
+      "prerequisites": [
+        "main_hoenn"
+      ],
+      "objectives": [
+        {
+          "id": "side_hoenn_sunken_archive_step_1",
+          "description_es": "Encuentra las tres cámaras del archivo."
+        },
+        {
+          "id": "side_hoenn_sunken_archive_step_2",
+          "description_es": "Activa el registro submarino."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_regional_lapras",
+          "form_id": "lapras_abyssal_regional",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_hoenn_gigantamax_research",
+      "title_es": "Gigantes en la tormenta",
+      "region": "hoenn",
+      "location_key": "hoenn_power_site",
+      "category": "Investigación",
+      "description_es": "Acceso a una investigación de Gigamax. Analiza las lecturas de energía. Completa la prueba de control del fenómeno.",
+      "prerequisites": [
+        "main_hoenn_crisis"
+      ],
+      "objectives": [
+        {
+          "id": "side_hoenn_gigantamax_research_step_1",
+          "description_es": "Analiza las lecturas de energía."
+        },
+        {
+          "id": "side_hoenn_gigantamax_research_step_2",
+          "description_es": "Completa la prueba de control del fenómeno."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "key_item",
+          "item_id": "GMAX_RESEARCH_PASS"
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_interregional_convergent_guardian",
+      "title_es": "El espejo de los mundos",
+      "region": "kanto",
+      "location_key": "interregional_reflection_gate",
+      "category": "Legendaria",
+      "description_es": "Un legendario convergente original. Reúne las tres piezas del espejo. Supera el desafío de la cámara convergente.",
+      "prerequisites": [
+        "main_interregional"
+      ],
+      "objectives": [
+        {
+          "id": "side_interregional_convergent_guardian_step_1",
+          "description_es": "Reúne las tres piezas del espejo."
+        },
+        {
+          "id": "side_interregional_convergent_guardian_step_2",
+          "description_es": "Supera el desafío de la cámara convergente."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "pokemon",
+          "project_species_id": "ir_legendary_convergent_mirror",
+          "form_id": "legendary_convergent_mirror",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
+    },
+    {
+      "id": "side_interregional_mega_z_trials",
+      "title_es": "El eco de las megaevoluciones Z",
+      "region": "kanto",
+      "location_key": "interregional_mega_archive",
+      "category": "Desafío",
+      "description_es": "Megapiedras para formas Z oficiales de Legends: Z-A. Investiga los registros de las formas Z. Completa la prueba de sincronización.",
+      "prerequisites": [
+        "main_champions"
+      ],
+      "objectives": [
+        {
+          "id": "side_interregional_mega_z_trials_step_1",
+          "description_es": "Investiga los registros de las formas Z."
+        },
+        {
+          "id": "side_interregional_mega_z_trials_step_2",
+          "description_es": "Completa la prueba de sincronización."
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_absol_z",
+          "item_id": "ABSOLITE_Z",
+          "exclusive_to_side_quest": true
+        },
+        {
+          "kind": "mega_stone",
+          "form_id": "mega_garchomp_z",
+          "item_id": "GARCHOMPITE_Z",
+          "exclusive_to_side_quest": true
+        }
+      ],
+      "repeatable": false
     }
   ],
   "reward_rules": {
@@ -243,7 +618,9 @@
     "legendary_rewards_are_optional": true,
     "unique_pokemon_reward_once_per_save": true,
     "claim_requires_quest_completion": true,
-    "no_reward_species_is_granted_before_prerequisites": true
+    "no_reward_species_is_granted_before_prerequisites": true,
+    "mega_stones_are_optional_rewards": true,
+    "unique_mega_stones_claim_once_per_save": true
   },
   "integration_notes_es": [
     "Los identificadores project_species_id y form_id son reservas de diseño, no especies ya añadidas al catálogo.",
