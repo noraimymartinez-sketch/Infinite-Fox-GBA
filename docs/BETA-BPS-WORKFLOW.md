@@ -2,7 +2,7 @@
 
 ## Honest status
 
-The workflow is prepared, but the repository does not yet contain project-specific C patches. The patch series is intentionally empty, and the builder refuses to produce a BPS that is merely the vanilla upstream engine presented as Infinite Regions.
+The first project-specific C patch is now listed in patches/beta/series: 0001-region-state-foundation.patch. It adds an eight-region runtime registry, starts with Kanto unlocked, and initializes it from the Emerald main-menu startup path. The state is RAM-only in this milestone; it is not saved across power cycles, and it does not yet move the player between maps. The builder still refuses to create a BPS until the patched engine compiles and a compatible local base ROM is verified.
 
 ## Requirements
 
@@ -23,7 +23,7 @@ The workflow is prepared, but the repository does not yet contain project-specif
       --base-sha256 YOUR_VERIFIED_SHA256 \
       --output dist/infinite-regions-beta.bps
 
-The script verifies the base ROM digest and upstream commit, checks and applies every listed patch, builds the target, creates the BPS, validates its CRCs, and reconstructs the target byte-for-byte. It also writes a JSON manifest containing hashes and file sizes. Base and target ROM images are never uploaded or distributed.
+The script verifies the base ROM digest and upstream commit, checks and applies every listed patch, builds the target, creates the BPS, validates its CRCs, and reconstructs the target byte-for-byte. The GitHub Actions readiness workflow now applies the first project patch and compiles the patched Emerald engine, rather than compiling only an untouched baseline. It also writes a JSON manifest containing hashes and file sizes. Base and target ROM images are never uploaded or distributed.
 
 ## Beta QA loop
 
@@ -36,4 +36,4 @@ The script verifies the base ROM digest and upstream commit, checks and applies 
 
 ## Current integration blocker
 
-The experimental FRLG hybrid is blocked by 96 collisions between FRLG and Emerald variable IDs. Do not import all FRLG scripts or create aliases blindly. The first beta should use Emerald as its foundation and add original content in small increments with isolated regional state and save tests.
+The experimental FRLG hybrid is blocked by 96 collisions between FRLG and Emerald variable IDs. Do not import all FRLG scripts or create aliases blindly. The first beta uses Emerald as its foundation. The first isolated regional-state module is in place; next it needs compile verification, save-block persistence, and a small in-game route/event that exercises region unlock and switching. Do not import all FRLG scripts or create aliases blindly.
