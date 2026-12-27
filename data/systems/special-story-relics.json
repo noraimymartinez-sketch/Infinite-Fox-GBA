@@ -225,7 +225,7 @@
       "pokemon_name_es": "Eevee",
       "item_id": "PRISMA_EEVEE_PRIMORDIAL",
       "item_name_es": "Prisma Primordial de Eevee",
-      "awakening_form_id": "awakening_eevee_primordial",
+      "awakening_form_id": "awakening_eevee",
       "awakening_form_name_es": "Eevee Primordial",
       "theme_es": "Normal",
       "description_es": "Permite a Eevee manifestar una forma primordial adaptable sin forzar una evolución convencional.",
@@ -238,7 +238,7 @@
       "reward": {
         "kind": "pokemon",
         "species_key": "pokemon_eevee",
-        "awakening_form_id": "awakening_eevee_primordial",
+        "awakening_form_id": "awakening_eevee",
         "held_item_id": "PRISMA_EEVEE_PRIMORDIAL",
         "exclusive_to_side_quest": true
       },
