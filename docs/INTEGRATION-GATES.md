@@ -1,23 +1,25 @@
 # Puertas de integración y compilación
 
-Este proyecto todavía no contiene una ROM jugable ni una integración del motor. Antes de empezar a modificar mapas, historia o sistemas del juego, hay que comprobar que el código base externo puede prepararse y compilarse en un entorno local.
+Este proyecto todavía no contiene una ROM jugable ni una integración del motor. Antes de empezar a modificar mapas, historia o sistemas del juego, hay que preparar y compilar el código base en un entorno local.
 
 ## Pasos
 
 1. Ejecutar `tools/prepare_upstream.sh` para obtener el checkout separado de pokeemerald-expansion.
-2. Ejecutar `tools/check_upstream_checkout.sh --check` para comprobar el repositorio, el commit fijado y el Makefile.
-3. Conseguir legalmente y de forma independiente la ROM base requerida por el proyecto upstream. Colocarla como `baserom.gba` únicamente en el checkout local si la documentación upstream lo requiere.
-4. Revisar las licencias, créditos y avisos de terceros antes de integrar o redistribuir código o recursos.
-5. Solo cuando el entorno local esté preparado, ejecutar voluntariamente `tools/check_upstream_checkout.sh --build`.
+2. Instalar las dependencias indicadas en `docs/UPSTREAM-BUILD-REQUIREMENTS.md`.
+3. Ejecutar `tools/check_upstream_checkout.sh --check` para comprobar repositorio, commit fijado, Makefile, configuración y herramientas.
+4. Ejecutar voluntariamente `tools/check_upstream_checkout.sh --build` para lanzar `make` y verificar el artefacto resultante.
+5. Revisar licencias, créditos y avisos de terceros antes de integrar o redistribuir código o recursos.
+6. Diseñar y aplicar los cambios propios sobre una rama de trabajo separada, con pruebas incrementales.
 
 ## Seguridad y límites
 
-- El script no descarga, lee, copia, verifica ni sube el contenido de la ROM base.
-- La opción `--check` nunca compila.
-- La opción `--build` ejecuta `make` únicamente después de comprobar el checkout y la presencia de `baserom.gba`.
 - El checkout upstream permanece separado del repositorio Infinite-Fox-GBA.
+- El script no descarga ni sube ROMs.
+- La opción `--check` nunca compila.
+- La opción `--build` ejecuta `make` solo después de comprobar el entorno.
 - Una compilación upstream correcta no significa que Kanto, Johto, Hoenn, la traducción o las mecánicas personalizadas ya estén implementadas.
-- El script comprueba un commit upstream fijado para que el entorno sea reproducible; actualizarlo requiere revisar los cambios y ajustar conscientemente la referencia.
+- La suma del artefacto upstream no demuestra que una ROM original sea Pokémon Emerald USA Rev 1.
+- El diseño de progresión regional sigue siendo un borrador hasta que mapas, conexiones, scripts, encuentros y pruebas estén implementados.
 
 ## Directorio
 
