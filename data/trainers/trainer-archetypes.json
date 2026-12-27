@@ -1315,6 +1315,646 @@
         "healing_items": "limited_by_battle_tier",
         "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
       }
+    },
+    {
+      "id": "silph_field_technician",
+      "region": "kanto",
+      "name_es": "Técnico de campo de Silph",
+      "identity_es": "Prueba herramientas y combinaciones de habilidades en combates urbanos.",
+      "battle_role": "ability_synergy",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de técnico de campo de silph"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "dojo_mentor",
+      "region": "kanto",
+      "name_es": "Mentor del dojo",
+      "identity_es": "Entrena equipos de lucha con presión, prioridad y control de cambios.",
+      "battle_role": "physical_pressure",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de mentor del dojo"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "tunnel_explorer",
+      "region": "kanto",
+      "name_es": "Explorador de túneles",
+      "identity_es": "Conoce los pasadizos y usa equipos de roca, tierra y acero.",
+      "battle_role": "sand_synergy",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de explorador de túneles"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "power_grid_analyst",
+      "region": "kanto",
+      "name_es": "Analista de la red eléctrica",
+      "identity_es": "Estudia redes de energía y crea equipos eléctricos coordinados.",
+      "battle_role": "electric_terrain",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de analista de la red eléctrica"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "honey_gatherer",
+      "region": "johto",
+      "name_es": "Recolector de miel",
+      "identity_es": "Aprovecha polinización, recuperación y sinergias de insectos.",
+      "battle_role": "support",
+      "difficulty_tier": "early_game",
+      "unlock_gate": "early_region",
+      "signature_props": [
+        "objeto característico de recolector de miel"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "night_sky_astronomer",
+      "region": "johto",
+      "name_es": "Astrónomo nocturno",
+      "identity_es": "Combina precisión, control de velocidad y atacantes especiales.",
+      "battle_role": "special_offense",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de astrónomo nocturno"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "hot_spring_cook",
+      "region": "johto",
+      "name_es": "Cocinero de aguas termales",
+      "identity_es": "Utiliza resistencia, curación y combinaciones de fuego y agua.",
+      "battle_role": "bulky_offense",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de cocinero de aguas termales"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "ruins_excavator",
+      "region": "johto",
+      "name_es": "Excavador de ruinas",
+      "identity_es": "Protege reliquias con equipos antiguos y estrategias de desgaste.",
+      "battle_role": "hazard_control",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de excavador de ruinas"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "berry_grower",
+      "region": "hoenn",
+      "name_es": "Cultivador de bayas",
+      "identity_es": "Construye equipos alrededor de recuperación, semillas y clima.",
+      "battle_role": "weather_support",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de cultivador de bayas"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "ash_tamer",
+      "region": "hoenn",
+      "name_es": "Guía de ceniza volcánica",
+      "identity_es": "Domina equipos de fuego y roca con presión ofensiva.",
+      "battle_role": "sun_synergy",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de guía de ceniza volcánica"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "deep_current_diver",
+      "region": "hoenn",
+      "name_es": "Buzo de corrientes profundas",
+      "identity_es": "Especialista en lluvia, velocidad y ataques acuáticos coordinados.",
+      "battle_role": "rain_synergy",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de buzo de corrientes profundas"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "climate_station_operator",
+      "region": "hoenn",
+      "name_es": "Operador de estación climática",
+      "identity_es": "Cambia condiciones de campo para alterar el ritmo del combate.",
+      "battle_role": "weather_rotation",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de operador de estación climática"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "cavern_pathfinder",
+      "region": "sevii_islands",
+      "name_es": "Explorador de cavernas isleñas",
+      "identity_es": "Usa equipos resistentes y tácticas de exploración subterránea.",
+      "battle_role": "bulky_offense",
+      "difficulty_tier": "postgame",
+      "unlock_gate": "postgame",
+      "signature_props": [
+        "objeto característico de explorador de cavernas isleñas"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "sanctuary_warden",
+      "region": "sevii_islands",
+      "name_es": "Guardián del santuario",
+      "identity_es": "Protege hábitats con apoyo, recuperación y control de estados.",
+      "battle_role": "support",
+      "difficulty_tier": "postgame",
+      "unlock_gate": "postgame",
+      "signature_props": [
+        "objeto característico de guardián del santuario"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "lighthouse_keeper",
+      "region": "sevii_islands",
+      "name_es": "Farero del archipiélago",
+      "identity_es": "Combina Pokémon voladores y eléctricos con cambios calculados.",
+      "battle_role": "pivoting",
+      "difficulty_tier": "postgame",
+      "unlock_gate": "postgame",
+      "signature_props": [
+        "objeto característico de farero del archipiélago"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "volcanic_cartographer",
+      "region": "sevii_islands",
+      "name_es": "Cartógrafo volcánico",
+      "identity_es": "Explora calderas y utiliza arena, rocas y presión de terreno.",
+      "battle_role": "hazard_control",
+      "difficulty_tier": "postgame",
+      "unlock_gate": "postgame",
+      "signature_props": [
+        "objeto característico de cartógrafo volcánico"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "dojo_snow_master",
+      "region": "sinnoh",
+      "name_es": "Maestro del dojo nevado",
+      "identity_es": "Combina disciplina, control de velocidad y equipos resistentes.",
+      "battle_role": "balanced_defense",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de maestro del dojo nevado"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "ski_patroller",
+      "region": "sinnoh",
+      "name_es": "Patrullero de pistas",
+      "identity_es": "Aprovecha nieve, velocidad y sinergias de tipo hielo.",
+      "battle_role": "snow_synergy",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de patrullero de pistas"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "library_curator",
+      "region": "sinnoh",
+      "name_es": "Bibliotecario de Canalave",
+      "identity_es": "Utiliza Pokémon de conocimiento y estrategias especiales variadas.",
+      "battle_role": "special_offense",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de bibliotecario de canalave"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "meteorite_observer",
+      "region": "sinnoh",
+      "name_es": "Observador de meteoritos",
+      "identity_es": "Investiga cuerpos celestes y despliega equipos de gran potencia.",
+      "battle_role": "trick_room",
+      "difficulty_tier": "postgame",
+      "unlock_gate": "postgame",
+      "signature_props": [
+        "objeto característico de observador de meteoritos"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "street_musician",
+      "region": "unova",
+      "name_es": "Músico callejero",
+      "identity_es": "Coordina ritmos, prioridad y apoyo en combates individuales y dobles.",
+      "battle_role": "double_battle_support",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de músico callejero"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "bridge_controller",
+      "region": "unova",
+      "name_es": "Controlador de puentes",
+      "identity_es": "Domina cambios, resistencias y control del ritmo urbano.",
+      "battle_role": "tempo_control",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de controlador de puentes"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "forest_ecologist",
+      "region": "unova",
+      "name_es": "Ecólogo del bosque",
+      "identity_es": "Combina estados, terreno vegetal y recuperación progresiva.",
+      "battle_role": "terrain_control",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de ecólogo del bosque"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "subway_strategist",
+      "region": "unova",
+      "name_es": "Estratega del metro",
+      "identity_es": "Construye equipos de rotación rápida y cobertura competitiva.",
+      "battle_role": "pivoting",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de estratega del metro"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "runway_tailor",
+      "region": "kalos",
+      "name_es": "Sastre de pasarela",
+      "identity_es": "Crea equipos veloces con roles definidos y coberturas elegantes.",
+      "battle_role": "speed_control",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de sastre de pasarela"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "battle_chef",
+      "region": "kalos",
+      "name_es": "Chef de combate",
+      "identity_es": "Combina recuperación, objetos y funciones complementarias.",
+      "battle_role": "item_synergy",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de chef de combate"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "cave_luminary",
+      "region": "kalos",
+      "name_es": "Guía de cuevas luminosas",
+      "identity_es": "Usa equipos de oscuridad, luz y control de estados.",
+      "battle_role": "disruption",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de guía de cuevas luminosas"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "holo_lab_engineer",
+      "region": "kalos",
+      "name_es": "Ingeniero de laboratorio holográfico",
+      "identity_es": "Experimenta con cambios de forma y sinergias de habilidades.",
+      "battle_role": "ability_synergy",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de ingeniero de laboratorio holográfico"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "tidepool_keeper",
+      "region": "alola",
+      "name_es": "Cuidador de pozas mareales",
+      "identity_es": "Protege especies costeras con resistencia, curación y apoyo.",
+      "battle_role": "support",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de cuidador de pozas mareales"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "surf_instructor",
+      "region": "alola",
+      "name_es": "Instructor de surf",
+      "identity_es": "Aprovecha lluvia, velocidad y presión ofensiva en el agua.",
+      "battle_role": "rain_synergy",
+      "difficulty_tier": "mid_game",
+      "unlock_gate": "mid_region",
+      "signature_props": [
+        "objeto característico de instructor de surf"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "observatory_astronomer",
+      "region": "alola",
+      "name_es": "Astrónomo del observatorio",
+      "identity_es": "Estudia el cielo y emplea equipos especiales de gran cobertura.",
+      "battle_role": "special_offense",
+      "difficulty_tier": "late_game",
+      "unlock_gate": "late_region",
+      "signature_props": [
+        "objeto característico de astrónomo del observatorio"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
+    },
+    {
+      "id": "ancient_ruin_guardian",
+      "region": "alola",
+      "name_es": "Guardián de ruinas antiguas",
+      "identity_es": "Protege templos con equipos equilibrados y tácticas de control.",
+      "battle_role": "balanced_defense",
+      "difficulty_tier": "postgame",
+      "unlock_gate": "postgame",
+      "signature_props": [
+        "objeto característico de guardián de ruinas antiguas"
+      ],
+      "ai_plan_es": "Aprovecha su especialidad, conserva respuestas defensivas y cambia cuando pierde la ventaja táctica.",
+      "team_rules": {
+        "team_size": "scale_with_story_and_difficulty",
+        "coverage": "at_least_two_answers_to_primary_weakness",
+        "no_duplicate_species_unless_character_theme_requires_it": true,
+        "healing_items": "limited_by_difficulty",
+        "battle_phenomenon": "only_if_unlocked_by_player_and_compatible"
+      }
     }
   ]
 }
