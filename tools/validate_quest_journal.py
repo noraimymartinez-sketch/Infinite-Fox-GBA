@@ -60,8 +60,10 @@ def validate(data: Any) -> list[str]:
         else:
             required = ("policy", "unlock_event", "required_completed_objectives", "activation_event", "activation_type", "start_location_key", "start_interaction", "availability_state", "completion_event", "persistence", "duplicate_policy")
             for key in required:
-                if not activation.get(key):
+                if key not in activation or activation.get(key) is None or activation.get(key) == "":
                     errors.append(f"{oid}: activation.{key} is required")
+            if not isinstance(activation.get("required_completed_objectives"), list):
+                errors.append(f"{oid}: activation.required_completed_objectives must be a list")
             if activation.get("required_completed_objectives") != (objective.get("prerequisites") or []):
                 errors.append(f"{oid}: activation prerequisites must exactly match objective prerequisites")
             if activation.get("completion_event") != objective.get("completion_event"):
@@ -116,8 +118,10 @@ def validate(data: Any) -> list[str]:
         else:
             required = ("policy", "unlock_event", "required_completed_objectives", "activation_event", "activation_type", "start_location_key", "start_interaction", "availability_state", "objectives_start_policy", "completion_event", "persistence", "duplicate_policy")
             for key in required:
-                if not activation.get(key):
+                if key not in activation or activation.get(key) is None or activation.get(key) == "":
                     errors.append(f"{qid}: activation.{key} is required")
+            if not isinstance(activation.get("required_completed_objectives"), list):
+                errors.append(f"{qid}: activation.required_completed_objectives must be a list")
             if activation.get("required_completed_objectives") != prerequisites:
                 errors.append(f"{qid}: activation prerequisites must exactly match quest prerequisites")
             if activation.get("start_location_key") != quest.get("location_key"):
