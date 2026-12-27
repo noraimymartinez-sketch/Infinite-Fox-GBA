@@ -1,0 +1,30 @@
+diff --git a/src/data/trainers.party b/src/data/trainers.party
+index 7269194..0000000 100644
+--- a/src/data/trainers.party
++++ b/src/data/trainers.party
+@@ -16881,0 +16882,26 @@
++=== TRAINER_TOMAS_KANTO_ROUTE1 ===
++Name: TOMAS
++Class: Youngster
++Pic: Youngster
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Pidgey
++Level: 4
++IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
++
++=== TRAINER_MIGUEL_KANTO_ROUTE1 ===
++Name: MIGUEL
++Class: School Kid
++Pic: School Kid M
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Rattata
++Level: 4
++IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
