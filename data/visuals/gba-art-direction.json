@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "display_name_es": "Dirección artística moderna para Infinite Regions",
+  "status": "art_direction_and_asset_contract",
+  "target_engine": "pokeemerald-expansion",
+  "target_resolution_px": [
+    240,
+    160
+  ],
+  "art_direction": {
+    "style": "pixel_art_16_bit_refined",
+    "goals": [
+      "siluetas legibles",
+      "contornos limpios",
+      "volumen mediante sombreado por planos",
+      "paletas coherentes por bioma",
+      "animación con anticipación e impacto",
+      "interfaz consistente y accesible"
+    ],
+    "prohibited_shortcuts": [
+      "escalar sprites pequeños sin redibujarlos",
+      "usar gradientes que excedan las paletas GBA",
+      "mezclar estilos de pixel art incompatibles",
+      "reutilizar arte protegido sin permiso"
+    ],
+    "palette_rules": {
+      "gba_color_format": "BGR555",
+      "colors_per_sprite_palette_including_transparency": 16,
+      "transparent_index": 0,
+      "maximum_visible_colors_per_sprite": 15
+    },
+    "sprite_rules": {
+      "pokemon_front_px": [
+        64,
+        64
+      ],
+      "pokemon_back_px": [
+        64,
+        64
+      ],
+      "overworld_character_px": [
+        16,
+        32
+      ],
+      "tile_px": [
+        8,
+        8
+      ],
+      "metatile_px": [
+        16,
+        16
+      ],
+      "alignment_px": 8
+    },
+    "scene_rules": {
+      "layers": [
+        "fondo distante",
+        "capa media",
+        "elementos interactivos",
+        "primer plano"
+      ],
+      "parallax_layers_max": 2,
+      "weather_effects": "tile_or_sprite_based",
+      "avoid_fullscreen_alpha_blending": true
+    },
+    "animation_rules": {
+      "target_fps": 30,
+      "frames_per_action": [
+        2,
+        8
+      ],
+      "required": [
+        "idle",
+        "movement_or_bob",
+        "attack_windup",
+        "attack_release",
+        "impact",
+        "form_change"
+      ],
+      "keep_oam_and_vram_budget": true
+    }
+  },
+  "interface": {
+    "layout": "compact_modern_panels",
+    "typography": "high_legibility_pixel_font",
+    "text_box": "rounded_double_border_with_clear_padding",
+    "battle_hud": [
+      "HP bar with smooth stepped transitions",
+      "clear type and status icons",
+      "compact party indicators",
+      "distinct move selection focus",
+      "battle phenomenon badge"
+    ],
+    "menus": [
+      "consistent icon language",
+      "clear selected state",
+      "short labels",
+      "no information hidden behind color alone"
+    ],
+    "accessibility": [
+      "high contrast text",
+      "shape plus color for status",
+      "avoid tiny decorative text"
+    ]
+  },
+  "asset_profiles": {
+    "pokemon_sprite": {
+      "format": "PNG indexed color",
+      "width": 64,
+      "height": 64,
+      "bit_depth": [
+        4,
+        8
+      ],
+      "palette_colors_max": 16,
+      "transparent_index": 0
+    },
+    "tileset": {
+      "format": "PNG indexed color",
+      "tile_width": 8,
+      "tile_height": 8,
+      "bit_depth": [
+        4,
+        8
+      ],
+      "palette_colors_max": 256,
+      "dimensions_multiple_of": 8
+    },
+    "ui_sheet": {
+      "format": "PNG indexed color",
+      "tile_width": 8,
+      "tile_height": 8,
+      "bit_depth": [
+        4,
+        8
+      ],
+      "dimensions_multiple_of": 8
+    }
+  },
+  "implementation_notes_es": [
+    "La resolución de pantalla GBA sigue siendo 240x160; modernizar significa mejorar composición, legibilidad, color y animación, no aumentar la resolución física.",
+    "El contrato de sprites de Pokémon usa lienzos de 64x64 y paletas de 16 colores incluyendo transparencia.",
+    "La validación de PNG comprueba encabezado, profundidad, tipo de color, dimensiones y paleta sin modificar archivos.",
+    "La conversión final debe usar las herramientas y convenciones del upstream fijado; no se deben insertar PNG directamente en el ROM.",
+    "El estilo visual y el inventario son especificaciones hasta que existan archivos de arte reales y se prueben en el motor."
+  ],
+  "asset_status": "specification_only"
+}
