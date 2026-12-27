@@ -51,7 +51,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +
 +    mapGroup = MAP_GROUP(MAP_INFINITE_REGIONS_PALLET_TOWN);
 +    mapNum = MAP_NUM(MAP_INFINITE_REGIONS_PALLET_TOWN);
-+    if (InfiniteRegions_PrepareTravel(region, mapGroup, mapNum, WARP_ID_NONE))
++    if (InfiniteRegions_PrepareTravel(region, mapGroup, mapNum, WARP_ID_NONE, 12, 15))
 +        WarpIntoMap();
 +}
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
