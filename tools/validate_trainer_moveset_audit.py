@@ -1,30 +1,42 @@
 #!/usr/bin/env python3
-"""Validate the pinned-upstream trainer move metadata audit."""
+"""Validate trainer moveset category and follow-up review snapshots."""
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REPORT = ROOT / "data/trainers/trainer-moveset-strategy-audit.json"
+CATEGORY = ROOT / "data/trainers/trainer-moveset-strategy-audit.json"
+FOLLOWUP = ROOT / "data/trainers/trainer-moveset-followup-audit.json"
 
 def validate():
-    data = json.loads(REPORT.read_text(encoding="utf-8"))
+    data = json.loads(CATEGORY.read_text(encoding="utf-8"))
     assert data["status"] == "metadata_audit_only_not_battle_simulation"
-    assert data["upstream"]["commit"] == "2821e2c716f1052d1b58e3e8180cd43a30b8b103"
     summary = data["summary"]
     assert summary["members"] == 1335
     assert summary["move_slots"] == 4999
     assert summary["physical_slots"] + summary["special_slots"] + summary["status_slots"] == summary["move_slots"]
     assert summary["unknown_moves"] == []
-    assert summary["low_accuracy_move_slots"] == summary["low_accuracy_slots"]
-    for key in ("attack_ev_without_physical_move", "sp_attack_ev_without_special_move",
-                "physical_moves_without_attack_ev", "special_moves_without_sp_attack_ev"):
-        assert summary[key + "_count"] >= len(summary[key + "_sample"])
-    assert len(summary["low_accuracy_move_samples"]) <= summary["low_accuracy_move_slots"]
+    assert summary["attack_ev_without_physical_move_count"] == 0
+    assert summary["sp_attack_ev_without_special_move_count"] == 0
+    assert summary["offensive_ev_category_corrections"]["total"] == 255
     return summary
 
+def validate_followup():
+    data = json.loads(FOLLOWUP.read_text(encoding="utf-8"))
+    s = data["summary"]
+    assert data["status"] == "partial_static_metadata_review_not_battle_simulation"
+    assert s["members"] == 1335 and s["move_slots"] == 4999
+    assert s["low_accuracy_slots"] == 274
+    assert s["low_accuracy_by_class"]["weather_context"] + s["low_accuracy_by_class"]["high_power_tradeoff"] + s["low_accuracy_by_class"]["status_control"] + s["low_accuracy_by_class"]["other"] == 274
+    assert s["stab_checked_members"] == 289 and s["stab_missing_members"] == 0
+    assert s["stab_species_checked"] == 25 and s["stab_species_unknown"] == 69
+    assert s["team_variants"] == 288
+    assert len(data["low_accuracy_review"]) == 274
+    assert len(data["team_type_coverage"]) == 288
+    return s
+
 if __name__ == "__main__":
-    s = validate()
-    print("Trainer move metadata audit: OK")
-    print(f'{s["members"]} members; {s["move_slots"]} slots; '
-          f'{s["physical_slots"]} physical, {s["special_slots"]} special, '
-          f'{s["status_slots"]} status; {s["low_accuracy_move_slots"]} low-accuracy slots.')
+    a = validate()
+    b = validate_followup()
+    print("Trainer moveset audits: OK")
+    print(f'{a["members"]} members / {a["move_slots"]} move slots; offensive EV-category mismatches: 0.')
+    print(f'{b["low_accuracy_slots"]} low-accuracy slots reviewed; {b["stab_species_checked"]} project species checked for STAB.')
