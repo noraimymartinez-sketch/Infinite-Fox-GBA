@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "system_id": "legendary_awakening_items",
+  "display_name_es": "Reliquias de despertar legendario",
+  "implementation_status": "design_only",
+  "rules": {
+    "trigger": "automatic_only_during_the_associated_legendary_side_quest_boss_battle",
+    "one_awakening_per_boss": true,
+    "player_reward": "same_legendary_species_holding_its_unique_awakening_item",
+    "item_is_not_consumed_on_reward": true,
+    "awakening_ends_after_battle": true,
+    "base_form_restored_on_capture": true,
+    "existing_mega_or_primal_species_excluded": true
+  },
+  "items": [
+    {
+      "quest_id": "side_legendary_articuno",
+      "species": "articuno",
+      "item_id": "NUCLEO_GLACIAR",
+      "form_id": "awakening_articuno",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_articuno",
+        "form_id": "legendary_articuno",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "NUCLEO_GLACIAR",
+        "awakening_form_id": "awakening_articuno"
+      }
+    },
+    {
+      "quest_id": "side_legendary_zapdos",
+      "species": "zapdos",
+      "item_id": "NUCLEO_TORMENTA",
+      "form_id": "awakening_zapdos",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_zapdos",
+        "form_id": "legendary_zapdos",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "NUCLEO_TORMENTA",
+        "awakening_form_id": "awakening_zapdos"
+      }
+    },
+    {
+      "quest_id": "side_legendary_moltres",
+      "species": "moltres",
+      "item_id": "NUCLEO_SOLAR",
+      "form_id": "awakening_moltres",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_moltres",
+        "form_id": "legendary_moltres",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "NUCLEO_SOLAR",
+        "awakening_form_id": "awakening_moltres"
+      }
+    },
+    {
+      "quest_id": "side_legendary_mew",
+      "species": "mew",
+      "item_id": "PRISMA_ORIGEN",
+      "form_id": "awakening_mew",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_mew",
+        "form_id": "legendary_mew",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "PRISMA_ORIGEN",
+        "awakening_form_id": "awakening_mew"
+      }
+    },
+    {
+      "quest_id": "side_legendary_lugia",
+      "species": "lugia",
+      "item_id": "NUCLEO_ABISAL",
+      "form_id": "awakening_lugia",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_lugia",
+        "form_id": "legendary_lugia",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "NUCLEO_ABISAL",
+        "awakening_form_id": "awakening_lugia"
+      }
+    },
+    {
+      "quest_id": "side_legendary_ho_oh",
+      "species": "ho_oh",
+      "item_id": "ASCua_SAGRADA",
+      "form_id": "awakening_ho_oh",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_ho_oh",
+        "form_id": "legendary_ho_oh",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "ASCua_SAGRADA",
+        "awakening_form_id": "awakening_ho_oh"
+      }
+    },
+    {
+      "quest_id": "side_legendary_raikou",
+      "species": "raikou",
+      "item_id": "CRESTA_TRUENO",
+      "form_id": "awakening_raikou",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_raikou",
+        "form_id": "legendary_raikou",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "CRESTA_TRUENO",
+        "awakening_form_id": "awakening_raikou"
+      }
+    },
+    {
+      "quest_id": "side_legendary_entei",
+      "species": "entei",
+      "item_id": "CORAZON_VOLCANICO",
+      "form_id": "awakening_entei",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_entei",
+        "form_id": "legendary_entei",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "CORAZON_VOLCANICO",
+        "awakening_form_id": "awakening_entei"
+      }
+    },
+    {
+      "quest_id": "side_legendary_suicune",
+      "species": "suicune",
+      "item_id": "CRISTAL_PUREZA",
+      "form_id": "awakening_suicune",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_suicune",
+        "form_id": "legendary_suicune",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "CRISTAL_PUREZA",
+        "awakening_form_id": "awakening_suicune"
+      }
+    },
+    {
+      "quest_id": "side_legendary_regirock",
+      "species": "regirock",
+      "item_id": "NUCLEO_LITICO",
+      "form_id": "awakening_regirock",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_regirock",
+        "form_id": "legendary_regirock",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "NUCLEO_LITICO",
+        "awakening_form_id": "awakening_regirock"
+      }
+    },
+    {
+      "quest_id": "side_legendary_regice",
+      "species": "regice",
+      "item_id": "NUCLEO_PERMAFROST",
+      "form_id": "awakening_regice",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_regice",
+        "form_id": "legendary_regice",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "NUCLEO_PERMAFROST",
+        "awakening_form_id": "awakening_regice"
+      }
+    },
+    {
+      "quest_id": "side_legendary_registeel",
+      "species": "registeel",
+      "item_id": "NUCLEO_ALEACION",
+      "form_id": "awakening_registeel",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_registeel",
+        "form_id": "legendary_registeel",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "NUCLEO_ALEACION",
+        "awakening_form_id": "awakening_registeel"
+      }
+    },
+    {
+      "quest_id": "side_legendary_jirachi",
+      "species": "jirachi",
+      "item_id": "ESTRELLA_DESEO",
+      "form_id": "awakening_jirachi",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_jirachi",
+        "form_id": "legendary_jirachi",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "ESTRELLA_DESEO",
+        "awakening_form_id": "awakening_jirachi"
+      }
+    },
+    {
+      "quest_id": "side_legendary_deoxys",
+      "species": "deoxys",
+      "item_id": "MATRIZ_METEORICA",
+      "form_id": "awakening_deoxys",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_deoxys",
+        "form_id": "legendary_deoxys",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "MATRIZ_METEORICA",
+        "awakening_form_id": "awakening_deoxys"
+      }
+    },
+    {
+      "quest_id": "side_legendary_celebi",
+      "species": "celebi",
+      "item_id": "SEMILLA_CRONICA",
+      "form_id": "awakening_celebi",
+      "reward": {
+        "kind": "pokemon",
+        "project_species_id": "pokemon_celebi",
+        "form_id": "legendary_celebi",
+        "exclusive_to_side_quest": true,
+        "held_item_id": "SEMILLA_CRONICA",
+        "awakening_form_id": "awakening_celebi"
+      }
+    }
+  ]
+}
