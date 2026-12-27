@@ -21,6 +21,8 @@ on:
       - "tools/generate_character_sprite_concepts.py"
       - "tools/validate_visual_concept_artifacts.py"
       - "tools/build_character_and_motion_contact_sheets.py"
+      - "tools/generate_battle_ui_concepts.py"
+      - "tools/validate_battle_ui_concepts.py"
       - ".github/workflows/generate-concept-sprites.yml"
   workflow_dispatch:
 
@@ -59,6 +61,10 @@ jobs:
         run: python tools/build_character_and_motion_contact_sheets.py
       - name: Validate motion studies and character concepts
         run: python tools/validate_visual_concept_artifacts.py
+      - name: Generate battle UI icons and visual effects
+        run: python tools/generate_battle_ui_concepts.py --output build/battle-ui-concepts
+      - name: Validate battle UI icons and effects
+        run: python tools/validate_battle_ui_concepts.py
       - name: Upload generated sprite pack
         uses: actions/upload-artifact@v4
         with:
@@ -79,5 +85,13 @@ jobs:
         with:
           name: infinite-regions-character-concepts
           path: build/character-concepts/
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload battle UI icon and effect concepts
+        uses: actions/upload-artifact@v4
+        with:
+          name: infinite-regions-battle-ui-concepts
+          path: build/battle-ui-concepts/
           if-no-files-found: error
           retention-days: 30
