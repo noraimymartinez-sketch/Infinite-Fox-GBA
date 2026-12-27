@@ -13,6 +13,8 @@ Este archivo diferencia lo que está realmente guardado en el repositorio de lo 
 | Progresión regional | Rutas de diseño para los ocho gimnasios de Kanto, Johto y Hoenn; validadores automáticos y pruebas de progresión añadidos | `data/regions/*-route-plan.json`, `tools/validate_*_route_plan.py`; los workflows comprueban los tres planes. Falta integrar mapas, conexiones, eventos, equipos y pruebas dentro del juego |
 | Mapas Kanto upstream | Auditor estático y prototipo de modo híbrido añadidos | `tools/audit_hybrid_map_assets.py` revisa mapas/layouts/conexiones/warps; `tools/prepare_hybrid_mapjson.py` parchea el generador solo en el checkout externo; compilación experimental pendiente |
 | Motor upstream | Compilación limpia del upstream fijado confirmada por GitHub Actions | `pokeemerald.gba` generado y verificado; SHA-256 `583d23dd3a6d11f49e4d0506eefc61115c411e271c89fd74041a46c3cb507496`; es el motor original sin cambios de Infinite Regions |
+| MO olvidables y uso de campo | Política y prototipo Python validados como datos/reglas | `data/systems/move-teaching-menu.json`, `data/systems/hm-field-usage.json`, `tools/move_teaching_rules.py`; las MO se olvidan sin Quitamovimientos y sus acciones de campo solo requieren haber obtenido la MO. Falta integrar banderas, menú y scripts en C/mapas. |
+| Auditoría de objetos y habilidades de entrenadores | Auditoría de símbolos upstream | `data/trainers/trainer-equipment-ability-review.json`; 30/30 objetos y 54/59 habilidades candidatas tienen símbolo upstream; 5 habilidades personalizadas requieren handlers. Falta validar compatibilidad por especie/forma y progresión. |
 | Traducción española | Objetivo definido | Falta traducir y probar textos del juego |
 | Parche BPS | No creado | Requiere una ROM construida y una base compatible verificada |
 
@@ -285,3 +287,16 @@ Se generó `data/trainers/trainer-character-instances.json` con **192 instancias
 La Ruta 1 de Kanto ahora tiene dos entrenadores de diseño separados por sectores: Tomás y Científico Miguel. El validador exige un combate para cada personaje y mantiene los equipos como pendientes de catálogo. La ruta es corta y por eso se limita a dos entrenadores; no se añaden combates innecesarios.
 
 **Límite:** las 192 instancias no significan 192 NPC colocados en mapas. Los IDs de diálogo/recompensa y las ubicaciones están preparados como diseño; faltan equipos finales legales, posiciones reales, eventos y scripts en el motor.
+
+
+## MO olvidables y acciones de campo (2026-12-27)
+
+Se actualizó la política del menú Pokémon para que las MO sean movimientos ordinarios que pueden olvidarse desde el menú del equipo o del PC, sin visitar al Quitamovimientos. El permiso de exploración se separa del moveset: al obtener una MO se guarda una bandera persistente y la acción de campo correspondiente queda habilitada sin enseñar el movimiento a un Pokémon y sin requisito de medalla. Olvidar la MO no revoca el permiso ya conseguido.
+
+Se añadieron reglas Python de referencia y pruebas para olvidar movimientos MO y comprobar acceso de campo por bandera. La política y el prototipo siguen sin estar conectados al motor C, a los objetos/flags reales ni a los scripts de mapas.
+
+## Auditoría inicial de objetos y habilidades de equipos rivales (2026-12-27)
+
+Se cruzaron los símbolos de los 30 objetos equipados distintos y las 59 habilidades candidatas distintas utilizadas por los 1.335 miembros de los 288 equipos contra los encabezados upstream fijados. Los 30 objetos tienen símbolos existentes. De las 59 habilidades candidatas, 54 tienen símbolo upstream y cinco son habilidades personalizadas que requieren handlers C: colossus_engine, astral_dream, life_sanctuary, lunar_eclipse y solar_lance.
+
+Esta es una auditoría de símbolos, no una prueba de que cada habilidad u objeto sea legal para cada especie/forma o esté disponible en el punto correcto de la historia. Esa matriz individual queda como siguiente paso.
