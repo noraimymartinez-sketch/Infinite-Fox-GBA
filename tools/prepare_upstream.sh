@@ -31,12 +31,13 @@ cleanup() { rm -f "$TMP_ARCHIVE"; rm -rf "$TMP_DIR"; }
 trap cleanup EXIT
 
 curl --fail --location --retry 3 "$UPSTREAM_REPOSITORY/archive/$PINNED_COMMIT.tar.gz" -o "$TMP_ARCHIVE"
-mkdir -p "$DESTINATION"
-tar -xzf "$TMP_ARCHIVE" --strip-components=1 -C "$DESTINATION"
-printf '%s\n' "$PINNED_COMMIT" > "$MARKER"
+tar -xzf "$TMP_ARCHIVE" --strip-components=1 -C "$TMP_DIR"
+printf '%s\n' "$PINNED_COMMIT" > "$TMP_DIR/.infinite-regions-upstream-commit"
 
-test -s "$DESTINATION/Makefile"
-test -s "$DESTINATION/tools/mapjson/mapjson.cpp"
+test -s "$TMP_DIR/Makefile"
+test -s "$TMP_DIR/tools/mapjson/mapjson.cpp"
+mkdir -p "$(dirname "$DESTINATION")"
+mv "$TMP_DIR" "$DESTINATION"
 
 echo "Upstream source archive prepared at: $DESTINATION"
 echo "Pinned source revision: $PINNED_COMMIT"
