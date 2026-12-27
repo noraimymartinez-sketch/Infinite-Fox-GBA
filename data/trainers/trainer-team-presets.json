@@ -750,7 +750,7 @@
               "battle_role": "team_slot_2"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -769,10 +769,10 @@
               },
               "held_item": "choice_scarf",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_3"
             },
@@ -813,7 +813,7 @@
           "bag_use": false,
           "members": [
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -832,10 +832,10 @@
               },
               "held_item": "heavy_duty_boots",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_1"
             },
@@ -1703,7 +1703,7 @@
               "battle_role": "team_slot_1"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -1722,9 +1722,10 @@
               },
               "held_item": "leftovers",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_2"
             },
@@ -3233,7 +3234,7 @@
               "battle_role": "team_slot_2"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -3252,9 +3253,10 @@
               },
               "held_item": "leftovers",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_3"
             },
@@ -3320,7 +3322,7 @@
           "bag_use": false,
           "members": [
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -3339,10 +3341,10 @@
               },
               "held_item": "choice_scarf",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_1"
             },
@@ -3670,7 +3672,7 @@
           "bag_use": false,
           "members": [
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -3689,9 +3691,10 @@
               },
               "held_item": "light_clay",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_1"
             },
@@ -4088,7 +4091,7 @@
               "battle_role": "team_slot_4"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -4107,10 +4110,10 @@
               },
               "held_item": "safety_goggles",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_5"
             },
@@ -7166,7 +7169,7 @@
               "battle_role": "team_slot_3"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -7185,10 +7188,10 @@
               },
               "held_item": "heavy_duty_boots",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_4"
             },
@@ -7264,7 +7267,7 @@
           "bag_use": false,
           "members": [
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -7283,9 +7286,10 @@
               },
               "held_item": "metagrossite",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_1"
             },
@@ -7394,7 +7398,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "gardevoirite",
+              "held_item": "charizardite_y",
               "moves": [
                 "flamethrower",
                 "hurricane",
@@ -7403,7 +7407,7 @@
               ],
               "battle_role": "team_slot_1",
               "battle_form": {
-                "form_key": "mega_charizard",
+                "form_key": "mega_charizard_y",
                 "activation": "after_player_unlock_once_per_battle"
               }
             },
@@ -7542,7 +7546,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "charizardite_x",
+              "held_item": "metagrossite",
               "moves": [
                 "meteor_mash",
                 "zen_headbutt",
@@ -7610,7 +7614,7 @@
               "battle_role": "team_slot_3"
             },
             {
-              "species_key": "pokemon_gardevoir",
+              "species_key": "gardevoir",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "synchronize",
@@ -7629,15 +7633,15 @@
               },
               "held_item": "gardevoirite",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "focus_blast",
+                "trick"
               ],
               "battle_role": "team_slot_4"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -7656,10 +7660,10 @@
               },
               "held_item": "charizardite_x",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_5"
             },
@@ -8482,7 +8486,7 @@
               "battle_role": "team_slot_3"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -8501,10 +8505,10 @@
               },
               "held_item": "heavy_duty_boots",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_4"
             },
@@ -10522,7 +10526,7 @@
           "bag_use": false,
           "members": [
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -10541,9 +10545,10 @@
               },
               "held_item": "leftovers",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_1"
             },
@@ -11286,7 +11291,7 @@
               "battle_role": "team_slot_2"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -11305,9 +11310,10 @@
               },
               "held_item": "leftovers",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_3"
             }
@@ -11321,7 +11327,7 @@
           "bag_use": false,
           "members": [
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -11340,10 +11346,10 @@
               },
               "held_item": "choice_scarf",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_1"
             },
@@ -11590,7 +11596,7 @@
           "bag_use": false,
           "members": [
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -11609,9 +11615,10 @@
               },
               "held_item": "light_clay",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_1"
             },
@@ -11902,7 +11909,7 @@
               "battle_role": "team_slot_4"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -11921,10 +11928,10 @@
               },
               "held_item": "safety_goggles",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_5"
             }
@@ -12410,8 +12417,8 @@
             {
               "species_key": "urshifu_rapid_strike",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
-              "ability_source": "engine_registry_resolution_required",
-              "native_ability_candidate": null,
+              "ability_source": "species_registry_candidate",
+              "native_ability_candidate": "unseen_fist",
               "ability_slots": {
                 "switchable": 1,
                 "innate": 0
@@ -12427,8 +12434,9 @@
               },
               "held_item": "life_orb",
               "moves": [
-                "protect",
-                "knock_off",
+                "surging_strikes",
+                "close_combat",
+                "aqua_jet",
                 "u_turn"
               ],
               "battle_role": "team_slot_2"
@@ -14776,7 +14784,7 @@
               "battle_role": "team_slot_2"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -14795,10 +14803,10 @@
               },
               "held_item": "sitrus_berry",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_3"
             },
@@ -14900,7 +14908,7 @@
               "battle_role": "team_slot_1"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -14919,9 +14927,10 @@
               },
               "held_item": "leftovers",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_2"
             },
@@ -16234,7 +16243,7 @@
               "battle_role": "team_slot_1"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -16253,9 +16262,10 @@
               },
               "held_item": "light_clay",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_2"
             },
@@ -16653,7 +16663,7 @@
               "battle_role": "team_slot_5"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -16672,10 +16682,10 @@
               },
               "held_item": "safety_goggles",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_6"
             }
@@ -19853,7 +19863,7 @@
               "battle_role": "team_slot_3"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -19872,9 +19882,10 @@
               },
               "held_item": "leftovers",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_4"
             }
@@ -19915,7 +19926,7 @@
               "battle_role": "team_slot_1"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -19934,10 +19945,10 @@
               },
               "held_item": "choice_scarf",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_2"
             },
@@ -20675,8 +20686,8 @@
             {
               "species_key": "urshifu_rapid_strike",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
-              "ability_source": "engine_registry_resolution_required",
-              "native_ability_candidate": null,
+              "ability_source": "species_registry_candidate",
+              "native_ability_candidate": "unseen_fist",
               "ability_slots": {
                 "switchable": 1,
                 "innate": 0
@@ -20692,8 +20703,9 @@
               },
               "held_item": "life_orb",
               "moves": [
-                "protect",
-                "knock_off",
+                "surging_strikes",
+                "close_combat",
+                "aqua_jet",
                 "u_turn"
               ],
               "battle_role": "team_slot_2"
@@ -23191,7 +23203,7 @@
               "battle_role": "team_slot_3"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -23210,10 +23222,10 @@
               },
               "held_item": "choice_scarf",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_4"
             }
@@ -23254,7 +23266,7 @@
               "battle_role": "team_slot_1"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -23273,10 +23285,10 @@
               },
               "held_item": "heavy_duty_boots",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_2"
             },
@@ -24774,7 +24786,7 @@
               "battle_role": "team_slot_2"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -24793,10 +24805,10 @@
               },
               "held_item": "safety_goggles",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_3"
             },
@@ -24864,7 +24876,7 @@
           "bag_use": false,
           "members": [
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -24883,10 +24895,10 @@
               },
               "held_item": "sitrus_berry",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_1"
             },
@@ -26414,8 +26426,8 @@
             {
               "species_key": "urshifu_rapid_strike",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
-              "ability_source": "engine_registry_resolution_required",
-              "native_ability_candidate": null,
+              "ability_source": "species_registry_candidate",
+              "native_ability_candidate": "unseen_fist",
               "ability_slots": {
                 "switchable": 2,
                 "innate": 1
@@ -26431,10 +26443,10 @@
               },
               "held_item": "choice_band",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "surging_strikes",
+                "close_combat",
+                "aqua_jet",
+                "u_turn"
               ],
               "battle_role": "team_slot_4"
             }
@@ -26477,8 +26489,8 @@
             {
               "species_key": "urshifu_rapid_strike",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
-              "ability_source": "engine_registry_resolution_required",
-              "native_ability_candidate": null,
+              "ability_source": "species_registry_candidate",
+              "native_ability_candidate": "unseen_fist",
               "ability_slots": {
                 "switchable": 3,
                 "innate": 3
@@ -26494,10 +26506,10 @@
               },
               "held_item": "heavy_duty_boots",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "surging_strikes",
+                "close_combat",
+                "aqua_jet",
+                "u_turn"
               ],
               "battle_role": "team_slot_2"
             },
@@ -27480,7 +27492,7 @@
               "battle_role": "team_slot_1"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -27499,10 +27511,10 @@
               },
               "held_item": "rocky_helmet",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_2"
             },
@@ -31269,7 +31281,7 @@
               "battle_role": "team_slot_3"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -31288,10 +31300,10 @@
               },
               "held_item": "rocky_helmet",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_4"
             },
@@ -31386,7 +31398,7 @@
               "battle_role": "team_slot_1"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -31405,10 +31417,10 @@
               },
               "held_item": "safety_goggles",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_2"
             },
@@ -31812,7 +31824,7 @@
               "battle_role": "team_slot_5"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -31831,10 +31843,10 @@
               },
               "held_item": "choice_scarf",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_6"
             }
@@ -31929,7 +31941,7 @@
               "battle_role": "team_slot_3"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -31948,10 +31960,10 @@
               },
               "held_item": "heavy_duty_boots",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_4"
             },
@@ -34598,7 +34610,7 @@
               "battle_role": "team_slot_3"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -34617,10 +34629,10 @@
               },
               "held_item": "sitrus_berry",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_4"
             },
@@ -34927,7 +34939,7 @@
               "battle_role": "team_slot_2"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -34946,10 +34958,10 @@
               },
               "held_item": "heavy_duty_boots",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_3"
             },
@@ -35513,7 +35525,7 @@
               "battle_role": "team_slot_2"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -35532,9 +35544,10 @@
               },
               "held_item": "leftovers",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_3"
             },
@@ -35574,7 +35587,7 @@
           "bag_use": false,
           "members": [
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -35593,10 +35606,10 @@
               },
               "held_item": "choice_scarf",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_1"
             },
@@ -36155,7 +36168,7 @@
               "battle_role": "team_slot_2"
             },
             {
-              "species_key": "pokemon_dragonite",
+              "species_key": "dragonite",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "inner_focus",
@@ -36174,10 +36187,10 @@
               },
               "held_item": "heavy_duty_boots",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "dragon_dance",
+                "extreme_speed",
+                "earthquake",
+                "dragon_claw"
               ],
               "battle_role": "team_slot_3"
             },
@@ -37622,7 +37635,7 @@
               "battle_role": "team_slot_2"
             },
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -37641,10 +37654,10 @@
               },
               "held_item": "rocky_helmet",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_3"
             },
@@ -37685,7 +37698,7 @@
           "bag_use": false,
           "members": [
             {
-              "species_key": "pokemon_cresselia",
+              "species_key": "cresselia",
               "level_rule": "scale_to_route_badges_trials_and_level_cap",
               "ability_source": "species_registry_candidate",
               "native_ability_candidate": "astral_dream",
@@ -37704,10 +37717,10 @@
               },
               "held_item": "safety_goggles",
               "moves": [
-                "protect",
-                "knock_off",
-                "u_turn",
-                "earthquake"
+                "moonblast",
+                "psychic",
+                "lunar_dance",
+                "ice_beam"
               ],
               "battle_role": "team_slot_1"
             },
