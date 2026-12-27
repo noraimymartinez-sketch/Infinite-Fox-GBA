@@ -2,7 +2,7 @@
 
 ## Honest status
 
-The beta patch series now contains five project-specific patches: an eight-region registry; persistent SaveBlock3 regional progress and guarded warp preparation; two Kanto trainer parties; and the first Pallet Town/Route 1 maps with dialogue and trainer objects, plus map-generator support for the Emerald target. These maps currently use temporary Littleroot Town and Route 104 layouts; final Kanto layouts and graphics remain outstanding. Compilation and emulator save/load/travel/battle checks are still required. The BPS builder only runs locally against the user's own compatible base ROM and a trusted SHA-256.
+The beta patch series now contains six project-specific patches: an eight-region registry; versioned SaveBlock3 regional progress and guarded warp preparation; two Kanto trainer parties; Pallet Town and Route 1; Emerald map-generator compatibility; and Viridian City plus the Pallet Town laboratory, three Kanto starter choices and a regional travel-guide special. Pallet Town/Route 1/Viridian/lab use temporary Emerald layouts; final Kanto layouts and graphics remain outstanding. CI must apply and compile all six patches and pass the native C save harness; emulator save/load/travel/starter/battle checks are still required. The BPS builder only runs locally against the user's own compatible base ROM and a trusted SHA-256.
 
 ## Requirements
 
