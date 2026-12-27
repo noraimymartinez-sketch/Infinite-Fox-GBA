@@ -913,7 +913,7 @@
         "steel"
       ],
       "ability_id": "burrow_guard",
-      "ability_name_es": "Burrow Guard",
+      "ability_name_es": "Guardia Excavadora",
       "design_note_es": "Defensa reforzada y control de hazards; sus púas forman una coraza segmentada.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -943,7 +943,7 @@
         "psychic"
       ],
       "ability_id": "tidal_focus",
-      "ability_name_es": "Tidal Focus",
+      "ability_name_es": "Enfoque Mareal",
       "design_note_es": "Ataques especiales ganan precisión bajo lluvia; controla ondas psíquicas.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -973,7 +973,7 @@
         "fairy"
       ],
       "ability_id": "guardian_flame",
-      "ability_name_es": "Guardian Flame",
+      "ability_name_es": "Llama Guardiana",
       "design_note_es": "Reduce daño de movimientos de prioridad; llama protectora.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1003,7 +1003,7 @@
         "psychic"
       ],
       "ability_id": "royal_insight",
-      "ability_name_es": "Royal Insight",
+      "ability_name_es": "Perspicacia Real",
       "design_note_es": "Al entrar, revela la estrategia rival y refuerza defensa especial.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1033,7 +1033,7 @@
         "flying"
       ],
       "ability_id": "future_sight",
-      "ability_name_es": "Future Sight",
+      "ability_name_es": "Visión del Futuro",
       "design_note_es": "Potencia movimientos de apoyo y protege frente a cambios de clima.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1063,7 +1063,7 @@
         "flying"
       ],
       "ability_id": "wind_courier",
-      "ability_name_es": "Wind Courier",
+      "ability_name_es": "Mensajero del Viento",
       "design_note_es": "Velocidad aumentada y apoyo de campo con viento favorable.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1093,7 +1093,7 @@
         "fighting"
       ],
       "ability_id": "pack_tactics",
-      "ability_name_es": "Pack Tactics",
+      "ability_name_es": "Táctica de Manada",
       "design_note_es": "Mejora movimientos de equipo y castiga cambios repetidos.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1123,7 +1123,7 @@
         "grass"
       ],
       "ability_id": "rain_carnival",
-      "ability_name_es": "Rain Carnival",
+      "ability_name_es": "Carnaval de Lluvia",
       "design_note_es": "Recupera una pequeña cantidad de energía bajo lluvia.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1153,7 +1153,7 @@
         "dark"
       ],
       "ability_id": "gale_reaper",
-      "ability_name_es": "Gale Reaper",
+      "ability_name_es": "Segador de Vendavales",
       "design_note_es": "Aumenta movilidad durante clima ventoso.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1183,7 +1183,7 @@
         "rock"
       ],
       "ability_id": "caldera_core",
-      "ability_name_es": "Caldera Core",
+      "ability_name_es": "Núcleo de la Caldera",
       "design_note_es": "Refuerza defensa y potencia fuego bajo sol.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1213,7 +1213,7 @@
         "dark"
       ],
       "ability_id": "prism_gaze",
-      "ability_name_es": "Prism Gaze",
+      "ability_name_es": "Mirada Prisma",
       "design_note_es": "Sus ataques eléctricos ignoran pequeñas penalizaciones de precisión.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1243,7 +1243,7 @@
         "poison"
       ],
       "ability_id": "thorn_ballet",
-      "ability_name_es": "Thorn Ballet",
+      "ability_name_es": "Ballet de Espinas",
       "design_note_es": "Mejora efectos secundarios de movimientos de polen.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1273,7 +1273,7 @@
         "fighting"
       ],
       "ability_id": "rapid_current",
-      "ability_name_es": "Rapid Current",
+      "ability_name_es": "Corriente Veloz",
       "design_note_es": "La velocidad aumenta tras usar un movimiento de agua.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1303,7 +1303,7 @@
         "fairy"
       ],
       "ability_id": "witchlight",
-      "ability_name_es": "Witchlight",
+      "ability_name_es": "Luz de Bruja",
       "design_note_es": "Potencia movimientos de estado y protección espectral.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1333,7 +1333,7 @@
         "dark"
       ],
       "ability_id": "dune_tyrant",
-      "ability_name_es": "Dune Tyrant",
+      "ability_name_es": "Tirano de las Dunas",
       "design_note_es": "Golpes eficaces contra rivales debilitados.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1363,7 +1363,7 @@
         "fire"
       ],
       "ability_id": "mirage_engine",
-      "ability_name_es": "Mirage Engine",
+      "ability_name_es": "Motor de Espejismos",
       "design_note_es": "Al entrar crea una ilusión táctica sin alterar reglas de daño.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1393,7 +1393,7 @@
         "steel"
       ],
       "ability_id": "adamant_edge",
-      "ability_name_es": "Adamant Edge",
+      "ability_name_es": "Filo Adamantino",
       "design_note_es": "Aumenta potencia de ataques de contacto, con menor defensa especial.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1423,7 +1423,7 @@
         "ghost"
       ],
       "ability_id": "ancient_reactor",
-      "ability_name_es": "Ancient Reactor",
+      "ability_name_es": "Reactor Ancestral",
       "design_note_es": "Refuerza movimientos físicos y resiste retroceso.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1453,7 +1453,7 @@
         "flying"
       ],
       "ability_id": "thermal_draft",
-      "ability_name_es": "Thermal Draft",
+      "ability_name_es": "Corriente Térmica",
       "design_note_es": "Gana velocidad al entrar si no hay clima extremo.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1483,7 +1483,7 @@
         "ghost"
       ],
       "ability_id": "royal_bastion",
-      "ability_name_es": "Royal Bastion",
+      "ability_name_es": "Bastión Real",
       "design_note_es": "Alterna enfoque defensivo/ofensivo con reglas limitadas por turno.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1513,7 +1513,7 @@
         "water"
       ],
       "ability_id": "mucous_bulwark",
-      "ability_name_es": "Mucous Bulwark",
+      "ability_name_es": "Baluarte Mucoso",
       "design_note_es": "Reduce daño especial recibido tras protegerse.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1543,7 +1543,7 @@
         "dark"
       ],
       "ability_id": "iron_resolve",
-      "ability_name_es": "Iron Resolve",
+      "ability_name_es": "Determinación Férrea",
       "design_note_es": "Evita reducción de ataque una vez por combate.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1573,7 +1573,7 @@
         "ghost"
       ],
       "ability_id": "spectral_archer",
-      "ability_name_es": "Spectral Archer",
+      "ability_name_es": "Arquero Espectral",
       "design_note_es": "Flechas espectrales atraviesan sustitutos, no protección total.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1603,7 +1603,7 @@
         "electric"
       ],
       "ability_id": "capacitor_wing",
-      "ability_name_es": "Capacitor Wing",
+      "ability_name_es": "Ala Capacitiva",
       "design_note_es": "Carga energía al resistir un ataque.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1633,7 +1633,7 @@
         "fairy"
       ],
       "ability_id": "shattered_veil",
-      "ability_name_es": "Shattered Veil",
+      "ability_name_es": "Velo Quebrado",
       "design_note_es": "Su velo mitiga una vez un golpe, con potencia equilibrada.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1663,7 +1663,7 @@
         "fighting"
       ],
       "ability_id": "royal_heel",
-      "ability_name_es": "Royal Heel",
+      "ability_name_es": "Talón Real",
       "design_note_es": "Potencia patadas y protege aliados de prioridad.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1693,7 +1693,7 @@
         "steel"
       ],
       "ability_id": "iron_hoof",
-      "ability_name_es": "Iron Hoof",
+      "ability_name_es": "Casco de Hierro",
       "design_note_es": "Aumenta defensa tras recibir daño físico.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1723,7 +1723,7 @@
         "dark"
       ],
       "ability_id": "night_harvest",
-      "ability_name_es": "Night Harvest",
+      "ability_name_es": "Cosecha Nocturna",
       "design_note_es": "Mejora ataques en tormenta de arena.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1753,7 +1753,7 @@
         "water"
       ],
       "ability_id": "glacial_armor",
-      "ability_name_es": "Glacial Armor",
+      "ability_name_es": "Armadura Glacial",
       "design_note_es": "Reduce daño de ataques de contacto y gana resistencia al hielo.",
       "implementation_status": "design_only",
       "base_stat_delta": {
@@ -1783,7 +1783,7 @@
         "flying"
       ],
       "ability_id": "liberty_heart",
-      "ability_name_es": "Liberty Heart",
+      "ability_name_es": "Corazón de Libertad",
       "design_note_es": "Aumenta ataque al superar una prueba de resistencia.",
       "implementation_status": "design_only",
       "base_stat_delta": {
