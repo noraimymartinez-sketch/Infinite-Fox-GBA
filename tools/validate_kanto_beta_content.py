@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def validate(root: Path = ROOT) -> list[str]:
     content = json.loads((root / "data/regions/kanto/first-beta-content.json").read_text(encoding="utf-8"))
     series = (root / "patches/beta/series").read_text(encoding="utf-8")
-    persistent = (root / "patches/beta/0002-persistent-regional-progress.patch").read_text(encoding="utf-8")
+    persistent = (root / "patches/beta/0002-persistent-regional-progression.patch").read_text(encoding="utf-8")
     trainers = (root / "patches/beta/0003-kanto-trainer-parties.patch").read_text(encoding="utf-8")
     errors = []
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_PALLET_TOWN":
@@ -25,7 +25,7 @@ def validate(root: Path = ROOT) -> list[str]:
     for trainer_id in expected_trainers:
         if trainer_id not in trainers:
             errors.append(f"Trainer party patch is missing {trainer_id}.")
-    for patch_name in ("0001-region-state-foundation.patch", "0002-persistent-regional-progress.patch", "0003-kanto-trainer-parties.patch"):
+    for patch_name in ("0001-region-state-foundation.patch", "0002-persistent-regional-progression.patch", "0003-kanto-trainer-parties.patch"):
         if patch_name not in series:
             errors.append(f"Beta patch series is missing {patch_name}.")
     for token in ("infiniteRegionsMagic", "infiniteRegionsUnlockedMask", "InfiniteRegions_PrepareTravel", "SetWarpDestination"):
