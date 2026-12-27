@@ -353,7 +353,7 @@
     },
     {
       "id": 1614,
-      "symbol": "SPECIES_RATTATA_KANTO_REGIONAL_IR_IR",
+      "symbol": "SPECIES_RATTATA_KANTO_REGIONAL_IR",
       "kind": "regional_form",
       "key": "rattata_kanto_regional_ir",
       "base_species_symbol": "SPECIES_RATTATA",
@@ -361,7 +361,7 @@
     },
     {
       "id": 1615,
-      "symbol": "SPECIES_PARAS_KANTO_REGIONAL_IR_IR",
+      "symbol": "SPECIES_PARAS_KANTO_REGIONAL_IR",
       "kind": "regional_form",
       "key": "paras_kanto_regional_ir",
       "base_species_symbol": "SPECIES_PARAS",
@@ -369,7 +369,7 @@
     },
     {
       "id": 1616,
-      "symbol": "SPECIES_PONYTA_KANTO_REGIONAL_IR_IR",
+      "symbol": "SPECIES_PONYTA_KANTO_REGIONAL_IR",
       "kind": "regional_form",
       "key": "ponyta_kanto_regional_ir",
       "base_species_symbol": "SPECIES_PONYTA",
@@ -377,7 +377,7 @@
     },
     {
       "id": 1617,
-      "symbol": "SPECIES_LEDYBA_JOHTO_REGIONAL_IR_IR",
+      "symbol": "SPECIES_LEDYBA_JOHTO_REGIONAL_IR",
       "kind": "regional_form",
       "key": "ledyba_johto_regional_ir",
       "base_species_symbol": "SPECIES_LEDYBA",
@@ -385,7 +385,7 @@
     },
     {
       "id": 1618,
-      "symbol": "SPECIES_MAREEP_JOHTO_REGIONAL_IR_IR",
+      "symbol": "SPECIES_MAREEP_JOHTO_REGIONAL_IR",
       "kind": "regional_form",
       "key": "mareep_johto_regional_ir",
       "base_species_symbol": "SPECIES_MAREEP",
@@ -393,7 +393,7 @@
     },
     {
       "id": 1619,
-      "symbol": "SPECIES_SNEASEL_JOHTO_REGIONAL_IR_IR",
+      "symbol": "SPECIES_SNEASEL_JOHTO_REGIONAL_IR",
       "kind": "regional_form",
       "key": "sneasel_johto_regional_ir",
       "base_species_symbol": "SPECIES_SNEASEL",
@@ -401,7 +401,7 @@
     },
     {
       "id": 1620,
-      "symbol": "SPECIES_CACNEA_HOENN_REGIONAL_IR_IR",
+      "symbol": "SPECIES_CACNEA_HOENN_REGIONAL_IR",
       "kind": "regional_form",
       "key": "cacnea_hoenn_regional_ir",
       "base_species_symbol": "SPECIES_CACNEA",
@@ -409,7 +409,7 @@
     },
     {
       "id": 1621,
-      "symbol": "SPECIES_NUMEL_HOENN_REGIONAL_IR_IR",
+      "symbol": "SPECIES_NUMEL_HOENN_REGIONAL_IR",
       "kind": "regional_form",
       "key": "numel_hoenn_regional_ir",
       "base_species_symbol": "SPECIES_NUMEL",
@@ -417,7 +417,7 @@
     },
     {
       "id": 1622,
-      "symbol": "SPECIES_SPHEAL_HOENN_REGIONAL_IR_IR",
+      "symbol": "SPECIES_SPHEAL_HOENN_REGIONAL_IR",
       "kind": "regional_form",
       "key": "spheal_hoenn_regional_ir",
       "base_species_symbol": "SPECIES_SPHEAL",
@@ -425,7 +425,7 @@
     },
     {
       "id": 1623,
-      "symbol": "SPECIES_DUNSPARCE_SEVII_ISLANDS_REGIONAL_IR_IR",
+      "symbol": "SPECIES_DUNSPARCE_SEVII_ISLANDS_REGIONAL_IR",
       "kind": "regional_form",
       "key": "dunsparce_sevii_islands_regional_ir",
       "base_species_symbol": "SPECIES_DUNSPARCE",
@@ -433,7 +433,7 @@
     },
     {
       "id": 1624,
-      "symbol": "SPECIES_WINGULL_SEVII_ISLANDS_REGIONAL_IR_IR",
+      "symbol": "SPECIES_WINGULL_SEVII_ISLANDS_REGIONAL_IR",
       "kind": "regional_form",
       "key": "wingull_sevii_islands_regional_ir",
       "base_species_symbol": "SPECIES_WINGULL",
@@ -441,7 +441,7 @@
     },
     {
       "id": 1625,
-      "symbol": "SPECIES_STANTLER_SINNOH_REGIONAL_IR_IR",
+      "symbol": "SPECIES_STANTLER_SINNOH_REGIONAL_IR",
       "kind": "regional_form",
       "key": "stantler_sinnoh_regional_ir",
       "base_species_symbol": "SPECIES_STANTLER",
@@ -449,7 +449,7 @@
     },
     {
       "id": 1626,
-      "symbol": "SPECIES_BURMY_SINNOH_REGIONAL_IR_IR",
+      "symbol": "SPECIES_BURMY_SINNOH_REGIONAL_IR",
       "kind": "regional_form",
       "key": "burmy_sinnoh_regional_ir",
       "base_species_symbol": "SPECIES_BURMY",
@@ -457,7 +457,7 @@
     },
     {
       "id": 1627,
-      "symbol": "SPECIES_BUIZEL_SINNOH_REGIONAL_IR_IR",
+      "symbol": "SPECIES_BUIZEL_SINNOH_REGIONAL_IR",
       "kind": "regional_form",
       "key": "buizel_sinnoh_regional_ir",
       "base_species_symbol": "SPECIES_BUIZEL",
@@ -465,7 +465,7 @@
     },
     {
       "id": 1628,
-      "symbol": "SPECIES_TRUBBISH_UNOVA_REGIONAL_IR_IR",
+      "symbol": "SPECIES_TRUBBISH_UNOVA_REGIONAL_IR",
       "kind": "regional_form",
       "key": "trubbish_unova_regional_ir",
       "base_species_symbol": "SPECIES_TRUBBISH",
@@ -473,7 +473,7 @@
     },
     {
       "id": 1629,
-      "symbol": "SPECIES_YAMASK_UNOVA_REGIONAL_IR_IR",
+      "symbol": "SPECIES_YAMASK_UNOVA_REGIONAL_IR",
       "kind": "regional_form",
       "key": "yamask_unova_regional_ir",
       "base_species_symbol": "SPECIES_YAMASK",
@@ -481,7 +481,7 @@
     },
     {
       "id": 1630,
-      "symbol": "SPECIES_FLABEBE_KALOS_REGIONAL_IR_IR",
+      "symbol": "SPECIES_FLABEBE_KALOS_REGIONAL_IR",
       "kind": "regional_form",
       "key": "flabebe_kalos_regional_ir",
       "base_species_symbol": "SPECIES_FLABEBE",
@@ -489,7 +489,7 @@
     },
     {
       "id": 1631,
-      "symbol": "SPECIES_SKIDDO_KALOS_REGIONAL_IR_IR",
+      "symbol": "SPECIES_SKIDDO_KALOS_REGIONAL_IR",
       "kind": "regional_form",
       "key": "skiddo_kalos_regional_ir",
       "base_species_symbol": "SPECIES_SKIDDO",
@@ -497,7 +497,7 @@
     },
     {
       "id": 1632,
-      "symbol": "SPECIES_YUNGOOS_ALOLA_REGIONAL_IR_IR",
+      "symbol": "SPECIES_YUNGOOS_ALOLA_REGIONAL_IR",
       "kind": "regional_form",
       "key": "yungoos_alola_regional_ir",
       "base_species_symbol": "SPECIES_YUNGOOS",
@@ -505,7 +505,7 @@
     },
     {
       "id": 1633,
-      "symbol": "SPECIES_MAREANIE_ALOLA_REGIONAL_IR_IR",
+      "symbol": "SPECIES_MAREANIE_ALOLA_REGIONAL_IR",
       "kind": "regional_form",
       "key": "mareanie_alola_regional_ir",
       "base_species_symbol": "SPECIES_MAREANIE",
