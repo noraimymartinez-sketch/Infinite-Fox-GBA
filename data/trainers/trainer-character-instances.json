@@ -1,0 +1,3474 @@
+{
+  "schema_version": 1,
+  "catalog_id": "infinite_regions_named_trainer_characters",
+  "status": "design_only_not_map_integrated",
+  "counts": {
+    "archetypes": 96,
+    "characters": 192,
+    "characters_per_archetype": 2
+  },
+  "rules": [
+    "Cada arquetipo puede reaparecer en diferentes rutas y regiones mediante personajes con identidad propia.",
+    "Cada instancia tiene trainer_id único, nombre propio, diálogo y recompensa independientes.",
+    "El equipo deriva del arquetipo, pero se ajusta por nivel, progreso y dificultad.",
+    "Las instancias esperan asignación a un mapa/sector real; no se consideran colocadas en la ROM."
+  ],
+  "characters": [
+    {
+      "trainer_id": "kanto_urban_cartographer_miguel",
+      "archetype_id": "urban_cartographer",
+      "region": "kanto",
+      "trainer_class_es": "Científico",
+      "character_name_es": "Miguel",
+      "display_name_es": "Miguel — Científico",
+      "team_id": "urban_cartographer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_urban_cartographer_1",
+      "reward_id": "reward_kanto_urban_cartographer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_urban_cartographer_juan",
+      "archetype_id": "urban_cartographer",
+      "region": "kanto",
+      "trainer_class_es": "Científico",
+      "character_name_es": "Juan",
+      "display_name_es": "Juan — Científico",
+      "team_id": "urban_cartographer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_urban_cartographer_2",
+      "reward_id": "reward_kanto_urban_cartographer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_habitat_restorer_lucia",
+      "archetype_id": "habitat_restorer",
+      "region": "kanto",
+      "trainer_class_es": "Restaurador de hábitats",
+      "character_name_es": "Lucía",
+      "display_name_es": "Lucía — Restaurador de hábitats",
+      "team_id": "habitat_restorer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_habitat_restorer_1",
+      "reward_id": "reward_kanto_habitat_restorer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_habitat_restorer_marcos",
+      "archetype_id": "habitat_restorer",
+      "region": "kanto",
+      "trainer_class_es": "Restaurador de hábitats",
+      "character_name_es": "Marcos",
+      "display_name_es": "Marcos — Restaurador de hábitats",
+      "team_id": "habitat_restorer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_habitat_restorer_2",
+      "reward_id": "reward_kanto_habitat_restorer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_signal_engineer_clara",
+      "archetype_id": "signal_engineer",
+      "region": "kanto",
+      "trainer_class_es": "Ingeniero de señales",
+      "character_name_es": "Clara",
+      "display_name_es": "Clara — Ingeniero de señales",
+      "team_id": "signal_engineer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_signal_engineer_1",
+      "reward_id": "reward_kanto_signal_engineer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_signal_engineer_pablo",
+      "archetype_id": "signal_engineer",
+      "region": "kanto",
+      "trainer_class_es": "Ingeniero de señales",
+      "character_name_es": "Pablo",
+      "display_name_es": "Pablo — Ingeniero de señales",
+      "team_id": "signal_engineer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_signal_engineer_2",
+      "reward_id": "reward_kanto_signal_engineer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_tower_storykeeper_aaron",
+      "archetype_id": "tower_storykeeper",
+      "region": "johto",
+      "trainer_class_es": "Custodio de relatos de torre",
+      "character_name_es": "Aarón",
+      "display_name_es": "Aarón — Custodio de relatos de torre",
+      "team_id": "tower_storykeeper",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_tower_storykeeper_1",
+      "reward_id": "reward_johto_tower_storykeeper_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_tower_storykeeper_noelia",
+      "archetype_id": "tower_storykeeper",
+      "region": "johto",
+      "trainer_class_es": "Custodio de relatos de torre",
+      "character_name_es": "Noelia",
+      "display_name_es": "Noelia — Custodio de relatos de torre",
+      "team_id": "tower_storykeeper",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_tower_storykeeper_2",
+      "reward_id": "reward_johto_tower_storykeeper_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_artisan_duelist_daniel",
+      "archetype_id": "artisan_duelist",
+      "region": "johto",
+      "trainer_class_es": "Artesano duelista",
+      "character_name_es": "Daniel",
+      "display_name_es": "Daniel — Artesano duelista",
+      "team_id": "artisan_duelist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_artisan_duelist_1",
+      "reward_id": "reward_johto_artisan_duelist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_artisan_duelist_alba",
+      "archetype_id": "artisan_duelist",
+      "region": "johto",
+      "trainer_class_es": "Artesano duelista",
+      "character_name_es": "Alba",
+      "display_name_es": "Alba — Artesano duelista",
+      "team_id": "artisan_duelist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_artisan_duelist_2",
+      "reward_id": "reward_johto_artisan_duelist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_night_route_guide_adrian",
+      "archetype_id": "night_route_guide",
+      "region": "johto",
+      "trainer_class_es": "Guía de rutas nocturnas",
+      "character_name_es": "Adrián",
+      "display_name_es": "Adrián — Guía de rutas nocturnas",
+      "team_id": "night_route_guide",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_night_route_guide_1",
+      "reward_id": "reward_johto_night_route_guide_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_night_route_guide_eva",
+      "archetype_id": "night_route_guide",
+      "region": "johto",
+      "trainer_class_es": "Guía de rutas nocturnas",
+      "character_name_es": "Eva",
+      "display_name_es": "Eva — Guía de rutas nocturnas",
+      "team_id": "night_route_guide",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_night_route_guide_2",
+      "reward_id": "reward_johto_night_route_guide_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_deep_sea_surveyor_nicolas",
+      "archetype_id": "deep_sea_surveyor",
+      "region": "hoenn",
+      "trainer_class_es": "Explorador abisal",
+      "character_name_es": "Nicolás",
+      "display_name_es": "Nicolás — Explorador abisal",
+      "team_id": "deep_sea_surveyor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_deep_sea_surveyor_1",
+      "reward_id": "reward_hoenn_deep_sea_surveyor_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_deep_sea_surveyor_paula",
+      "archetype_id": "deep_sea_surveyor",
+      "region": "hoenn",
+      "trainer_class_es": "Explorador abisal",
+      "character_name_es": "Paula",
+      "display_name_es": "Paula — Explorador abisal",
+      "team_id": "deep_sea_surveyor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_deep_sea_surveyor_2",
+      "reward_id": "reward_hoenn_deep_sea_surveyor_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_volcanic_geologist_alex",
+      "archetype_id": "volcanic_geologist",
+      "region": "hoenn",
+      "trainer_class_es": "Geólogo volcánico",
+      "character_name_es": "Álex",
+      "display_name_es": "Álex — Geólogo volcánico",
+      "team_id": "volcanic_geologist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_volcanic_geologist_1",
+      "reward_id": "reward_hoenn_volcanic_geologist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_volcanic_geologist_ines",
+      "archetype_id": "volcanic_geologist",
+      "region": "hoenn",
+      "trainer_class_es": "Geólogo volcánico",
+      "character_name_es": "Inés",
+      "display_name_es": "Inés — Geólogo volcánico",
+      "team_id": "volcanic_geologist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_volcanic_geologist_2",
+      "reward_id": "reward_hoenn_volcanic_geologist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_sky_weather_reader_leo",
+      "archetype_id": "sky_weather_reader",
+      "region": "hoenn",
+      "trainer_class_es": "Intérprete del cielo",
+      "character_name_es": "Leo",
+      "display_name_es": "Leo — Intérprete del cielo",
+      "team_id": "sky_weather_reader",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_sky_weather_reader_1",
+      "reward_id": "reward_hoenn_sky_weather_reader_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_sky_weather_reader_candela",
+      "archetype_id": "sky_weather_reader",
+      "region": "hoenn",
+      "trainer_class_es": "Intérprete del cielo",
+      "character_name_es": "Candela",
+      "display_name_es": "Candela — Intérprete del cielo",
+      "team_id": "sky_weather_reader",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_sky_weather_reader_2",
+      "reward_id": "reward_hoenn_sky_weather_reader_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_island_current_pilot_tomas",
+      "archetype_id": "island_current_pilot",
+      "region": "sevii_islands",
+      "trainer_class_es": "Piloto de corrientes isleñas",
+      "character_name_es": "Tomás",
+      "display_name_es": "Tomás — Piloto de corrientes isleñas",
+      "team_id": "island_current_pilot",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_island_current_pilot_1",
+      "reward_id": "reward_sevii_islands_island_current_pilot_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_island_current_pilot_lidia",
+      "archetype_id": "island_current_pilot",
+      "region": "sevii_islands",
+      "trainer_class_es": "Piloto de corrientes isleñas",
+      "character_name_es": "Lidia",
+      "display_name_es": "Lidia — Piloto de corrientes isleñas",
+      "team_id": "island_current_pilot",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_island_current_pilot_2",
+      "reward_id": "reward_sevii_islands_island_current_pilot_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_reef_conservator_eric",
+      "archetype_id": "reef_conservator",
+      "region": "sevii_islands",
+      "trainer_class_es": "Conservador de arrecifes",
+      "character_name_es": "Eric",
+      "display_name_es": "Eric — Conservador de arrecifes",
+      "team_id": "reef_conservator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_reef_conservator_1",
+      "reward_id": "reward_sevii_islands_reef_conservator_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_reef_conservator_ariadna",
+      "archetype_id": "reef_conservator",
+      "region": "sevii_islands",
+      "trainer_class_es": "Conservador de arrecifes",
+      "character_name_es": "Ariadna",
+      "display_name_es": "Ariadna — Conservador de arrecifes",
+      "team_id": "reef_conservator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_reef_conservator_2",
+      "reward_id": "reward_sevii_islands_reef_conservator_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_ruin_cipherkeeper_ian",
+      "archetype_id": "ruin_cipherkeeper",
+      "region": "sevii_islands",
+      "trainer_class_es": "Descifrador de ruinas",
+      "character_name_es": "Ian",
+      "display_name_es": "Ian — Descifrador de ruinas",
+      "team_id": "ruin_cipherkeeper",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_ruin_cipherkeeper_1",
+      "reward_id": "reward_sevii_islands_ruin_cipherkeeper_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_ruin_cipherkeeper_alicia",
+      "archetype_id": "ruin_cipherkeeper",
+      "region": "sevii_islands",
+      "trainer_class_es": "Descifrador de ruinas",
+      "character_name_es": "Alicia",
+      "display_name_es": "Alicia — Descifrador de ruinas",
+      "team_id": "ruin_cipherkeeper",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_ruin_cipherkeeper_2",
+      "reward_id": "reward_sevii_islands_ruin_cipherkeeper_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_glacier_expedition_lead_martin",
+      "archetype_id": "glacier_expedition_lead",
+      "region": "sinnoh",
+      "trainer_class_es": "Jefe de expedición glaciar",
+      "character_name_es": "Martín",
+      "display_name_es": "Martín — Jefe de expedición glaciar",
+      "team_id": "glacier_expedition_lead",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_glacier_expedition_lead_1",
+      "reward_id": "reward_sinnoh_glacier_expedition_lead_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_glacier_expedition_lead_jimena",
+      "archetype_id": "glacier_expedition_lead",
+      "region": "sinnoh",
+      "trainer_class_es": "Jefe de expedición glaciar",
+      "character_name_es": "Jimena",
+      "display_name_es": "Jimena — Jefe de expedición glaciar",
+      "team_id": "glacier_expedition_lead",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_glacier_expedition_lead_2",
+      "reward_id": "reward_sinnoh_glacier_expedition_lead_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_lake_myth_researcher_oscar",
+      "archetype_id": "lake_myth_researcher",
+      "region": "sinnoh",
+      "trainer_class_es": "Investigador de mitos lacustres",
+      "character_name_es": "Óscar",
+      "display_name_es": "Óscar — Investigador de mitos lacustres",
+      "team_id": "lake_myth_researcher",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_lake_myth_researcher_1",
+      "reward_id": "reward_sinnoh_lake_myth_researcher_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_lake_myth_researcher_ainhoa",
+      "archetype_id": "lake_myth_researcher",
+      "region": "sinnoh",
+      "trainer_class_es": "Investigador de mitos lacustres",
+      "character_name_es": "Ainhoa",
+      "display_name_es": "Ainhoa — Investigador de mitos lacustres",
+      "team_id": "lake_myth_researcher",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_lake_myth_researcher_2",
+      "reward_id": "reward_sinnoh_lake_myth_researcher_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_cave_cartographer_gonzalo",
+      "archetype_id": "cave_cartographer",
+      "region": "sinnoh",
+      "trainer_class_es": "Cartógrafo de cavernas",
+      "character_name_es": "Gonzalo",
+      "display_name_es": "Gonzalo — Cartógrafo de cavernas",
+      "team_id": "cave_cartographer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_cave_cartographer_1",
+      "reward_id": "reward_sinnoh_cave_cartographer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_cave_cartographer_mia",
+      "archetype_id": "cave_cartographer",
+      "region": "sinnoh",
+      "trainer_class_es": "Cartógrafo de cavernas",
+      "character_name_es": "Mía",
+      "display_name_es": "Mía — Cartógrafo de cavernas",
+      "team_id": "cave_cartographer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_cave_cartographer_2",
+      "reward_id": "reward_sinnoh_cave_cartographer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_investigative_reporter_lucas",
+      "archetype_id": "investigative_reporter",
+      "region": "unova",
+      "trainer_class_es": "Periodista de investigación",
+      "character_name_es": "Lucas",
+      "display_name_es": "Lucas — Periodista de investigación",
+      "team_id": "investigative_reporter",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_investigative_reporter_1",
+      "reward_id": "reward_unova_investigative_reporter_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_investigative_reporter_abril",
+      "archetype_id": "investigative_reporter",
+      "region": "unova",
+      "trainer_class_es": "Periodista de investigación",
+      "character_name_es": "Abril",
+      "display_name_es": "Abril — Periodista de investigación",
+      "team_id": "investigative_reporter",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_investigative_reporter_2",
+      "reward_id": "reward_unova_investigative_reporter_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_urban_muralist_emilio",
+      "archetype_id": "urban_muralist",
+      "region": "unova",
+      "trainer_class_es": "Muralista urbano",
+      "character_name_es": "Emilio",
+      "display_name_es": "Emilio — Muralista urbano",
+      "team_id": "urban_muralist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_urban_muralist_1",
+      "reward_id": "reward_unova_urban_muralist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_urban_muralist_sara",
+      "archetype_id": "urban_muralist",
+      "region": "unova",
+      "trainer_class_es": "Muralista urbano",
+      "character_name_es": "Sara",
+      "display_name_es": "Sara — Muralista urbano",
+      "team_id": "urban_muralist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_urban_muralist_2",
+      "reward_id": "reward_unova_urban_muralist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_rail_network_dispatcher_esteban",
+      "archetype_id": "rail_network_dispatcher",
+      "region": "unova",
+      "trainer_class_es": "Coordinador ferroviario",
+      "character_name_es": "Esteban",
+      "display_name_es": "Esteban — Coordinador ferroviario",
+      "team_id": "rail_network_dispatcher",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_rail_network_dispatcher_1",
+      "reward_id": "reward_unova_rail_network_dispatcher_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_rail_network_dispatcher_luna",
+      "archetype_id": "rail_network_dispatcher",
+      "region": "unova",
+      "trainer_class_es": "Coordinador ferroviario",
+      "character_name_es": "Luna",
+      "display_name_es": "Luna — Coordinador ferroviario",
+      "team_id": "rail_network_dispatcher",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_rail_network_dispatcher_2",
+      "reward_id": "reward_unova_rail_network_dispatcher_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_megalith_archivist_alexandre",
+      "archetype_id": "megalith_archivist",
+      "region": "kalos",
+      "trainer_class_es": "Archivista de megalitos",
+      "character_name_es": "Alexandre",
+      "display_name_es": "Alexandre — Archivista de megalitos",
+      "team_id": "megalith_archivist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_megalith_archivist_1",
+      "reward_id": "reward_kalos_megalith_archivist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_megalith_archivist_amelie",
+      "archetype_id": "megalith_archivist",
+      "region": "kalos",
+      "trainer_class_es": "Archivista de megalitos",
+      "character_name_es": "Amélie",
+      "display_name_es": "Amélie — Archivista de megalitos",
+      "team_id": "megalith_archivist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_megalith_archivist_2",
+      "reward_id": "reward_kalos_megalith_archivist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_sustainable_energy_technician_hector",
+      "archetype_id": "sustainable_energy_technician",
+      "region": "kalos",
+      "trainer_class_es": "Técnico de energía sostenible",
+      "character_name_es": "Héctor",
+      "display_name_es": "Héctor — Técnico de energía sostenible",
+      "team_id": "sustainable_energy_technician",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_sustainable_energy_technician_1",
+      "reward_id": "reward_kalos_sustainable_energy_technician_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_sustainable_energy_technician_chloe",
+      "archetype_id": "sustainable_energy_technician",
+      "region": "kalos",
+      "trainer_class_es": "Técnico de energía sostenible",
+      "character_name_es": "Chloé",
+      "display_name_es": "Chloé — Técnico de energía sostenible",
+      "team_id": "sustainable_energy_technician",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_sustainable_energy_technician_2",
+      "reward_id": "reward_kalos_sustainable_energy_technician_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_runway_strategist_gael",
+      "archetype_id": "runway_strategist",
+      "region": "kalos",
+      "trainer_class_es": "Estratega de pasarela",
+      "character_name_es": "Gael",
+      "display_name_es": "Gael — Estratega de pasarela",
+      "team_id": "runway_strategist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_runway_strategist_1",
+      "reward_id": "reward_kalos_runway_strategist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_runway_strategist_noemie",
+      "archetype_id": "runway_strategist",
+      "region": "kalos",
+      "trainer_class_es": "Estratega de pasarela",
+      "character_name_es": "Noémie",
+      "display_name_es": "Noémie — Estratega de pasarela",
+      "team_id": "runway_strategist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_runway_strategist_2",
+      "reward_id": "reward_kalos_runway_strategist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_island_trial_captain_kai",
+      "archetype_id": "island_trial_captain",
+      "region": "alola",
+      "trainer_class_es": "Capitán de prueba insular",
+      "character_name_es": "Kai",
+      "display_name_es": "Kai — Capitán de prueba insular",
+      "team_id": "island_trial_captain",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_island_trial_captain_1",
+      "reward_id": "reward_alola_island_trial_captain_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_island_trial_captain_leilani",
+      "archetype_id": "island_trial_captain",
+      "region": "alola",
+      "trainer_class_es": "Capitán de prueba insular",
+      "character_name_es": "Leilani",
+      "display_name_es": "Leilani — Capitán de prueba insular",
+      "team_id": "island_trial_captain",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_island_trial_captain_2",
+      "reward_id": "reward_alola_island_trial_captain_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_ultra_rift_observer_keoni",
+      "archetype_id": "ultra_rift_observer",
+      "region": "alola",
+      "trainer_class_es": "Observador de Ultraumbrales",
+      "character_name_es": "Keoni",
+      "display_name_es": "Keoni — Observador de Ultraumbrales",
+      "team_id": "ultra_rift_observer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_ultra_rift_observer_1",
+      "reward_id": "reward_alola_ultra_rift_observer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_ultra_rift_observer_aroa",
+      "archetype_id": "ultra_rift_observer",
+      "region": "alola",
+      "trainer_class_es": "Observador de Ultraumbrales",
+      "character_name_es": "Aroa",
+      "display_name_es": "Aroa — Observador de Ultraumbrales",
+      "team_id": "ultra_rift_observer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_ultra_rift_observer_2",
+      "reward_id": "reward_alola_ultra_rift_observer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_reef_wayfinder_liam",
+      "archetype_id": "reef_wayfinder",
+      "region": "alola",
+      "trainer_class_es": "Guía de arrecifes",
+      "character_name_es": "Liam",
+      "display_name_es": "Liam — Guía de arrecifes",
+      "team_id": "reef_wayfinder",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_reef_wayfinder_1",
+      "reward_id": "reward_alola_reef_wayfinder_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_reef_wayfinder_nalu",
+      "archetype_id": "reef_wayfinder",
+      "region": "alola",
+      "trainer_class_es": "Guía de arrecifes",
+      "character_name_es": "Nalu",
+      "display_name_es": "Nalu — Guía de arrecifes",
+      "team_id": "reef_wayfinder",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_reef_wayfinder_2",
+      "reward_id": "reward_alola_reef_wayfinder_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_coastal_fisher_marta",
+      "archetype_id": "coastal_fisher",
+      "region": "kanto",
+      "trainer_class_es": "Pescador de costa",
+      "character_name_es": "Marta",
+      "display_name_es": "Marta — Pescador de costa",
+      "team_id": "coastal_fisher",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_coastal_fisher_1",
+      "reward_id": "reward_kanto_coastal_fisher_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_coastal_fisher_ivan",
+      "archetype_id": "coastal_fisher",
+      "region": "kanto",
+      "trainer_class_es": "Pescador de costa",
+      "character_name_es": "Iván",
+      "display_name_es": "Iván — Pescador de costa",
+      "team_id": "coastal_fisher",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_coastal_fisher_2",
+      "reward_id": "reward_kanto_coastal_fisher_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_fossil_restorer_miguel",
+      "archetype_id": "fossil_restorer",
+      "region": "kanto",
+      "trainer_class_es": "Restaurador de fósiles",
+      "character_name_es": "Miguel",
+      "display_name_es": "Miguel — Restaurador de fósiles",
+      "team_id": "fossil_restorer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_fossil_restorer_1",
+      "reward_id": "reward_kanto_fossil_restorer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_fossil_restorer_juan",
+      "archetype_id": "fossil_restorer",
+      "region": "kanto",
+      "trainer_class_es": "Restaurador de fósiles",
+      "character_name_es": "Juan",
+      "display_name_es": "Juan — Restaurador de fósiles",
+      "team_id": "fossil_restorer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_fossil_restorer_2",
+      "reward_id": "reward_kanto_fossil_restorer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_cycling_scout_lucia",
+      "archetype_id": "cycling_scout",
+      "region": "kanto",
+      "trainer_class_es": "Explorador ciclista",
+      "character_name_es": "Lucía",
+      "display_name_es": "Lucía — Explorador ciclista",
+      "team_id": "cycling_scout",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_cycling_scout_1",
+      "reward_id": "reward_kanto_cycling_scout_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_cycling_scout_marcos",
+      "archetype_id": "cycling_scout",
+      "region": "kanto",
+      "trainer_class_es": "Explorador ciclista",
+      "character_name_es": "Marcos",
+      "display_name_es": "Marcos — Explorador ciclista",
+      "team_id": "cycling_scout",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_cycling_scout_2",
+      "reward_id": "reward_kanto_cycling_scout_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_mansion_alchemist_clara",
+      "archetype_id": "mansion_alchemist",
+      "region": "kanto",
+      "trainer_class_es": "Alquimista de mansión",
+      "character_name_es": "Clara",
+      "display_name_es": "Clara — Alquimista de mansión",
+      "team_id": "mansion_alchemist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_mansion_alchemist_1",
+      "reward_id": "reward_kanto_mansion_alchemist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_mansion_alchemist_pablo",
+      "archetype_id": "mansion_alchemist",
+      "region": "kanto",
+      "trainer_class_es": "Alquimista de mansión",
+      "character_name_es": "Pablo",
+      "display_name_es": "Pablo — Alquimista de mansión",
+      "team_id": "mansion_alchemist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_mansion_alchemist_2",
+      "reward_id": "reward_kanto_mansion_alchemist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_metro_battler_marta",
+      "archetype_id": "metro_battler",
+      "region": "kanto",
+      "trainer_class_es": "Duelista del metro",
+      "character_name_es": "Marta",
+      "display_name_es": "Marta — Duelista del metro",
+      "team_id": "metro_battler",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_metro_battler_1",
+      "reward_id": "reward_kanto_metro_battler_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_metro_battler_ivan",
+      "archetype_id": "metro_battler",
+      "region": "kanto",
+      "trainer_class_es": "Duelista del metro",
+      "character_name_es": "Iván",
+      "display_name_es": "Iván — Duelista del metro",
+      "team_id": "metro_battler",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_metro_battler_2",
+      "reward_id": "reward_kanto_metro_battler_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_herbalist_medic_aaron",
+      "archetype_id": "herbalist_medic",
+      "region": "johto",
+      "trainer_class_es": "Herbolario medicinal",
+      "character_name_es": "Aarón",
+      "display_name_es": "Aarón — Herbolario medicinal",
+      "team_id": "herbalist_medic",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_herbalist_medic_1",
+      "reward_id": "reward_johto_herbalist_medic_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_herbalist_medic_noelia",
+      "archetype_id": "herbalist_medic",
+      "region": "johto",
+      "trainer_class_es": "Herbolario medicinal",
+      "character_name_es": "Noelia",
+      "display_name_es": "Noelia — Herbolario medicinal",
+      "team_id": "herbalist_medic",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_herbalist_medic_2",
+      "reward_id": "reward_johto_herbalist_medic_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_bell_tower_keeper_daniel",
+      "archetype_id": "bell_tower_keeper",
+      "region": "johto",
+      "trainer_class_es": "Guardián del campanario",
+      "character_name_es": "Daniel",
+      "display_name_es": "Daniel — Guardián del campanario",
+      "team_id": "bell_tower_keeper",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_bell_tower_keeper_1",
+      "reward_id": "reward_johto_bell_tower_keeper_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_bell_tower_keeper_alba",
+      "archetype_id": "bell_tower_keeper",
+      "region": "johto",
+      "trainer_class_es": "Guardián del campanario",
+      "character_name_es": "Alba",
+      "display_name_es": "Alba — Guardián del campanario",
+      "team_id": "bell_tower_keeper",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_bell_tower_keeper_2",
+      "reward_id": "reward_johto_bell_tower_keeper_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_ranch_breeder_adrian",
+      "archetype_id": "ranch_breeder",
+      "region": "johto",
+      "trainer_class_es": "Criador de la granja",
+      "character_name_es": "Adrián",
+      "display_name_es": "Adrián — Criador de la granja",
+      "team_id": "ranch_breeder",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_ranch_breeder_1",
+      "reward_id": "reward_johto_ranch_breeder_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_ranch_breeder_eva",
+      "archetype_id": "ranch_breeder",
+      "region": "johto",
+      "trainer_class_es": "Criador de la granja",
+      "character_name_es": "Eva",
+      "display_name_es": "Eva — Criador de la granja",
+      "team_id": "ranch_breeder",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_ranch_breeder_2",
+      "reward_id": "reward_johto_ranch_breeder_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_mountain_miner_aaron",
+      "archetype_id": "mountain_miner",
+      "region": "johto",
+      "trainer_class_es": "Minero de montaña",
+      "character_name_es": "Aarón",
+      "display_name_es": "Aarón — Minero de montaña",
+      "team_id": "mountain_miner",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_mountain_miner_1",
+      "reward_id": "reward_johto_mountain_miner_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_mountain_miner_noelia",
+      "archetype_id": "mountain_miner",
+      "region": "johto",
+      "trainer_class_es": "Minero de montaña",
+      "character_name_es": "Noelia",
+      "display_name_es": "Noelia — Minero de montaña",
+      "team_id": "mountain_miner",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_mountain_miner_2",
+      "reward_id": "reward_johto_mountain_miner_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_festival_performer_daniel",
+      "archetype_id": "festival_performer",
+      "region": "johto",
+      "trainer_class_es": "Artista de festival",
+      "character_name_es": "Daniel",
+      "display_name_es": "Daniel — Artista de festival",
+      "team_id": "festival_performer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_festival_performer_1",
+      "reward_id": "reward_johto_festival_performer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_festival_performer_alba",
+      "archetype_id": "festival_performer",
+      "region": "johto",
+      "trainer_class_es": "Artista de festival",
+      "character_name_es": "Alba",
+      "display_name_es": "Alba — Artista de festival",
+      "team_id": "festival_performer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_festival_performer_2",
+      "reward_id": "reward_johto_festival_performer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_mangrove_ranger_nicolas",
+      "archetype_id": "mangrove_ranger",
+      "region": "hoenn",
+      "trainer_class_es": "Guardabosques del manglar",
+      "character_name_es": "Nicolás",
+      "display_name_es": "Nicolás — Guardabosques del manglar",
+      "team_id": "mangrove_ranger",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_mangrove_ranger_1",
+      "reward_id": "reward_hoenn_mangrove_ranger_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_mangrove_ranger_paula",
+      "archetype_id": "mangrove_ranger",
+      "region": "hoenn",
+      "trainer_class_es": "Guardabosques del manglar",
+      "character_name_es": "Paula",
+      "display_name_es": "Paula — Guardabosques del manglar",
+      "team_id": "mangrove_ranger",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_mangrove_ranger_2",
+      "reward_id": "reward_hoenn_mangrove_ranger_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_desert_tracker_alex",
+      "archetype_id": "desert_tracker",
+      "region": "hoenn",
+      "trainer_class_es": "Rastreador del desierto",
+      "character_name_es": "Álex",
+      "display_name_es": "Álex — Rastreador del desierto",
+      "team_id": "desert_tracker",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_desert_tracker_1",
+      "reward_id": "reward_hoenn_desert_tracker_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_desert_tracker_ines",
+      "archetype_id": "desert_tracker",
+      "region": "hoenn",
+      "trainer_class_es": "Rastreador del desierto",
+      "character_name_es": "Inés",
+      "display_name_es": "Inés — Rastreador del desierto",
+      "team_id": "desert_tracker",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_desert_tracker_2",
+      "reward_id": "reward_hoenn_desert_tracker_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_magma_researcher_leo",
+      "archetype_id": "magma_researcher",
+      "region": "hoenn",
+      "trainer_class_es": "Investigador geotérmico",
+      "character_name_es": "Leo",
+      "display_name_es": "Leo — Investigador geotérmico",
+      "team_id": "magma_researcher",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_magma_researcher_1",
+      "reward_id": "reward_hoenn_magma_researcher_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_magma_researcher_candela",
+      "archetype_id": "magma_researcher",
+      "region": "hoenn",
+      "trainer_class_es": "Investigador geotérmico",
+      "character_name_es": "Candela",
+      "display_name_es": "Candela — Investigador geotérmico",
+      "team_id": "magma_researcher",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_magma_researcher_2",
+      "reward_id": "reward_hoenn_magma_researcher_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_contest_choreographer_nicolas",
+      "archetype_id": "contest_choreographer",
+      "region": "hoenn",
+      "trainer_class_es": "Coreógrafo de concursos",
+      "character_name_es": "Nicolás",
+      "display_name_es": "Nicolás — Coreógrafo de concursos",
+      "team_id": "contest_choreographer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_contest_choreographer_1",
+      "reward_id": "reward_hoenn_contest_choreographer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_contest_choreographer_paula",
+      "archetype_id": "contest_choreographer",
+      "region": "hoenn",
+      "trainer_class_es": "Coreógrafo de concursos",
+      "character_name_es": "Paula",
+      "display_name_es": "Paula — Coreógrafo de concursos",
+      "team_id": "contest_choreographer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_contest_choreographer_2",
+      "reward_id": "reward_hoenn_contest_choreographer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_current_navigator_alex",
+      "archetype_id": "current_navigator",
+      "region": "hoenn",
+      "trainer_class_es": "Navegante de corrientes",
+      "character_name_es": "Álex",
+      "display_name_es": "Álex — Navegante de corrientes",
+      "team_id": "current_navigator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_current_navigator_1",
+      "reward_id": "reward_hoenn_current_navigator_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_current_navigator_ines",
+      "archetype_id": "current_navigator",
+      "region": "hoenn",
+      "trainer_class_es": "Navegante de corrientes",
+      "character_name_es": "Inés",
+      "display_name_es": "Inés — Navegante de corrientes",
+      "team_id": "current_navigator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_current_navigator_2",
+      "reward_id": "reward_hoenn_current_navigator_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_volcanic_islander_joel",
+      "archetype_id": "volcanic_islander",
+      "region": "sevii_islands",
+      "trainer_class_es": "Habitante volcánico",
+      "character_name_es": "Joel",
+      "display_name_es": "Joel — Habitante volcánico",
+      "team_id": "volcanic_islander",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_volcanic_islander_1",
+      "reward_id": "reward_sevii_islands_volcanic_islander_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_volcanic_islander_marina",
+      "archetype_id": "volcanic_islander",
+      "region": "sevii_islands",
+      "trainer_class_es": "Habitante volcánico",
+      "character_name_es": "Marina",
+      "display_name_es": "Marina — Habitante volcánico",
+      "team_id": "volcanic_islander",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_volcanic_islander_2",
+      "reward_id": "reward_sevii_islands_volcanic_islander_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_jungle_pathfinder_sergio",
+      "archetype_id": "jungle_pathfinder",
+      "region": "sevii_islands",
+      "trainer_class_es": "Guía de selva isleña",
+      "character_name_es": "Sergio",
+      "display_name_es": "Sergio — Guía de selva isleña",
+      "team_id": "jungle_pathfinder",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_jungle_pathfinder_1",
+      "reward_id": "reward_sevii_islands_jungle_pathfinder_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_jungle_pathfinder_nora",
+      "archetype_id": "jungle_pathfinder",
+      "region": "sevii_islands",
+      "trainer_class_es": "Guía de selva isleña",
+      "character_name_es": "Nora",
+      "display_name_es": "Nora — Guía de selva isleña",
+      "team_id": "jungle_pathfinder",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_jungle_pathfinder_2",
+      "reward_id": "reward_sevii_islands_jungle_pathfinder_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_tidal_rescuer_tomas",
+      "archetype_id": "tidal_rescuer",
+      "region": "sevii_islands",
+      "trainer_class_es": "Socorrista de mareas",
+      "character_name_es": "Tomás",
+      "display_name_es": "Tomás — Socorrista de mareas",
+      "team_id": "tidal_rescuer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_tidal_rescuer_1",
+      "reward_id": "reward_sevii_islands_tidal_rescuer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_tidal_rescuer_lidia",
+      "archetype_id": "tidal_rescuer",
+      "region": "sevii_islands",
+      "trainer_class_es": "Socorrista de mareas",
+      "character_name_es": "Lidia",
+      "display_name_es": "Lidia — Socorrista de mareas",
+      "team_id": "tidal_rescuer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_tidal_rescuer_2",
+      "reward_id": "reward_sevii_islands_tidal_rescuer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_ruin_guardian_eric",
+      "archetype_id": "ruin_guardian",
+      "region": "sevii_islands",
+      "trainer_class_es": "Vigilante de ruinas",
+      "character_name_es": "Eric",
+      "display_name_es": "Eric — Vigilante de ruinas",
+      "team_id": "ruin_guardian",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_ruin_guardian_1",
+      "reward_id": "reward_sevii_islands_ruin_guardian_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_ruin_guardian_ariadna",
+      "archetype_id": "ruin_guardian",
+      "region": "sevii_islands",
+      "trainer_class_es": "Vigilante de ruinas",
+      "character_name_es": "Ariadna",
+      "display_name_es": "Ariadna — Vigilante de ruinas",
+      "team_id": "ruin_guardian",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_ruin_guardian_2",
+      "reward_id": "reward_sevii_islands_ruin_guardian_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_island_photographer_ian",
+      "archetype_id": "island_photographer",
+      "region": "sevii_islands",
+      "trainer_class_es": "Fotógrafo naturalista",
+      "character_name_es": "Ian",
+      "display_name_es": "Ian — Fotógrafo naturalista",
+      "team_id": "island_photographer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_island_photographer_1",
+      "reward_id": "reward_sevii_islands_island_photographer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_island_photographer_alicia",
+      "archetype_id": "island_photographer",
+      "region": "sevii_islands",
+      "trainer_class_es": "Fotógrafo naturalista",
+      "character_name_es": "Alicia",
+      "display_name_es": "Alicia — Fotógrafo naturalista",
+      "team_id": "island_photographer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_island_photographer_2",
+      "reward_id": "reward_sevii_islands_island_photographer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_snowfield_patroller_alvaro",
+      "archetype_id": "snowfield_patroller",
+      "region": "sinnoh",
+      "trainer_class_es": "Patrullero de nieve",
+      "character_name_es": "Álvaro",
+      "display_name_es": "Álvaro — Patrullero de nieve",
+      "team_id": "snowfield_patroller",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_snowfield_patroller_1",
+      "reward_id": "reward_sinnoh_snowfield_patroller_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_snowfield_patroller_celia",
+      "archetype_id": "snowfield_patroller",
+      "region": "sinnoh",
+      "trainer_class_es": "Patrullero de nieve",
+      "character_name_es": "Celia",
+      "display_name_es": "Celia — Patrullero de nieve",
+      "team_id": "snowfield_patroller",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_snowfield_patroller_2",
+      "reward_id": "reward_sinnoh_snowfield_patroller_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_mountain_monk_victor",
+      "archetype_id": "mountain_monk",
+      "region": "sinnoh",
+      "trainer_class_es": "Monje de montaña",
+      "character_name_es": "Víctor",
+      "display_name_es": "Víctor — Monje de montaña",
+      "team_id": "mountain_monk",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_mountain_monk_1",
+      "reward_id": "reward_sinnoh_mountain_monk_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_mountain_monk_elsa",
+      "archetype_id": "mountain_monk",
+      "region": "sinnoh",
+      "trainer_class_es": "Monje de montaña",
+      "character_name_es": "Elsa",
+      "display_name_es": "Elsa — Monje de montaña",
+      "team_id": "mountain_monk",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_mountain_monk_2",
+      "reward_id": "reward_sinnoh_mountain_monk_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_lake_ecologist_martin",
+      "archetype_id": "lake_ecologist",
+      "region": "sinnoh",
+      "trainer_class_es": "Ecólogo de lagos",
+      "character_name_es": "Martín",
+      "display_name_es": "Martín — Ecólogo de lagos",
+      "team_id": "lake_ecologist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_lake_ecologist_1",
+      "reward_id": "reward_sinnoh_lake_ecologist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_lake_ecologist_jimena",
+      "archetype_id": "lake_ecologist",
+      "region": "sinnoh",
+      "trainer_class_es": "Ecólogo de lagos",
+      "character_name_es": "Jimena",
+      "display_name_es": "Jimena — Ecólogo de lagos",
+      "team_id": "lake_ecologist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_lake_ecologist_2",
+      "reward_id": "reward_sinnoh_lake_ecologist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_underground_excavator_oscar",
+      "archetype_id": "underground_excavator",
+      "region": "sinnoh",
+      "trainer_class_es": "Excavador subterráneo",
+      "character_name_es": "Óscar",
+      "display_name_es": "Óscar — Excavador subterráneo",
+      "team_id": "underground_excavator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_underground_excavator_1",
+      "reward_id": "reward_sinnoh_underground_excavator_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_underground_excavator_ainhoa",
+      "archetype_id": "underground_excavator",
+      "region": "sinnoh",
+      "trainer_class_es": "Excavador subterráneo",
+      "character_name_es": "Ainhoa",
+      "display_name_es": "Ainhoa — Excavador subterráneo",
+      "team_id": "underground_excavator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_underground_excavator_2",
+      "reward_id": "reward_sinnoh_underground_excavator_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_temple_archivist_gonzalo",
+      "archetype_id": "temple_archivist",
+      "region": "sinnoh",
+      "trainer_class_es": "Archivista de templo",
+      "character_name_es": "Gonzalo",
+      "display_name_es": "Gonzalo — Archivista de templo",
+      "team_id": "temple_archivist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_temple_archivist_1",
+      "reward_id": "reward_sinnoh_temple_archivist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_temple_archivist_mia",
+      "archetype_id": "temple_archivist",
+      "region": "sinnoh",
+      "trainer_class_es": "Archivista de templo",
+      "character_name_es": "Mía",
+      "display_name_es": "Mía — Archivista de templo",
+      "team_id": "temple_archivist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_temple_archivist_2",
+      "reward_id": "reward_sinnoh_temple_archivist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_subway_conductor_thiago",
+      "archetype_id": "subway_conductor",
+      "region": "unova",
+      "trainer_class_es": "Conductor de metro",
+      "character_name_es": "Thiago",
+      "display_name_es": "Thiago — Conductor de metro",
+      "team_id": "subway_conductor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_subway_conductor_1",
+      "reward_id": "reward_unova_subway_conductor_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_subway_conductor_olivia",
+      "archetype_id": "subway_conductor",
+      "region": "unova",
+      "trainer_class_es": "Conductor de metro",
+      "character_name_es": "Olivia",
+      "display_name_es": "Olivia — Conductor de metro",
+      "team_id": "subway_conductor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_subway_conductor_2",
+      "reward_id": "reward_unova_subway_conductor_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_battle_scientist_benjamin",
+      "archetype_id": "battle_scientist",
+      "region": "unova",
+      "trainer_class_es": "Científico de combate",
+      "character_name_es": "Benjamín",
+      "display_name_es": "Benjamín — Científico de combate",
+      "team_id": "battle_scientist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_battle_scientist_1",
+      "reward_id": "reward_unova_battle_scientist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_battle_scientist_diana",
+      "archetype_id": "battle_scientist",
+      "region": "unova",
+      "trainer_class_es": "Científico de combate",
+      "character_name_es": "Diana",
+      "display_name_es": "Diana — Científico de combate",
+      "team_id": "battle_scientist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_battle_scientist_2",
+      "reward_id": "reward_unova_battle_scientist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_bridge_mechanic_lucas",
+      "archetype_id": "bridge_mechanic",
+      "region": "unova",
+      "trainer_class_es": "Mecánico de puentes",
+      "character_name_es": "Lucas",
+      "display_name_es": "Lucas — Mecánico de puentes",
+      "team_id": "bridge_mechanic",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_bridge_mechanic_1",
+      "reward_id": "reward_unova_bridge_mechanic_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_bridge_mechanic_abril",
+      "archetype_id": "bridge_mechanic",
+      "region": "unova",
+      "trainer_class_es": "Mecánico de puentes",
+      "character_name_es": "Abril",
+      "display_name_es": "Abril — Mecánico de puentes",
+      "team_id": "bridge_mechanic",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_bridge_mechanic_2",
+      "reward_id": "reward_unova_bridge_mechanic_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_performing_artist_emilio",
+      "archetype_id": "performing_artist",
+      "region": "unova",
+      "trainer_class_es": "Artista itinerante",
+      "character_name_es": "Emilio",
+      "display_name_es": "Emilio — Artista itinerante",
+      "team_id": "performing_artist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_performing_artist_1",
+      "reward_id": "reward_unova_performing_artist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_performing_artist_sara",
+      "archetype_id": "performing_artist",
+      "region": "unova",
+      "trainer_class_es": "Artista itinerante",
+      "character_name_es": "Sara",
+      "display_name_es": "Sara — Artista itinerante",
+      "team_id": "performing_artist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_performing_artist_2",
+      "reward_id": "reward_unova_performing_artist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_plasma_defector_esteban",
+      "archetype_id": "plasma_defector",
+      "region": "unova",
+      "trainer_class_es": "Exintegrante del Equipo Plasma",
+      "character_name_es": "Esteban",
+      "display_name_es": "Esteban — Exintegrante del Equipo Plasma",
+      "team_id": "plasma_defector",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_plasma_defector_1",
+      "reward_id": "reward_unova_plasma_defector_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_plasma_defector_luna",
+      "archetype_id": "plasma_defector",
+      "region": "unova",
+      "trainer_class_es": "Exintegrante del Equipo Plasma",
+      "character_name_es": "Luna",
+      "display_name_es": "Luna — Exintegrante del Equipo Plasma",
+      "team_id": "plasma_defector",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_plasma_defector_2",
+      "reward_id": "reward_unova_plasma_defector_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_painter_duelist_louis",
+      "archetype_id": "painter_duelist",
+      "region": "kalos",
+      "trainer_class_es": "Pintor duelista",
+      "character_name_es": "Louis",
+      "display_name_es": "Louis — Pintor duelista",
+      "team_id": "painter_duelist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_painter_duelist_1",
+      "reward_id": "reward_kalos_painter_duelist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_painter_duelist_camille",
+      "archetype_id": "painter_duelist",
+      "region": "kalos",
+      "trainer_class_es": "Pintor duelista",
+      "character_name_es": "Camille",
+      "display_name_es": "Camille — Pintor duelista",
+      "team_id": "painter_duelist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_painter_duelist_2",
+      "reward_id": "reward_kalos_painter_duelist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_chateau_curator_julian",
+      "archetype_id": "chateau_curator",
+      "region": "kalos",
+      "trainer_class_es": "Conservador del palacio",
+      "character_name_es": "Julián",
+      "display_name_es": "Julián — Conservador del palacio",
+      "team_id": "chateau_curator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_chateau_curator_1",
+      "reward_id": "reward_kalos_chateau_curator_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_chateau_curator_manon",
+      "archetype_id": "chateau_curator",
+      "region": "kalos",
+      "trainer_class_es": "Conservador del palacio",
+      "character_name_es": "Manon",
+      "display_name_es": "Manon — Conservador del palacio",
+      "team_id": "chateau_curator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_chateau_curator_2",
+      "reward_id": "reward_kalos_chateau_curator_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_power_plant_technician_alexandre",
+      "archetype_id": "power_plant_technician",
+      "region": "kalos",
+      "trainer_class_es": "Técnico de central",
+      "character_name_es": "Alexandre",
+      "display_name_es": "Alexandre — Técnico de central",
+      "team_id": "power_plant_technician",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_power_plant_technician_1",
+      "reward_id": "reward_kalos_power_plant_technician_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_power_plant_technician_amelie",
+      "archetype_id": "power_plant_technician",
+      "region": "kalos",
+      "trainer_class_es": "Técnico de central",
+      "character_name_es": "Amélie",
+      "display_name_es": "Amélie — Técnico de central",
+      "team_id": "power_plant_technician",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_power_plant_technician_2",
+      "reward_id": "reward_kalos_power_plant_technician_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_route_cyclist_hector",
+      "archetype_id": "route_cyclist",
+      "region": "kalos",
+      "trainer_class_es": "Ciclista de ruta",
+      "character_name_es": "Héctor",
+      "display_name_es": "Héctor — Ciclista de ruta",
+      "team_id": "route_cyclist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_route_cyclist_1",
+      "reward_id": "reward_kalos_route_cyclist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_route_cyclist_chloe",
+      "archetype_id": "route_cyclist",
+      "region": "kalos",
+      "trainer_class_es": "Ciclista de ruta",
+      "character_name_es": "Chloé",
+      "display_name_es": "Chloé — Ciclista de ruta",
+      "team_id": "route_cyclist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_route_cyclist_2",
+      "reward_id": "reward_kalos_route_cyclist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_fossil_curator_gael",
+      "archetype_id": "fossil_curator",
+      "region": "kalos",
+      "trainer_class_es": "Curador de fósiles",
+      "character_name_es": "Gael",
+      "display_name_es": "Gael — Curador de fósiles",
+      "team_id": "fossil_curator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_fossil_curator_1",
+      "reward_id": "reward_kalos_fossil_curator_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_fossil_curator_noemie",
+      "archetype_id": "fossil_curator",
+      "region": "kalos",
+      "trainer_class_es": "Curador de fósiles",
+      "character_name_es": "Noémie",
+      "display_name_es": "Noémie — Curador de fósiles",
+      "team_id": "fossil_curator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_fossil_curator_2",
+      "reward_id": "reward_kalos_fossil_curator_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_island_kahuna_trainee_noah",
+      "archetype_id": "island_kahuna_trainee",
+      "region": "alola",
+      "trainer_class_es": "Aprendiz de kahuna",
+      "character_name_es": "Noah",
+      "display_name_es": "Noah — Aprendiz de kahuna",
+      "team_id": "island_kahuna_trainee",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_island_kahuna_trainee_1",
+      "reward_id": "reward_alola_island_kahuna_trainee_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_island_kahuna_trainee_malia",
+      "archetype_id": "island_kahuna_trainee",
+      "region": "alola",
+      "trainer_class_es": "Aprendiz de kahuna",
+      "character_name_es": "Malia",
+      "display_name_es": "Malia — Aprendiz de kahuna",
+      "team_id": "island_kahuna_trainee",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_island_kahuna_trainee_2",
+      "reward_id": "reward_alola_island_kahuna_trainee_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_photo_guide_iker",
+      "archetype_id": "photo_guide",
+      "region": "alola",
+      "trainer_class_es": "Guía fotográfico de Alola",
+      "character_name_es": "Iker",
+      "display_name_es": "Iker — Guía fotográfico de Alola",
+      "team_id": "photo_guide",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_photo_guide_1",
+      "reward_id": "reward_alola_photo_guide_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_photo_guide_moana",
+      "archetype_id": "photo_guide",
+      "region": "alola",
+      "trainer_class_es": "Guía fotográfico de Alola",
+      "character_name_es": "Moana",
+      "display_name_es": "Moana — Guía fotográfico de Alola",
+      "team_id": "photo_guide",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_photo_guide_2",
+      "reward_id": "reward_alola_photo_guide_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_festival_dancer_kai",
+      "archetype_id": "festival_dancer",
+      "region": "alola",
+      "trainer_class_es": "Bailarín de festival",
+      "character_name_es": "Kai",
+      "display_name_es": "Kai — Bailarín de festival",
+      "team_id": "festival_dancer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_festival_dancer_1",
+      "reward_id": "reward_alola_festival_dancer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_festival_dancer_leilani",
+      "archetype_id": "festival_dancer",
+      "region": "alola",
+      "trainer_class_es": "Bailarín de festival",
+      "character_name_es": "Leilani",
+      "display_name_es": "Leilani — Bailarín de festival",
+      "team_id": "festival_dancer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_festival_dancer_2",
+      "reward_id": "reward_alola_festival_dancer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_rift_surveyor_keoni",
+      "archetype_id": "rift_surveyor",
+      "region": "alola",
+      "trainer_class_es": "Explorador de brechas",
+      "character_name_es": "Keoni",
+      "display_name_es": "Keoni — Explorador de brechas",
+      "team_id": "rift_surveyor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_rift_surveyor_1",
+      "reward_id": "reward_alola_rift_surveyor_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_rift_surveyor_aroa",
+      "archetype_id": "rift_surveyor",
+      "region": "alola",
+      "trainer_class_es": "Explorador de brechas",
+      "character_name_es": "Aroa",
+      "display_name_es": "Aroa — Explorador de brechas",
+      "team_id": "rift_surveyor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_rift_surveyor_2",
+      "reward_id": "reward_alola_rift_surveyor_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_reef_diver_liam",
+      "archetype_id": "reef_diver",
+      "region": "alola",
+      "trainer_class_es": "Buceador de arrecife",
+      "character_name_es": "Liam",
+      "display_name_es": "Liam — Buceador de arrecife",
+      "team_id": "reef_diver",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_reef_diver_1",
+      "reward_id": "reward_alola_reef_diver_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_reef_diver_nalu",
+      "archetype_id": "reef_diver",
+      "region": "alola",
+      "trainer_class_es": "Buceador de arrecife",
+      "character_name_es": "Nalu",
+      "display_name_es": "Nalu — Buceador de arrecife",
+      "team_id": "reef_diver",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_reef_diver_2",
+      "reward_id": "reward_alola_reef_diver_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_silph_field_technician_miguel",
+      "archetype_id": "silph_field_technician",
+      "region": "kanto",
+      "trainer_class_es": "Técnico de campo de Silph",
+      "character_name_es": "Miguel",
+      "display_name_es": "Miguel — Técnico de campo de Silph",
+      "team_id": "silph_field_technician",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_silph_field_technician_1",
+      "reward_id": "reward_kanto_silph_field_technician_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_silph_field_technician_juan",
+      "archetype_id": "silph_field_technician",
+      "region": "kanto",
+      "trainer_class_es": "Técnico de campo de Silph",
+      "character_name_es": "Juan",
+      "display_name_es": "Juan — Técnico de campo de Silph",
+      "team_id": "silph_field_technician",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_silph_field_technician_2",
+      "reward_id": "reward_kanto_silph_field_technician_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_dojo_mentor_lucia",
+      "archetype_id": "dojo_mentor",
+      "region": "kanto",
+      "trainer_class_es": "Mentor del dojo",
+      "character_name_es": "Lucía",
+      "display_name_es": "Lucía — Mentor del dojo",
+      "team_id": "dojo_mentor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_dojo_mentor_1",
+      "reward_id": "reward_kanto_dojo_mentor_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_dojo_mentor_marcos",
+      "archetype_id": "dojo_mentor",
+      "region": "kanto",
+      "trainer_class_es": "Mentor del dojo",
+      "character_name_es": "Marcos",
+      "display_name_es": "Marcos — Mentor del dojo",
+      "team_id": "dojo_mentor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_dojo_mentor_2",
+      "reward_id": "reward_kanto_dojo_mentor_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_tunnel_explorer_clara",
+      "archetype_id": "tunnel_explorer",
+      "region": "kanto",
+      "trainer_class_es": "Explorador de túneles",
+      "character_name_es": "Clara",
+      "display_name_es": "Clara — Explorador de túneles",
+      "team_id": "tunnel_explorer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_tunnel_explorer_1",
+      "reward_id": "reward_kanto_tunnel_explorer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_tunnel_explorer_pablo",
+      "archetype_id": "tunnel_explorer",
+      "region": "kanto",
+      "trainer_class_es": "Explorador de túneles",
+      "character_name_es": "Pablo",
+      "display_name_es": "Pablo — Explorador de túneles",
+      "team_id": "tunnel_explorer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_tunnel_explorer_2",
+      "reward_id": "reward_kanto_tunnel_explorer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_power_grid_analyst_marta",
+      "archetype_id": "power_grid_analyst",
+      "region": "kanto",
+      "trainer_class_es": "Analista de la red eléctrica",
+      "character_name_es": "Marta",
+      "display_name_es": "Marta — Analista de la red eléctrica",
+      "team_id": "power_grid_analyst",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_power_grid_analyst_1",
+      "reward_id": "reward_kanto_power_grid_analyst_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kanto_power_grid_analyst_ivan",
+      "archetype_id": "power_grid_analyst",
+      "region": "kanto",
+      "trainer_class_es": "Analista de la red eléctrica",
+      "character_name_es": "Iván",
+      "display_name_es": "Iván — Analista de la red eléctrica",
+      "team_id": "power_grid_analyst",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kanto_power_grid_analyst_2",
+      "reward_id": "reward_kanto_power_grid_analyst_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_honey_gatherer_adrian",
+      "archetype_id": "honey_gatherer",
+      "region": "johto",
+      "trainer_class_es": "Recolector de miel",
+      "character_name_es": "Adrián",
+      "display_name_es": "Adrián — Recolector de miel",
+      "team_id": "honey_gatherer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_honey_gatherer_1",
+      "reward_id": "reward_johto_honey_gatherer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_honey_gatherer_eva",
+      "archetype_id": "honey_gatherer",
+      "region": "johto",
+      "trainer_class_es": "Recolector de miel",
+      "character_name_es": "Eva",
+      "display_name_es": "Eva — Recolector de miel",
+      "team_id": "honey_gatherer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_honey_gatherer_2",
+      "reward_id": "reward_johto_honey_gatherer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_night_sky_astronomer_aaron",
+      "archetype_id": "night_sky_astronomer",
+      "region": "johto",
+      "trainer_class_es": "Astrónomo nocturno",
+      "character_name_es": "Aarón",
+      "display_name_es": "Aarón — Astrónomo nocturno",
+      "team_id": "night_sky_astronomer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_night_sky_astronomer_1",
+      "reward_id": "reward_johto_night_sky_astronomer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_night_sky_astronomer_noelia",
+      "archetype_id": "night_sky_astronomer",
+      "region": "johto",
+      "trainer_class_es": "Astrónomo nocturno",
+      "character_name_es": "Noelia",
+      "display_name_es": "Noelia — Astrónomo nocturno",
+      "team_id": "night_sky_astronomer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_night_sky_astronomer_2",
+      "reward_id": "reward_johto_night_sky_astronomer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_hot_spring_cook_daniel",
+      "archetype_id": "hot_spring_cook",
+      "region": "johto",
+      "trainer_class_es": "Cocinero de aguas termales",
+      "character_name_es": "Daniel",
+      "display_name_es": "Daniel — Cocinero de aguas termales",
+      "team_id": "hot_spring_cook",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_hot_spring_cook_1",
+      "reward_id": "reward_johto_hot_spring_cook_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_hot_spring_cook_alba",
+      "archetype_id": "hot_spring_cook",
+      "region": "johto",
+      "trainer_class_es": "Cocinero de aguas termales",
+      "character_name_es": "Alba",
+      "display_name_es": "Alba — Cocinero de aguas termales",
+      "team_id": "hot_spring_cook",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_hot_spring_cook_2",
+      "reward_id": "reward_johto_hot_spring_cook_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_ruins_excavator_adrian",
+      "archetype_id": "ruins_excavator",
+      "region": "johto",
+      "trainer_class_es": "Excavador de ruinas",
+      "character_name_es": "Adrián",
+      "display_name_es": "Adrián — Excavador de ruinas",
+      "team_id": "ruins_excavator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_ruins_excavator_1",
+      "reward_id": "reward_johto_ruins_excavator_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "johto_ruins_excavator_eva",
+      "archetype_id": "ruins_excavator",
+      "region": "johto",
+      "trainer_class_es": "Excavador de ruinas",
+      "character_name_es": "Eva",
+      "display_name_es": "Eva — Excavador de ruinas",
+      "team_id": "ruins_excavator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_johto_ruins_excavator_2",
+      "reward_id": "reward_johto_ruins_excavator_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_berry_grower_leo",
+      "archetype_id": "berry_grower",
+      "region": "hoenn",
+      "trainer_class_es": "Cultivador de bayas",
+      "character_name_es": "Leo",
+      "display_name_es": "Leo — Cultivador de bayas",
+      "team_id": "berry_grower",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_berry_grower_1",
+      "reward_id": "reward_hoenn_berry_grower_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_berry_grower_candela",
+      "archetype_id": "berry_grower",
+      "region": "hoenn",
+      "trainer_class_es": "Cultivador de bayas",
+      "character_name_es": "Candela",
+      "display_name_es": "Candela — Cultivador de bayas",
+      "team_id": "berry_grower",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_berry_grower_2",
+      "reward_id": "reward_hoenn_berry_grower_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_ash_tamer_nicolas",
+      "archetype_id": "ash_tamer",
+      "region": "hoenn",
+      "trainer_class_es": "Guía de ceniza volcánica",
+      "character_name_es": "Nicolás",
+      "display_name_es": "Nicolás — Guía de ceniza volcánica",
+      "team_id": "ash_tamer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_ash_tamer_1",
+      "reward_id": "reward_hoenn_ash_tamer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_ash_tamer_paula",
+      "archetype_id": "ash_tamer",
+      "region": "hoenn",
+      "trainer_class_es": "Guía de ceniza volcánica",
+      "character_name_es": "Paula",
+      "display_name_es": "Paula — Guía de ceniza volcánica",
+      "team_id": "ash_tamer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_ash_tamer_2",
+      "reward_id": "reward_hoenn_ash_tamer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_deep_current_diver_alex",
+      "archetype_id": "deep_current_diver",
+      "region": "hoenn",
+      "trainer_class_es": "Buzo de corrientes profundas",
+      "character_name_es": "Álex",
+      "display_name_es": "Álex — Buzo de corrientes profundas",
+      "team_id": "deep_current_diver",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_deep_current_diver_1",
+      "reward_id": "reward_hoenn_deep_current_diver_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_deep_current_diver_ines",
+      "archetype_id": "deep_current_diver",
+      "region": "hoenn",
+      "trainer_class_es": "Buzo de corrientes profundas",
+      "character_name_es": "Inés",
+      "display_name_es": "Inés — Buzo de corrientes profundas",
+      "team_id": "deep_current_diver",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_deep_current_diver_2",
+      "reward_id": "reward_hoenn_deep_current_diver_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_climate_station_operator_leo",
+      "archetype_id": "climate_station_operator",
+      "region": "hoenn",
+      "trainer_class_es": "Operador de estación climática",
+      "character_name_es": "Leo",
+      "display_name_es": "Leo — Operador de estación climática",
+      "team_id": "climate_station_operator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_climate_station_operator_1",
+      "reward_id": "reward_hoenn_climate_station_operator_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "hoenn_climate_station_operator_candela",
+      "archetype_id": "climate_station_operator",
+      "region": "hoenn",
+      "trainer_class_es": "Operador de estación climática",
+      "character_name_es": "Candela",
+      "display_name_es": "Candela — Operador de estación climática",
+      "team_id": "climate_station_operator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_hoenn_climate_station_operator_2",
+      "reward_id": "reward_hoenn_climate_station_operator_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_cavern_pathfinder_joel",
+      "archetype_id": "cavern_pathfinder",
+      "region": "sevii_islands",
+      "trainer_class_es": "Explorador de cavernas isleñas",
+      "character_name_es": "Joel",
+      "display_name_es": "Joel — Explorador de cavernas isleñas",
+      "team_id": "cavern_pathfinder",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_cavern_pathfinder_1",
+      "reward_id": "reward_sevii_islands_cavern_pathfinder_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_cavern_pathfinder_marina",
+      "archetype_id": "cavern_pathfinder",
+      "region": "sevii_islands",
+      "trainer_class_es": "Explorador de cavernas isleñas",
+      "character_name_es": "Marina",
+      "display_name_es": "Marina — Explorador de cavernas isleñas",
+      "team_id": "cavern_pathfinder",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_cavern_pathfinder_2",
+      "reward_id": "reward_sevii_islands_cavern_pathfinder_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_sanctuary_warden_sergio",
+      "archetype_id": "sanctuary_warden",
+      "region": "sevii_islands",
+      "trainer_class_es": "Guardián del santuario",
+      "character_name_es": "Sergio",
+      "display_name_es": "Sergio — Guardián del santuario",
+      "team_id": "sanctuary_warden",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_sanctuary_warden_1",
+      "reward_id": "reward_sevii_islands_sanctuary_warden_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_sanctuary_warden_nora",
+      "archetype_id": "sanctuary_warden",
+      "region": "sevii_islands",
+      "trainer_class_es": "Guardián del santuario",
+      "character_name_es": "Nora",
+      "display_name_es": "Nora — Guardián del santuario",
+      "team_id": "sanctuary_warden",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_sanctuary_warden_2",
+      "reward_id": "reward_sevii_islands_sanctuary_warden_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_lighthouse_keeper_tomas",
+      "archetype_id": "lighthouse_keeper",
+      "region": "sevii_islands",
+      "trainer_class_es": "Farero del archipiélago",
+      "character_name_es": "Tomás",
+      "display_name_es": "Tomás — Farero del archipiélago",
+      "team_id": "lighthouse_keeper",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_lighthouse_keeper_1",
+      "reward_id": "reward_sevii_islands_lighthouse_keeper_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_lighthouse_keeper_lidia",
+      "archetype_id": "lighthouse_keeper",
+      "region": "sevii_islands",
+      "trainer_class_es": "Farero del archipiélago",
+      "character_name_es": "Lidia",
+      "display_name_es": "Lidia — Farero del archipiélago",
+      "team_id": "lighthouse_keeper",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_lighthouse_keeper_2",
+      "reward_id": "reward_sevii_islands_lighthouse_keeper_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_volcanic_cartographer_eric",
+      "archetype_id": "volcanic_cartographer",
+      "region": "sevii_islands",
+      "trainer_class_es": "Cartógrafo volcánico",
+      "character_name_es": "Eric",
+      "display_name_es": "Eric — Cartógrafo volcánico",
+      "team_id": "volcanic_cartographer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_volcanic_cartographer_1",
+      "reward_id": "reward_sevii_islands_volcanic_cartographer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sevii_islands_volcanic_cartographer_ariadna",
+      "archetype_id": "volcanic_cartographer",
+      "region": "sevii_islands",
+      "trainer_class_es": "Cartógrafo volcánico",
+      "character_name_es": "Ariadna",
+      "display_name_es": "Ariadna — Cartógrafo volcánico",
+      "team_id": "volcanic_cartographer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sevii_islands_volcanic_cartographer_2",
+      "reward_id": "reward_sevii_islands_volcanic_cartographer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_dojo_snow_master_alvaro",
+      "archetype_id": "dojo_snow_master",
+      "region": "sinnoh",
+      "trainer_class_es": "Maestro del dojo nevado",
+      "character_name_es": "Álvaro",
+      "display_name_es": "Álvaro — Maestro del dojo nevado",
+      "team_id": "dojo_snow_master",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_dojo_snow_master_1",
+      "reward_id": "reward_sinnoh_dojo_snow_master_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_dojo_snow_master_celia",
+      "archetype_id": "dojo_snow_master",
+      "region": "sinnoh",
+      "trainer_class_es": "Maestro del dojo nevado",
+      "character_name_es": "Celia",
+      "display_name_es": "Celia — Maestro del dojo nevado",
+      "team_id": "dojo_snow_master",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_dojo_snow_master_2",
+      "reward_id": "reward_sinnoh_dojo_snow_master_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_ski_patroller_victor",
+      "archetype_id": "ski_patroller",
+      "region": "sinnoh",
+      "trainer_class_es": "Patrullero de pistas",
+      "character_name_es": "Víctor",
+      "display_name_es": "Víctor — Patrullero de pistas",
+      "team_id": "ski_patroller",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_ski_patroller_1",
+      "reward_id": "reward_sinnoh_ski_patroller_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_ski_patroller_elsa",
+      "archetype_id": "ski_patroller",
+      "region": "sinnoh",
+      "trainer_class_es": "Patrullero de pistas",
+      "character_name_es": "Elsa",
+      "display_name_es": "Elsa — Patrullero de pistas",
+      "team_id": "ski_patroller",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_ski_patroller_2",
+      "reward_id": "reward_sinnoh_ski_patroller_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_library_curator_martin",
+      "archetype_id": "library_curator",
+      "region": "sinnoh",
+      "trainer_class_es": "Bibliotecario de Canalave",
+      "character_name_es": "Martín",
+      "display_name_es": "Martín — Bibliotecario de Canalave",
+      "team_id": "library_curator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_library_curator_1",
+      "reward_id": "reward_sinnoh_library_curator_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_library_curator_jimena",
+      "archetype_id": "library_curator",
+      "region": "sinnoh",
+      "trainer_class_es": "Bibliotecario de Canalave",
+      "character_name_es": "Jimena",
+      "display_name_es": "Jimena — Bibliotecario de Canalave",
+      "team_id": "library_curator",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_library_curator_2",
+      "reward_id": "reward_sinnoh_library_curator_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_meteorite_observer_oscar",
+      "archetype_id": "meteorite_observer",
+      "region": "sinnoh",
+      "trainer_class_es": "Observador de meteoritos",
+      "character_name_es": "Óscar",
+      "display_name_es": "Óscar — Observador de meteoritos",
+      "team_id": "meteorite_observer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_meteorite_observer_1",
+      "reward_id": "reward_sinnoh_meteorite_observer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "sinnoh_meteorite_observer_ainhoa",
+      "archetype_id": "meteorite_observer",
+      "region": "sinnoh",
+      "trainer_class_es": "Observador de meteoritos",
+      "character_name_es": "Ainhoa",
+      "display_name_es": "Ainhoa — Observador de meteoritos",
+      "team_id": "meteorite_observer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_sinnoh_meteorite_observer_2",
+      "reward_id": "reward_sinnoh_meteorite_observer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_street_musician_thiago",
+      "archetype_id": "street_musician",
+      "region": "unova",
+      "trainer_class_es": "Músico callejero",
+      "character_name_es": "Thiago",
+      "display_name_es": "Thiago — Músico callejero",
+      "team_id": "street_musician",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_street_musician_1",
+      "reward_id": "reward_unova_street_musician_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_street_musician_olivia",
+      "archetype_id": "street_musician",
+      "region": "unova",
+      "trainer_class_es": "Músico callejero",
+      "character_name_es": "Olivia",
+      "display_name_es": "Olivia — Músico callejero",
+      "team_id": "street_musician",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_street_musician_2",
+      "reward_id": "reward_unova_street_musician_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_bridge_controller_benjamin",
+      "archetype_id": "bridge_controller",
+      "region": "unova",
+      "trainer_class_es": "Controlador de puentes",
+      "character_name_es": "Benjamín",
+      "display_name_es": "Benjamín — Controlador de puentes",
+      "team_id": "bridge_controller",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_bridge_controller_1",
+      "reward_id": "reward_unova_bridge_controller_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_bridge_controller_diana",
+      "archetype_id": "bridge_controller",
+      "region": "unova",
+      "trainer_class_es": "Controlador de puentes",
+      "character_name_es": "Diana",
+      "display_name_es": "Diana — Controlador de puentes",
+      "team_id": "bridge_controller",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_bridge_controller_2",
+      "reward_id": "reward_unova_bridge_controller_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_forest_ecologist_lucas",
+      "archetype_id": "forest_ecologist",
+      "region": "unova",
+      "trainer_class_es": "Ecólogo del bosque",
+      "character_name_es": "Lucas",
+      "display_name_es": "Lucas — Ecólogo del bosque",
+      "team_id": "forest_ecologist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_forest_ecologist_1",
+      "reward_id": "reward_unova_forest_ecologist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_forest_ecologist_abril",
+      "archetype_id": "forest_ecologist",
+      "region": "unova",
+      "trainer_class_es": "Ecólogo del bosque",
+      "character_name_es": "Abril",
+      "display_name_es": "Abril — Ecólogo del bosque",
+      "team_id": "forest_ecologist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_forest_ecologist_2",
+      "reward_id": "reward_unova_forest_ecologist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_subway_strategist_emilio",
+      "archetype_id": "subway_strategist",
+      "region": "unova",
+      "trainer_class_es": "Estratega del metro",
+      "character_name_es": "Emilio",
+      "display_name_es": "Emilio — Estratega del metro",
+      "team_id": "subway_strategist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_subway_strategist_1",
+      "reward_id": "reward_unova_subway_strategist_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "unova_subway_strategist_sara",
+      "archetype_id": "subway_strategist",
+      "region": "unova",
+      "trainer_class_es": "Estratega del metro",
+      "character_name_es": "Sara",
+      "display_name_es": "Sara — Estratega del metro",
+      "team_id": "subway_strategist",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_unova_subway_strategist_2",
+      "reward_id": "reward_unova_subway_strategist_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_runway_tailor_louis",
+      "archetype_id": "runway_tailor",
+      "region": "kalos",
+      "trainer_class_es": "Sastre de pasarela",
+      "character_name_es": "Louis",
+      "display_name_es": "Louis — Sastre de pasarela",
+      "team_id": "runway_tailor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_runway_tailor_1",
+      "reward_id": "reward_kalos_runway_tailor_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_runway_tailor_camille",
+      "archetype_id": "runway_tailor",
+      "region": "kalos",
+      "trainer_class_es": "Sastre de pasarela",
+      "character_name_es": "Camille",
+      "display_name_es": "Camille — Sastre de pasarela",
+      "team_id": "runway_tailor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_runway_tailor_2",
+      "reward_id": "reward_kalos_runway_tailor_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_battle_chef_julian",
+      "archetype_id": "battle_chef",
+      "region": "kalos",
+      "trainer_class_es": "Chef de combate",
+      "character_name_es": "Julián",
+      "display_name_es": "Julián — Chef de combate",
+      "team_id": "battle_chef",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_battle_chef_1",
+      "reward_id": "reward_kalos_battle_chef_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_battle_chef_manon",
+      "archetype_id": "battle_chef",
+      "region": "kalos",
+      "trainer_class_es": "Chef de combate",
+      "character_name_es": "Manon",
+      "display_name_es": "Manon — Chef de combate",
+      "team_id": "battle_chef",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_battle_chef_2",
+      "reward_id": "reward_kalos_battle_chef_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_cave_luminary_alexandre",
+      "archetype_id": "cave_luminary",
+      "region": "kalos",
+      "trainer_class_es": "Guía de cuevas luminosas",
+      "character_name_es": "Alexandre",
+      "display_name_es": "Alexandre — Guía de cuevas luminosas",
+      "team_id": "cave_luminary",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_cave_luminary_1",
+      "reward_id": "reward_kalos_cave_luminary_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_cave_luminary_amelie",
+      "archetype_id": "cave_luminary",
+      "region": "kalos",
+      "trainer_class_es": "Guía de cuevas luminosas",
+      "character_name_es": "Amélie",
+      "display_name_es": "Amélie — Guía de cuevas luminosas",
+      "team_id": "cave_luminary",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_cave_luminary_2",
+      "reward_id": "reward_kalos_cave_luminary_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_holo_lab_engineer_hector",
+      "archetype_id": "holo_lab_engineer",
+      "region": "kalos",
+      "trainer_class_es": "Ingeniero de laboratorio holográfico",
+      "character_name_es": "Héctor",
+      "display_name_es": "Héctor — Ingeniero de laboratorio holográfico",
+      "team_id": "holo_lab_engineer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_holo_lab_engineer_1",
+      "reward_id": "reward_kalos_holo_lab_engineer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "kalos_holo_lab_engineer_chloe",
+      "archetype_id": "holo_lab_engineer",
+      "region": "kalos",
+      "trainer_class_es": "Ingeniero de laboratorio holográfico",
+      "character_name_es": "Chloé",
+      "display_name_es": "Chloé — Ingeniero de laboratorio holográfico",
+      "team_id": "holo_lab_engineer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_kalos_holo_lab_engineer_2",
+      "reward_id": "reward_kalos_holo_lab_engineer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_tidepool_keeper_noah",
+      "archetype_id": "tidepool_keeper",
+      "region": "alola",
+      "trainer_class_es": "Cuidador de pozas mareales",
+      "character_name_es": "Noah",
+      "display_name_es": "Noah — Cuidador de pozas mareales",
+      "team_id": "tidepool_keeper",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_tidepool_keeper_1",
+      "reward_id": "reward_alola_tidepool_keeper_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_tidepool_keeper_malia",
+      "archetype_id": "tidepool_keeper",
+      "region": "alola",
+      "trainer_class_es": "Cuidador de pozas mareales",
+      "character_name_es": "Malia",
+      "display_name_es": "Malia — Cuidador de pozas mareales",
+      "team_id": "tidepool_keeper",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_tidepool_keeper_2",
+      "reward_id": "reward_alola_tidepool_keeper_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_surf_instructor_iker",
+      "archetype_id": "surf_instructor",
+      "region": "alola",
+      "trainer_class_es": "Instructor de surf",
+      "character_name_es": "Iker",
+      "display_name_es": "Iker — Instructor de surf",
+      "team_id": "surf_instructor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_surf_instructor_1",
+      "reward_id": "reward_alola_surf_instructor_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_surf_instructor_moana",
+      "archetype_id": "surf_instructor",
+      "region": "alola",
+      "trainer_class_es": "Instructor de surf",
+      "character_name_es": "Moana",
+      "display_name_es": "Moana — Instructor de surf",
+      "team_id": "surf_instructor",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_surf_instructor_2",
+      "reward_id": "reward_alola_surf_instructor_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_observatory_astronomer_kai",
+      "archetype_id": "observatory_astronomer",
+      "region": "alola",
+      "trainer_class_es": "Astrónomo del observatorio",
+      "character_name_es": "Kai",
+      "display_name_es": "Kai — Astrónomo del observatorio",
+      "team_id": "observatory_astronomer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_observatory_astronomer_1",
+      "reward_id": "reward_alola_observatory_astronomer_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_observatory_astronomer_leilani",
+      "archetype_id": "observatory_astronomer",
+      "region": "alola",
+      "trainer_class_es": "Astrónomo del observatorio",
+      "character_name_es": "Leilani",
+      "display_name_es": "Leilani — Astrónomo del observatorio",
+      "team_id": "observatory_astronomer",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_observatory_astronomer_2",
+      "reward_id": "reward_alola_observatory_astronomer_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_ancient_ruin_guardian_keoni",
+      "archetype_id": "ancient_ruin_guardian",
+      "region": "alola",
+      "trainer_class_es": "Guardián de ruinas antiguas",
+      "character_name_es": "Keoni",
+      "display_name_es": "Keoni — Guardián de ruinas antiguas",
+      "team_id": "ancient_ruin_guardian",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_ancient_ruin_guardian_1",
+      "reward_id": "reward_alola_ancient_ruin_guardian_1",
+      "instance_variant": 1,
+      "placement_status": "awaiting_route_assignment"
+    },
+    {
+      "trainer_id": "alola_ancient_ruin_guardian_aroa",
+      "archetype_id": "ancient_ruin_guardian",
+      "region": "alola",
+      "trainer_class_es": "Guardián de ruinas antiguas",
+      "character_name_es": "Aroa",
+      "display_name_es": "Aroa — Guardián de ruinas antiguas",
+      "team_id": "ancient_ruin_guardian",
+      "team_variants": [
+        "normal",
+        "dificil",
+        "experto"
+      ],
+      "dialogue_id": "dialogue_alola_ancient_ruin_guardian_2",
+      "reward_id": "reward_alola_ancient_ruin_guardian_2",
+      "instance_variant": 2,
+      "placement_status": "awaiting_route_assignment"
+    }
+  ]
+}
