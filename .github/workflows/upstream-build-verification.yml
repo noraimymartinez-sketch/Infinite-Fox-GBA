@@ -6,6 +6,7 @@ on:
     paths:
       - ".github/workflows/upstream-build-verification.yml"
       - "docs/UPSTREAM-BUILD-REQUIREMENTS.md"
+      - "tools/audit_hybrid_map_assets.py"
 
 permissions:
   contents: read
@@ -19,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
+      - name: Check out project tools
+        uses: actions/checkout@v4
       - name: Install upstream build dependencies
         run: |
           sudo apt-get update
@@ -30,6 +33,8 @@ jobs:
           git clone https://github.com/rh-hideout/pokeemerald-expansion.git upstream
           git -C upstream checkout --detach "$UPSTREAM_COMMIT"
           test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
+      - name: Audit Kanto and Emerald map assets
+        run: python tools/audit_hybrid_map_assets.py --root upstream
       - name: Build upstream Emerald target
         run: make -C upstream -j2
       - name: Verify build output
