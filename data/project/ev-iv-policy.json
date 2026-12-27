@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "iv_policy": {
+    "all_six_stats": 31,
+    "applies_to": ["player", "opponent"],
+    "creation_routes": ["wild", "trainer", "gift", "scripted", "egg", "runtime_generated"]
+  },
+  "ev_policy": {
+    "max_per_stat": 252,
+    "max_nonzero_stats": 3,
+    "max_total": 756,
+    "applies_to": ["player", "opponent"],
+    "enforcement_points": ["creation", "vitamins", "battle_ev_gain", "trainer_data", "save_load", "editor"]
+  },
+  "implementation_status": "specification_only"
+}
