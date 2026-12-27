@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "status": "design_draft_not_engine_implementation",
+  "region": "hoenn",
+  "design_notes_es": [
+    "Hoenn se plantea como contenido posterior a la Liga de Kanto y como región opcional conectada con Kanto y Johto.",
+    "Este archivo define progresión; no crea mapas, scripts, entrenadores ni eventos dentro de la ROM.",
+    "Se usa la secuencia de gimnasios de Pokémon Esmeralda como referencia de diseño.",
+    "Los IDs de mapas, flags y variables se asignarán tras auditar el motor y los recursos disponibles."
+  ],
+  "entry": {
+    "id": "hoenn_postgame",
+    "requirement": "kanto_league",
+    "location": "Villa Raíz"
+  },
+  "gyms": [
+    {"order":1,"id":"hoenn_gym_01","city":"Ciudad Férrica","leader":"Petra","type":"Roca","badge":"Medalla Piedra","prerequisites":["hoenn_postgame"]},
+    {"order":2,"id":"hoenn_gym_02","city":"Pueblo Azuliza","leader":"Marcial","type":"Lucha","badge":"Medalla Puño","prerequisites":["hoenn_gym_01"]},
+    {"order":3,"id":"hoenn_gym_03","city":"Ciudad Malvalona","leader":"Erico","type":"Eléctrico","badge":"Medalla Dinamo","prerequisites":["hoenn_gym_02"]},
+    {"order":4,"id":"hoenn_gym_04","city":"Pueblo Lavacalda","leader":"Candela","type":"Fuego","badge":"Medalla Calor","prerequisites":["hoenn_gym_03"]},
+    {"order":5,"id":"hoenn_gym_05","city":"Ciudad Petalia","leader":"Norman","type":"Normal","badge":"Medalla Equilibrio","prerequisites":["hoenn_gym_04"]},
+    {"order":6,"id":"hoenn_gym_06","city":"Ciudad Arborada","leader":"Alana","type":"Volador","badge":"Medalla Pluma","prerequisites":["hoenn_gym_05"]},
+    {"order":7,"id":"hoenn_gym_07","city":"Ciudad Algaria","leader":"Vito y Leti","type":"Psíquico","badge":"Medalla Mente","prerequisites":["hoenn_gym_06"]},
+    {"order":8,"id":"hoenn_gym_08","city":"Ciudad Arrecípolis","leader":"Juan","type":"Agua","badge":"Medalla Lluvia","prerequisites":["hoenn_gym_07"]}
+  ],
+  "league": {
+    "id":"hoenn_league",
+    "location":"Calle Victoria y Liga Pokémon",
+    "prerequisites":["hoenn_gym_01","hoenn_gym_02","hoenn_gym_03","hoenn_gym_04","hoenn_gym_05","hoenn_gym_06","hoenn_gym_07","hoenn_gym_08"],
+    "completion_unlocks":["hoenn_champion_story_complete"]
+  },
+  "implementation_checklist": [
+    "Auditar y asignar los mapas reales de Hoenn ya presentes en el motor.",
+    "Definir el punto de llegada desde Kanto y los medios de viaje de regreso.",
+    "Implementar la historia postgame y sus bloqueos sin romper la progresión original de Emerald.",
+    "Implementar los ocho gimnasios, medallas y Liga.",
+    "Probar guardado, reinicio, viajes entre regiones y recorrido completo en emulador."
+  ]
+}
