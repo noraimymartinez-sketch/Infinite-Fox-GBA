@@ -11,9 +11,11 @@ class DexNavTests(unittest.TestCase):
     def setUp(self):
         self.dexnav = {
             "schema_version": 1, "implementation_status": "design_only",
+            "search": {"search_rank_max": 10},
             "route_index": {k: True for k in ("shows_species_by_route", "shows_generation", "shows_forms", "shows_rarity", "shows_seen_and_caught")},
             "direct_capture": {"enabled": True, "starts_battle": False, "requires_capture_item": True,
-                "consumes_item_on_attempt": True, "success_chance": {"minimum_percent": 10, "base_percent": 30, "maximum_percent": 85}}
+                "consumes_item_on_attempt": True, "success_chance": {"minimum_percent": 10, "base_percent": 30, "maximum_percent": 85, "per_search_rank_percent": 5},
+                "failed_attempt": {"base_escape_percent": 20, "chain_breaks_on_escape": True}}
         }
         self.route = {"implementation_status": "design_only", "encounters": [
             {"species": f"MON_{g}", "generation": g, "weight": w, "rarity": "common"}
