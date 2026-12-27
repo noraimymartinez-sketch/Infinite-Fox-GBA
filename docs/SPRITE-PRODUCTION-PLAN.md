@@ -2,7 +2,7 @@
 
 ## Estado real
 
-El paquete de CI genera 80 conjuntos conceptuales: 50 formas regionales/convergentes y 30 Mega formas originales. Cada conjunto tiene PNG frontal y trasero de 64×64, indexado a 16 entradas con índice 0 transparente, y una paleta RGB555 de 16 colores.
+El paquete de CI genera 80 conjuntos conceptuales: 30 formas regionales, 20 convergentes y 30 Mega formas originales. Cada conjunto tiene PNG frontal y trasero de 64×64, indexado a 16 entradas con índice 0 transparente, y una paleta RGB555 de 16 colores.
 
 Estos PNG siguen siendo bocetos geométricos genéricos. No deben instalarse como sprites finales ni confundirse con ilustraciones fieles a cada especie. No contienen animaciones de batalla y todavía no están enlazados al motor.
 
