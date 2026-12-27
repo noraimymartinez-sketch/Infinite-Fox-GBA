@@ -9054,6 +9054,2022 @@
         "duplicate_policy": "never_reactivate_completed_quest",
         "repeatable": false
       }
+    },
+    {
+      "id": "side_sinnoh_el_eco_de_las_ruinas",
+      "title_es": "El eco de las ruinas",
+      "region": "sinnoh",
+      "location_key": "sinnoh_community_01",
+      "category": "research",
+      "description_es": "Una misión local de sinnoh que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_sinnoh_el_eco_de_las_ruinas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_sinnoh_el_eco_de_las_ruinas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_el_eco_de_las_ruinas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_community_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_el_eco_de_las_ruinas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_mensajeros_del_paso_nevado",
+      "title_es": "Mensajeros del paso nevado",
+      "region": "sinnoh",
+      "location_key": "sinnoh_community_02",
+      "category": "exploration",
+      "description_es": "Una misión local de sinnoh que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_sinnoh_mensajeros_del_paso_nevado_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_sinnoh_mensajeros_del_paso_nevado_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 10000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_mensajeros_del_paso_nevado",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_community_02",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_mensajeros_del_paso_nevado",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_el_geologo_y_la_veta_azul",
+      "title_es": "El geólogo y la veta azul",
+      "region": "sinnoh",
+      "location_key": "sinnoh_community_03",
+      "category": "conservation",
+      "description_es": "Una misión local de sinnoh que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_sinnoh_el_geologo_y_la_veta_azul_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_sinnoh_el_geologo_y_la_veta_azul_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_el_geologo_y_la_veta_azul",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_community_03",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_el_geologo_y_la_veta_azul",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_un_lago_necesita_silencio",
+      "title_es": "Un lago necesita silencio",
+      "region": "sinnoh",
+      "location_key": "sinnoh_community_04",
+      "category": "delivery",
+      "description_es": "Una misión local de sinnoh que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_sinnoh_un_lago_necesita_silencio_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_sinnoh_un_lago_necesita_silencio_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_un_lago_necesita_silencio",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_community_04",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_un_lago_necesita_silencio",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_la_brujula_de_los_montanistas",
+      "title_es": "La brújula de los montañistas",
+      "region": "sinnoh",
+      "location_key": "sinnoh_community_05",
+      "category": "challenge",
+      "description_es": "Una misión local de sinnoh que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_sinnoh_la_brujula_de_los_montanistas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_sinnoh_la_brujula_de_los_montanistas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_la_brujula_de_los_montanistas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_community_05",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_la_brujula_de_los_montanistas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_el_archivo_de_las_huellas",
+      "title_es": "El archivo de las huellas",
+      "region": "sinnoh",
+      "location_key": "sinnoh_community_06",
+      "category": "community",
+      "description_es": "Una misión local de sinnoh que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_sinnoh_el_archivo_de_las_huellas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_sinnoh_el_archivo_de_las_huellas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_el_archivo_de_las_huellas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_community_06",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_el_archivo_de_las_huellas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_la_noche_de_los_meteoros",
+      "title_es": "La noche de los meteoros",
+      "region": "sinnoh",
+      "location_key": "sinnoh_community_07",
+      "category": "research",
+      "description_es": "Una misión local de sinnoh que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_sinnoh_la_noche_de_los_meteoros_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_sinnoh_la_noche_de_los_meteoros_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_la_noche_de_los_meteoros",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_community_07",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_la_noche_de_los_meteoros",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_sinnoh_el_puente_de_las_bayas",
+      "title_es": "El puente de las bayas",
+      "region": "sinnoh",
+      "location_key": "sinnoh_community_08",
+      "category": "exploration",
+      "description_es": "Una misión local de sinnoh que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_sinnoh_lake_accord"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_sinnoh_el_puente_de_las_bayas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_sinnoh_el_puente_de_las_bayas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 10000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_sinnoh_lake_accord",
+        "required_completed_objectives": [
+          "main_sinnoh_lake_accord"
+        ],
+        "activation_event": "accept_side_sinnoh_el_puente_de_las_bayas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "sinnoh_community_08",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_sinnoh_el_puente_de_las_bayas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_el_tranvia_detenido",
+      "title_es": "El tranvía detenido",
+      "region": "unova",
+      "location_key": "unova_community_01",
+      "category": "research",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_el_tranvia_detenido_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_el_tranvia_detenido_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_el_tranvia_detenido",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_el_tranvia_detenido",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_una_voz_para_el_barrio",
+      "title_es": "Una voz para el barrio",
+      "region": "unova",
+      "location_key": "unova_community_02",
+      "category": "exploration",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_una_voz_para_el_barrio_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_una_voz_para_el_barrio_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 10000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_una_voz_para_el_barrio",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_02",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_una_voz_para_el_barrio",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_el_mural_que_cambia",
+      "title_es": "El mural que cambia",
+      "region": "unova",
+      "location_key": "unova_community_03",
+      "category": "conservation",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_el_mural_que_cambia_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_el_mural_que_cambia_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_el_mural_que_cambia",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_03",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_el_mural_que_cambia",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_la_estacion_de_reciclaje",
+      "title_es": "La estación de reciclaje",
+      "region": "unova",
+      "location_key": "unova_community_04",
+      "category": "delivery",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_la_estacion_de_reciclaje_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_la_estacion_de_reciclaje_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_la_estacion_de_reciclaje",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_04",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_la_estacion_de_reciclaje",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_la_guardia_del_museo",
+      "title_es": "La guardia del museo",
+      "region": "unova",
+      "location_key": "unova_community_05",
+      "category": "challenge",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_la_guardia_del_museo_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_la_guardia_del_museo_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_la_guardia_del_museo",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_05",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_la_guardia_del_museo",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_el_caso_de_las_farolas",
+      "title_es": "El caso de las farolas",
+      "region": "unova",
+      "location_key": "unova_community_06",
+      "category": "community",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_el_caso_de_las_farolas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_el_caso_de_las_farolas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_el_caso_de_las_farolas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_06",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_el_caso_de_las_farolas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_la_cocina_comunitaria",
+      "title_es": "La cocina comunitaria",
+      "region": "unova",
+      "location_key": "unova_community_07",
+      "category": "research",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_la_cocina_comunitaria_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_la_cocina_comunitaria_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_la_cocina_comunitaria",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_07",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_la_cocina_comunitaria",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_el_fotografo_del_puente",
+      "title_es": "El fotógrafo del puente",
+      "region": "unova",
+      "location_key": "unova_community_08",
+      "category": "exploration",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_el_fotografo_del_puente_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_el_fotografo_del_puente_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 10000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_el_fotografo_del_puente",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_08",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_el_fotografo_del_puente",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_el_torneo_de_inventores",
+      "title_es": "El torneo de inventores",
+      "region": "unova",
+      "location_key": "unova_community_09",
+      "category": "conservation",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_el_torneo_de_inventores_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_el_torneo_de_inventores_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_el_torneo_de_inventores",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_09",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_el_torneo_de_inventores",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_la_biblioteca_itinerante",
+      "title_es": "La biblioteca itinerante",
+      "region": "unova",
+      "location_key": "unova_community_10",
+      "category": "delivery",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_la_biblioteca_itinerante_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_la_biblioteca_itinerante_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_la_biblioteca_itinerante",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_10",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_la_biblioteca_itinerante",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_la_ruta_de_los_musicos",
+      "title_es": "La ruta de los músicos",
+      "region": "unova",
+      "location_key": "unova_community_11",
+      "category": "challenge",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_la_ruta_de_los_musicos_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_la_ruta_de_los_musicos_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_la_ruta_de_los_musicos",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_11",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_la_ruta_de_los_musicos",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_el_jardin_de_azotea",
+      "title_es": "El jardín de azotea",
+      "region": "unova",
+      "location_key": "unova_community_12",
+      "category": "community",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_el_jardin_de_azotea_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_el_jardin_de_azotea_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_el_jardin_de_azotea",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_12",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_el_jardin_de_azotea",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_unova_el_vigilante_de_las_vias",
+      "title_es": "El vigilante de las vías",
+      "region": "unova",
+      "location_key": "unova_community_13",
+      "category": "research",
+      "description_es": "Una misión local de unova que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_unova_two_truths"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_unova_el_vigilante_de_las_vias_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_unova_el_vigilante_de_las_vias_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_unova_two_truths",
+        "required_completed_objectives": [
+          "main_unova_two_truths"
+        ],
+        "activation_event": "accept_side_unova_el_vigilante_de_las_vias",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "unova_community_13",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_unova_el_vigilante_de_las_vias",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_la_restauradora_de_vitrales",
+      "title_es": "La restauradora de vitrales",
+      "region": "kalos",
+      "location_key": "kalos_community_01",
+      "category": "research",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_la_restauradora_de_vitrales_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_la_restauradora_de_vitrales_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_la_restauradora_de_vitrales",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_la_restauradora_de_vitrales",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_el_concurso_de_jardines",
+      "title_es": "El concurso de jardines",
+      "region": "kalos",
+      "location_key": "kalos_community_02",
+      "category": "exploration",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_el_concurso_de_jardines_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_el_concurso_de_jardines_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 10000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_el_concurso_de_jardines",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_02",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_el_concurso_de_jardines",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_la_carta_del_modista",
+      "title_es": "La carta del modista",
+      "region": "kalos",
+      "location_key": "kalos_community_03",
+      "category": "conservation",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_la_carta_del_modista_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_la_carta_del_modista_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_la_carta_del_modista",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_03",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_la_carta_del_modista",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_el_reloj_de_la_plaza",
+      "title_es": "El reloj de la plaza",
+      "region": "kalos",
+      "location_key": "kalos_community_04",
+      "category": "delivery",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_el_reloj_de_la_plaza_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_el_reloj_de_la_plaza_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_el_reloj_de_la_plaza",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_04",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_el_reloj_de_la_plaza",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_la_ruta_de_los_perfumistas",
+      "title_es": "La ruta de los perfumistas",
+      "region": "kalos",
+      "location_key": "kalos_community_05",
+      "category": "challenge",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_la_ruta_de_los_perfumistas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_la_ruta_de_los_perfumistas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_la_ruta_de_los_perfumistas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_05",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_la_ruta_de_los_perfumistas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_la_escultora_de_piedra",
+      "title_es": "La escultora de piedra",
+      "region": "kalos",
+      "location_key": "kalos_community_06",
+      "category": "community",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_la_escultora_de_piedra_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_la_escultora_de_piedra_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_la_escultora_de_piedra",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_06",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_la_escultora_de_piedra",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_el_fotografo_de_aves",
+      "title_es": "El fotógrafo de aves",
+      "region": "kalos",
+      "location_key": "kalos_community_07",
+      "category": "research",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_el_fotografo_de_aves_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_el_fotografo_de_aves_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_el_fotografo_de_aves",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_07",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_el_fotografo_de_aves",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_la_feria_de_inventos",
+      "title_es": "La feria de inventos",
+      "region": "kalos",
+      "location_key": "kalos_community_08",
+      "category": "exploration",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_la_feria_de_inventos_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_la_feria_de_inventos_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 10000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_la_feria_de_inventos",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_08",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_la_feria_de_inventos",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_el_sendero_de_los_vinedos",
+      "title_es": "El sendero de los viñedos",
+      "region": "kalos",
+      "location_key": "kalos_community_09",
+      "category": "conservation",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_el_sendero_de_los_vinedos_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_el_sendero_de_los_vinedos_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_el_sendero_de_los_vinedos",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_09",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_el_sendero_de_los_vinedos",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_el_teatro_ambulante",
+      "title_es": "El teatro ambulante",
+      "region": "kalos",
+      "location_key": "kalos_community_10",
+      "category": "delivery",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_el_teatro_ambulante_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_el_teatro_ambulante_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_el_teatro_ambulante",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_10",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_el_teatro_ambulante",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_kalos_el_taller_de_luces",
+      "title_es": "El taller de luces",
+      "region": "kalos",
+      "location_key": "kalos_community_11",
+      "category": "challenge",
+      "description_es": "Una misión local de kalos que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_kalos_megalith_circuit"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_kalos_el_taller_de_luces_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_kalos_el_taller_de_luces_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_kalos_megalith_circuit",
+        "required_completed_objectives": [
+          "main_kalos_megalith_circuit"
+        ],
+        "activation_event": "accept_side_kalos_el_taller_de_luces",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "kalos_community_11",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_kalos_el_taller_de_luces",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_la_red_de_canoas",
+      "title_es": "La red de canoas",
+      "region": "alola",
+      "location_key": "alola_community_01",
+      "category": "research",
+      "description_es": "Una misión local de alola que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_alola_la_red_de_canoas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_alola_la_red_de_canoas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_la_red_de_canoas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_community_01",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_la_red_de_canoas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_el_cuidador_de_mantarrayas",
+      "title_es": "El cuidador de mantarrayas",
+      "region": "alola",
+      "location_key": "alola_community_02",
+      "category": "exploration",
+      "description_es": "Una misión local de alola que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_alola_el_cuidador_de_mantarrayas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_alola_el_cuidador_de_mantarrayas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 10000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_el_cuidador_de_mantarrayas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_community_02",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_el_cuidador_de_mantarrayas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_el_mercado_de_frutas",
+      "title_es": "El mercado de frutas",
+      "region": "alola",
+      "location_key": "alola_community_03",
+      "category": "conservation",
+      "description_es": "Una misión local de alola que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_alola_el_mercado_de_frutas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_alola_el_mercado_de_frutas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_el_mercado_de_frutas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_community_03",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_el_mercado_de_frutas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_la_noche_de_las_linternas",
+      "title_es": "La noche de las linternas",
+      "region": "alola",
+      "location_key": "alola_community_04",
+      "category": "delivery",
+      "description_es": "Una misión local de alola que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_alola_la_noche_de_las_linternas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_alola_la_noche_de_las_linternas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_la_noche_de_las_linternas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_community_04",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_la_noche_de_las_linternas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_el_sendero_del_volcan",
+      "title_es": "El sendero del volcán",
+      "region": "alola",
+      "location_key": "alola_community_05",
+      "category": "challenge",
+      "description_es": "Una misión local de alola que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_alola_el_sendero_del_volcan_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_alola_el_sendero_del_volcan_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "MAX_REPEL",
+          "quantity": 5
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_el_sendero_del_volcan",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_community_05",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_el_sendero_del_volcan",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_el_observador_de_nubes",
+      "title_es": "El observador de nubes",
+      "region": "alola",
+      "location_key": "alola_community_06",
+      "category": "community",
+      "description_es": "Una misión local de alola que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_alola_el_observador_de_nubes_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_alola_el_observador_de_nubes_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "REVIVE",
+          "quantity": 4
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_el_observador_de_nubes",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_community_06",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_el_observador_de_nubes",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_la_escuela_de_capitanes",
+      "title_es": "La escuela de capitanes",
+      "region": "alola",
+      "location_key": "alola_community_07",
+      "category": "research",
+      "description_es": "Una misión local de alola que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_alola_la_escuela_de_capitanes_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_alola_la_escuela_de_capitanes_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "RARE_CANDY",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_la_escuela_de_capitanes",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_community_07",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_la_escuela_de_capitanes",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_el_festival_de_las_mareas",
+      "title_es": "El festival de las mareas",
+      "region": "alola",
+      "location_key": "alola_community_08",
+      "category": "exploration",
+      "description_es": "Una misión local de alola que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_alola_el_festival_de_las_mareas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_alola_el_festival_de_las_mareas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "currency",
+          "currency_id": "POKE_DOLLARS",
+          "amount": 10000
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_el_festival_de_las_mareas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_community_08",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_el_festival_de_las_mareas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_el_refugio_de_aves",
+      "title_es": "El refugio de aves",
+      "region": "alola",
+      "location_key": "alola_community_09",
+      "category": "conservation",
+      "description_es": "Una misión local de alola que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_alola_el_refugio_de_aves_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_alola_el_refugio_de_aves_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "PP_UP",
+          "quantity": 2
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_el_refugio_de_aves",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_community_09",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_el_refugio_de_aves",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
+    },
+    {
+      "id": "side_alola_el_mapa_de_las_pozas",
+      "title_es": "El mapa de las pozas",
+      "region": "alola",
+      "location_key": "alola_community_10",
+      "category": "delivery",
+      "description_es": "Una misión local de alola que combina exploración, colaboración con sus habitantes y protección de los Pokémon. Resuelve el problema y deja una mejora duradera en la comunidad.",
+      "prerequisites": [
+        "main_alola_island_pledge"
+      ],
+      "objectives": [
+        {
+          "id": "investigate",
+          "description_es": "Habla con los implicados, reúne indicios y completa la investigación en la zona.",
+          "completion_event": "objective_side_alola_el_mapa_de_las_pozas_investigate_completed"
+        },
+        {
+          "id": "help_community",
+          "description_es": "Resuelve el desafío, ayuda a la comunidad y entrega el informe final.",
+          "completion_event": "objective_side_alola_el_mapa_de_las_pozas_help_community_completed"
+        }
+      ],
+      "rewards": [
+        {
+          "kind": "item",
+          "item_id": "FULL_RESTORE",
+          "quantity": 3
+        }
+      ],
+      "repeatable": false,
+      "activation": {
+        "policy": "manual_interaction_after_all_prerequisites",
+        "unlock_event": "quest_completed_main_alola_island_pledge",
+        "required_completed_objectives": [
+          "main_alola_island_pledge"
+        ],
+        "activation_event": "accept_side_alola_el_mapa_de_las_pozas",
+        "activation_type": "quest_giver_interaction",
+        "start_location_key": "alola_community_10",
+        "start_interaction": "talk_to_quest_giver",
+        "availability_state": "available",
+        "objectives_start_policy": "activate_first_objective_on_acceptance",
+        "completion_event": "complete_side_alola_el_mapa_de_las_pozas",
+        "persistence": "save_on_each_objective_event",
+        "duplicate_policy": "never_reactivate_completed_quest",
+        "repeatable": false
+      }
     }
   ],
   "reward_rules": {
