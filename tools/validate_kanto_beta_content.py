@@ -11,6 +11,7 @@ def validate(root: Path = ROOT) -> list[str]:
     series = (root / "patches/beta/series").read_text(encoding="utf-8")
     persistent = (root / "patches/beta/0002-persistent-regional-progression.patch").read_text(encoding="utf-8")
     map_patch = (root / "patches/beta/0004-kanto-pallet-town-and-route1.patch").read_text(encoding="utf-8")
+    compatibility_patch = (root / "patches/beta/0005-emerald-kanto-map-blockout-compatibility.patch").read_text(encoding="utf-8")
     trainers = (root / "patches/beta/0003-kanto-trainer-parties.patch").read_text(encoding="utf-8")
     errors = []
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
@@ -26,7 +27,7 @@ def validate(root: Path = ROOT) -> list[str]:
     for trainer_id in expected_trainers:
         if trainer_id not in trainers:
             errors.append(f"Trainer party patch is missing {trainer_id}.")
-    for patch_name in ("0001-region-state-foundation.patch", "0002-persistent-regional-progression.patch", "0003-kanto-trainer-parties.patch", "0004-kanto-pallet-town-and-route1.patch"):
+    for patch_name in ("0001-region-state-foundation.patch", "0002-persistent-regional-progression.patch", "0003-kanto-trainer-parties.patch", "0004-kanto-pallet-town-and-route1.patch", "0005-emerald-kanto-map-blockout-compatibility.patch"):
         if patch_name not in series:
             errors.append(f"Beta patch series is missing {patch_name}.")
     for token in ("infiniteRegionsMagic", "infiniteRegionsUnlockedMask", "InfiniteRegions_PrepareTravel", "SetWarpDestination", "InfiniteRegions_SetEventFlag"):
@@ -35,6 +36,9 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("MAP_INFINITE_REGIONS_PALLET_TOWN", "MAP_INFINITE_REGIONS_ROUTE1", "ProfessorLirio", "trainerbattle_single", "TRAINER_TOMAS_KANTO_ROUTE1", "TRAINER_MIGUEL_KANTO_ROUTE1"):
         if token not in map_patch:
             errors.append(f"Kanto map patch is missing {token}.")
+    for token in ('region == "REGION_KANTO"', 'map_name.find("_InfiniteRegions")', "LAYOUT_LITTLEROOT_TOWN", "LAYOUT_ROUTE104"):
+        if token not in compatibility_patch:
+            errors.append(f"Emerald map compatibility patch is missing {token}.")
     return errors
 
 def main() -> int:
