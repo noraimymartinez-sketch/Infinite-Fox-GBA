@@ -50,6 +50,8 @@ jobs:
         run: python tools/validate_forms_data.py
       - name: Validate region catalog
         run: python tools/validate_regions_data.py
+      - name: Validate regional progression JSON
+        run: python -m json.tool data/regions/progression-plan.json > /dev/null
       - name: Validate cross-catalog references
         run: python tools/validate_catalog_links.py
       - name: Check upstream preparation script syntax
