@@ -1101,6 +1101,31 @@
       "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en rockruff, pero su linaje es independiente.",
       "is_convergent_species": true,
       "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9070,
+      "species_key": "ir_legendary_horizon_wyrm",
+      "name_es": "Wyrm del Horizonte",
+      "generation": 9,
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "base_stats": {
+        "hp": 105,
+        "attack": 120,
+        "defense": 105,
+        "sp_attack": 130,
+        "sp_defense": 110,
+        "speed": 110
+      },
+      "abilities": [
+        "pressure",
+        "multiscale"
+      ],
+      "description_es": "Pokémon legendario original que custodia el límite entre el cielo visible y los territorios aún inexplorados. Sus alas reflejan los cambios del horizonte y puede orientar a quienes se pierden entre regiones.",
+      "is_legendary": true,
+      "implementation_status": "design_only"
     }
   ]
 }
