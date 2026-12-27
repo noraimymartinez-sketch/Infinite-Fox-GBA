@@ -18,7 +18,7 @@ bool8 InfiniteRegions_IsRegionValid(u8 region);
 bool8 InfiniteRegions_IsRegionUnlocked(u8 region);
 bool8 InfiniteRegions_UnlockRegion(u8 region);
 bool8 InfiniteRegions_SetCurrentRegion(u8 region);
-bool8 InfiniteRegions_PrepareTravel(u8 region, s8 mapGroup, s8 mapNum, s8 warpId);
+bool8 InfiniteRegions_PrepareTravel(u8 region, s8 mapGroup, s8 mapNum, s8 warpId, s16 x, s16 y);
 u8 InfiniteRegions_GetCurrentRegion(void);
 u8 InfiniteRegions_GetUnlockedRegionMask(void);
 bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag);
