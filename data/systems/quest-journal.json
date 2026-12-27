@@ -2211,7 +2211,7 @@
       "legendary_target": "ho_oh",
       "location_name_es": "Torre Hojalata",
       "boss_power_up": {
-        "awakening_item_id": "ASCua_SAGRADA",
+        "awakening_item_id": "ASCUA_SAGRADA",
         "awakening_form_id": "awakening_ho_oh",
         "trigger": "legendary_sanctum_boss_battle",
         "duration": "entire_boss_battle"
