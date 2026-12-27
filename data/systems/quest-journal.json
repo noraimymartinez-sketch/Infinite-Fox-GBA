@@ -3341,7 +3341,12 @@
         "boss_start_event": "begin_side_legendary_articuno_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_articuno",
+        "reward_event": "complete_side_legendary_articuno",
+        "capture_required": false
       }
     },
     {
@@ -3417,7 +3422,12 @@
         "boss_start_event": "begin_side_legendary_zapdos_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_zapdos",
+        "reward_event": "complete_side_legendary_zapdos",
+        "capture_required": false
       }
     },
     {
@@ -3493,7 +3503,12 @@
         "boss_start_event": "begin_side_legendary_moltres_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_moltres",
+        "reward_event": "complete_side_legendary_moltres",
+        "capture_required": false
       }
     },
     {
@@ -3569,7 +3584,12 @@
         "boss_start_event": "begin_side_legendary_mew_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_mew",
+        "reward_event": "complete_side_legendary_mew",
+        "capture_required": false
       }
     },
     {
@@ -3645,7 +3665,12 @@
         "boss_start_event": "begin_side_legendary_lugia_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_lugia",
+        "reward_event": "complete_side_legendary_lugia",
+        "capture_required": false
       }
     },
     {
@@ -3721,7 +3746,12 @@
         "boss_start_event": "begin_side_legendary_ho_oh_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_ho_oh",
+        "reward_event": "complete_side_legendary_ho_oh",
+        "capture_required": false
       }
     },
     {
@@ -3797,7 +3827,12 @@
         "boss_start_event": "begin_side_legendary_raikou_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_raikou",
+        "reward_event": "complete_side_legendary_raikou",
+        "capture_required": false
       }
     },
     {
@@ -3873,7 +3908,12 @@
         "boss_start_event": "begin_side_legendary_entei_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_entei",
+        "reward_event": "complete_side_legendary_entei",
+        "capture_required": false
       }
     },
     {
@@ -3949,7 +3989,12 @@
         "boss_start_event": "begin_side_legendary_suicune_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_suicune",
+        "reward_event": "complete_side_legendary_suicune",
+        "capture_required": false
       }
     },
     {
@@ -4025,7 +4070,12 @@
         "boss_start_event": "begin_side_legendary_regirock_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_regirock",
+        "reward_event": "complete_side_legendary_regirock",
+        "capture_required": false
       }
     },
     {
@@ -4101,7 +4151,12 @@
         "boss_start_event": "begin_side_legendary_regice_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_regice",
+        "reward_event": "complete_side_legendary_regice",
+        "capture_required": false
       }
     },
     {
@@ -4177,7 +4232,12 @@
         "boss_start_event": "begin_side_legendary_registeel_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_registeel",
+        "reward_event": "complete_side_legendary_registeel",
+        "capture_required": false
       }
     },
     {
@@ -4238,7 +4298,12 @@
         "boss_start_event": "begin_side_legendary_latias_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_latias",
+        "reward_event": "complete_side_legendary_latias",
+        "capture_required": false
       }
     },
     {
@@ -4299,7 +4364,12 @@
         "boss_start_event": "begin_side_legendary_latios_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_latios",
+        "reward_event": "complete_side_legendary_latios",
+        "capture_required": false
       }
     },
     {
@@ -4375,7 +4445,12 @@
         "boss_start_event": "begin_side_legendary_jirachi_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_jirachi",
+        "reward_event": "complete_side_legendary_jirachi",
+        "capture_required": false
       }
     },
     {
@@ -4451,7 +4526,12 @@
         "boss_start_event": "begin_side_legendary_deoxys_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_deoxys",
+        "reward_event": "complete_side_legendary_deoxys",
+        "capture_required": false
       }
     },
     {
@@ -4512,7 +4592,12 @@
         "boss_start_event": "begin_side_legendary_groudon_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_groudon",
+        "reward_event": "complete_side_legendary_groudon",
+        "capture_required": false
       }
     },
     {
@@ -4573,7 +4658,12 @@
         "boss_start_event": "begin_side_legendary_kyogre_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_kyogre",
+        "reward_event": "complete_side_legendary_kyogre",
+        "capture_required": false
       }
     },
     {
@@ -4634,7 +4724,12 @@
         "boss_start_event": "begin_side_legendary_rayquaza_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_rayquaza",
+        "reward_event": "complete_side_legendary_rayquaza",
+        "capture_required": false
       }
     },
     {
@@ -4710,7 +4805,12 @@
         "boss_start_event": "begin_side_legendary_celebi_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_celebi",
+        "reward_event": "complete_side_legendary_celebi",
+        "capture_required": false
       }
     },
     {
@@ -4807,7 +4907,12 @@
         "boss_start_event": "begin_side_legendary_dracosmico_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_dracosmico",
+        "reward_event": "complete_side_legendary_dracosmico",
+        "capture_required": false
       }
     },
     {
@@ -4878,7 +4983,12 @@
         "boss_start_event": "begin_side_legendary_regigigas_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_regigigas",
+        "reward_event": "complete_side_legendary_regigigas",
+        "capture_required": false
       }
     },
     {
@@ -4949,7 +5059,12 @@
         "boss_start_event": "begin_side_legendary_solgaleo_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_solgaleo",
+        "reward_event": "complete_side_legendary_solgaleo",
+        "capture_required": false
       }
     },
     {
@@ -5020,7 +5135,12 @@
         "boss_start_event": "begin_side_legendary_lunala_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_lunala",
+        "reward_event": "complete_side_legendary_lunala",
+        "capture_required": false
       }
     },
     {
@@ -5091,7 +5211,12 @@
         "boss_start_event": "begin_side_legendary_xerneas_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_xerneas",
+        "reward_event": "complete_side_legendary_xerneas",
+        "capture_required": false
       }
     },
     {
@@ -5162,7 +5287,12 @@
         "boss_start_event": "begin_side_legendary_yveltal_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_yveltal",
+        "reward_event": "complete_side_legendary_yveltal",
+        "capture_required": false
       }
     },
     {
@@ -5233,7 +5363,12 @@
         "boss_start_event": "begin_side_legendary_cresselia_boss_battle",
         "boss_form_activation": "automatic_on_boss_intro_after_all_trial_objectives",
         "boss_form_duration": "entire_boss_battle",
-        "capture_policy": "capture_optional_and_never_required_for_quest_completion"
+        "capture_policy": "capture_optional_and_never_required_for_quest_completion",
+        "unlock_objective": "main_postgame_legendary_atlas",
+        "discovery_interaction": "inspect_legendary_clue_or_sanctum",
+        "accept_event": "accept_side_legendary_cresselia",
+        "reward_event": "complete_side_legendary_cresselia",
+        "capture_required": false
       }
     }
   ],
