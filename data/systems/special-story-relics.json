@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "system_id": "special_story_relic_catalog",
+  "display_name_es": "Reliquias de las nuevas leyendas",
+  "implementation_status": "design_only",
+  "rules": {
+    "relics_are_unique": true,
+    "one_relic_per_story_arc": true,
+    "relics_are_not_consumed": true,
+    "awakenings_are_temporary_in_boss_battles": true,
+    "quest_reward_pokemon_holds_relic": true,
+    "story_evolution_forms_are_persistent_species_forms": false,
+    "all_stats_and_moves_require_balance_review": true
+  },
+  "relics": [
+    {
+      "quest_id": "side_legendary_uxie",
+      "pokemon_name_es": "Uxie",
+      "item_id": "RELIQUIA_MEMORIA",
+      "item_name_es": "Reliquia de la Memoria",
+      "awakening_form_id": "awakening_uxie",
+      "awakening_form_name_es": "Forma Primordial del Conocimiento",
+      "theme_es": "Psíquico",
+      "description_es": "Refuerza la defensa especial y la precisión de sus técnicas.",
+      "boss_encounter": {
+        "trigger": "legendary_sanctum_boss_battle",
+        "activation": "automatic_on_boss_intro_after_story_scene",
+        "duration": "entire_boss_battle",
+        "capture_result": "base_form_holding_relic"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "species_key": "pokemon_uxie",
+        "awakening_form_id": "awakening_uxie",
+        "held_item_id": "RELIQUIA_MEMORIA",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_mesprit",
+      "pokemon_name_es": "Mesprit",
+      "item_id": "RELIQUIA_EMOCION",
+      "item_name_es": "Reliquia de la Emoción",
+      "awakening_form_id": "awakening_mesprit",
+      "awakening_form_name_es": "Forma Primordial del Vínculo",
+      "theme_es": "Psíquico/Hada",
+      "description_es": "Equilibra ataque y apoyo, y fortalece los movimientos de equipo.",
+      "boss_encounter": {
+        "trigger": "legendary_sanctum_boss_battle",
+        "activation": "automatic_on_boss_intro_after_story_scene",
+        "duration": "entire_boss_battle",
+        "capture_result": "base_form_holding_relic"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "species_key": "pokemon_mesprit",
+        "awakening_form_id": "awakening_mesprit",
+        "held_item_id": "RELIQUIA_EMOCION",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_azelf",
+      "pokemon_name_es": "Azelf",
+      "item_id": "RELIQUIA_VOLUNTAD",
+      "item_name_es": "Reliquia de la Voluntad",
+      "awakening_form_id": "awakening_azelf",
+      "awakening_form_name_es": "Forma Primordial de la Voluntad",
+      "theme_es": "Psíquico",
+      "description_es": "Aumenta la velocidad y el poder de sus ataques directos.",
+      "boss_encounter": {
+        "trigger": "legendary_sanctum_boss_battle",
+        "activation": "automatic_on_boss_intro_after_story_scene",
+        "duration": "entire_boss_battle",
+        "capture_result": "base_form_holding_relic"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "species_key": "pokemon_azelf",
+        "awakening_form_id": "awakening_azelf",
+        "held_item_id": "RELIQUIA_VOLUNTAD",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_arceus",
+      "pokemon_name_es": "Arceus",
+      "item_id": "PLACA_DEL_PRIMER_ORIGEN",
+      "item_name_es": "Placa del Primer Origen",
+      "awakening_form_id": "awakening_arceus",
+      "awakening_form_name_es": "Forma Trascendente del Origen",
+      "theme_es": "Normal",
+      "description_es": "Canaliza una fracción de las dieciocho energías elementales.",
+      "boss_encounter": {
+        "trigger": "legendary_sanctum_boss_battle",
+        "activation": "automatic_on_boss_intro_after_story_scene",
+        "duration": "entire_boss_battle",
+        "capture_result": "base_form_holding_relic"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "species_key": "pokemon_arceus",
+        "awakening_form_id": "awakening_arceus",
+        "held_item_id": "PLACA_DEL_PRIMER_ORIGEN",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_marshadow",
+      "pokemon_name_es": "Marshadow",
+      "item_id": "NUCLEO_SOMBRA_ASTRAL",
+      "item_name_es": "Núcleo de Sombra Astral",
+      "awakening_form_id": "awakening_marshadow",
+      "awakening_form_name_es": "Forma Primordial Umbría",
+      "theme_es": "Lucha/Fantasma",
+      "description_es": "Potencia sus técnicas de sombra y su capacidad de adaptación.",
+      "boss_encounter": {
+        "trigger": "legendary_sanctum_boss_battle",
+        "activation": "automatic_on_boss_intro_after_story_scene",
+        "duration": "entire_boss_battle",
+        "capture_result": "base_form_holding_relic"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "species_key": "pokemon_marshadow",
+        "awakening_form_id": "awakening_marshadow",
+        "held_item_id": "NUCLEO_SOMBRA_ASTRAL",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_dragonite",
+      "pokemon_name_es": "Dragonite",
+      "item_id": "RELIQUIA_ESCAMA_EON",
+      "item_name_es": "Reliquia de la Escama Eón",
+      "awakening_form_id": "awakening_dragonite",
+      "awakening_form_name_es": "Dragonite Eón",
+      "theme_es": "Dragón/Volador",
+      "description_es": "Despierta una etapa evolutiva ancestral posterior a Dragonite.",
+      "boss_encounter": {
+        "trigger": "legendary_sanctum_boss_battle",
+        "activation": "automatic_on_boss_intro_after_story_scene",
+        "duration": "entire_boss_battle",
+        "capture_result": "base_form_holding_relic"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "species_key": "pokemon_dragonite",
+        "awakening_form_id": "awakening_dragonite",
+        "held_item_id": "RELIQUIA_ESCAMA_EON",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_tyranitar",
+      "pokemon_name_es": "Tyranitar",
+      "item_id": "CORAZON_TECTONICO",
+      "item_name_es": "Corazón Tectónico",
+      "awakening_form_id": "awakening_tyranitar",
+      "awakening_form_name_es": "Tyranitar Colosal",
+      "theme_es": "Roca/Siniestro",
+      "description_es": "Despierta una etapa evolutiva mineral posterior a Tyranitar.",
+      "boss_encounter": {
+        "trigger": "legendary_sanctum_boss_battle",
+        "activation": "automatic_on_boss_intro_after_story_scene",
+        "duration": "entire_boss_battle",
+        "capture_result": "base_form_holding_relic"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "species_key": "pokemon_tyranitar",
+        "awakening_form_id": "awakening_tyranitar",
+        "held_item_id": "CORAZON_TECTONICO",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_gardevoir",
+      "pokemon_name_es": "Gardevoir",
+      "item_id": "LAGRIMA_ASTRAL",
+      "item_name_es": "Lágrima Astral",
+      "awakening_form_id": "awakening_gardevoir",
+      "awakening_form_name_es": "Gardevoir Astral",
+      "theme_es": "Psíquico/Hada",
+      "description_es": "Despierta una etapa evolutiva espiritual posterior a Gardevoir.",
+      "boss_encounter": {
+        "trigger": "legendary_sanctum_boss_battle",
+        "activation": "automatic_on_boss_intro_after_story_scene",
+        "duration": "entire_boss_battle",
+        "capture_result": "base_form_holding_relic"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "species_key": "pokemon_gardevoir",
+        "awakening_form_id": "awakening_gardevoir",
+        "held_item_id": "LAGRIMA_ASTRAL",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_pikachu_legendary",
+      "pokemon_name_es": "Pikachu",
+      "item_id": "INSIGNIA_TRUENO_ETERNAL",
+      "item_name_es": "Insignia del Trueno Eterno",
+      "awakening_form_id": "awakening_pikachu_legendary",
+      "awakening_form_name_es": "Pikachu Legendario",
+      "theme_es": "Eléctrico",
+      "description_es": "Transforma a Pikachu en una forma legendaria sin cambiar su identidad de especie.",
+      "boss_encounter": {
+        "trigger": "legendary_sanctum_boss_battle",
+        "activation": "automatic_on_boss_intro_after_story_scene",
+        "duration": "entire_boss_battle",
+        "capture_result": "base_form_holding_relic"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "species_key": "pokemon_pikachu_legendary",
+        "awakening_form_id": "awakening_pikachu_legendary",
+        "held_item_id": "INSIGNIA_TRUENO_ETERNAL",
+        "exclusive_to_side_quest": true
+      }
+    },
+    {
+      "quest_id": "side_legendary_eevee",
+      "pokemon_name_es": "Eevee",
+      "item_id": "PRISMA_EEVEE_PRIMORDIAL",
+      "item_name_es": "Prisma Primordial de Eevee",
+      "awakening_form_id": "awakening_eevee_primordial",
+      "awakening_form_name_es": "Eevee Primordial",
+      "theme_es": "Normal",
+      "description_es": "Permite a Eevee manifestar una forma primordial adaptable sin forzar una evolución convencional.",
+      "boss_encounter": {
+        "trigger": "legendary_sanctum_boss_battle",
+        "activation": "automatic_on_boss_intro_after_story_scene",
+        "duration": "entire_boss_battle",
+        "capture_result": "base_form_holding_relic"
+      },
+      "reward": {
+        "kind": "pokemon",
+        "species_key": "pokemon_eevee",
+        "awakening_form_id": "awakening_eevee_primordial",
+        "held_item_id": "PRISMA_EEVEE_PRIMORDIAL",
+        "exclusive_to_side_quest": true
+      }
+    }
+  ]
+}
