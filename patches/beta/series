@@ -1,0 +1,3 @@
+# Ordered list of unified patches applied to the pinned upstream checkout.
+# Add reviewed and tested .patch filenames here.
+# Intentionally empty: no functional Infinite Regions C patch exists yet.
