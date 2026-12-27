@@ -12,9 +12,9 @@ for item in idx["assets"]:
   with Image.open(p) as im:
    if im.size!=(256,320): raise SystemExit(f"Invalid motion sheet dimensions: {p} {im.size}")
 c=Path("build/character-concepts");ci=json.loads((c/"character-index.json").read_text(encoding="utf-8"))
-if ci["trainer_class_count"]!=64 or ci["player_concept_count"]!=2 or ci.get("npc_concept_count")!=16 or len(ci["assets"])!=82: raise SystemExit("Expected 64 trainer, 2 protagonist, and 16 NPC concept sets")
+if ci["trainer_class_count"]!=96 or ci["player_concept_count"]!=2 or ci.get("npc_concept_count")!=16 or len(ci["assets"])!=114: raise SystemExit("Expected 96 trainer, 2 protagonist, and 16 NPC concept sets")
 for item in ci["assets"]:
  for key in ("battle_front","battle_back","overworld"):
   p=c/item[key]
   if not p.is_file(): raise SystemExit(f"Missing character graphic {p}")
-print("PASS: 80 motion-study sets and 82 trainer/player/NPC concept sets validated.")
+print("PASS: 80 motion-study sets and 114 trainer/player/NPC concept sets validated.")
