@@ -93,7 +93,7 @@
   },
   "implementation_gates": [
     "The SaveBlock3 regional progress extension and migration must pass a clean compile and save/load emulator test.",
-    "Pallet Town and Route 1 map headers, layouts, event scripts, and map-group registration are now included in the beta patch series; the build must verify the FRLG layout and tileset references are valid in the Emerald target.",
+    "Pallet Town and Route 1 map headers, layouts, event scripts, and map-group registration are now included in the beta patch series; the maps currently use Emerald Littleroot Town and Route 104 layouts as temporary blockouts; final Kanto-specific layouts and graphics remain pending.",
     "Tomás and Miguel trainer parties are defined in the upstream trainer catalog and attached to Route 1 map objects; battle execution still needs emulator testing.",
     "The region travel C API validates unlock state and prepares an Emerald warp destination, but an interactive travel menu/NPC destination registry is not yet wired.",
     "A local compatible Emerald base ROM and verified SHA-256 are required to create the user's BPS."
