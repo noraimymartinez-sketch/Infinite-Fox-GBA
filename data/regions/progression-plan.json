@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "status": "design_draft_not_engine_implementation",
+  "main_region": "kanto",
+  "progression": [
+    {
+      "id": "kanto_arrival",
+      "region": "kanto",
+      "kind": "start",
+      "required": true,
+      "description_es": "Inicio de la aventura y presentación de los sistemas principales."
+    },
+    {
+      "id": "kanto_badges_1_4",
+      "region": "kanto",
+      "kind": "milestone",
+      "required": true,
+      "description_es": "Primer bloque de gimnasios; las rutas y ciudades se conectarán mediante mapas del motor."
+    },
+    {
+      "id": "kanto_badges_5_8",
+      "region": "kanto",
+      "kind": "milestone",
+      "required": true,
+      "description_es": "Segundo bloque de gimnasios y preparación para la Liga Pokémon."
+    },
+    {
+      "id": "kanto_league",
+      "region": "kanto",
+      "kind": "league",
+      "required": true,
+      "description_es": "Liga Pokémon y cierre de la historia principal de Kanto."
+    },
+    {
+      "id": "postgame_access",
+      "region": "kanto",
+      "kind": "unlock",
+      "required": true,
+      "unlocks": [
+        "johto",
+        "hoenn"
+      ],
+      "description_es": "Desbloqueo del contenido posterior y acceso a las regiones adicionales."
+    },
+    {
+      "id": "johto_postgame",
+      "region": "johto",
+      "kind": "postgame",
+      "required": false,
+      "description_es": "Aventura posterior en Johto; orden de ciudades, eventos y gimnasios pendiente de diseño."
+    },
+    {
+      "id": "hoenn_postgame",
+      "region": "hoenn",
+      "kind": "postgame",
+      "required": false,
+      "description_es": "Aventura posterior en Hoenn; orden de ciudades, eventos y gimnasios pendiente de diseño."
+    }
+  ],
+  "implementation_gates": [
+    "Definir mapa de conexiones y puntos de viaje.",
+    "Asignar IDs internos de mapas después de inspeccionar el motor upstream.",
+    "Crear mapas, conexiones, eventos, scripts y encuentros.",
+    "Añadir pruebas de progresión para impedir bloqueos y accesos prematuros.",
+    "Probar el recorrido completo en emulador y hardware compatible."
+  ]
+}
