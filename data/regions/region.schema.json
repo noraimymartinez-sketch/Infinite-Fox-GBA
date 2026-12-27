@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Infinite Regions region record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "region_key",
+    "name_es",
+    "role",
+    "gameplay_order",
+    "unlock"
+  ],
+  "properties": {
+    "region_key": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "name_es": {
+      "type": "string",
+      "minLength": 1
+    },
+    "role": {
+      "enum": [
+        "main",
+        "postgame"
+      ]
+    },
+    "gameplay_order": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "unlock": {
+      "enum": [
+        "start",
+        "postgame"
+      ]
+    }
+  }
+}
