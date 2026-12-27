@@ -1,0 +1,20 @@
+# Estado de implementación
+
+Este archivo diferencia lo que está realmente guardado en el repositorio de lo que todavía no existe dentro del videojuego.
+
+| Área | Estado actual | Evidencia / siguiente puerta |
+|---|---|---|
+| Configuración del proyecto | Implementada como datos | `data/project/project-config.json` |
+| Reglas EV | Prototipo Python independiente | `tools/ev_rules.py`; falta integrar con datos de Pokémon, guardado y combate |
+| IV perfectos | Especificación | Falta implementar inicialización en todos los generadores |
+| Catálogos Pokémon/movimientos/habilidades/formas | Esquemas y catálogos vacíos | Poblar y validar con fuentes y permisos adecuados |
+| Regiones Kanto/Johto/Hoenn | Configuración y validador | Falta integrar progresión al motor |
+| Progresión regional | Borrador de diseño validado | Falta mapas, conexiones, eventos y pruebas en juego |
+| Mapas Kanto upstream | Auditoría de disponibilidad | 417 entradas FRLG detectadas; compatibilidad con objetivo Emerald no demostrada |
+| Motor upstream | Preparación reproducible | Falta ejecutar checkout y compilación en entorno local con toolchain |
+| Traducción española | Objetivo definido | Falta traducir y probar textos del juego |
+| Parche BPS | No creado | Requiere una ROM construida y una base compatible verificada |
+
+## Criterio para declarar una función implementada
+
+Una función solo se marcará como implementada cuando exista código dentro del motor, compile en el objetivo seleccionado y tenga pruebas funcionales o evidencia reproducible. Los esquemas, documentos y prototipos no cuentan como integración en la ROM.
