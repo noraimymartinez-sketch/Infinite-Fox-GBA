@@ -601,6 +601,506 @@
         "adaptability"
       ],
       "description_es": "Entrada de catálogo para la campaña de Infinite Regions; requiere integración y pruebas en el motor."
+    },
+    {
+      "dex_id": 9050,
+      "species_key": "pokemon_terrashrew",
+      "name_es": "Terrashrew",
+      "generation": 9,
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "base_stats": {
+        "hp": 65,
+        "attack": 55,
+        "defense": 55,
+        "sp_attack": 95,
+        "sp_defense": 75,
+        "speed": 95
+      },
+      "abilities": [
+        "chlorophyll",
+        "flower_veil"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en sandshrew, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9051,
+      "species_key": "pokemon_luminish",
+      "name_es": "Luminish",
+      "generation": 9,
+      "types": [
+        "grass",
+        "electric"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 65,
+        "defense": 70,
+        "sp_attack": 90,
+        "sp_defense": 70,
+        "speed": 75
+      },
+      "abilities": [
+        "lightning_rod",
+        "infiltrator"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en oddish, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9052,
+      "species_key": "pokemon_pyrodude",
+      "name_es": "Pyrodude",
+      "generation": 9,
+      "types": [
+        "fire",
+        "rock"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 90,
+        "defense": 90,
+        "sp_attack": 55,
+        "sp_defense": 65,
+        "speed": 50
+      },
+      "abilities": [
+        "flame_body",
+        "sturdy"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en geodude, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9053,
+      "species_key": "pokemon_chronhoot",
+      "name_es": "Chronhoot",
+      "generation": 9,
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "base_stats": {
+        "hp": 65,
+        "attack": 45,
+        "defense": 65,
+        "sp_attack": 105,
+        "sp_defense": 85,
+        "speed": 85
+      },
+      "abilities": [
+        "levitate",
+        "infiltrator"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en hoothoot, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9054,
+      "species_key": "pokemon_cryslug",
+      "name_es": "Cryslug",
+      "generation": 9,
+      "types": [
+        "ice",
+        "poison"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 60,
+        "defense": 70,
+        "sp_attack": 55,
+        "sp_defense": 110,
+        "speed": 80
+      },
+      "abilities": [
+        "swift_swim",
+        "regenerator"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en slugma, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9055,
+      "species_key": "pokemon_coralwood",
+      "name_es": "Coralwood",
+      "generation": 9,
+      "types": [
+        "water",
+        "rock"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 75,
+        "defense": 90,
+        "sp_attack": 75,
+        "sp_defense": 85,
+        "speed": 45
+      },
+      "abilities": [
+        "overgrow",
+        "solid_rock"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en sudowoodo, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9056,
+      "species_key": "pokemon_mosslot",
+      "name_es": "Mosslot",
+      "generation": 9,
+      "types": [
+        "grass",
+        "water"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 65,
+        "defense": 70,
+        "sp_attack": 85,
+        "sp_defense": 85,
+        "speed": 55
+      },
+      "abilities": [
+        "chlorophyll",
+        "swift_swim"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en lotad, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9057,
+      "species_key": "pokemon_ferron",
+      "name_es": "Ferron",
+      "generation": 9,
+      "types": [
+        "steel",
+        "bug"
+      ],
+      "base_stats": {
+        "hp": 65,
+        "attack": 95,
+        "defense": 75,
+        "sp_attack": 45,
+        "sp_defense": 70,
+        "speed": 80
+      },
+      "abilities": [
+        "sturdy",
+        "sand_force"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en aron, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9058,
+      "species_key": "pokemon_canopius",
+      "name_es": "Canopius",
+      "generation": 9,
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "base_stats": {
+        "hp": 85,
+        "attack": 100,
+        "defense": 90,
+        "sp_attack": 55,
+        "sp_defense": 70,
+        "speed": 45
+      },
+      "abilities": [
+        "wind_rider",
+        "lightning_rod"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en tropius, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9059,
+      "species_key": "pokemon_reefola",
+      "name_es": "Reefola",
+      "generation": 9,
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "base_stats": {
+        "hp": 75,
+        "attack": 65,
+        "defense": 105,
+        "sp_attack": 80,
+        "sp_defense": 95,
+        "speed": 30
+      },
+      "abilities": [
+        "regenerator",
+        "solid_rock"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en corsola, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9060,
+      "species_key": "pokemon_shellbyte",
+      "name_es": "Shellbyte",
+      "generation": 9,
+      "types": [
+        "water",
+        "electric"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 75,
+        "defense": 80,
+        "sp_attack": 55,
+        "sp_defense": 75,
+        "speed": 95
+      },
+      "abilities": [
+        "tough_claws",
+        "swift_swim"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en krabby, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9061,
+      "species_key": "pokemon_frostfern",
+      "name_es": "Frostfern",
+      "generation": 9,
+      "types": [
+        "grass",
+        "ice"
+      ],
+      "base_stats": {
+        "hp": 75,
+        "attack": 55,
+        "defense": 100,
+        "sp_attack": 90,
+        "sp_defense": 100,
+        "speed": 30
+      },
+      "abilities": [
+        "overgrow",
+        "flower_veil"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en snover, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9062,
+      "species_key": "pokemon_thumpup",
+      "name_es": "Thumpup",
+      "generation": 9,
+      "types": [
+        "normal",
+        "fighting"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 90,
+        "defense": 70,
+        "sp_attack": 55,
+        "sp_defense": 70,
+        "speed": 100
+      },
+      "abilities": [
+        "swift_swim",
+        "tough_claws"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en buneary, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9063,
+      "species_key": "pokemon_glasscorp",
+      "name_es": "Glasscorp",
+      "generation": 9,
+      "types": [
+        "bug",
+        "rock"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 60,
+        "defense": 85,
+        "sp_attack": 95,
+        "sp_defense": 80,
+        "speed": 65
+      },
+      "abilities": [
+        "levitate",
+        "prankster"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en skorupi, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9064,
+      "species_key": "pokemon_mossbuck",
+      "name_es": "Mossbuck",
+      "generation": 9,
+      "types": [
+        "grass",
+        "ground"
+      ],
+      "base_stats": {
+        "hp": 75,
+        "attack": 80,
+        "defense": 80,
+        "sp_attack": 55,
+        "sp_defense": 90,
+        "speed": 65
+      },
+      "abilities": [
+        "sand_force",
+        "sturdy"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en deerling, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9065,
+      "species_key": "pokemon_voltick",
+      "name_es": "Voltick",
+      "generation": 9,
+      "types": [
+        "electric",
+        "bug"
+      ],
+      "base_stats": {
+        "hp": 55,
+        "attack": 45,
+        "defense": 50,
+        "sp_attack": 105,
+        "sp_defense": 85,
+        "speed": 115
+      },
+      "abilities": [
+        "prankster",
+        "infiltrator"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en joltik, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9066,
+      "species_key": "pokemon_psylynx",
+      "name_es": "Psylynx",
+      "generation": 9,
+      "types": [
+        "psychic",
+        "dark"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 55,
+        "defense": 65,
+        "sp_attack": 110,
+        "sp_defense": 90,
+        "speed": 80
+      },
+      "abilities": [
+        "levitate",
+        "sturdy"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en espurr, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9067,
+      "species_key": "pokemon_relicedge",
+      "name_es": "Relicedge",
+      "generation": 9,
+      "types": [
+        "steel",
+        "ghost"
+      ],
+      "base_stats": {
+        "hp": 60,
+        "attack": 90,
+        "defense": 80,
+        "sp_attack": 55,
+        "sp_defense": 80,
+        "speed": 95
+      },
+      "abilities": [
+        "flower_veil",
+        "prankster"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en honedge, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9068,
+      "species_key": "pokemon_bloomidge",
+      "name_es": "Bloomidge",
+      "generation": 9,
+      "types": [
+        "bug",
+        "fairy"
+      ],
+      "base_stats": {
+        "hp": 65,
+        "attack": 45,
+        "defense": 60,
+        "sp_attack": 90,
+        "sp_defense": 85,
+        "speed": 115
+      },
+      "abilities": [
+        "chlorophyll",
+        "infiltrator"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en cutiefly, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
+    },
+    {
+      "dex_id": 9069,
+      "species_key": "pokemon_basalup",
+      "name_es": "Basalup",
+      "generation": 9,
+      "types": [
+        "rock",
+        "fire"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 100,
+        "defense": 95,
+        "sp_attack": 45,
+        "sp_defense": 75,
+        "speed": 45
+      },
+      "abilities": [
+        "flame_body",
+        "solid_rock"
+      ],
+      "description_es": "Especie convergente original de Infinite Regions. Se inspira ecológicamente en rockruff, pero su linaje es independiente.",
+      "is_convergent_species": true,
+      "implementation_status": "design_only"
     }
   ]
 }
