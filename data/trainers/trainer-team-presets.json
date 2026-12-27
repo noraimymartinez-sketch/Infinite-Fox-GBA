@@ -7284,7 +7284,7 @@
                 "sp_defense": 0,
                 "speed": 0
               },
-              "held_item": "metagrossite",
+              "held_item": "leftovers",
               "moves": [
                 "dragon_dance",
                 "extreme_speed",
@@ -7429,7 +7429,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "charizardite_x",
+              "held_item": "leftovers",
               "moves": [
                 "bullet_punch",
                 "u_turn",
@@ -7456,7 +7456,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "scizorite",
+              "held_item": "leftovers",
               "moves": [
                 "meteor_mash",
                 "zen_headbutt",
@@ -7483,7 +7483,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "metagrossite",
+              "held_item": "leftovers",
               "moves": [
                 "close_combat",
                 "meteor_mash",
@@ -7510,7 +7510,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "gardevoirite",
+              "held_item": "leftovers",
               "moves": [
                 "moonblast",
                 "diamond_storm",
@@ -7577,7 +7577,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "scizorite",
+              "held_item": "leftovers",
               "moves": [
                 "close_combat",
                 "meteor_mash",
@@ -7604,7 +7604,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "metagrossite",
+              "held_item": "leftovers",
               "moves": [
                 "moonblast",
                 "diamond_storm",
@@ -7658,7 +7658,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "charizardite_x",
+              "held_item": "leftovers",
               "moves": [
                 "dragon_dance",
                 "extreme_speed",
@@ -7685,7 +7685,7 @@
                 "sp_defense": 0,
                 "speed": 252
               },
-              "held_item": "scizorite",
+              "held_item": "leftovers",
               "moves": [
                 "dual_wingbeat",
                 "stone_edge",
@@ -11185,7 +11185,7 @@
                 "sp_defense": 4,
                 "speed": 0
               },
-              "held_item": "black_sludge",
+              "held_item": "leftovers",
               "moves": [
                 "moonblast",
                 "knock_off",
@@ -16082,7 +16082,7 @@
                 "sp_defense": 4,
                 "speed": 0
               },
-              "held_item": "black_sludge",
+              "held_item": "leftovers",
               "moves": [
                 "moonblast",
                 "knock_off",
@@ -18966,7 +18966,7 @@
                 "sp_defense": 4,
                 "speed": 0
               },
-              "held_item": "black_sludge",
+              "held_item": "leftovers",
               "moves": [
                 "moonblast",
                 "knock_off",
