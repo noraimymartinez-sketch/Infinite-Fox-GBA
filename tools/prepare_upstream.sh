@@ -19,10 +19,14 @@ if [ -e "$DESTINATION" ]; then
   exit 1
 fi
 
-git clone "$UPSTREAM_URL" "$DESTINATION"
+mkdir -p "$DESTINATION"
+git -C "$DESTINATION" init
+git -C "$DESTINATION" remote add origin "$UPSTREAM_URL"
+git -C "$DESTINATION" fetch --no-tags --depth=1 origin "$PINNED_COMMIT"
+git -C "$DESTINATION" checkout --detach FETCH_HEAD
 ACTUAL="$(git -C "$DESTINATION" rev-parse HEAD)"
 if [ "$ACTUAL" != "$PINNED_COMMIT" ]; then
-  echo "ERROR: Upstream default branch moved away from the pinned revision." >&2
+  echo "ERROR: Retrieved upstream revision does not match the pin." >&2
   echo "Expected: $PINNED_COMMIT" >&2
   echo "Actual:   $ACTUAL" >&2
   exit 1
