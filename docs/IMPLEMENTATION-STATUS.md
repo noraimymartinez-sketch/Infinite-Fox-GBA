@@ -300,3 +300,11 @@ Se añadieron reglas Python de referencia y pruebas para olvidar movimientos MO 
 Se cruzaron los símbolos de los 30 objetos equipados distintos y las 59 habilidades candidatas distintas utilizadas por los 1.335 miembros de los 288 equipos contra los encabezados upstream fijados. Los 30 objetos tienen símbolos existentes. De las 59 habilidades candidatas, 54 tienen símbolo upstream y cinco son habilidades personalizadas que requieren handlers C: colossus_engine, astral_dream, life_sanctuary, lunar_eclipse y solar_lance.
 
 Esta es una auditoría de símbolos, no una prueba de que cada habilidad u objeto sea legal para cada especie/forma o esté disponible en el punto correcto de la historia. Esa matriz individual queda como siguiente paso.
+
+## Auditoría de compatibilidad de equipos de entrenadores (2026-12-27)
+
+Se añadió `data/trainers/trainer-compatibility-audit.json` para cruzar habilidades candidatas y objetos equipados con el registro de especies propio, además de reglas de identidad para Megapiedras y tipo Veneno para Lodo Negro. La auditoría encontró nueve combinaciones incorrectas de especie/Megapiedra y tres apariciones de Lodo Negro en una especie no Veneno. Se corrigieron los doce miembros afectados del catálogo de equipos, sustituyendo esos objetos por Restos.
+
+Se añadieron `tools/validate_trainer_compatibility.py` y `tests/test_trainer_compatibility.py`, conectados al workflow de validación. Las habilidades de las especies presentes en el registro propio se contrastan con sus habilidades declaradas. Las especies estándar y formas upstream que no están en ese registro siguen pendientes de una extracción autoritativa de habilidades/tipos del commit fijado; no se declaran verificadas por inferencia. Los objetos comunes todavía requieren análisis estratégico y de progresión.
+
+**Estado:** corrección de datos y auditoría parcial; no hay cambios en handlers C, no se ha integrado el sistema de habilidades adicionales y no se ha compilado una ROM modificada.
