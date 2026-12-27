@@ -1329,5 +1329,31 @@
         "dificil"
       ]
     }
-  ]
+  ],
+  "teachable_pool_audit": {
+    "status": "potential_pool_crosscheck_not_final_legality_verdict",
+    "upstream_repository": "rh-hideout/pokeemerald-expansion",
+    "upstream_commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103",
+    "source_path": "src/data/pokemon/all_learnables.json",
+    "source_blob_sha": "16f5e9cea345ba56f3a49476d08c3dc581e315ee",
+    "source_semantics_es": "El archivo all_learnables.json contiene movimientos potenciales; el learnset final generado depende también del teaching type de cada especie y de las MT/tutores disponibles en la configuración. Por tanto, presencia indica candidato respaldado por el pool potencial, pero ausencia no demuestra ilegalidad.",
+    "species_symbols_resolved": 133,
+    "candidate_pairs": 133,
+    "present_in_potential_pool": 132,
+    "absent_from_potential_pool": 1,
+    "absent_candidates": [
+      {
+        "species_key": "raichu_alola",
+        "move_key": "rising_voltage",
+        "occurrences": 3,
+        "difficulties": [
+          "dificil",
+          "experto"
+        ],
+        "upstream_species_symbol": "RAICHU_ALOLA",
+        "potential_teachable_pool": "not_present"
+      }
+    ]
+  },
+  "next_audit_es": "Cruzar los candidatos ausentes con teaching types, MT/MO realmente habilitadas, tutores y learnsets de forma; no rechazar movimientos solo por ausencia del pool."
 }
