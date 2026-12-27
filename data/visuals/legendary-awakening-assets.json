@@ -21,7 +21,7 @@
     {
       "form_key": "awakening_regigigas",
       "visual_asset_key": "regigigas_titanic",
-      "species_key": "regigigas",
+      "species_key": "pokemon_regigigas",
       "front_sprite": {
         "path": "graphics/pokemon/regigigas_titanic/front.png",
         "canvas_px": [
@@ -42,7 +42,7 @@
     {
       "form_key": "awakening_solgaleo",
       "visual_asset_key": "solgaleo_solar_crown",
-      "species_key": "solgaleo",
+      "species_key": "pokemon_solgaleo",
       "front_sprite": {
         "path": "graphics/pokemon/solgaleo_solar_crown/front.png",
         "canvas_px": [
@@ -63,7 +63,7 @@
     {
       "form_key": "awakening_lunala",
       "visual_asset_key": "lunala_lunar_eclipse",
-      "species_key": "lunala",
+      "species_key": "pokemon_lunala",
       "front_sprite": {
         "path": "graphics/pokemon/lunala_lunar_eclipse/front.png",
         "canvas_px": [
@@ -84,7 +84,7 @@
     {
       "form_key": "awakening_xerneas",
       "visual_asset_key": "xerneas_tree_of_life",
-      "species_key": "xerneas",
+      "species_key": "pokemon_xerneas",
       "front_sprite": {
         "path": "graphics/pokemon/xerneas_tree_of_life/front.png",
         "canvas_px": [
@@ -105,7 +105,7 @@
     {
       "form_key": "awakening_yveltal",
       "visual_asset_key": "yveltal_dusk_wing",
-      "species_key": "yveltal",
+      "species_key": "pokemon_yveltal",
       "front_sprite": {
         "path": "graphics/pokemon/yveltal_dusk_wing/front.png",
         "canvas_px": [
@@ -126,7 +126,7 @@
     {
       "form_key": "awakening_cresselia",
       "visual_asset_key": "cresselia_astral_dream",
-      "species_key": "cresselia",
+      "species_key": "pokemon_cresselia",
       "front_sprite": {
         "path": "graphics/pokemon/cresselia_astral_dream/front.png",
         "canvas_px": [
@@ -147,7 +147,7 @@
     {
       "form_key": "awakening_dracosmico",
       "visual_asset_key": "dracosmico_supreme",
-      "species_key": "dracosmico",
+      "species_key": "pokemon_dracosmico",
       "front_sprite": {
         "path": "graphics/pokemon/dracosmico_supreme/front.png",
         "canvas_px": [
