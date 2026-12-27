@@ -31,7 +31,7 @@ done
 mapfile -t PATCHES < <(grep -Ev '^[[:space:]]*(#|$)' "$PATCH_SERIES")
 (("${#PATCHES[@]}" > 0)) || { echo "ERROR: No project engine patches yet; refusing to package vanilla as Infinite Regions." >&2; exit 1; }
 python3 "$ROOT/tools/verify_base_rom.py" "$BASE_ROM" --sha256 "$BASE_SHA256"
-EXPECTED="2821e2c716f1052d1b58e3e8180cd43a30b8b103"
+EXPECTED="2055c608d21511b5937f73c437a899497ea6ff08"
 [[ -f "$UPSTREAM_DIR/.infinite-regions-upstream-commit" ]] || { echo "ERROR: Prepare the pinned upstream source first with bash tools/prepare_upstream.sh." >&2; exit 1; }
 ACTUAL="$(cat "$UPSTREAM_DIR/.infinite-regions-upstream-commit")"
 [[ "$ACTUAL" == "$EXPECTED" ]] || { echo "ERROR: Wrong upstream source revision marker: $ACTUAL" >&2; exit 1; }
