@@ -47,6 +47,12 @@ jobs:
         run: python tools/validate_gba_visual_assets.py
       - name: Test GBA visual asset profiles
         run: python -m unittest discover -s tests -p 'test_gba_visual_assets.py' -v
+      - name: Validate expanded sprite inventory
+        run: python tools/validate_gba_visual_assets.py
+      - name: Validate mega runtime contract
+        run: python tools/mega_evolution_runtime.py --self-test
+      - name: Test mega runtime contract
+        run: python -m unittest discover -s tests -p 'test_mega_evolution_runtime.py' -v
       - name: Validate species catalog
         run: python tools/validate_species_data.py
       - name: Validate move catalog
