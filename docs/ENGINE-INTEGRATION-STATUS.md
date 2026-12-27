@@ -4,7 +4,7 @@ El mapa ejecutable `data/project/engine-integration-map.json` rastrea las 30 meg
 
 ## Por qué aún no se genera código C
 
-El repositorio de proyecto no contiene el código fuente de pokeemerald-expansion. Tampoco se ha confirmado localmente que el commit configurado en los scripts pueda resolverse mediante Git. Crear constantes de especies u objetos sin inspeccionar el checkout exacto podría producir colisiones o datos incompatibles. Por eso la etapa actual automatiza el seguimiento de integración, no fabrica código fuente especulativo.
+El repositorio de proyecto no contiene el código fuente de pokeemerald-expansion. La referencia `master` del upstream apunta al commit fijado `2821e2c716f1052d1b58e3e8180cd43a30b8b103`, y se han comprobado en esa rama los archivos y símbolos principales de Mega Evolución. Algunos endpoints de GitHub responden de forma inconsistente al consultar el SHA directamente; por eso se añadió un workflow independiente que hace checkout del SHA exacto y audita el árbol real. Hasta que ese workflow pase, no se considera verificado el checkout de CI ni se genera código C especulativo.
 
 ## Orden de integración
 
