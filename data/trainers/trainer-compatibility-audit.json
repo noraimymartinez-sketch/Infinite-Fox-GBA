@@ -1,0 +1,6337 @@
+{
+  "schema_version": 1,
+  "catalog_id": "trainer_species_ability_item_compatibility_audit",
+  "status": "partial_audit_with_confirmed_project_species_and_corrected_item_mismatches",
+  "upstream": {
+    "repository": "rh-hideout/pokeemerald-expansion",
+    "pinned_commit": "2821e2c716f1052d1b58e3e8180cd43a30b8b103"
+  },
+  "inputs": {
+    "teams": "data/trainers/trainer-team-presets.json",
+    "project_species": "data/pokedex/species.json"
+  },
+  "summary": {
+    "trainer_members": 1335,
+    "unique_species_ability_item_combinations": 372,
+    "project_species_combinations_checked": 94,
+    "project_species_abilities_confirmed": 94,
+    "project_species_ability_mismatches": 0,
+    "upstream_species_form_combinations_pending": 278,
+    "item_corrections_applied": 12,
+    "remaining_mega_stone_mismatches": 0,
+    "remaining_black_sludge_type_mismatches": 0
+  },
+  "corrections": [
+    {
+      "archetype_id": "megalith_archivist",
+      "difficulty": "normal",
+      "species_key": "dragonite",
+      "old_item": "metagrossite",
+      "new_item": "leftovers",
+      "reason": "mega_stone_species_mismatch"
+    },
+    {
+      "archetype_id": "megalith_archivist",
+      "difficulty": "dificil",
+      "species_key": "scizor",
+      "old_item": "charizardite_x",
+      "new_item": "leftovers",
+      "reason": "mega_stone_species_mismatch"
+    },
+    {
+      "archetype_id": "megalith_archivist",
+      "difficulty": "dificil",
+      "species_key": "metagross",
+      "old_item": "scizorite",
+      "new_item": "leftovers",
+      "reason": "mega_stone_species_mismatch"
+    },
+    {
+      "archetype_id": "megalith_archivist",
+      "difficulty": "dificil",
+      "species_key": "lucario",
+      "old_item": "metagrossite",
+      "new_item": "leftovers",
+      "reason": "mega_stone_species_mismatch"
+    },
+    {
+      "archetype_id": "megalith_archivist",
+      "difficulty": "dificil",
+      "species_key": "diancie",
+      "old_item": "gardevoirite",
+      "new_item": "leftovers",
+      "reason": "mega_stone_species_mismatch"
+    },
+    {
+      "archetype_id": "megalith_archivist",
+      "difficulty": "experto",
+      "species_key": "lucario",
+      "old_item": "scizorite",
+      "new_item": "leftovers",
+      "reason": "mega_stone_species_mismatch"
+    },
+    {
+      "archetype_id": "megalith_archivist",
+      "difficulty": "experto",
+      "species_key": "diancie",
+      "old_item": "metagrossite",
+      "new_item": "leftovers",
+      "reason": "mega_stone_species_mismatch"
+    },
+    {
+      "archetype_id": "megalith_archivist",
+      "difficulty": "experto",
+      "species_key": "dragonite",
+      "old_item": "charizardite_x",
+      "new_item": "leftovers",
+      "reason": "mega_stone_species_mismatch"
+    },
+    {
+      "archetype_id": "megalith_archivist",
+      "difficulty": "experto",
+      "species_key": "aerodactyl",
+      "old_item": "scizorite",
+      "new_item": "leftovers",
+      "reason": "mega_stone_species_mismatch"
+    },
+    {
+      "archetype_id": "mansion_alchemist",
+      "difficulty": "experto",
+      "species_key": "ir_convergent_moonhare",
+      "old_item": "black_sludge",
+      "new_item": "leftovers",
+      "reason": "black_sludge_requires_poison_type"
+    },
+    {
+      "archetype_id": "jungle_pathfinder",
+      "difficulty": "experto",
+      "species_key": "ir_convergent_moonhare",
+      "old_item": "black_sludge",
+      "new_item": "leftovers",
+      "reason": "black_sludge_requires_poison_type"
+    },
+    {
+      "archetype_id": "lake_ecologist",
+      "difficulty": "experto",
+      "species_key": "ir_convergent_moonhare",
+      "old_item": "black_sludge",
+      "new_item": "leftovers",
+      "reason": "black_sludge_requires_poison_type"
+    }
+  ],
+  "combinations": [
+    {
+      "species_key": "kingdra",
+      "ability_candidate": "swift_swim",
+      "held_item": "choice_specs",
+      "occurrences": 1,
+      "archetypes": [
+        "urban_cartographer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "primarina",
+      "ability_candidate": "torrent",
+      "held_item": "leftovers",
+      "occurrences": 1,
+      "archetypes": [
+        "urban_cartographer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "barraskewda",
+      "ability_candidate": "swift_swim",
+      "held_item": "leftovers",
+      "occurrences": 5,
+      "archetypes": [
+        "urban_cartographer",
+        "deep_sea_surveyor",
+        "reef_wayfinder",
+        "deep_current_diver",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "dificil",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "toxapex",
+      "ability_candidate": "regenerator",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "urban_cartographer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "seismitoad",
+      "ability_candidate": "swift_swim",
+      "held_item": "damp_rock",
+      "occurrences": 4,
+      "archetypes": [
+        "urban_cartographer",
+        "reef_wayfinder",
+        "deep_current_diver",
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "seismitoad",
+      "ability_candidate": "swift_swim",
+      "held_item": "life_orb",
+      "occurrences": 2,
+      "archetypes": [
+        "urban_cartographer",
+        "mangrove_ranger"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_tideclaw",
+      "ability_candidate": "tough_claws",
+      "held_item": "damp_rock",
+      "occurrences": 4,
+      "archetypes": [
+        "urban_cartographer",
+        "reef_wayfinder",
+        "coastal_fisher",
+        "deep_current_diver"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_reefola",
+      "ability_candidate": "regenerator",
+      "held_item": "choice_specs",
+      "occurrences": 2,
+      "archetypes": [
+        "urban_cartographer",
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pelipper",
+      "ability_candidate": "drizzle",
+      "held_item": "leftovers",
+      "occurrences": 5,
+      "archetypes": [
+        "urban_cartographer",
+        "deep_sea_surveyor",
+        "reef_wayfinder",
+        "forest_ecologist",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "experto",
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "charizard",
+      "ability_candidate": "blaze",
+      "held_item": "choice_specs",
+      "occurrences": 4,
+      "archetypes": [
+        "habitat_restorer",
+        "sky_weather_reader",
+        "volcanic_islander",
+        "berry_grower"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "walking_wake",
+      "ability_candidate": "protosynthesis",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 5,
+      "archetypes": [
+        "habitat_restorer",
+        "sky_weather_reader",
+        "volcanic_islander",
+        "berry_grower",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "lilligant_hisui",
+      "ability_candidate": "chlorophyll",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 5,
+      "archetypes": [
+        "habitat_restorer",
+        "sky_weather_reader",
+        "magma_researcher",
+        "volcanic_islander",
+        "berry_grower"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "great_tusk",
+      "ability_candidate": "protosynthesis",
+      "held_item": "heat_rock",
+      "occurrences": 5,
+      "archetypes": [
+        "habitat_restorer",
+        "sky_weather_reader",
+        "volcanic_islander",
+        "berry_grower",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_solbloom",
+      "ability_candidate": "chlorophyll",
+      "held_item": "life_orb",
+      "occurrences": 6,
+      "archetypes": [
+        "habitat_restorer",
+        "sky_weather_reader",
+        "volcanic_islander",
+        "berry_grower",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_solbloom",
+      "ability_candidate": "chlorophyll",
+      "held_item": "heat_rock",
+      "occurrences": 5,
+      "archetypes": [
+        "habitat_restorer",
+        "sky_weather_reader",
+        "magma_researcher",
+        "volcanic_islander",
+        "berry_grower"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_embermole",
+      "ability_candidate": "flame_body",
+      "held_item": "life_orb",
+      "occurrences": 6,
+      "archetypes": [
+        "habitat_restorer",
+        "sky_weather_reader",
+        "magma_researcher",
+        "volcanic_islander",
+        "berry_grower",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "torkoal",
+      "ability_candidate": "drought",
+      "held_item": "choice_specs",
+      "occurrences": 6,
+      "archetypes": [
+        "habitat_restorer",
+        "sky_weather_reader",
+        "volcanic_islander",
+        "berry_grower",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "venusaur",
+      "ability_candidate": "chlorophyll",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 6,
+      "archetypes": [
+        "habitat_restorer",
+        "sky_weather_reader",
+        "volcanic_islander",
+        "berry_grower",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "scizor",
+      "ability_candidate": "technician",
+      "held_item": "leftovers",
+      "occurrences": 8,
+      "archetypes": [
+        "signal_engineer",
+        "rail_network_dispatcher",
+        "megalith_archivist",
+        "runway_strategist",
+        "route_cyclist",
+        "lighthouse_keeper",
+        "bridge_controller",
+        "runway_tailor"
+      ],
+      "difficulty": [
+        "normal",
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragapult",
+      "ability_candidate": "clear_body",
+      "held_item": "choice_band",
+      "occurrences": 4,
+      "archetypes": [
+        "signal_engineer",
+        "subway_conductor",
+        "route_cyclist",
+        "lighthouse_keeper"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "corviknight",
+      "ability_candidate": "pressure",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 10,
+      "archetypes": [
+        "signal_engineer",
+        "island_current_pilot",
+        "sustainable_energy_technician",
+        "metro_battler",
+        "jungle_pathfinder",
+        "mountain_monk",
+        "subway_conductor",
+        "chateau_curator",
+        "subway_strategist",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "corviknight",
+      "ability_candidate": "pressure",
+      "held_item": "choice_band",
+      "occurrences": 7,
+      "archetypes": [
+        "signal_engineer",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "route_cyclist",
+        "lighthouse_keeper",
+        "bridge_controller",
+        "runway_tailor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "iron_valiant",
+      "ability_candidate": "quark_drive",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 11,
+      "archetypes": [
+        "signal_engineer",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "temple_archivist",
+        "subway_conductor",
+        "route_cyclist",
+        "reef_diver",
+        "lighthouse_keeper",
+        "library_curator",
+        "bridge_controller",
+        "runway_tailor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragonite",
+      "ability_candidate": "inner_focus",
+      "held_item": "choice_scarf",
+      "occurrences": 7,
+      "archetypes": [
+        "signal_engineer",
+        "island_current_pilot",
+        "metro_battler",
+        "subway_conductor",
+        "route_cyclist",
+        "lighthouse_keeper",
+        "subway_strategist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_skyray",
+      "ability_candidate": "wind_rider",
+      "held_item": "leftovers",
+      "occurrences": 7,
+      "archetypes": [
+        "signal_engineer",
+        "night_route_guide",
+        "island_current_pilot",
+        "metro_battler",
+        "current_navigator",
+        "subway_conductor",
+        "subway_strategist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragonite",
+      "ability_candidate": "inner_focus",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 7,
+      "archetypes": [
+        "signal_engineer",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "route_cyclist",
+        "lighthouse_keeper",
+        "bridge_controller",
+        "runway_tailor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_skyray",
+      "ability_candidate": "wind_rider",
+      "held_item": "choice_scarf",
+      "occurrences": 8,
+      "archetypes": [
+        "signal_engineer",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "subway_conductor",
+        "route_cyclist",
+        "lighthouse_keeper",
+        "bridge_controller",
+        "runway_tailor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "landorus_therian",
+      "ability_candidate": "intimidate",
+      "held_item": "leftovers",
+      "occurrences": 11,
+      "archetypes": [
+        "signal_engineer",
+        "island_current_pilot",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "metro_battler",
+        "subway_conductor",
+        "route_cyclist",
+        "lighthouse_keeper",
+        "bridge_controller",
+        "subway_strategist",
+        "runway_tailor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rotom_wash",
+      "ability_candidate": "levitate",
+      "held_item": "choice_band",
+      "occurrences": 8,
+      "archetypes": [
+        "signal_engineer",
+        "night_route_guide",
+        "island_current_pilot",
+        "metro_battler",
+        "current_navigator",
+        "subway_conductor",
+        "route_cyclist",
+        "subway_strategist"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "scizor",
+      "ability_candidate": "technician",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 9,
+      "archetypes": [
+        "signal_engineer",
+        "night_route_guide",
+        "island_current_pilot",
+        "cycling_scout",
+        "metro_battler",
+        "current_navigator",
+        "subway_conductor",
+        "dojo_mentor",
+        "subway_strategist"
+      ],
+      "difficulty": [
+        "experto",
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gengar",
+      "ability_candidate": "cursed_body",
+      "held_item": "leftovers",
+      "occurrences": 6,
+      "archetypes": [
+        "tower_storykeeper",
+        "volcanic_geologist",
+        "mountain_miner",
+        "jungle_pathfinder",
+        "lake_ecologist",
+        "ruins_excavator"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_moonhare",
+      "ability_candidate": "prankster",
+      "held_item": "rocky_helmet",
+      "occurrences": 3,
+      "archetypes": [
+        "tower_storykeeper",
+        "mansion_alchemist",
+        "lake_ecologist"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_wispine",
+      "ability_candidate": "levitate",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 5,
+      "archetypes": [
+        "tower_storykeeper",
+        "glacier_expedition_lead",
+        "mansion_alchemist",
+        "snowfield_patroller",
+        "lake_ecologist"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_wispine",
+      "ability_candidate": "levitate",
+      "held_item": "rocky_helmet",
+      "occurrences": 3,
+      "archetypes": [
+        "tower_storykeeper",
+        "jungle_pathfinder",
+        "lake_ecologist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "glimmora",
+      "ability_candidate": "toxic_debris",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 8,
+      "archetypes": [
+        "tower_storykeeper",
+        "volcanic_geologist",
+        "cave_cartographer",
+        "mansion_alchemist",
+        "jungle_pathfinder",
+        "lake_ecologist",
+        "underground_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "dificil",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "toxapex",
+      "ability_candidate": "regenerator",
+      "held_item": "black_sludge",
+      "occurrences": 3,
+      "archetypes": [
+        "tower_storykeeper",
+        "mansion_alchemist",
+        "lake_ecologist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "pending_species_type_audit"
+    },
+    {
+      "species_key": "clodsire",
+      "ability_candidate": "unaware",
+      "held_item": "leftovers",
+      "occurrences": 3,
+      "archetypes": [
+        "tower_storykeeper",
+        "mansion_alchemist",
+        "lake_ecologist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "toxapex",
+      "ability_candidate": "regenerator",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 3,
+      "archetypes": [
+        "tower_storykeeper",
+        "jungle_pathfinder",
+        "lake_ecologist"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "clodsire",
+      "ability_candidate": "unaware",
+      "held_item": "black_sludge",
+      "occurrences": 4,
+      "archetypes": [
+        "tower_storykeeper",
+        "mansion_alchemist",
+        "jungle_pathfinder",
+        "lake_ecologist"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "pending_species_type_audit"
+    },
+    {
+      "species_key": "corviknight",
+      "ability_candidate": "pressure",
+      "held_item": "leftovers",
+      "occurrences": 20,
+      "archetypes": [
+        "tower_storykeeper",
+        "night_route_guide",
+        "island_current_pilot",
+        "rail_network_dispatcher",
+        "sustainable_energy_technician",
+        "runway_strategist",
+        "cycling_scout",
+        "mansion_alchemist",
+        "metro_battler",
+        "current_navigator",
+        "lake_ecologist",
+        "subway_conductor",
+        "chateau_curator",
+        "tunnel_explorer",
+        "lighthouse_keeper",
+        "dojo_snow_master",
+        "bridge_controller",
+        "subway_strategist",
+        "runway_tailor",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gliscor",
+      "ability_candidate": "poison_heal",
+      "held_item": "rocky_helmet",
+      "occurrences": 3,
+      "archetypes": [
+        "tower_storykeeper",
+        "mansion_alchemist",
+        "lake_ecologist"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gengar",
+      "ability_candidate": "cursed_body",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 8,
+      "archetypes": [
+        "tower_storykeeper",
+        "mansion_alchemist",
+        "festival_performer",
+        "jungle_pathfinder",
+        "lake_ecologist",
+        "performing_artist",
+        "rift_surveyor",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "corviknight",
+      "ability_candidate": "pressure",
+      "held_item": "life_orb",
+      "occurrences": 4,
+      "archetypes": [
+        "artisan_duelist",
+        "ruin_guardian",
+        "cavern_pathfinder",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "garganacl",
+      "ability_candidate": "purifying_salt",
+      "held_item": "leftovers",
+      "occurrences": 3,
+      "archetypes": [
+        "artisan_duelist",
+        "ruin_guardian",
+        "cavern_pathfinder"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gliscor",
+      "ability_candidate": "poison_heal",
+      "held_item": "assault_vest",
+      "occurrences": 3,
+      "archetypes": [
+        "artisan_duelist",
+        "fossil_restorer",
+        "cavern_pathfinder"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gliscor",
+      "ability_candidate": "poison_heal",
+      "held_item": "leftovers",
+      "occurrences": 14,
+      "archetypes": [
+        "artisan_duelist",
+        "urban_muralist",
+        "ruin_guardian",
+        "island_photographer",
+        "battle_scientist",
+        "plasma_defector",
+        "fossil_curator",
+        "island_kahuna_trainee",
+        "photo_guide",
+        "silph_field_technician",
+        "tunnel_explorer",
+        "hot_spring_cook",
+        "cavern_pathfinder",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_regigigas",
+      "ability_candidate": "colossus_engine",
+      "held_item": "assault_vest",
+      "occurrences": 4,
+      "archetypes": [
+        "artisan_duelist",
+        "ruin_guardian",
+        "cavern_pathfinder",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_coralisk",
+      "ability_candidate": "solid_rock",
+      "held_item": "rocky_helmet",
+      "occurrences": 10,
+      "archetypes": [
+        "artisan_duelist",
+        "sustainable_energy_technician",
+        "fossil_restorer",
+        "mountain_miner",
+        "ruin_guardian",
+        "mountain_monk",
+        "chateau_curator",
+        "ruins_excavator",
+        "cavern_pathfinder",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "dificil",
+        "experto",
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "tyranitar",
+      "ability_candidate": "sand_stream",
+      "held_item": "life_orb",
+      "occurrences": 3,
+      "archetypes": [
+        "artisan_duelist",
+        "fossil_restorer",
+        "cavern_pathfinder"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_coralisk",
+      "ability_candidate": "solid_rock",
+      "held_item": "assault_vest",
+      "occurrences": 6,
+      "archetypes": [
+        "artisan_duelist",
+        "ruin_guardian",
+        "fossil_curator",
+        "hot_spring_cook",
+        "cavern_pathfinder",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "tyranitar",
+      "ability_candidate": "sand_stream",
+      "held_item": "rocky_helmet",
+      "occurrences": 6,
+      "archetypes": [
+        "artisan_duelist",
+        "ruin_guardian",
+        "fossil_curator",
+        "hot_spring_cook",
+        "cavern_pathfinder",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "slowking_galar",
+      "ability_candidate": "regenerator",
+      "held_item": "life_orb",
+      "occurrences": 5,
+      "archetypes": [
+        "artisan_duelist",
+        "fossil_restorer",
+        "ruin_guardian",
+        "cavern_pathfinder",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "toxapex",
+      "ability_candidate": "regenerator",
+      "held_item": "leftovers",
+      "occurrences": 7,
+      "archetypes": [
+        "artisan_duelist",
+        "fossil_restorer",
+        "mansion_alchemist",
+        "mangrove_ranger",
+        "jungle_pathfinder",
+        "cavern_pathfinder",
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "experto",
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "corviknight",
+      "ability_candidate": "pressure",
+      "held_item": "assault_vest",
+      "occurrences": 4,
+      "archetypes": [
+        "artisan_duelist",
+        "fossil_restorer",
+        "fossil_curator",
+        "cavern_pathfinder"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "iron_valiant",
+      "ability_candidate": "quark_drive",
+      "held_item": "choice_scarf",
+      "occurrences": 19,
+      "archetypes": [
+        "night_route_guide",
+        "island_current_pilot",
+        "lake_myth_researcher",
+        "urban_muralist",
+        "metro_battler",
+        "current_navigator",
+        "island_photographer",
+        "temple_archivist",
+        "subway_conductor",
+        "battle_scientist",
+        "plasma_defector",
+        "island_kahuna_trainee",
+        "photo_guide",
+        "reef_diver",
+        "silph_field_technician",
+        "night_sky_astronomer",
+        "library_curator",
+        "subway_strategist",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "normal",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragonite",
+      "ability_candidate": "inner_focus",
+      "held_item": "leftovers",
+      "occurrences": 9,
+      "archetypes": [
+        "night_route_guide",
+        "island_current_pilot",
+        "megalith_archivist",
+        "cycling_scout",
+        "metro_battler",
+        "current_navigator",
+        "subway_conductor",
+        "subway_strategist"
+      ],
+      "difficulty": [
+        "normal",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_skyray",
+      "ability_candidate": "wind_rider",
+      "held_item": "choice_band",
+      "occurrences": 8,
+      "archetypes": [
+        "night_route_guide",
+        "island_current_pilot",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "cycling_scout",
+        "current_navigator",
+        "lighthouse_keeper",
+        "subway_strategist"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "landorus_therian",
+      "ability_candidate": "intimidate",
+      "held_item": "choice_band",
+      "occurrences": 7,
+      "archetypes": [
+        "night_route_guide",
+        "island_current_pilot",
+        "cycling_scout",
+        "metro_battler",
+        "current_navigator",
+        "subway_conductor",
+        "subway_strategist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rotom_wash",
+      "ability_candidate": "levitate",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 10,
+      "archetypes": [
+        "night_route_guide",
+        "island_current_pilot",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "cycling_scout",
+        "metro_battler",
+        "current_navigator",
+        "subway_conductor",
+        "lighthouse_keeper",
+        "subway_strategist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "scizor",
+      "ability_candidate": "technician",
+      "held_item": "choice_scarf",
+      "occurrences": 10,
+      "archetypes": [
+        "night_route_guide",
+        "island_current_pilot",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "cycling_scout",
+        "current_navigator",
+        "lighthouse_keeper",
+        "bridge_controller",
+        "subway_strategist",
+        "runway_tailor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragapult",
+      "ability_candidate": "clear_body",
+      "held_item": "choice_scarf",
+      "occurrences": 10,
+      "archetypes": [
+        "night_route_guide",
+        "island_current_pilot",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "cycling_scout",
+        "metro_battler",
+        "current_navigator",
+        "subway_conductor",
+        "lighthouse_keeper",
+        "subway_strategist"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "iron_valiant",
+      "ability_candidate": "quark_drive",
+      "held_item": "choice_band",
+      "occurrences": 11,
+      "archetypes": [
+        "night_route_guide",
+        "island_current_pilot",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "cycling_scout",
+        "current_navigator",
+        "route_cyclist",
+        "lighthouse_keeper",
+        "bridge_controller",
+        "subway_strategist",
+        "runway_tailor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "zapdos",
+      "ability_candidate": "pressure",
+      "held_item": "damp_rock",
+      "occurrences": 4,
+      "archetypes": [
+        "deep_sea_surveyor",
+        "reef_wayfinder",
+        "deep_current_diver",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "seismitoad",
+      "ability_candidate": "swift_swim",
+      "held_item": "choice_band",
+      "occurrences": 3,
+      "archetypes": [
+        "deep_sea_surveyor",
+        "reef_wayfinder",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_tideclaw",
+      "ability_candidate": "tough_claws",
+      "held_item": "life_orb",
+      "occurrences": 3,
+      "archetypes": [
+        "deep_sea_surveyor",
+        "dojo_mentor",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "normal",
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_tideclaw",
+      "ability_candidate": "tough_claws",
+      "held_item": "choice_band",
+      "occurrences": 4,
+      "archetypes": [
+        "deep_sea_surveyor",
+        "reef_wayfinder",
+        "deep_current_diver",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_shellbyte",
+      "ability_candidate": "tough_claws",
+      "held_item": "life_orb",
+      "occurrences": 4,
+      "archetypes": [
+        "deep_sea_surveyor",
+        "reef_wayfinder",
+        "deep_current_diver",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "barraskewda",
+      "ability_candidate": "swift_swim",
+      "held_item": "damp_rock",
+      "occurrences": 3,
+      "archetypes": [
+        "deep_sea_surveyor",
+        "coastal_fisher",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pelipper",
+      "ability_candidate": "drizzle",
+      "held_item": "life_orb",
+      "occurrences": 6,
+      "archetypes": [
+        "deep_sea_surveyor",
+        "reef_wayfinder",
+        "mangrove_ranger",
+        "deep_current_diver",
+        "forest_ecologist",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "experto",
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "kingdra",
+      "ability_candidate": "swift_swim",
+      "held_item": "damp_rock",
+      "occurrences": 6,
+      "archetypes": [
+        "deep_sea_surveyor",
+        "reef_wayfinder",
+        "mangrove_ranger",
+        "deep_current_diver",
+        "forest_ecologist",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "experto",
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ferrothorn",
+      "ability_candidate": "iron_barbs",
+      "held_item": "choice_band",
+      "occurrences": 4,
+      "archetypes": [
+        "deep_sea_surveyor",
+        "reef_wayfinder",
+        "coastal_fisher",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "zapdos",
+      "ability_candidate": "pressure",
+      "held_item": "life_orb",
+      "occurrences": 4,
+      "archetypes": [
+        "deep_sea_surveyor",
+        "coastal_fisher",
+        "power_grid_analyst",
+        "surf_instructor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "great_tusk",
+      "ability_candidate": "protosynthesis",
+      "held_item": "rocky_helmet",
+      "occurrences": 4,
+      "archetypes": [
+        "volcanic_geologist",
+        "cave_cartographer",
+        "underground_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "kingambit",
+      "ability_candidate": "supreme_overlord",
+      "held_item": "focus_sash",
+      "occurrences": 2,
+      "archetypes": [
+        "volcanic_geologist",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gengar",
+      "ability_candidate": "cursed_body",
+      "held_item": "focus_sash",
+      "occurrences": 4,
+      "archetypes": [
+        "volcanic_geologist",
+        "cave_cartographer",
+        "underground_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_tyranitar",
+      "ability_candidate": "sand_stream",
+      "held_item": "leftovers",
+      "occurrences": 4,
+      "archetypes": [
+        "volcanic_geologist",
+        "cave_cartographer",
+        "underground_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_coralisk",
+      "ability_candidate": "solid_rock",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 8,
+      "archetypes": [
+        "volcanic_geologist",
+        "sustainable_energy_technician",
+        "mountain_miner",
+        "chateau_curator",
+        "ruins_excavator",
+        "volcanic_cartographer",
+        "dojo_snow_master",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "glimmora",
+      "ability_candidate": "toxic_debris",
+      "held_item": "rocky_helmet",
+      "occurrences": 4,
+      "archetypes": [
+        "volcanic_geologist",
+        "mountain_miner",
+        "jungle_pathfinder",
+        "ruins_excavator"
+      ],
+      "difficulty": [
+        "dificil",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_coralisk",
+      "ability_candidate": "solid_rock",
+      "held_item": "leftovers",
+      "occurrences": 4,
+      "archetypes": [
+        "volcanic_geologist",
+        "cave_cartographer",
+        "underground_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "skarmory",
+      "ability_candidate": "sturdy",
+      "held_item": "rocky_helmet",
+      "occurrences": 6,
+      "archetypes": [
+        "volcanic_geologist",
+        "cave_cartographer",
+        "mountain_miner",
+        "underground_excavator",
+        "ruins_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "garchomp",
+      "ability_candidate": "rough_skin",
+      "held_item": "focus_sash",
+      "occurrences": 3,
+      "archetypes": [
+        "volcanic_geologist",
+        "mountain_miner",
+        "ruins_excavator"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "great_tusk",
+      "ability_candidate": "protosynthesis",
+      "held_item": "leftovers",
+      "occurrences": 8,
+      "archetypes": [
+        "volcanic_geologist",
+        "urban_muralist",
+        "ultra_rift_observer",
+        "mountain_miner",
+        "battle_scientist",
+        "plasma_defector",
+        "island_kahuna_trainee",
+        "ruins_excavator"
+      ],
+      "difficulty": [
+        "experto",
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "torkoal",
+      "ability_candidate": "drought",
+      "held_item": "heat_rock",
+      "occurrences": 3,
+      "archetypes": [
+        "sky_weather_reader",
+        "magma_researcher",
+        "volcanic_islander"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "venusaur",
+      "ability_candidate": "chlorophyll",
+      "held_item": "life_orb",
+      "occurrences": 4,
+      "archetypes": [
+        "sky_weather_reader",
+        "magma_researcher",
+        "volcanic_islander",
+        "berry_grower"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "charizard",
+      "ability_candidate": "blaze",
+      "held_item": "life_orb",
+      "occurrences": 4,
+      "archetypes": [
+        "sky_weather_reader",
+        "magma_researcher",
+        "volcanic_islander",
+        "ash_tamer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "walking_wake",
+      "ability_candidate": "protosynthesis",
+      "held_item": "choice_specs",
+      "occurrences": 4,
+      "archetypes": [
+        "sky_weather_reader",
+        "magma_researcher",
+        "volcanic_islander",
+        "berry_grower"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "lilligant_hisui",
+      "ability_candidate": "chlorophyll",
+      "held_item": "choice_specs",
+      "occurrences": 5,
+      "archetypes": [
+        "sky_weather_reader",
+        "magma_researcher",
+        "volcanic_islander",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "great_tusk",
+      "ability_candidate": "protosynthesis",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 21,
+      "archetypes": [
+        "sky_weather_reader",
+        "ruin_cipherkeeper",
+        "glacier_expedition_lead",
+        "cave_cartographer",
+        "urban_muralist",
+        "ranch_breeder",
+        "magma_researcher",
+        "volcanic_islander",
+        "island_photographer",
+        "snowfield_patroller",
+        "underground_excavator",
+        "battle_scientist",
+        "bridge_mechanic",
+        "plasma_defector",
+        "island_kahuna_trainee",
+        "photo_guide",
+        "silph_field_technician",
+        "ruins_excavator",
+        "berry_grower",
+        "ash_tamer",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "experto",
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "landorus_therian",
+      "ability_candidate": "intimidate",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 6,
+      "archetypes": [
+        "island_current_pilot",
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "lighthouse_keeper",
+        "bridge_controller",
+        "runway_tailor"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragapult",
+      "ability_candidate": "clear_body",
+      "held_item": "leftovers",
+      "occurrences": 17,
+      "archetypes": [
+        "island_current_pilot",
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "rail_network_dispatcher",
+        "sustainable_energy_technician",
+        "runway_strategist",
+        "ultra_rift_observer",
+        "island_photographer",
+        "mountain_monk",
+        "painter_duelist",
+        "chateau_curator",
+        "route_cyclist",
+        "lighthouse_keeper",
+        "bridge_controller",
+        "runway_tailor",
+        "holo_lab_engineer",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "cresselia",
+      "ability_candidate": "astral_dream",
+      "held_item": "light_clay",
+      "occurrences": 3,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "tidal_rescuer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "incineroar",
+      "ability_candidate": "intimidate",
+      "held_item": "sitrus_berry",
+      "occurrences": 5,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "contest_choreographer",
+        "tidal_rescuer",
+        "street_musician"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rillaboom",
+      "ability_candidate": "grassy_surge",
+      "held_item": "safety_goggles",
+      "occurrences": 5,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "contest_choreographer",
+        "tidal_rescuer",
+        "street_musician"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "indeedee_f",
+      "ability_candidate": "psychic_surge",
+      "held_item": "rocky_helmet",
+      "occurrences": 5,
+      "archetypes": [
+        "reef_conservator",
+        "contest_choreographer",
+        "tidal_rescuer",
+        "festival_dancer",
+        "sanctuary_warden"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "amoonguss",
+      "ability_candidate": "regenerator",
+      "held_item": "light_clay",
+      "occurrences": 3,
+      "archetypes": [
+        "reef_conservator",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rillaboom",
+      "ability_candidate": "grassy_surge",
+      "held_item": "sitrus_berry",
+      "occurrences": 5,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "tidal_rescuer",
+        "sanctuary_warden",
+        "street_musician"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "indeedee_f",
+      "ability_candidate": "psychic_surge",
+      "held_item": "safety_goggles",
+      "occurrences": 5,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "contest_choreographer",
+        "tidal_rescuer",
+        "street_musician"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "amoonguss",
+      "ability_candidate": "regenerator",
+      "held_item": "rocky_helmet",
+      "occurrences": 5,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "contest_choreographer",
+        "tidal_rescuer",
+        "street_musician"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "arcanine_hisui",
+      "ability_candidate": "intimidate",
+      "held_item": "light_clay",
+      "occurrences": 4,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "tidal_rescuer",
+        "sanctuary_warden"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "grimmsnarl",
+      "ability_candidate": "prankster",
+      "held_item": "sitrus_berry",
+      "occurrences": 6,
+      "archetypes": [
+        "reef_conservator",
+        "contest_choreographer",
+        "tidal_rescuer",
+        "festival_dancer",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_xerneas",
+      "ability_candidate": "life_sanctuary",
+      "held_item": "safety_goggles",
+      "occurrences": 4,
+      "archetypes": [
+        "reef_conservator",
+        "honey_gatherer",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "amoonguss",
+      "ability_candidate": "regenerator",
+      "held_item": "safety_goggles",
+      "occurrences": 8,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "tidal_rescuer",
+        "festival_dancer",
+        "honey_gatherer",
+        "sanctuary_warden",
+        "street_musician",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "arcanine_hisui",
+      "ability_candidate": "intimidate",
+      "held_item": "rocky_helmet",
+      "occurrences": 5,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "contest_choreographer",
+        "tidal_rescuer",
+        "street_musician"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "grimmsnarl",
+      "ability_candidate": "prankster",
+      "held_item": "light_clay",
+      "occurrences": 6,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "festival_performer",
+        "tidal_rescuer",
+        "performing_artist",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "experto",
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_xerneas",
+      "ability_candidate": "life_sanctuary",
+      "held_item": "sitrus_berry",
+      "occurrences": 4,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "tidal_rescuer",
+        "sanctuary_warden"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "cresselia",
+      "ability_candidate": "astral_dream",
+      "held_item": "safety_goggles",
+      "occurrences": 6,
+      "archetypes": [
+        "reef_conservator",
+        "herbalist_medic",
+        "tidal_rescuer",
+        "festival_dancer",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "experto",
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "incineroar",
+      "ability_candidate": "intimidate",
+      "held_item": "rocky_helmet",
+      "occurrences": 6,
+      "archetypes": [
+        "reef_conservator",
+        "contest_choreographer",
+        "festival_dancer",
+        "honey_gatherer",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gliscor",
+      "ability_candidate": "poison_heal",
+      "held_item": "life_orb",
+      "occurrences": 14,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "ultra_rift_observer",
+        "fossil_restorer",
+        "ruin_guardian",
+        "battle_scientist",
+        "plasma_defector",
+        "painter_duelist",
+        "fossil_curator",
+        "island_kahuna_trainee",
+        "tunnel_explorer",
+        "hot_spring_cook",
+        "battle_chef",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "normal",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "clefable",
+      "ability_candidate": "magic_guard",
+      "held_item": "choice_scarf",
+      "occurrences": 6,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "ultra_rift_observer",
+        "island_photographer",
+        "painter_duelist",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_dracosmico",
+      "ability_candidate": "levitate",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 6,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "ultra_rift_observer",
+        "island_photographer",
+        "painter_duelist",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_legendary_horizon_wyrm",
+      "ability_candidate": "pressure",
+      "held_item": "leftovers",
+      "occurrences": 5,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "island_photographer",
+        "photo_guide",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragapult",
+      "ability_candidate": "clear_body",
+      "held_item": "life_orb",
+      "occurrences": 8,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "lake_myth_researcher",
+        "urban_muralist",
+        "island_photographer",
+        "photo_guide",
+        "silph_field_technician",
+        "night_sky_astronomer",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_dracosmico",
+      "ability_candidate": "levitate",
+      "held_item": "choice_scarf",
+      "occurrences": 9,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "urban_muralist",
+        "ultra_rift_observer",
+        "battle_scientist",
+        "plasma_defector",
+        "painter_duelist",
+        "island_kahuna_trainee",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_legendary_horizon_wyrm",
+      "ability_candidate": "pressure",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 9,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "ultra_rift_observer",
+        "island_photographer",
+        "battle_scientist",
+        "plasma_defector",
+        "painter_duelist",
+        "island_kahuna_trainee",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "iron_valiant",
+      "ability_candidate": "quark_drive",
+      "held_item": "life_orb",
+      "occurrences": 7,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "ultra_rift_observer",
+        "island_photographer",
+        "painter_duelist",
+        "photo_guide",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gholdengo",
+      "ability_candidate": "good_as_gold",
+      "held_item": "choice_scarf",
+      "occurrences": 9,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "urban_muralist",
+        "island_photographer",
+        "temple_archivist",
+        "photo_guide",
+        "silph_field_technician",
+        "library_curator",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "dificil",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragapult",
+      "ability_candidate": "clear_body",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 16,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "lake_myth_researcher",
+        "investigative_reporter",
+        "urban_muralist",
+        "ultra_rift_observer",
+        "temple_archivist",
+        "battle_scientist",
+        "plasma_defector",
+        "painter_duelist",
+        "island_kahuna_trainee",
+        "reef_diver",
+        "silph_field_technician",
+        "night_sky_astronomer",
+        "library_curator",
+        "holo_lab_engineer",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "iron_valiant",
+      "ability_candidate": "quark_drive",
+      "held_item": "leftovers",
+      "occurrences": 10,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "urban_muralist",
+        "ultra_rift_observer",
+        "island_photographer",
+        "battle_scientist",
+        "plasma_defector",
+        "painter_duelist",
+        "island_kahuna_trainee",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gholdengo",
+      "ability_candidate": "good_as_gold",
+      "held_item": "life_orb",
+      "occurrences": 9,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "ultra_rift_observer",
+        "island_photographer",
+        "battle_scientist",
+        "plasma_defector",
+        "painter_duelist",
+        "island_kahuna_trainee",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "great_tusk",
+      "ability_candidate": "protosynthesis",
+      "held_item": "choice_scarf",
+      "occurrences": 7,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "ultra_rift_observer",
+        "island_photographer",
+        "painter_duelist",
+        "photo_guide",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gliscor",
+      "ability_candidate": "poison_heal",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 11,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "urban_muralist",
+        "ultra_rift_observer",
+        "mansion_alchemist",
+        "jungle_pathfinder",
+        "island_photographer",
+        "painter_duelist",
+        "photo_guide",
+        "silph_field_technician",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "experto",
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "clefable",
+      "ability_candidate": "magic_guard",
+      "held_item": "leftovers",
+      "occurrences": 10,
+      "archetypes": [
+        "ruin_cipherkeeper",
+        "investigative_reporter",
+        "urban_muralist",
+        "island_photographer",
+        "battle_scientist",
+        "plasma_defector",
+        "island_kahuna_trainee",
+        "photo_guide",
+        "silph_field_technician",
+        "holo_lab_engineer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gholdengo",
+      "ability_candidate": "good_as_gold",
+      "held_item": "light_clay",
+      "occurrences": 2,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "great_tusk",
+      "ability_candidate": "protosynthesis",
+      "held_item": "life_orb",
+      "occurrences": 4,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "ash_tamer",
+        "climate_station_operator",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_frostfern",
+      "ability_candidate": "overgrow",
+      "held_item": "choice_band",
+      "occurrences": 2,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_frostfern",
+      "ability_candidate": "overgrow",
+      "held_item": "life_orb",
+      "occurrences": 2,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_wispine",
+      "ability_candidate": "levitate",
+      "held_item": "choice_band",
+      "occurrences": 2,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ninetales_alola",
+      "ability_candidate": "snow_warning",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 2,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "baxcalibur",
+      "ability_candidate": "thermal_exchange",
+      "held_item": "light_clay",
+      "occurrences": 3,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "snowfield_patroller",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "arctozolt",
+      "ability_candidate": "slush_rush",
+      "held_item": "life_orb",
+      "occurrences": 2,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "snowfield_patroller"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ninetales_alola",
+      "ability_candidate": "snow_warning",
+      "held_item": "choice_band",
+      "occurrences": 3,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "snowfield_patroller",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "baxcalibur",
+      "ability_candidate": "thermal_exchange",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 2,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "arctozolt",
+      "ability_candidate": "slush_rush",
+      "held_item": "light_clay",
+      "occurrences": 2,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "cetitan",
+      "ability_candidate": "slush_rush",
+      "held_item": "life_orb",
+      "occurrences": 3,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "snowfield_patroller",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gholdengo",
+      "ability_candidate": "good_as_gold",
+      "held_item": "choice_band",
+      "occurrences": 3,
+      "archetypes": [
+        "glacier_expedition_lead",
+        "snowfield_patroller",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "hydreigon",
+      "ability_candidate": "levitate",
+      "held_item": "choice_scarf",
+      "occurrences": 3,
+      "archetypes": [
+        "lake_myth_researcher",
+        "night_sky_astronomer",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "volcarona",
+      "ability_candidate": "flame_body",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 5,
+      "archetypes": [
+        "lake_myth_researcher",
+        "temple_archivist",
+        "reef_diver",
+        "night_sky_astronomer",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gholdengo",
+      "ability_candidate": "good_as_gold",
+      "held_item": "choice_specs",
+      "occurrences": 6,
+      "archetypes": [
+        "lake_myth_researcher",
+        "temple_archivist",
+        "reef_diver",
+        "night_sky_astronomer",
+        "library_curator",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "volcarona",
+      "ability_candidate": "flame_body",
+      "held_item": "choice_scarf",
+      "occurrences": 3,
+      "archetypes": [
+        "lake_myth_researcher",
+        "night_sky_astronomer",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gholdengo",
+      "ability_candidate": "good_as_gold",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 9,
+      "archetypes": [
+        "lake_myth_researcher",
+        "urban_muralist",
+        "snowfield_patroller",
+        "battle_scientist",
+        "plasma_defector",
+        "island_kahuna_trainee",
+        "silph_field_technician",
+        "night_sky_astronomer",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "dificil",
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "primarina",
+      "ability_candidate": "torrent",
+      "held_item": "choice_specs",
+      "occurrences": 6,
+      "archetypes": [
+        "lake_myth_researcher",
+        "mangrove_ranger",
+        "temple_archivist",
+        "reef_diver",
+        "night_sky_astronomer",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_lunala",
+      "ability_candidate": "lunar_eclipse",
+      "held_item": "life_orb",
+      "occurrences": 6,
+      "archetypes": [
+        "lake_myth_researcher",
+        "temple_archivist",
+        "reef_diver",
+        "night_sky_astronomer",
+        "library_curator",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_solgaleo",
+      "ability_candidate": "solar_lance",
+      "held_item": "choice_scarf",
+      "occurrences": 6,
+      "archetypes": [
+        "lake_myth_researcher",
+        "temple_archivist",
+        "reef_diver",
+        "night_sky_astronomer",
+        "library_curator",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "primarina",
+      "ability_candidate": "torrent",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 4,
+      "archetypes": [
+        "lake_myth_researcher",
+        "night_sky_astronomer",
+        "library_curator",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_lunala",
+      "ability_candidate": "lunar_eclipse",
+      "held_item": "choice_specs",
+      "occurrences": 3,
+      "archetypes": [
+        "lake_myth_researcher",
+        "night_sky_astronomer",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_solgaleo",
+      "ability_candidate": "solar_lance",
+      "held_item": "life_orb",
+      "occurrences": 5,
+      "archetypes": [
+        "lake_myth_researcher",
+        "temple_archivist",
+        "reef_diver",
+        "night_sky_astronomer",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "hydreigon",
+      "ability_candidate": "levitate",
+      "held_item": "choice_specs",
+      "occurrences": 6,
+      "archetypes": [
+        "lake_myth_researcher",
+        "temple_archivist",
+        "reef_diver",
+        "night_sky_astronomer",
+        "library_curator",
+        "observatory_astronomer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "glimmora",
+      "ability_candidate": "toxic_debris",
+      "held_item": "focus_sash",
+      "occurrences": 3,
+      "archetypes": [
+        "cave_cartographer",
+        "ruins_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "skarmory",
+      "ability_candidate": "sturdy",
+      "held_item": "leftovers",
+      "occurrences": 3,
+      "archetypes": [
+        "cave_cartographer",
+        "underground_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "garchomp",
+      "ability_candidate": "rough_skin",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 7,
+      "archetypes": [
+        "cave_cartographer",
+        "sustainable_energy_technician",
+        "mountain_monk",
+        "underground_excavator",
+        "chateau_curator",
+        "volcanic_cartographer",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "normal",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "garchomp",
+      "ability_candidate": "rough_skin",
+      "held_item": "leftovers",
+      "occurrences": 7,
+      "archetypes": [
+        "cave_cartographer",
+        "mountain_miner",
+        "desert_tracker",
+        "mountain_monk",
+        "ruins_excavator",
+        "volcanic_cartographer",
+        "dojo_snow_master"
+      ],
+      "difficulty": [
+        "dificil",
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "kingambit",
+      "ability_candidate": "supreme_overlord",
+      "held_item": "rocky_helmet",
+      "occurrences": 3,
+      "archetypes": [
+        "cave_cartographer",
+        "underground_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "kingambit",
+      "ability_candidate": "supreme_overlord",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 6,
+      "archetypes": [
+        "cave_cartographer",
+        "ranch_breeder",
+        "mountain_miner",
+        "bridge_mechanic",
+        "ruins_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gengar",
+      "ability_candidate": "cursed_body",
+      "held_item": "rocky_helmet",
+      "occurrences": 8,
+      "archetypes": [
+        "cave_cartographer",
+        "mountain_miner",
+        "festival_performer",
+        "underground_excavator",
+        "performing_artist",
+        "ruins_excavator",
+        "volcanic_cartographer",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "experto",
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_tyranitar",
+      "ability_candidate": "sand_stream",
+      "held_item": "focus_sash",
+      "occurrences": 4,
+      "archetypes": [
+        "cave_cartographer",
+        "underground_excavator",
+        "ruins_excavator",
+        "volcanic_cartographer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "clefable",
+      "ability_candidate": "magic_guard",
+      "held_item": "life_orb",
+      "occurrences": 6,
+      "archetypes": [
+        "urban_muralist",
+        "ultra_rift_observer",
+        "battle_scientist",
+        "plasma_defector",
+        "island_kahuna_trainee",
+        "silph_field_technician"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_dracosmico",
+      "ability_candidate": "levitate",
+      "held_item": "life_orb",
+      "occurrences": 7,
+      "archetypes": [
+        "urban_muralist",
+        "island_photographer",
+        "battle_scientist",
+        "plasma_defector",
+        "island_kahuna_trainee",
+        "photo_guide",
+        "silph_field_technician"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_legendary_horizon_wyrm",
+      "ability_candidate": "pressure",
+      "held_item": "choice_scarf",
+      "occurrences": 7,
+      "archetypes": [
+        "urban_muralist",
+        "ultra_rift_observer",
+        "battle_scientist",
+        "plasma_defector",
+        "island_kahuna_trainee",
+        "photo_guide",
+        "silph_field_technician"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rotom_wash",
+      "ability_candidate": "levitate",
+      "held_item": "choice_scarf",
+      "occurrences": 7,
+      "archetypes": [
+        "rail_network_dispatcher",
+        "runway_strategist",
+        "route_cyclist",
+        "tunnel_explorer",
+        "lighthouse_keeper",
+        "bridge_controller",
+        "runway_tailor"
+      ],
+      "difficulty": [
+        "normal",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gardevoir",
+      "ability_candidate": "synchronize",
+      "held_item": "gardevoirite",
+      "occurrences": 2,
+      "archetypes": [
+        "megalith_archivist"
+      ],
+      "difficulty": [
+        "normal",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "mega_stone_species_match"
+    },
+    {
+      "species_key": "charizard",
+      "ability_candidate": "blaze",
+      "held_item": "charizardite_x",
+      "occurrences": 1,
+      "archetypes": [
+        "megalith_archivist"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "mega_stone_species_match"
+    },
+    {
+      "species_key": "scizor",
+      "ability_candidate": "technician",
+      "held_item": "scizorite",
+      "occurrences": 1,
+      "archetypes": [
+        "megalith_archivist"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "mega_stone_species_match"
+    },
+    {
+      "species_key": "charizard",
+      "ability_candidate": "blaze",
+      "held_item": "charizardite_y",
+      "occurrences": 1,
+      "archetypes": [
+        "megalith_archivist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "mega_stone_species_match"
+    },
+    {
+      "species_key": "metagross",
+      "ability_candidate": "clear_body",
+      "held_item": "leftovers",
+      "occurrences": 1,
+      "archetypes": [
+        "megalith_archivist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "lucario",
+      "ability_candidate": "inner_focus",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "megalith_archivist"
+      ],
+      "difficulty": [
+        "dificil",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "diancie",
+      "ability_candidate": "clear_body",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "megalith_archivist"
+      ],
+      "difficulty": [
+        "dificil",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "metagross",
+      "ability_candidate": "clear_body",
+      "held_item": "metagrossite",
+      "occurrences": 1,
+      "archetypes": [
+        "megalith_archivist"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "mega_stone_species_match"
+    },
+    {
+      "species_key": "aerodactyl",
+      "ability_candidate": "rock_head",
+      "held_item": "leftovers",
+      "occurrences": 1,
+      "archetypes": [
+        "megalith_archivist"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rotom_wash",
+      "ability_candidate": "levitate",
+      "held_item": "rocky_helmet",
+      "occurrences": 3,
+      "archetypes": [
+        "sustainable_energy_technician",
+        "mountain_monk",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "clefable",
+      "ability_candidate": "magic_guard",
+      "held_item": "sitrus_berry",
+      "occurrences": 3,
+      "archetypes": [
+        "sustainable_energy_technician",
+        "chateau_curator",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "heatran",
+      "ability_candidate": "flash_fire",
+      "held_item": "leftovers",
+      "occurrences": 3,
+      "archetypes": [
+        "sustainable_energy_technician",
+        "chateau_curator",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "clefable",
+      "ability_candidate": "magic_guard",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 4,
+      "archetypes": [
+        "sustainable_energy_technician",
+        "mountain_monk",
+        "dojo_snow_master",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "heatran",
+      "ability_candidate": "flash_fire",
+      "held_item": "sitrus_berry",
+      "occurrences": 4,
+      "archetypes": [
+        "sustainable_energy_technician",
+        "mountain_monk",
+        "chateau_curator",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_coralwood",
+      "ability_candidate": "overgrow",
+      "held_item": "rocky_helmet",
+      "occurrences": 3,
+      "archetypes": [
+        "sustainable_energy_technician",
+        "chateau_curator",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragapult",
+      "ability_candidate": "clear_body",
+      "held_item": "sitrus_berry",
+      "occurrences": 4,
+      "archetypes": [
+        "sustainable_energy_technician",
+        "mountain_monk",
+        "dojo_snow_master",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_coralwood",
+      "ability_candidate": "overgrow",
+      "held_item": "leftovers",
+      "occurrences": 5,
+      "archetypes": [
+        "sustainable_energy_technician",
+        "mountain_monk",
+        "chateau_curator",
+        "dojo_snow_master",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rotom_wash",
+      "ability_candidate": "levitate",
+      "held_item": "sitrus_berry",
+      "occurrences": 4,
+      "archetypes": [
+        "sustainable_energy_technician",
+        "chateau_curator",
+        "dojo_snow_master",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "lycanroc_dusk",
+      "ability_candidate": "tough_claws",
+      "held_item": "mimikium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_zekrom",
+      "ability_candidate": "teravolt",
+      "held_item": "electrium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_lunala",
+      "ability_candidate": "lunar_eclipse",
+      "held_item": "kommonium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "decidueye",
+      "ability_candidate": "long_reach",
+      "held_item": "decidium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_lunala",
+      "ability_candidate": "lunar_eclipse",
+      "held_item": "lunalium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "decidueye",
+      "ability_candidate": "long_reach",
+      "held_item": "kommonium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "mimikyu",
+      "ability_candidate": "disguise",
+      "held_item": "decidium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "tapu_koko",
+      "ability_candidate": "electric_surge",
+      "held_item": "mimikium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "kommo_o",
+      "ability_candidate": "bulletproof",
+      "held_item": "electrium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "mimikyu",
+      "ability_candidate": "disguise",
+      "held_item": "mimikium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "tapu_koko",
+      "ability_candidate": "electric_surge",
+      "held_item": "decidium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "kommo_o",
+      "ability_candidate": "bulletproof",
+      "held_item": "mimikium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "incineroar",
+      "ability_candidate": "intimidate",
+      "held_item": "electrium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "lycanroc_dusk",
+      "ability_candidate": "tough_claws",
+      "held_item": "kommonium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_zekrom",
+      "ability_candidate": "teravolt",
+      "held_item": "decidium_z",
+      "occurrences": 1,
+      "archetypes": [
+        "island_trial_captain"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "kingdra",
+      "ability_candidate": "swift_swim",
+      "held_item": "life_orb",
+      "occurrences": 4,
+      "archetypes": [
+        "reef_wayfinder",
+        "mangrove_ranger",
+        "deep_current_diver",
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "normal",
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ferrothorn",
+      "ability_candidate": "iron_barbs",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "reef_wayfinder",
+        "deep_current_diver"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "zapdos",
+      "ability_candidate": "pressure",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "reef_wayfinder",
+        "deep_current_diver"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_shellbyte",
+      "ability_candidate": "tough_claws",
+      "held_item": "choice_band",
+      "occurrences": 2,
+      "archetypes": [
+        "reef_wayfinder",
+        "deep_current_diver"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_shellbyte",
+      "ability_candidate": "tough_claws",
+      "held_item": "leftovers",
+      "occurrences": 1,
+      "archetypes": [
+        "coastal_fisher"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pelipper",
+      "ability_candidate": "drizzle",
+      "held_item": "damp_rock",
+      "occurrences": 1,
+      "archetypes": [
+        "coastal_fisher"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "kingdra",
+      "ability_candidate": "swift_swim",
+      "held_item": "choice_band",
+      "occurrences": 1,
+      "archetypes": [
+        "coastal_fisher"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ferrothorn",
+      "ability_candidate": "iron_barbs",
+      "held_item": "life_orb",
+      "occurrences": 2,
+      "archetypes": [
+        "coastal_fisher",
+        "deep_current_diver"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "seismitoad",
+      "ability_candidate": "swift_swim",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "coastal_fisher",
+        "deep_current_diver"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_regigigas",
+      "ability_candidate": "colossus_engine",
+      "held_item": "rocky_helmet",
+      "occurrences": 2,
+      "archetypes": [
+        "fossil_restorer",
+        "cavern_pathfinder"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_coralisk",
+      "ability_candidate": "solid_rock",
+      "held_item": "life_orb",
+      "occurrences": 3,
+      "archetypes": [
+        "fossil_restorer",
+        "fossil_curator",
+        "cavern_pathfinder"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "slowking_galar",
+      "ability_candidate": "regenerator",
+      "held_item": "leftovers",
+      "occurrences": 3,
+      "archetypes": [
+        "fossil_restorer",
+        "fossil_curator",
+        "cavern_pathfinder"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "toxapex",
+      "ability_candidate": "regenerator",
+      "held_item": "assault_vest",
+      "occurrences": 5,
+      "archetypes": [
+        "fossil_restorer",
+        "ruin_guardian",
+        "fossil_curator",
+        "hot_spring_cook",
+        "cavern_pathfinder"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "garganacl",
+      "ability_candidate": "purifying_salt",
+      "held_item": "rocky_helmet",
+      "occurrences": 5,
+      "archetypes": [
+        "fossil_restorer",
+        "ruin_guardian",
+        "fossil_curator",
+        "hot_spring_cook",
+        "cavern_pathfinder"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "glimmora",
+      "ability_candidate": "toxic_debris",
+      "held_item": "black_sludge",
+      "occurrences": 2,
+      "archetypes": [
+        "mansion_alchemist",
+        "lake_ecologist"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "pending_species_type_audit"
+    },
+    {
+      "species_key": "corviknight",
+      "ability_candidate": "pressure",
+      "held_item": "rocky_helmet",
+      "occurrences": 9,
+      "archetypes": [
+        "mansion_alchemist",
+        "jungle_pathfinder",
+        "ruin_guardian",
+        "mountain_monk",
+        "lake_ecologist",
+        "fossil_curator",
+        "hot_spring_cook",
+        "dojo_snow_master",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_moonhare",
+      "ability_candidate": "prankster",
+      "held_item": "leftovers",
+      "occurrences": 4,
+      "archetypes": [
+        "mansion_alchemist",
+        "jungle_pathfinder",
+        "lake_ecologist"
+      ],
+      "difficulty": [
+        "experto",
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_wispine",
+      "ability_candidate": "levitate",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "mansion_alchemist",
+        "jungle_pathfinder"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "torkoal",
+      "ability_candidate": "drought",
+      "held_item": "sitrus_berry",
+      "occurrences": 1,
+      "archetypes": [
+        "bell_tower_keeper"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ursaluna",
+      "ability_candidate": "guts",
+      "held_item": "leftovers",
+      "occurrences": 1,
+      "archetypes": [
+        "bell_tower_keeper"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "farigiraf",
+      "ability_candidate": "armor_tail",
+      "held_item": "mental_herb",
+      "occurrences": 1,
+      "archetypes": [
+        "bell_tower_keeper"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "amoonguss",
+      "ability_candidate": "regenerator",
+      "held_item": "life_orb",
+      "occurrences": 2,
+      "archetypes": [
+        "bell_tower_keeper",
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "farigiraf",
+      "ability_candidate": "armor_tail",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "bell_tower_keeper",
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "amoonguss",
+      "ability_candidate": "regenerator",
+      "held_item": "mental_herb",
+      "occurrences": 2,
+      "archetypes": [
+        "bell_tower_keeper",
+        "festival_dancer"
+      ],
+      "difficulty": [
+        "dificil",
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_uxie",
+      "ability_candidate": "levitate",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "bell_tower_keeper"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_regigigas",
+      "ability_candidate": "colossus_engine",
+      "held_item": "sitrus_berry",
+      "occurrences": 2,
+      "archetypes": [
+        "bell_tower_keeper",
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "indeedee_f",
+      "ability_candidate": "psychic_surge",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "bell_tower_keeper",
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_uxie",
+      "ability_candidate": "levitate",
+      "held_item": "mental_herb",
+      "occurrences": 2,
+      "archetypes": [
+        "bell_tower_keeper",
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_regigigas",
+      "ability_candidate": "colossus_engine",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "bell_tower_keeper"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "indeedee_f",
+      "ability_candidate": "psychic_surge",
+      "held_item": "sitrus_berry",
+      "occurrences": 6,
+      "archetypes": [
+        "bell_tower_keeper",
+        "tidal_rescuer",
+        "festival_dancer",
+        "honey_gatherer",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "hatterene",
+      "ability_candidate": "magic_bounce",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "bell_tower_keeper",
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "torkoal",
+      "ability_candidate": "drought",
+      "held_item": "mental_herb",
+      "occurrences": 2,
+      "archetypes": [
+        "bell_tower_keeper",
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ursaluna",
+      "ability_candidate": "guts",
+      "held_item": "life_orb",
+      "occurrences": 2,
+      "archetypes": [
+        "bell_tower_keeper",
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "scizor",
+      "ability_candidate": "technician",
+      "held_item": "choice_band",
+      "occurrences": 2,
+      "archetypes": [
+        "ranch_breeder",
+        "bridge_mechanic"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "urshifu_rapid_strike",
+      "ability_candidate": "unseen_fist",
+      "held_item": "life_orb",
+      "occurrences": 2,
+      "archetypes": [
+        "ranch_breeder",
+        "bridge_mechanic"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_marshadow",
+      "ability_candidate": "technician",
+      "held_item": "life_orb",
+      "occurrences": 2,
+      "archetypes": [
+        "ranch_breeder",
+        "bridge_mechanic"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_tideclaw",
+      "ability_candidate": "tough_claws",
+      "held_item": "lum_berry",
+      "occurrences": 2,
+      "archetypes": [
+        "ranch_breeder",
+        "bridge_mechanic"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "great_tusk",
+      "ability_candidate": "protosynthesis",
+      "held_item": "lum_berry",
+      "occurrences": 3,
+      "archetypes": [
+        "ranch_breeder",
+        "bridge_mechanic",
+        "dojo_mentor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragonite",
+      "ability_candidate": "multiscale",
+      "held_item": "choice_band",
+      "occurrences": 2,
+      "archetypes": [
+        "ranch_breeder",
+        "bridge_mechanic"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "baxcalibur",
+      "ability_candidate": "thermal_exchange",
+      "held_item": "life_orb",
+      "occurrences": 3,
+      "archetypes": [
+        "ranch_breeder",
+        "snowfield_patroller",
+        "bridge_mechanic"
+      ],
+      "difficulty": [
+        "experto",
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_tyranitar",
+      "ability_candidate": "sand_stream",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 2,
+      "archetypes": [
+        "mountain_miner",
+        "ruins_excavator"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "skarmory",
+      "ability_candidate": "sturdy",
+      "held_item": "focus_sash",
+      "occurrences": 2,
+      "archetypes": [
+        "mountain_miner",
+        "ruins_excavator"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_psylynx",
+      "ability_candidate": "levitate",
+      "held_item": "rocky_helmet",
+      "occurrences": 4,
+      "archetypes": [
+        "festival_performer",
+        "performing_artist",
+        "rift_surveyor",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "sableye",
+      "ability_candidate": "prankster",
+      "held_item": "focus_sash",
+      "occurrences": 3,
+      "archetypes": [
+        "festival_performer",
+        "performing_artist",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "sableye",
+      "ability_candidate": "prankster",
+      "held_item": "light_clay",
+      "occurrences": 4,
+      "archetypes": [
+        "festival_performer",
+        "performing_artist",
+        "rift_surveyor",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "whimsicott",
+      "ability_candidate": "prankster",
+      "held_item": "focus_sash",
+      "occurrences": 4,
+      "archetypes": [
+        "festival_performer",
+        "performing_artist",
+        "rift_surveyor",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "klefki",
+      "ability_candidate": "prankster",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 3,
+      "archetypes": [
+        "festival_performer",
+        "performing_artist",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "klefki",
+      "ability_candidate": "prankster",
+      "held_item": "focus_sash",
+      "occurrences": 4,
+      "archetypes": [
+        "festival_performer",
+        "performing_artist",
+        "rift_surveyor",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "weavile",
+      "ability_candidate": "pressure",
+      "held_item": "rocky_helmet",
+      "occurrences": 3,
+      "archetypes": [
+        "festival_performer",
+        "performing_artist",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_moonhare",
+      "ability_candidate": "prankster",
+      "held_item": "light_clay",
+      "occurrences": 3,
+      "archetypes": [
+        "festival_performer",
+        "performing_artist",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_psylynx",
+      "ability_candidate": "levitate",
+      "held_item": "focus_sash",
+      "occurrences": 4,
+      "archetypes": [
+        "festival_performer",
+        "performing_artist",
+        "rift_surveyor",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "seismitoad",
+      "ability_candidate": "swift_swim",
+      "held_item": "choice_specs",
+      "occurrences": 2,
+      "archetypes": [
+        "mangrove_ranger",
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_tideclaw",
+      "ability_candidate": "tough_claws",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "mangrove_ranger",
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_reefola",
+      "ability_candidate": "regenerator",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "mangrove_ranger"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_reefola",
+      "ability_candidate": "regenerator",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "mangrove_ranger",
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "primarina",
+      "ability_candidate": "torrent",
+      "held_item": "damp_rock",
+      "occurrences": 2,
+      "archetypes": [
+        "mangrove_ranger",
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "barraskewda",
+      "ability_candidate": "swift_swim",
+      "held_item": "choice_specs",
+      "occurrences": 2,
+      "archetypes": [
+        "mangrove_ranger",
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gliscor",
+      "ability_candidate": "poison_heal",
+      "held_item": "choice_scarf",
+      "occurrences": 1,
+      "archetypes": [
+        "desert_tracker"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "corviknight",
+      "ability_candidate": "pressure",
+      "held_item": "smooth_rock",
+      "occurrences": 1,
+      "archetypes": [
+        "desert_tracker"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "corviknight",
+      "ability_candidate": "pressure",
+      "held_item": "choice_scarf",
+      "occurrences": 1,
+      "archetypes": [
+        "desert_tracker"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rotom_wash",
+      "ability_candidate": "levitate",
+      "held_item": "smooth_rock",
+      "occurrences": 1,
+      "archetypes": [
+        "desert_tracker"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_terrashrew",
+      "ability_candidate": "chlorophyll",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "desert_tracker"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_mossbuck",
+      "ability_candidate": "sand_force",
+      "held_item": "leftovers",
+      "occurrences": 1,
+      "archetypes": [
+        "desert_tracker"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_terrashrew",
+      "ability_candidate": "chlorophyll",
+      "held_item": "smooth_rock",
+      "occurrences": 2,
+      "archetypes": [
+        "desert_tracker",
+        "tunnel_explorer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_mossbuck",
+      "ability_candidate": "sand_force",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "desert_tracker"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "tyranitar",
+      "ability_candidate": "sand_stream",
+      "held_item": "leftovers",
+      "occurrences": 4,
+      "archetypes": [
+        "desert_tracker",
+        "ruin_guardian",
+        "fossil_curator",
+        "hot_spring_cook"
+      ],
+      "difficulty": [
+        "experto",
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "excadrill",
+      "ability_candidate": "sand_rush",
+      "held_item": "choice_scarf",
+      "occurrences": 1,
+      "archetypes": [
+        "desert_tracker"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "garchomp",
+      "ability_candidate": "rough_skin",
+      "held_item": "smooth_rock",
+      "occurrences": 2,
+      "archetypes": [
+        "desert_tracker",
+        "tunnel_explorer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_solbloom",
+      "ability_candidate": "chlorophyll",
+      "held_item": "choice_specs",
+      "occurrences": 3,
+      "archetypes": [
+        "magma_researcher",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_embermole",
+      "ability_candidate": "flame_body",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 2,
+      "archetypes": [
+        "magma_researcher",
+        "ash_tamer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "torkoal",
+      "ability_candidate": "drought",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 3,
+      "archetypes": [
+        "magma_researcher",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "venusaur",
+      "ability_candidate": "chlorophyll",
+      "held_item": "heat_rock",
+      "occurrences": 3,
+      "archetypes": [
+        "magma_researcher",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "charizard",
+      "ability_candidate": "blaze",
+      "held_item": "heat_rock",
+      "occurrences": 3,
+      "archetypes": [
+        "magma_researcher",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "walking_wake",
+      "ability_candidate": "protosynthesis",
+      "held_item": "life_orb",
+      "occurrences": 3,
+      "archetypes": [
+        "magma_researcher",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "arcanine_hisui",
+      "ability_candidate": "intimidate",
+      "held_item": "mental_herb",
+      "occurrences": 3,
+      "archetypes": [
+        "contest_choreographer",
+        "festival_dancer",
+        "street_musician"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "grimmsnarl",
+      "ability_candidate": "prankster",
+      "held_item": "mental_herb",
+      "occurrences": 2,
+      "archetypes": [
+        "contest_choreographer",
+        "street_musician"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "cresselia",
+      "ability_candidate": "astral_dream",
+      "held_item": "sitrus_berry",
+      "occurrences": 3,
+      "archetypes": [
+        "contest_choreographer",
+        "festival_dancer",
+        "street_musician"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_marshadow",
+      "ability_candidate": "technician",
+      "held_item": "safety_goggles",
+      "occurrences": 3,
+      "archetypes": [
+        "contest_choreographer",
+        "festival_dancer",
+        "street_musician"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "lilligant_hisui",
+      "ability_candidate": "chlorophyll",
+      "held_item": "heat_rock",
+      "occurrences": 3,
+      "archetypes": [
+        "volcanic_islander",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_embermole",
+      "ability_candidate": "flame_body",
+      "held_item": "choice_specs",
+      "occurrences": 3,
+      "archetypes": [
+        "volcanic_islander",
+        "ash_tamer",
+        "climate_station_operator"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "clodsire",
+      "ability_candidate": "unaware",
+      "held_item": "rocky_helmet",
+      "occurrences": 1,
+      "archetypes": [
+        "jungle_pathfinder"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gliscor",
+      "ability_candidate": "poison_heal",
+      "held_item": "black_sludge",
+      "occurrences": 1,
+      "archetypes": [
+        "jungle_pathfinder"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "pending_species_type_audit"
+    },
+    {
+      "species_key": "gengar",
+      "ability_candidate": "cursed_body",
+      "held_item": "black_sludge",
+      "occurrences": 1,
+      "archetypes": [
+        "jungle_pathfinder"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "pending_species_type_audit"
+    },
+    {
+      "species_key": "pokemon_xerneas",
+      "ability_candidate": "life_sanctuary",
+      "held_item": "rocky_helmet",
+      "occurrences": 2,
+      "archetypes": [
+        "tidal_rescuer",
+        "sanctuary_warden"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "incineroar",
+      "ability_candidate": "intimidate",
+      "held_item": "light_clay",
+      "occurrences": 4,
+      "archetypes": [
+        "tidal_rescuer",
+        "honey_gatherer",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "slowking_galar",
+      "ability_candidate": "regenerator",
+      "held_item": "assault_vest",
+      "occurrences": 4,
+      "archetypes": [
+        "ruin_guardian",
+        "fossil_curator",
+        "hot_spring_cook",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "toxapex",
+      "ability_candidate": "regenerator",
+      "held_item": "rocky_helmet",
+      "occurrences": 4,
+      "archetypes": [
+        "ruin_guardian",
+        "fossil_curator",
+        "hot_spring_cook",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "garganacl",
+      "ability_candidate": "purifying_salt",
+      "held_item": "life_orb",
+      "occurrences": 4,
+      "archetypes": [
+        "ruin_guardian",
+        "fossil_curator",
+        "hot_spring_cook",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_regigigas",
+      "ability_candidate": "colossus_engine",
+      "held_item": "leftovers",
+      "occurrences": 5,
+      "archetypes": [
+        "ruin_guardian",
+        "fossil_curator",
+        "hot_spring_cook",
+        "meteorite_observer",
+        "battle_chef"
+      ],
+      "difficulty": [
+        "experto",
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ninetales_alola",
+      "ability_candidate": "snow_warning",
+      "held_item": "light_clay",
+      "occurrences": 1,
+      "archetypes": [
+        "snowfield_patroller"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "arctozolt",
+      "ability_candidate": "slush_rush",
+      "held_item": "choice_band",
+      "occurrences": 1,
+      "archetypes": [
+        "snowfield_patroller"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "cetitan",
+      "ability_candidate": "slush_rush",
+      "held_item": "choice_band",
+      "occurrences": 1,
+      "archetypes": [
+        "snowfield_patroller"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "great_tusk",
+      "ability_candidate": "protosynthesis",
+      "held_item": "light_clay",
+      "occurrences": 2,
+      "archetypes": [
+        "snowfield_patroller",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_frostfern",
+      "ability_candidate": "overgrow",
+      "held_item": "light_clay",
+      "occurrences": 1,
+      "archetypes": [
+        "snowfield_patroller"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_wispine",
+      "ability_candidate": "levitate",
+      "held_item": "life_orb",
+      "occurrences": 2,
+      "archetypes": [
+        "snowfield_patroller",
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_coralisk",
+      "ability_candidate": "solid_rock",
+      "held_item": "sitrus_berry",
+      "occurrences": 2,
+      "archetypes": [
+        "mountain_monk",
+        "dojo_snow_master"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rotom_wash",
+      "ability_candidate": "levitate",
+      "held_item": "leftovers",
+      "occurrences": 2,
+      "archetypes": [
+        "mountain_monk",
+        "dojo_snow_master"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "clefable",
+      "ability_candidate": "magic_guard",
+      "held_item": "rocky_helmet",
+      "occurrences": 3,
+      "archetypes": [
+        "mountain_monk",
+        "chateau_curator",
+        "dojo_snow_master"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "heatran",
+      "ability_candidate": "flash_fire",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 2,
+      "archetypes": [
+        "mountain_monk",
+        "dojo_snow_master"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "primarina",
+      "ability_candidate": "torrent",
+      "held_item": "life_orb",
+      "occurrences": 3,
+      "archetypes": [
+        "temple_archivist",
+        "reef_diver",
+        "library_curator"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_lunala",
+      "ability_candidate": "lunar_eclipse",
+      "held_item": "choice_scarf",
+      "occurrences": 2,
+      "archetypes": [
+        "temple_archivist",
+        "library_curator"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragapult",
+      "ability_candidate": "clear_body",
+      "held_item": "choice_specs",
+      "occurrences": 2,
+      "archetypes": [
+        "temple_archivist",
+        "library_curator"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "volcarona",
+      "ability_candidate": "flame_body",
+      "held_item": "life_orb",
+      "occurrences": 3,
+      "archetypes": [
+        "temple_archivist",
+        "reef_diver",
+        "library_curator"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_marshadow",
+      "ability_candidate": "technician",
+      "held_item": "lum_berry",
+      "occurrences": 1,
+      "archetypes": [
+        "bridge_mechanic"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "kingambit",
+      "ability_candidate": "supreme_overlord",
+      "held_item": "choice_band",
+      "occurrences": 1,
+      "archetypes": [
+        "bridge_mechanic"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "scizor",
+      "ability_candidate": "technician",
+      "held_item": "lum_berry",
+      "occurrences": 2,
+      "archetypes": [
+        "bridge_mechanic",
+        "dojo_mentor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragapult",
+      "ability_candidate": "clear_body",
+      "held_item": "rocky_helmet",
+      "occurrences": 3,
+      "archetypes": [
+        "chateau_curator",
+        "dojo_snow_master",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "garchomp",
+      "ability_candidate": "rough_skin",
+      "held_item": "sitrus_berry",
+      "occurrences": 3,
+      "archetypes": [
+        "chateau_curator",
+        "dojo_snow_master",
+        "ancient_ruin_guardian"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pincurchin",
+      "ability_candidate": "electric_surge",
+      "held_item": "terrain_extender",
+      "occurrences": 2,
+      "archetypes": [
+        "power_plant_technician",
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "tapu_koko",
+      "ability_candidate": "electric_surge",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "power_plant_technician"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "iron_hands",
+      "ability_candidate": "quark_drive",
+      "held_item": "choice_specs",
+      "occurrences": 1,
+      "archetypes": [
+        "power_plant_technician"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "zapdos",
+      "ability_candidate": "pressure",
+      "held_item": "air_balloon",
+      "occurrences": 1,
+      "archetypes": [
+        "power_plant_technician"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "iron_hands",
+      "ability_candidate": "quark_drive",
+      "held_item": "life_orb",
+      "occurrences": 2,
+      "archetypes": [
+        "power_plant_technician",
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "zapdos",
+      "ability_candidate": "pressure",
+      "held_item": "choice_specs",
+      "occurrences": 2,
+      "archetypes": [
+        "power_plant_technician",
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "raichu_alola",
+      "ability_candidate": "surge_surfer",
+      "held_item": "air_balloon",
+      "occurrences": 1,
+      "archetypes": [
+        "power_plant_technician"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rotom_wash",
+      "ability_candidate": "levitate",
+      "held_item": "terrain_extender",
+      "occurrences": 1,
+      "archetypes": [
+        "power_plant_technician"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_skyray",
+      "ability_candidate": "wind_rider",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "power_plant_technician"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "raichu_alola",
+      "ability_candidate": "surge_surfer",
+      "held_item": "choice_specs",
+      "occurrences": 2,
+      "archetypes": [
+        "power_plant_technician",
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rotom_wash",
+      "ability_candidate": "levitate",
+      "held_item": "air_balloon",
+      "occurrences": 2,
+      "archetypes": [
+        "power_plant_technician",
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_skyray",
+      "ability_candidate": "wind_rider",
+      "held_item": "terrain_extender",
+      "occurrences": 2,
+      "archetypes": [
+        "power_plant_technician",
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_voltick",
+      "ability_candidate": "prankster",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "power_plant_technician"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pincurchin",
+      "ability_candidate": "electric_surge",
+      "held_item": "choice_specs",
+      "occurrences": 1,
+      "archetypes": [
+        "power_plant_technician"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "tapu_koko",
+      "ability_candidate": "electric_surge",
+      "held_item": "air_balloon",
+      "occurrences": 2,
+      "archetypes": [
+        "power_plant_technician",
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "arcanine_hisui",
+      "ability_candidate": "intimidate",
+      "held_item": "sitrus_berry",
+      "occurrences": 4,
+      "archetypes": [
+        "festival_dancer",
+        "honey_gatherer",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "grimmsnarl",
+      "ability_candidate": "prankster",
+      "held_item": "safety_goggles",
+      "occurrences": 4,
+      "archetypes": [
+        "festival_dancer",
+        "honey_gatherer",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_marshadow",
+      "ability_candidate": "technician",
+      "held_item": "rocky_helmet",
+      "occurrences": 1,
+      "archetypes": [
+        "festival_dancer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "incineroar",
+      "ability_candidate": "intimidate",
+      "held_item": "mental_herb",
+      "occurrences": 1,
+      "archetypes": [
+        "festival_dancer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rillaboom",
+      "ability_candidate": "grassy_surge",
+      "held_item": "mental_herb",
+      "occurrences": 1,
+      "archetypes": [
+        "festival_dancer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "klefki",
+      "ability_candidate": "prankster",
+      "held_item": "rocky_helmet",
+      "occurrences": 1,
+      "archetypes": [
+        "rift_surveyor"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "gengar",
+      "ability_candidate": "cursed_body",
+      "held_item": "light_clay",
+      "occurrences": 1,
+      "archetypes": [
+        "rift_surveyor"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "weavile",
+      "ability_candidate": "pressure",
+      "held_item": "focus_sash",
+      "occurrences": 1,
+      "archetypes": [
+        "rift_surveyor"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_moonhare",
+      "ability_candidate": "prankster",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 1,
+      "archetypes": [
+        "rift_surveyor"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "weavile",
+      "ability_candidate": "pressure",
+      "held_item": "light_clay",
+      "occurrences": 2,
+      "archetypes": [
+        "rift_surveyor",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_moonhare",
+      "ability_candidate": "prankster",
+      "held_item": "focus_sash",
+      "occurrences": 1,
+      "archetypes": [
+        "rift_surveyor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_psylynx",
+      "ability_candidate": "levitate",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 1,
+      "archetypes": [
+        "rift_surveyor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "grimmsnarl",
+      "ability_candidate": "prankster",
+      "held_item": "rocky_helmet",
+      "occurrences": 1,
+      "archetypes": [
+        "rift_surveyor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "grimmsnarl",
+      "ability_candidate": "prankster",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 2,
+      "archetypes": [
+        "rift_surveyor",
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "sableye",
+      "ability_candidate": "prankster",
+      "held_item": "rocky_helmet",
+      "occurrences": 1,
+      "archetypes": [
+        "rift_surveyor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "whimsicott",
+      "ability_candidate": "prankster",
+      "held_item": "light_clay",
+      "occurrences": 1,
+      "archetypes": [
+        "rift_surveyor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "great_tusk",
+      "ability_candidate": "protosynthesis",
+      "held_item": "choice_band",
+      "occurrences": 1,
+      "archetypes": [
+        "dojo_mentor"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "kingambit",
+      "ability_candidate": "supreme_overlord",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "dojo_mentor"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragonite",
+      "ability_candidate": "multiscale",
+      "held_item": "lum_berry",
+      "occurrences": 1,
+      "archetypes": [
+        "dojo_mentor"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "dragonite",
+      "ability_candidate": "multiscale",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "dojo_mentor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "baxcalibur",
+      "ability_candidate": "thermal_exchange",
+      "held_item": "lum_berry",
+      "occurrences": 1,
+      "archetypes": [
+        "dojo_mentor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "urshifu_rapid_strike",
+      "ability_candidate": "unseen_fist",
+      "held_item": "choice_band",
+      "occurrences": 1,
+      "archetypes": [
+        "dojo_mentor"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "urshifu_rapid_strike",
+      "ability_candidate": "unseen_fist",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 1,
+      "archetypes": [
+        "dojo_mentor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_marshadow",
+      "ability_candidate": "technician",
+      "held_item": "choice_band",
+      "occurrences": 1,
+      "archetypes": [
+        "dojo_mentor"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_terrashrew",
+      "ability_candidate": "chlorophyll",
+      "held_item": "leftovers",
+      "occurrences": 1,
+      "archetypes": [
+        "tunnel_explorer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_mossbuck",
+      "ability_candidate": "sand_force",
+      "held_item": "choice_scarf",
+      "occurrences": 1,
+      "archetypes": [
+        "tunnel_explorer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "tyranitar",
+      "ability_candidate": "sand_stream",
+      "held_item": "smooth_rock",
+      "occurrences": 1,
+      "archetypes": [
+        "tunnel_explorer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "tyranitar",
+      "ability_candidate": "sand_stream",
+      "held_item": "choice_scarf",
+      "occurrences": 1,
+      "archetypes": [
+        "tunnel_explorer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "excadrill",
+      "ability_candidate": "sand_rush",
+      "held_item": "smooth_rock",
+      "occurrences": 1,
+      "archetypes": [
+        "tunnel_explorer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "garchomp",
+      "ability_candidate": "rough_skin",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "tunnel_explorer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rotom_wash",
+      "ability_candidate": "levitate",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_skyray",
+      "ability_candidate": "wind_rider",
+      "held_item": "choice_specs",
+      "occurrences": 1,
+      "archetypes": [
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_voltick",
+      "ability_candidate": "prankster",
+      "held_item": "air_balloon",
+      "occurrences": 1,
+      "archetypes": [
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_voltick",
+      "ability_candidate": "prankster",
+      "held_item": "choice_specs",
+      "occurrences": 1,
+      "archetypes": [
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pincurchin",
+      "ability_candidate": "electric_surge",
+      "held_item": "air_balloon",
+      "occurrences": 1,
+      "archetypes": [
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "tapu_koko",
+      "ability_candidate": "electric_surge",
+      "held_item": "terrain_extender",
+      "occurrences": 1,
+      "archetypes": [
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "iron_hands",
+      "ability_candidate": "quark_drive",
+      "held_item": "terrain_extender",
+      "occurrences": 1,
+      "archetypes": [
+        "power_grid_analyst"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "cresselia",
+      "ability_candidate": "astral_dream",
+      "held_item": "rocky_helmet",
+      "occurrences": 3,
+      "archetypes": [
+        "honey_gatherer",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "rillaboom",
+      "ability_candidate": "grassy_surge",
+      "held_item": "light_clay",
+      "occurrences": 3,
+      "archetypes": [
+        "honey_gatherer",
+        "sanctuary_warden",
+        "tidepool_keeper"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "barraskewda",
+      "ability_candidate": "swift_swim",
+      "held_item": "choice_band",
+      "occurrences": 1,
+      "archetypes": [
+        "deep_current_diver"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_coralwood",
+      "ability_candidate": "overgrow",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 1,
+      "archetypes": [
+        "dojo_snow_master"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "cetitan",
+      "ability_candidate": "slush_rush",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 1,
+      "archetypes": [
+        "ski_patroller"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_solgaleo",
+      "ability_candidate": "solar_lance",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 1,
+      "archetypes": [
+        "library_curator"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "hydreigon",
+      "ability_candidate": "levitate",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "library_curator"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_uxie",
+      "ability_candidate": "levitate",
+      "held_item": "sitrus_berry",
+      "occurrences": 1,
+      "archetypes": [
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "indeedee_f",
+      "ability_candidate": "psychic_surge",
+      "held_item": "mental_herb",
+      "occurrences": 1,
+      "archetypes": [
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "hatterene",
+      "ability_candidate": "magic_bounce",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "hatterene",
+      "ability_candidate": "magic_bounce",
+      "held_item": "mental_herb",
+      "occurrences": 1,
+      "archetypes": [
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "torkoal",
+      "ability_candidate": "drought",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ursaluna",
+      "ability_candidate": "guts",
+      "held_item": "sitrus_berry",
+      "occurrences": 1,
+      "archetypes": [
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "farigiraf",
+      "ability_candidate": "armor_tail",
+      "held_item": "sitrus_berry",
+      "occurrences": 1,
+      "archetypes": [
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "amoonguss",
+      "ability_candidate": "regenerator",
+      "held_item": "leftovers",
+      "occurrences": 1,
+      "archetypes": [
+        "meteorite_observer"
+      ],
+      "difficulty": [
+        "experto"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "pokemon_marshadow",
+      "ability_candidate": "technician",
+      "held_item": "mental_herb",
+      "occurrences": 1,
+      "archetypes": [
+        "street_musician"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "barraskewda",
+      "ability_candidate": "swift_swim",
+      "held_item": "life_orb",
+      "occurrences": 1,
+      "archetypes": [
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "toxapex",
+      "ability_candidate": "regenerator",
+      "held_item": "damp_rock",
+      "occurrences": 1,
+      "archetypes": [
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "ir_convergent_tideclaw",
+      "ability_candidate": "tough_claws",
+      "held_item": "choice_specs",
+      "occurrences": 1,
+      "archetypes": [
+        "forest_ecologist"
+      ],
+      "difficulty": [
+        "dificil"
+      ],
+      "ability_status": "confirmed_project_species_registry",
+      "item_status": "general_item_effect_review"
+    },
+    {
+      "species_key": "whimsicott",
+      "ability_candidate": "prankster",
+      "held_item": "heavy_duty_boots",
+      "occurrences": 1,
+      "archetypes": [
+        "cave_luminary"
+      ],
+      "difficulty": [
+        "normal"
+      ],
+      "ability_status": "pending_upstream_species_form_audit",
+      "item_status": "general_item_effect_review"
+    }
+  ],
+  "limitations_es": [
+    "Las 95 combinaciones asociadas a especies del registro propio se han contrastado con las habilidades y tipos declarados allí; esto no valida handlers ni habilidades innatas adicionales.",
+    "Las combinaciones de especies estándar o formas upstream quedan pendientes de un volcado autoritativo de habilidades y tipos para el commit fijado.",
+    "Los objetos comunes se han dejado como revisión general: este informe no demuestra que cada efecto sea estratégicamente apropiado.",
+    "Las Megapiedras se han comprobado por identidad de especie; las formas regionales, evoluciones alternativas y requisitos narrativos requieren una revisión adicional.",
+    "No se ha modificado el motor C; los cambios son datos de equipos y auditoría."
+  ],
+  "next_steps_es": [
+    "Obtener el registro exacto de habilidades/tipos de todas las especies y formas upstream del commit fijado.",
+    "Revisar compatibilidad de cada objeto con especie, forma y fase de progresión.",
+    "Auditar sinergia entre habilidad, objeto, naturaleza, EV y movimientos por equipo."
+  ]
+}
