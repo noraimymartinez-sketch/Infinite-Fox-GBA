@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "plan_id": "infinite_regions_legendary_expeditions",
+  "display_name_es": "Atlas de Pokémon legendarios",
+  "implementation_status": "design_only",
+  "rules": {
+    "mewtwo_story_classification": "main_story_only",
+    "all_other_listed_legendaries": "optional_postgame_side_quests",
+    "postgame_unlock_objective": "main_postgame_legendary_atlas",
+    "legendary_capture_is_optional": true,
+    "unique_encounters_once": true,
+    "quests_are_not_required_for_main_ending": true
+  },
+  "main_story_mewtwo": {
+    "objective_id": "main_kanto_mewtwo_project",
+    "species": "MEWTWO",
+    "region": "kanto",
+    "story_arc": "Proyecto Mewtwo",
+    "summary_es": "Mewtwo es el único legendario de esta lista integrado directamente en la historia principal. El jugador investiga su origen y afronta el encuentro narrativo en Kanto; capturarlo puede ser opcional para no bloquear el avance."
+  },
+  "postgame_expeditions": [
+    {
+      "id": "articuno",
+      "name_es": "Articuno",
+      "region": "kanto",
+      "location_name_es": "Islas Espuma",
+      "quest_id": "side_legendary_articuno",
+      "optional": true,
+      "reward_species": "pokemon_articuno"
+    },
+    {
+      "id": "zapdos",
+      "name_es": "Zapdos",
+      "region": "kanto",
+      "location_name_es": "Central de Energía",
+      "quest_id": "side_legendary_zapdos",
+      "optional": true,
+      "reward_species": "pokemon_zapdos"
+    },
+    {
+      "id": "moltres",
+      "name_es": "Moltres",
+      "region": "kanto",
+      "location_name_es": "Camino de la Victoria",
+      "quest_id": "side_legendary_moltres",
+      "optional": true,
+      "reward_species": "pokemon_moltres"
+    },
+    {
+      "id": "mew",
+      "name_es": "Mew",
+      "region": "kanto",
+      "location_name_es": "Selva Espejismo",
+      "quest_id": "side_legendary_mew",
+      "optional": true,
+      "reward_species": "pokemon_mew"
+    },
+    {
+      "id": "lugia",
+      "name_es": "Lugia",
+      "region": "johto",
+      "location_name_es": "Islas Remolino",
+      "quest_id": "side_legendary_lugia",
+      "optional": true,
+      "reward_species": "pokemon_lugia"
+    },
+    {
+      "id": "ho_oh",
+      "name_es": "Ho-Oh",
+      "region": "johto",
+      "location_name_es": "Torre Hojalata",
+      "quest_id": "side_legendary_ho_oh",
+      "optional": true,
+      "reward_species": "pokemon_ho_oh"
+    },
+    {
+      "id": "raikou",
+      "name_es": "Raikou",
+      "region": "johto",
+      "location_name_es": "Llanuras del Trueno",
+      "quest_id": "side_legendary_raikou",
+      "optional": true,
+      "reward_species": "pokemon_raikou"
+    },
+    {
+      "id": "entei",
+      "name_es": "Entei",
+      "region": "johto",
+      "location_name_es": "Monte Ascuas",
+      "quest_id": "side_legendary_entei",
+      "optional": true,
+      "reward_species": "pokemon_entei"
+    },
+    {
+      "id": "suicune",
+      "name_es": "Suicune",
+      "region": "johto",
+      "location_name_es": "Torre Quemada y rutas lacustres",
+      "quest_id": "side_legendary_suicune",
+      "optional": true,
+      "reward_species": "pokemon_suicune"
+    },
+    {
+      "id": "celebi",
+      "name_es": "Celebi",
+      "region": "johto",
+      "location_name_es": "Bosque Encinar",
+      "quest_id": "side_legendary_celebi",
+      "optional": true,
+      "reward_species": "pokemon_celebi"
+    },
+    {
+      "id": "regirock",
+      "name_es": "Regirock",
+      "region": "hoenn",
+      "location_name_es": "Ruinas del Desierto",
+      "quest_id": "side_legendary_regirock",
+      "optional": true,
+      "reward_species": "pokemon_regirock"
+    },
+    {
+      "id": "regice",
+      "name_es": "Regice",
+      "region": "hoenn",
+      "location_name_es": "Cueva Insular",
+      "quest_id": "side_legendary_regice",
+      "optional": true,
+      "reward_species": "pokemon_regice"
+    },
+    {
+      "id": "registeel",
+      "name_es": "Registeel",
+      "region": "hoenn",
+      "location_name_es": "Tumba Antigua",
+      "quest_id": "side_legendary_registeel",
+      "optional": true,
+      "reward_species": "pokemon_registeel"
+    },
+    {
+      "id": "latias",
+      "name_es": "Latias",
+      "region": "hoenn",
+      "location_name_es": "Isla del Sur",
+      "quest_id": "side_legendary_latias",
+      "optional": true,
+      "reward_species": "pokemon_latias"
+    },
+    {
+      "id": "latios",
+      "name_es": "Latios",
+      "region": "hoenn",
+      "location_name_es": "Isla del Sur",
+      "quest_id": "side_legendary_latios",
+      "optional": true,
+      "reward_species": "pokemon_latios"
+    },
+    {
+      "id": "jirachi",
+      "name_es": "Jirachi",
+      "region": "hoenn",
+      "location_name_es": "Cascada Meteoro",
+      "quest_id": "side_legendary_jirachi",
+      "optional": true,
+      "reward_species": "pokemon_jirachi"
+    },
+    {
+      "id": "deoxys",
+      "name_es": "Deoxys",
+      "region": "hoenn",
+      "location_name_es": "Isla Origen",
+      "quest_id": "side_legendary_deoxys",
+      "optional": true,
+      "reward_species": "pokemon_deoxys"
+    },
+    {
+      "id": "groudon",
+      "name_es": "Groudon",
+      "region": "hoenn",
+      "location_name_es": "Cueva Terrena",
+      "quest_id": "side_legendary_groudon",
+      "optional": true,
+      "reward_species": "pokemon_groudon"
+    },
+    {
+      "id": "kyogre",
+      "name_es": "Kyogre",
+      "region": "hoenn",
+      "location_name_es": "Caverna Abisal",
+      "quest_id": "side_legendary_kyogre",
+      "optional": true,
+      "reward_species": "pokemon_kyogre"
+    },
+    {
+      "id": "rayquaza",
+      "name_es": "Rayquaza",
+      "region": "hoenn",
+      "location_name_es": "Pilar Celeste",
+      "quest_id": "side_legendary_rayquaza",
+      "optional": true,
+      "reward_species": "pokemon_rayquaza"
+    }
+  ],
+  "design_constraints_es": [
+    "Cada expedición tiene dos objetivos y una recompensa de Pokémon legendario más objetos de apoyo.",
+    "Las expediciones se desbloquean tras completar el atlas postgame, no antes.",
+    "Mewtwo no aparece como misión secundaria: su arco pertenece a la historia principal.",
+    "Los encuentros, santuarios, mapas, diálogos, recompensas y condiciones son diseño y requieren integración en el motor."
+  ]
+}
