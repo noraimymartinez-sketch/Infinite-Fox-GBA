@@ -257,3 +257,22 @@ Se añadió `data/project/nature-editor-policy.json` con las 25 naturalezas est�
 Se añadió `tools/nature_editor_rules.py` como prototipo independiente, junto con validadores y pruebas automatizadas. El prototipo cubre las 25 naturalezas, los modificadores de +10 % / -10 %, HP sin modificación y la preservación del valor de personalidad. La función también quedó registrada en la política de calidad de vida inspirada en Elite Redux.
 
 **Estado real:** diseño y prototipo Python; todavía no existe la opción C dentro del menú Pokémon ni un campo persistente de naturaleza en el guardado GBA. La integración debe añadir un override de naturaleza independiente del PID, conectar la consulta de naturaleza y el cálculo de estadísticas, crear los menús y probar guardado/carga en emulador. No se afirma que ya sea seleccionable en una ROM.
+
+
+## Enseñanza de movimientos desde el menú Pokémon (2026-12-27)
+
+Se añadió `data/systems/move-teaching-menu.json`: el menú Pokémon ofrece «Enseñar movimiento» para movimientos compatibles y desbloqueados por nivel, recordador, MT/MO o tutor. El flujo muestra información del movimiento y, si el Pokémon ya conoce cuatro, exige elegir cuál olvidar y confirmar; cancelar no altera el equipo. Se respeta la compatibilidad de especie/forma, el progreso y las reglas normales de consumo de MT y tutores.
+
+Se añadió un prototipo Python de sustitución de movimientos, validador y pruebas. **Estado:** contrato y prototipo, no interfaz ni rutina C conectada al menú o al guardado.
+
+## Identidad de entrenadores repetibles y densidad adaptativa de rutas (2026-12-27)
+
+Se añadió una política de instancias con nombres propios: el mismo arquetipo/clase puede aparecer varias veces, pero cada aparición recibe `trainer_id`, nombre, diálogo, equipo y recompensa propios. Se incluyen explícitamente los ejemplos «Miguel — Científico» y «Juan — Científico», además de bancos de nombres para las ocho regiones.
+
+La cobertura se ajustó por longitud: rutas cortas 2 entrenadores; medianas 3; largas 4; muy largas hasta 5. Las rutas opcionales suelen tener 2 y solo llegan a 3 si son largas. Se exige separación por sectores y descansos, evitando encadenar combates o llenar cada tramo.
+
+## Coherencia estratégica de movimientos rivales (2026-12-27)
+
+Se añadió un contrato para los 36 roles tácticos actuales y sus perfiles de movimientos: clima, pivote, control de estado, hazards, Trick Room, soporte dobles, Mega, Z y otros. El validador cruza roles, arquetipos y presets, revisa que los sets tengan 3–4 movimientos sin duplicados y registra los criterios de legalidad por especie, forma, nivel y progreso.
+
+**Estado:** el contrato de estrategia y la auditoría estructural están versionados. Los 288 presets siguen siendo diseños; cada movimiento aún requiere validación de learnset y disponibilidad en el motor upstream. No se declara integración C ni colocación real en mapas.
