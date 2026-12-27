@@ -76,6 +76,8 @@ jobs:
         run: python tools/validate_legendary_expeditions.py
       - name: Validate legendary awakening items and held-item rewards
         run: python tools/validate_legendary_awakening_items.py
+      - name: Validate additional legendary relic quests and Unova fusion
+        run: python tools/validate_legendary_relic_quests.py
       - name: Validate balanced battle item progression
         run: python tools/validate_battle_item_progression.py
       - name: Run battle item progression tests
