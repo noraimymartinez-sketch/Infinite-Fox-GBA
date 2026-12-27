@@ -17,19 +17,11 @@ if [ -e "$DESTINATION" ] && [ ! -d "$DESTINATION/.git" ]; then
 fi
 
 if [ ! -d "$DESTINATION/.git" ]; then
-  git clone --filter=blob:none "$UPSTREAM_URL" "$DESTINATION"
+  git clone --filter=blob:none --no-checkout "$UPSTREAM_URL" "$DESTINATION"
 fi
 
-git -C "$DESTINATION" fetch --filter=blob:none origin master
-ACTUAL="$(git -C "$DESTINATION" rev-parse HEAD)"
-if [ "$ACTUAL" != "$PINNED_COMMIT" ]; then
-  echo "ERROR: The cloned upstream branch is not at the pinned commit."
-  echo "Expected: $PINNED_COMMIT"
-  echo "Actual:   $ACTUAL"
-  echo "Refusing to switch to an unavailable or incomplete commit object."
-  exit 1
-fi
-
+git -C "$DESTINATION" fetch --filter=blob:none origin "$PINNED_COMMIT"
+git -C "$DESTINATION" checkout --detach "$PINNED_COMMIT"
 ACTUAL="$(git -C "$DESTINATION" rev-parse HEAD)"
 if [ "$ACTUAL" != "$PINNED_COMMIT" ]; then
   echo "ERROR: Upstream checkout does not match the pinned commit." >&2
