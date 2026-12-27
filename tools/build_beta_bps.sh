@@ -35,6 +35,8 @@ EXPECTED="2055c608d21511b5937f73c437a899497ea6ff08"
 [[ -f "$UPSTREAM_DIR/.infinite-regions-upstream-commit" ]] || { echo "ERROR: Prepare the pinned upstream source first with bash tools/prepare_upstream.sh." >&2; exit 1; }
 ACTUAL="$(cat "$UPSTREAM_DIR/.infinite-regions-upstream-commit")"
 [[ "$ACTUAL" == "$EXPECTED" ]] || { echo "ERROR: Wrong upstream source revision marker: $ACTUAL" >&2; exit 1; }
+CHECKOUT_HEAD="$(git -C "$UPSTREAM_DIR" rev-parse HEAD)"
+[[ "$CHECKOUT_HEAD" == "$EXPECTED" ]] || { echo "ERROR: Upstream Git HEAD does not match the verified marker: $CHECKOUT_HEAD" >&2; exit 1; }
 TMP_ROOT="$(mktemp -d)"
 WORKTREE_DIR="$TMP_ROOT/upstream"
 cleanup() {
