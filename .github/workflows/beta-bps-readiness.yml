@@ -57,4 +57,5 @@ jobs:
           grep -Fxq '0001-region-state-foundation.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
           grep -Fxq '0002-persistent-regional-progression.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
           grep -Fxq '0003-kanto-trainer-parties.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
+          grep -Fxq '0004-kanto-pallet-town-and-route1.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
           echo "Project-specific C patches and trainer data are included. A local compatible base ROM is still required for BPS packaging."
