@@ -58,6 +58,8 @@ jobs:
         run: python tools/validate_kanto_pallet_town_scene.py
       - name: Validate original Route 1 scene content
         run: python tools/validate_kanto_route1_scene.py
+      - name: Validate Kanto Route 1 encounter design
+        run: python tools/validate_kanto_route1_encounters.py
       - name: Simulate first Kanto locality event-state sequence
         run: python tools/simulate_kanto_locality.py --self-test
       - name: Validate machine-readable IV/EV policy
