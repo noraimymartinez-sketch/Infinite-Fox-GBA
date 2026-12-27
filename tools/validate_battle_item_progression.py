@@ -38,6 +38,12 @@ def validate(data):
         errors.append("Tera type-change cost must remain 50 shards")
     if data.get("mechanics") and next((m for m in mechanics if m.get("id") == "dynamax"), {}).get("battle_resource", {}).get("first_grant") != 5:
         errors.append("Initial Dynamax Candy grant must remain modest (5)")
+    mega = next((m for m in mechanics if m.get("id") == "mega_evolution"), {})
+    if "47" not in mega.get("battle_resource", {}).get("full_registry_access", "") or not mega.get("battle_resource", {}).get("endgame_completion"):
+        errors.append("All 47 official Mega forms need a defined endgame acquisition path")
+    z_moves = next((m for m in mechanics if m.get("id") == "z_moves"), {})
+    if "18" not in z_moves.get("battle_resource", {}).get("full_type_access", ""):
+        errors.append("All 18 type Z-Crystals need a defined adventure acquisition path")
     return errors
 
 def main():
