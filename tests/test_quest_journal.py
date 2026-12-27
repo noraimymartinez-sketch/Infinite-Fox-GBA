@@ -46,7 +46,7 @@ class QuestJournalTests(unittest.TestCase):
     def test_main_story_has_regional_and_interregional_arcs(self):
         regions = {x["region"] for x in self.data["main_story_objectives"]}
         ids = {x["id"] for x in self.data["main_story_objectives"]}
-        self.assertTrue({"kanto", "johto", "hoenn"}.issubset(regions))
+        self.assertTrue({"kanto", "johto", "hoenn", "sevii_islands"}.issubset(regions))
         self.assertIn("main_interregional", ids)
 
     def test_rejects_unknown_prerequisite(self):
