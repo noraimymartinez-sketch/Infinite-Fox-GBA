@@ -308,3 +308,13 @@ Se añadió `data/trainers/trainer-compatibility-audit.json` para cruzar habilid
 Se añadieron `tools/validate_trainer_compatibility.py` y `tests/test_trainer_compatibility.py`, conectados al workflow de validación. Las habilidades de las especies presentes en el registro propio se contrastan con sus habilidades declaradas. Las especies estándar y formas upstream que no están en ese registro siguen pendientes de una extracción autoritativa de habilidades/tipos del commit fijado; no se declaran verificadas por inferencia. Los objetos comunes todavía requieren análisis estratégico y de progresión.
 
 **Estado:** corrección de datos y auditoría parcial; no hay cambios en handlers C, no se ha integrado el sistema de habilidades adicionales y no se ha compilado una ROM modificada.
+
+## Revisión de sinergia estratégica de equipos (2026-12-27)
+
+Se generó `data/trainers/trainer-strategic-synergy-review.json` para revisar los 1.335 miembros de los 96 arquetipos y sus tres dificultades. La primera pasada detectó 298 desajustes entre naturaleza y EV; se corrigieron 283 naturalezas con una regla conservadora (la naturaleza debe potenciar una estadística con EV y reducir una sin inversión). La segunda comprobación no encontró desajustes restantes entre naturalezas y EV.
+
+No se encontraron EV fuera de los límites configurados ni movimientos duplicados dentro de un mismo Pokémon. El informe también registra tamaño de equipo, diversidad de movimientos y distribución de EV por dificultad.
+
+Se añadieron `tools/validate_trainer_nature_alignment.py` y `tests/test_trainer_nature_alignment.py`, integrados en CI. Esta revisión no demuestra que los movimientos sean los mejores para cada rol: falta cruzar categoría física/especial, potencia, precisión, prioridad, efectos, cobertura y learnsets, además de simular sinergia de objetos y cambios. Las correcciones de naturaleza son alineación matemática preliminar, no una certificación competitiva completa.
+
+**Estado:** datos corregidos y validador preparado; pendiente confirmación de CI. No se ha modificado el motor C ni compilado una ROM.
