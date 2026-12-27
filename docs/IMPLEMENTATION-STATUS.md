@@ -348,3 +348,16 @@ Se completó el cruce de las 69 especies usadas por los equipos de entrenadores 
 La fuente se tomó del ref `master` de pokeemerald-expansion y no se presenta como una extracción verificada del commit base fijado; el informe conserva explícitamente `commit_pinned: false`. Se añadieron un validador, pruebas y pasos de CI.
 
 **Alcance:** ya no quedan especies sin tipo para el cruce posterior, pero todavía no se ha calculado la efectividad real de cada movimiento contra los 18 tipos defensivos ni la cobertura combinada de los equipos. La matriz de tipos del motor contiene condiciones de configuración que deben evaluarse con la configuración efectiva del proyecto. Esto sigue siendo auditoría de datos, no simulación de combates ni integración C.
+
+
+## Auditoría de efectividad y cobertura de tipos de los equipos (2026-12-27)
+
+Se añadió `data/trainers/trainer-type-effectiveness-coverage-audit.json` para revisar las 288 variantes de equipos frente a la tabla de efectividad del motor. Se cruzaron 1.335 apariciones de miembros, 118 especies con tipos resueltos y 95 movimientos dañinos distintos utilizados. No quedaron especies ni movimientos sin metadatos para este cruce.
+
+La tabla se interpretó con el orden atacante/defensor del motor y con `B_UPDATED_TYPE_MATCHUPS = GEN_LATEST`. Cada equipo se revisó contra los 18 tipos defensivos individuales y las 153 combinaciones de dos tipos. En promedio, un equipo tiene al menos un movimiento supereficaz contra 14,69 de los 18 tipos individuales; el mínimo observado fue 6 y el máximo 18. En las combinaciones de dos tipos, el promedio fue 136,10 de 153. Estas cifras expresan presencia de al menos un movimiento supereficaz, no probabilidad de victoria ni daño esperado.
+
+En STAB, 1.309 de 1.335 apariciones de miembros tienen al menos un movimiento dañino de su propio tipo. Quedan 26 apariciones sin STAB para revisión contextual. Se repiten principalmente Skarmory con Body Press, Amoonguss con Pollen Puff y Klefki con Foul Play; esos casos no se cambiaron automáticamente porque pueden ser elecciones de rol válidas. También se identificaron cuatro variantes de cobertura individual baja (seis u ocho tipos cubiertos) en la dificultad Normal.
+
+Se añadieron validador, pruebas y pasos de CI. La fuente de `types_info.h`, `moves_info.h` y `battle.h` se obtuvo de `master` de pokeemerald-expansion, con sus blob SHA registrados; no se afirma que esos archivos estén verificados contra el commit base fijado.
+
+**Límites:** revisión estática, no simulación de combates. No se calculan daño, STAB como multiplicador de daño, precisión efectiva, habilidades, objetos, clima, terreno, prioridad, efectos, cambios de forma ni cobertura defensiva completa. Las 26 apariciones sin STAB y las variantes de baja cobertura quedan como candidatos para revisión manual, no como errores automáticos. No se ha integrado este análisis al motor C ni compilado una ROM modificada.
