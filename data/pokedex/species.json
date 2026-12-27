@@ -184,9 +184,7 @@
       "generation": 9,
       "types": [
         "dragon",
-        "fire",
-        "ice",
-        "electric"
+        "fire"
       ],
       "base_stats": {
         "hp": 130,
@@ -199,7 +197,7 @@
       "abilities": [
         "pressure"
       ],
-      "description_es": "Pokémon Dragón Supremo nacido cuando Kyurem se fusiona simultáneamente con Reshiram y Zekrom. Forma única del proyecto Infinite Regions."
+      "description_es": "Pokémon Dragón Supremo de tipo Dragón/Fuego; su energía reúne la verdad de Reshiram, los ideales de Zekrom y el vacío de Kyurem."
     }
   ]
 }
