@@ -101,6 +101,24 @@ jobs:
         run: python tools/validate_trainer_teams.py
       - name: Test competitive trainer team variants
         run: python -m unittest discover -s tests -p 'test_trainer_teams.py' -v
+      - name: Validate trainer strategic movesets
+        run: python tools/validate_trainer_strategy.py
+      - name: Test trainer strategic moveset policy
+        run: python -m unittest discover -s tests -p 'test_trainer_strategy.py' -v
+      - name: Validate named trainer instances
+        run: python tools/validate_named_trainers.py
+      - name: Test named trainer instances
+        run: python -m unittest discover -s tests -p 'test_named_trainers.py' -v
+      - name: Validate adaptive route trainer density
+        run: python tools/validate_route_density.py
+      - name: Test adaptive route trainer density
+        run: python -m unittest discover -s tests -p 'test_route_density.py' -v
+      - name: Validate Pokémon party-menu move teaching
+        run: python tools/validate_move_teaching.py
+      - name: Test move teaching policy
+        run: python -m unittest discover -s tests -p 'test_move_teaching.py' -v
+      - name: Test move teaching rules prototype
+        run: python -m unittest discover -s tests -p 'test_move_teaching_rules.py' -v
       - name: Validate Sevii Islands regional plan
         run: python tools/validate_sevii_islands.py
       - name: Validate rival battle-phenomena progression
