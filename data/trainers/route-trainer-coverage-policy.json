@@ -119,5 +119,5 @@
     "Los arquetipos repetidos tienen trainer_id y nombres de personaje distintos.",
     "Cada equipo tiene movimientos compatibles con la especie, legales para el nivel/desbloqueo y coherentes con el rol táctico."
   ],
-  "note_es": "Este archivo define una regla verificable, no una lista de rutas ya pobladas. El inventario de rutas y las posiciones reales deben completarse al auditar los mapas del motor."
+  "note_es": "Este archivo define una regla verificable, no una lista de rutas ya pobladas. El inventario de rutas y las posiciones reales deben completarse al auditar los mapas del motor. La política también se comprueba mediante tools/validate_route_density.py; la Ruta 1 de Kanto ejemplifica una ruta corta con dos entrenadores en sectores distintos."
 }
