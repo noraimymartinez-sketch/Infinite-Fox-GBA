@@ -65,7 +65,8 @@
       "optional_auto_heal",
       "retain_held_items_after_battle",
       "expanded_dexnav",
-      "move_teaching_from_party"
+      "move_teaching_from_party",
+      "free_nature_editor_from_pokemon_party_menu"
     ],
     "battle_information_ui": [
       "move_power_accuracy_type_priority",
