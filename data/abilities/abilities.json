@@ -84,6 +84,76 @@
       "description_es": "Al enfrentarse a este Pokémon, los movimientos del rival consumen más energía.",
       "effect_key": "pressure",
       "generation": 3
+    },
+    {
+      "ability_id": "memory_aegis",
+      "name_es": "Égida de la Memoria",
+      "description_es": "Aumenta la resistencia especial y la precisión de sus técnicas al despertar.",
+      "effect_key": "memory_aegis",
+      "generation": 9
+    },
+    {
+      "ability_id": "empathy_wave",
+      "name_es": "Onda Empática",
+      "description_es": "Refuerza las técnicas de apoyo y la recuperación del equipo.",
+      "effect_key": "empathy_wave",
+      "generation": 9
+    },
+    {
+      "ability_id": "willpower_drive",
+      "name_es": "Impulso de Voluntad",
+      "description_es": "Aumenta la iniciativa y potencia sus ataques directos.",
+      "effect_key": "willpower_drive",
+      "generation": 9
+    },
+    {
+      "ability_id": "origin_matrix",
+      "name_es": "Matriz del Origen",
+      "description_es": "Adapta su energía al tipo de la reliquia equipada.",
+      "effect_key": "origin_matrix",
+      "generation": 9
+    },
+    {
+      "ability_id": "astral_shadow",
+      "name_es": "Sombra Astral",
+      "description_es": "Refuerza los movimientos de tipo Fantasma y Lucha.",
+      "effect_key": "astral_shadow",
+      "generation": 9
+    },
+    {
+      "ability_id": "eon_ancestry",
+      "name_es": "Linaje Eón",
+      "description_es": "Potencia sus movimientos de Dragón y mejora su resistencia.",
+      "effect_key": "eon_ancestry",
+      "generation": 9
+    },
+    {
+      "ability_id": "tectonic_heart",
+      "name_es": "Corazón Tectónico",
+      "description_es": "Refuerza sus movimientos de Roca y Tierra.",
+      "effect_key": "tectonic_heart",
+      "generation": 9
+    },
+    {
+      "ability_id": "astral_guardian",
+      "name_es": "Guardián Astral",
+      "description_es": "Protege a sus aliados frente a efectos debilitantes.",
+      "effect_key": "astral_guardian",
+      "generation": 9
+    },
+    {
+      "ability_id": "eternal_thunder",
+      "name_es": "Trueno Eterno",
+      "description_es": "Potencia sus movimientos eléctricos y su velocidad.",
+      "effect_key": "eternal_thunder",
+      "generation": 9
+    },
+    {
+      "ability_id": "primal_adaptability",
+      "name_es": "Adaptabilidad Primordial",
+      "description_es": "Refuerza los movimientos según el último tipo de energía recibido.",
+      "effect_key": "primal_adaptability",
+      "generation": 9
     }
   ]
 }
