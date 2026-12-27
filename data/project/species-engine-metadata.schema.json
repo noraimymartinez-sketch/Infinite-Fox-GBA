@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Infinite Regions SpeciesInfo engine metadata manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "base_engine",
+    "base_commit",
+    "status",
+    "required_engine_fields",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "base_engine": {
+      "const": "pokeemerald-expansion"
+    },
+    "base_commit": {
+      "type": "string"
+    },
+    "status": {
+      "const": "planning_manifest_not_engine_data"
+    },
+    "required_engine_fields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 31,
+      "items": {
+        "type": "object",
+        "required": [
+          "species_id",
+          "species_symbol",
+          "species_key",
+          "name_es",
+          "types",
+          "base_stats",
+          "abilities",
+          "engine_fields",
+          "completion_status",
+          "source_note"
+        ],
+        "properties": {
+          "species_id": {
+            "type": "integer"
+          },
+          "species_symbol": {
+            "type": "string"
+          },
+          "species_key": {
+            "type": "string"
+          },
+          "name_es": {
+            "type": "string"
+          },
+          "types": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 2,
+            "items": {
+              "type": "string"
+            }
+          },
+          "base_stats": {
+            "type": "object"
+          },
+          "abilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "engine_fields": {
+            "type": "object"
+          },
+          "completion_status": {
+            "enum": [
+              "incomplete",
+              "ready_for_review"
+            ]
+          },
+          "source_note": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
