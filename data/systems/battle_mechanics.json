@@ -915,7 +915,17 @@
       "ability_id": "burrow_guard",
       "ability_name_es": "Burrow Guard",
       "design_note_es": "Defensa reforzada y control de hazards; sus púas forman una coraza segmentada.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 20,
+        "attack": 30,
+        "defense": 10,
+        "sp_attack": 10,
+        "sp_defense": 10,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_golduck_ir2",
@@ -935,7 +945,17 @@
       "ability_id": "tidal_focus",
       "ability_name_es": "Tidal Focus",
       "design_note_es": "Ataques especiales ganan precisión bajo lluvia; controla ondas psíquicas.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 15,
+        "attack": 15,
+        "defense": 15,
+        "sp_attack": 30,
+        "sp_defense": 15,
+        "speed": 10
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_arcanine_ir2",
@@ -955,7 +975,17 @@
       "ability_id": "guardian_flame",
       "ability_name_es": "Guardian Flame",
       "design_note_es": "Reduce daño de movimientos de prioridad; llama protectora.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 20,
+        "sp_attack": 10,
+        "sp_defense": 20,
+        "speed": 15
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_slowking_ir2",
@@ -975,7 +1005,17 @@
       "ability_id": "royal_insight",
       "ability_name_es": "Royal Insight",
       "design_note_es": "Al entrar, revela la estrategia rival y refuerza defensa especial.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 15,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 20,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_xatu_ir2",
@@ -995,7 +1035,17 @@
       "ability_id": "future_sight",
       "ability_name_es": "Future Sight",
       "design_note_es": "Potencia movimientos de apoyo y protege frente a cambios de clima.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 30,
+        "sp_defense": 15,
+        "speed": 15
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_jumpluff_ir2",
@@ -1015,7 +1065,17 @@
       "ability_id": "wind_courier",
       "ability_name_es": "Wind Courier",
       "design_note_es": "Velocidad aumentada y apoyo de campo con viento favorable.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 15,
+        "sp_attack": 25,
+        "sp_defense": 15,
+        "speed": 15
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_mightyena_ir2",
@@ -1035,7 +1095,17 @@
       "ability_id": "pack_tactics",
       "ability_name_es": "Pack Tactics",
       "design_note_es": "Mejora movimientos de equipo y castiga cambios repetidos.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 15,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_ludicolo_ir2",
@@ -1055,7 +1125,17 @@
       "ability_id": "rain_carnival",
       "ability_name_es": "Rain Carnival",
       "design_note_es": "Recupera una pequeña cantidad de energía bajo lluvia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 15,
+        "attack": 10,
+        "defense": 20,
+        "sp_attack": 25,
+        "sp_defense": 15,
+        "speed": 15
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_shiftry_ir2",
@@ -1075,7 +1155,17 @@
       "ability_id": "gale_reaper",
       "ability_name_es": "Gale Reaper",
       "design_note_es": "Aumenta movilidad durante clima ventoso.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 15,
+        "sp_attack": 20,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_torkoal_ir2",
@@ -1095,7 +1185,17 @@
       "ability_id": "caldera_core",
       "ability_name_es": "Caldera Core",
       "design_note_es": "Refuerza defensa y potencia fuego bajo sol.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 15,
+        "attack": 20,
+        "defense": 20,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 15
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_luxray_ir2",
@@ -1115,7 +1215,17 @@
       "ability_id": "prism_gaze",
       "ability_name_es": "Prism Gaze",
       "design_note_es": "Sus ataques eléctricos ignoran pequeñas penalizaciones de precisión.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 10,
+        "sp_attack": 20,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_roserade_ir2",
@@ -1135,7 +1245,17 @@
       "ability_id": "thorn_ballet",
       "ability_name_es": "Thorn Ballet",
       "design_note_es": "Mejora efectos secundarios de movimientos de polen.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 10,
+        "defense": 15,
+        "sp_attack": 30,
+        "sp_defense": 20,
+        "speed": 15
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_floatzel_ir2",
@@ -1155,7 +1275,17 @@
       "ability_id": "rapid_current",
       "ability_name_es": "Rapid Current",
       "design_note_es": "La velocidad aumenta tras usar un movimiento de agua.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 30
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_mismagius_ir2",
@@ -1175,7 +1305,17 @@
       "ability_id": "witchlight",
       "ability_name_es": "Witchlight",
       "design_note_es": "Potencia movimientos de estado y protección espectral.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 10,
+        "defense": 20,
+        "sp_attack": 25,
+        "sp_defense": 20,
+        "speed": 15
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_krookodile_ir2",
@@ -1195,7 +1335,17 @@
       "ability_id": "dune_tyrant",
       "ability_name_es": "Dune Tyrant",
       "design_note_es": "Golpes eficaces contra rivales debilitados.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 30,
+        "defense": 15,
+        "sp_attack": 10,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_zoroark_ir2",
@@ -1215,7 +1365,17 @@
       "ability_id": "mirage_engine",
       "ability_name_es": "Mirage Engine",
       "design_note_es": "Al entrar crea una ilusión táctica sin alterar reglas de daño.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 25,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_haxorus_ir2",
@@ -1235,7 +1395,17 @@
       "ability_id": "adamant_edge",
       "ability_name_es": "Adamant Edge",
       "design_note_es": "Aumenta potencia de ataques de contacto, con menor defensa especial.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 30,
+        "defense": 10,
+        "sp_attack": 20,
+        "sp_defense": 10,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_golurk_ir2",
@@ -1255,7 +1425,17 @@
       "ability_id": "ancient_reactor",
       "ability_name_es": "Ancient Reactor",
       "design_note_es": "Refuerza movimientos físicos y resiste retroceso.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 15,
+        "attack": 20,
+        "defense": 20,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 15
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_talonflame_ir2",
@@ -1275,7 +1455,17 @@
       "ability_id": "thermal_draft",
       "ability_name_es": "Thermal Draft",
       "design_note_es": "Gana velocidad al entrar si no hay clima extremo.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 20,
+        "sp_defense": 10,
+        "speed": 30
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_aegislash_ir2",
@@ -1295,7 +1485,17 @@
       "ability_id": "royal_bastion",
       "ability_name_es": "Royal Bastion",
       "design_note_es": "Alterna enfoque defensivo/ofensivo con reglas limitadas por turno.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 15,
+        "attack": 15,
+        "defense": 25,
+        "sp_attack": 15,
+        "sp_defense": 20,
+        "speed": 10
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_goodra_ir2",
@@ -1315,7 +1515,17 @@
       "ability_id": "mucous_bulwark",
       "ability_name_es": "Mucous Bulwark",
       "design_note_es": "Reduce daño especial recibido tras protegerse.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 15,
+        "attack": 10,
+        "defense": 15,
+        "sp_attack": 25,
+        "sp_defense": 20,
+        "speed": 15
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_pangoro_ir2",
@@ -1335,7 +1545,17 @@
       "ability_id": "iron_resolve",
       "ability_name_es": "Iron Resolve",
       "design_note_es": "Evita reducción de ataque una vez por combate.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 15,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_decidueye_ir2",
@@ -1355,7 +1575,17 @@
       "ability_id": "spectral_archer",
       "ability_name_es": "Spectral Archer",
       "design_note_es": "Flechas espectrales atraviesan sustitutos, no protección total.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 10,
+        "sp_attack": 25,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_vikavolt_ir2",
@@ -1375,7 +1605,17 @@
       "ability_id": "capacitor_wing",
       "ability_name_es": "Capacitor Wing",
       "design_note_es": "Carga energía al resistir un ataque.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 10,
+        "defense": 10,
+        "sp_attack": 35,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_mimikyu_ir2",
@@ -1395,7 +1635,17 @@
       "ability_id": "shattered_veil",
       "ability_name_es": "Shattered Veil",
       "design_note_es": "Su velo mitiga una vez un golpe, con potencia equilibrada.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 15,
+        "attack": 20,
+        "defense": 15,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_tsareena_ir2",
@@ -1415,7 +1665,17 @@
       "ability_id": "royal_heel",
       "ability_name_es": "Royal Heel",
       "design_note_es": "Potencia patadas y protege aliados de prioridad.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 20,
+        "defense": 15,
+        "sp_attack": 15,
+        "sp_defense": 20,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_mudsdale_ir2",
@@ -1435,7 +1695,17 @@
       "ability_id": "iron_hoof",
       "ability_name_es": "Iron Hoof",
       "design_note_es": "Aumenta defensa tras recibir daño físico.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 15,
+        "attack": 20,
+        "defense": 15,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_cacturne_ir2",
@@ -1455,7 +1725,17 @@
       "ability_id": "night_harvest",
       "ability_name_es": "Night Harvest",
       "design_note_es": "Mejora ataques en tormenta de arena.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 15,
+        "attack": 15,
+        "defense": 25,
+        "sp_attack": 15,
+        "sp_defense": 20,
+        "speed": 10
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_walrein_ir2",
@@ -1475,7 +1755,17 @@
       "ability_id": "glacial_armor",
       "ability_name_es": "Glacial Armor",
       "design_note_es": "Reduce daño de ataques de contacto y gana resistencia al hielo.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 15,
+        "sp_attack": 10,
+        "sp_defense": 20,
+        "speed": 20
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     },
     {
       "form_id": "mega_braviary_ir2",
@@ -1495,7 +1785,17 @@
       "ability_id": "liberty_heart",
       "ability_name_es": "Liberty Heart",
       "design_note_es": "Aumenta ataque al superar una prueba de resistencia.",
-      "implementation_status": "design_only"
+      "implementation_status": "design_only",
+      "base_stat_delta": {
+        "hp": 10,
+        "attack": 25,
+        "defense": 10,
+        "sp_attack": 15,
+        "sp_defense": 15,
+        "speed": 25
+      },
+      "stat_budget": 100,
+      "balance_note_es": "Distribución propuesta de +100 puntos de estadísticas base; debe revisarse mediante pruebas de combate y no está implementada."
     }
   ],
   "regional_unlocks": [
