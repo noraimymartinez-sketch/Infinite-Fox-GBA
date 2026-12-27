@@ -45,7 +45,7 @@ class KantoLocalityEventTests(unittest.TestCase):
 
     def test_rejects_numeric_variable_aliases(self):
         plan = valid_plan()
-        plan["notes"].append("VAR_MAP_SCENE_PALLET_TOWN")
+        plan["events"][0]["id"] = "VAR_MAP_SCENE_PALLET_TOWN"
         self.assertTrue(any("must not embed upstream variable IDs" in e for e in validate(plan)))
 
     def test_rejects_false_implementation_claim(self):
