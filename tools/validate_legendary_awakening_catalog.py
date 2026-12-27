@@ -27,6 +27,9 @@ def validate(data):
   f=forms.get(key)
   if not f: continue
   if f.get("species_key") not in species: errors.append(f"{key}: missing species catalog entry")
+  relic=relics.get(key)
+  if relic and f.get("species_key") != "pokemon_" + relic.get("species"):
+   errors.append(f"{key}: species key must match the quest reward species id")
   if f.get("ability_id") not in abilities: errors.append(f"{key}: missing ability {f.get('ability_id')}")
   if f.get("signature_move_id") not in moves: errors.append(f"{key}: missing signature move {f.get('signature_move_id')}")
   r=relics.get(key)
