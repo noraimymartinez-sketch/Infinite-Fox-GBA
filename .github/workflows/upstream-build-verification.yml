@@ -1,0 +1,35 @@
+name: Upstream engine build verification
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: upstream-build-verification
+  cancel-in-progress: false
+
+jobs:
+  build-upstream:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Install upstream build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi git libpng-dev python3
+      - name: Clone pinned upstream source
+        env:
+          UPSTREAM_COMMIT: 2821e2c716f1052d1b58e3b8180cd43a30b8b103
+        run: |
+          git clone https://github.com/rh-hideout/pokeemerald-expansion.git upstream
+          git -C upstream checkout --detach "$UPSTREAM_COMMIT"
+          test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
+      - name: Build upstream Emerald target
+        run: make -C upstream -j2
+      - name: Verify build output
+        run: |
+          test -s upstream/pokeemerald.gba
+          sha256sum upstream/pokeemerald.gba
+          echo "Upstream Emerald build completed. No ROM artifact is uploaded."
