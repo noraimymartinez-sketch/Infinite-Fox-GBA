@@ -2,7 +2,7 @@
 """Validate the Sevii Islands regional content plan."""
 import json,sys
 from pathlib import Path
-FILE=Path(__file__).resolve().parents[1]/"data"/"regions"/"sevii-islands-plan.json"
+ROOT=Path(__file__).resolve().parents[1]\nFILE=ROOT/"data"/"regions"/"sevii-islands-plan.json"\nQUEST_FILE=ROOT/"data"/"systems"/"quest-journal.json"
 def validate(d):
  e=[]
  if d.get("schema_version")!=1 or d.get("region_id")!="sevii_islands" or d.get("implementation_status")!="design_only": e.append("Invalid Sevii region identity or status")
