@@ -8,6 +8,8 @@ on:
       - "tools/audit_hybrid_map_assets.py"
       - "tools/prepare_hybrid_mapjson.py"
       - "tools/prepare_hybrid_script_includes.py"
+      - "tools/prepare_hybrid_tileset_includes.py"
+      - "tests/test_hybrid_tileset_includes.py"
       - "tests/test_hybrid_script_includes.py"
       - "tools/prepare_frgl_hidden_items.py"
       - "tests/test_prepare_frgl_hidden_items.py"
@@ -46,6 +48,8 @@ jobs:
         run: python tools/prepare_hybrid_mapjson.py --root upstream --apply
       - name: Include FRLG map scripts in hybrid build
         run: python tools/prepare_hybrid_script_includes.py --root upstream --apply
+      - name: Include FRLG tileset tables and graphics in hybrid build
+        run: python tools/prepare_hybrid_tileset_includes.py --root upstream --apply
       - name: Omit incompatible FRLG hidden-item events for compile isolation
         run: python tools/prepare_frgl_hidden_items.py --root upstream --apply
       - name: Compile experimental Emerald plus FRLG map tables
