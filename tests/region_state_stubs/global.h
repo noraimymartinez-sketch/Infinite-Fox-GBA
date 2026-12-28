@@ -16,6 +16,10 @@ typedef u8 bool8;
 #define MAP_GROUP(map) ((s8)2)
 #define MAP_NUM(map) ((s8)7)
 #define WARP_ID_NONE ((s8)-1)
+#define TRAINER_FLAGS_LEGACY_COUNT 864
+#define TRAINER_FLAGS_EXTENDED_COUNT 1184
+#define TRAINER_FLAGS_EXTENDED_BYTES (TRAINER_FLAGS_EXTENDED_COUNT / 8)
+#define MAX_TRAINERS_COUNT 2048
 struct SaveBlock3
 {
     u32 unrelatedEmeraldField;
@@ -24,6 +28,7 @@ struct SaveBlock3
     u8 infiniteRegionsCurrent;
     u8 infiniteRegionsUnlockedMask;
     u8 infiniteRegionsEventFlags[8];
+    u8 infiniteRegionsTrainerFlags[TRAINER_FLAGS_EXTENDED_BYTES];
 };
 extern struct SaveBlock3 *gSaveBlock3Ptr;
 #endif
