@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
 
-EXPECTED_COMMIT="2821e2c716f1052d1b58e3b8180cd43a30b8b103"
+EXPECTED_COMMIT="2055c608d21511b5937f73c437a899497ea6ff08"
 UPSTREAM_DIR="${INFINITE_REGIONS_UPSTREAM_DIR:-$HOME/Infinite-Regions-upstream}"
 MODE="${1:---check}"
 
