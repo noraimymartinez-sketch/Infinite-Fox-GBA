@@ -1,4 +1,5 @@
 # Ordered list of unified patches applied to the pinned upstream checkout.
+# 0014 adds the Route 5/Route 6 corridor, Underground Path and Vermilion City blockout; gym and S.S. Anne interiors remain future work.
 0001-region-state-foundation.patch
 0002-persistent-regional-progression.patch
 0003-kanto-trainer-parties.patch
