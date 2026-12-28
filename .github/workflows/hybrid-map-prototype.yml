@@ -6,8 +6,11 @@ on:
     paths:
       - ".github/workflows/hybrid-map-prototype.yml"
       - "tools/audit_hybrid_variables.py"
-      - "tests/test_hybrid_variables.py"
       - "tools/audit_hybrid_map_assets.py"
+      - "tools/prepare_hybrid_mapjson.py"
+      - "tools/prepare_hybrid_tileset_includes.py"
+      - "tools/prepare_hybrid_script_includes.py"
+      - "tests/test_hybrid_*.py"
       - "docs/HYBRID-VARIABLE-ARCHITECTURE.md"
 
 permissions:
@@ -20,7 +23,7 @@ concurrency:
 jobs:
   audit-hybrid:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - name: Check out project tools
         uses: actions/checkout@v4
@@ -31,13 +34,23 @@ jobs:
           git clone https://github.com/rh-hideout/pokeemerald-expansion.git upstream
           git -C upstream checkout --detach "$UPSTREAM_COMMIT"
           test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
-      - name: Run project tooling tests
-        run: python -m unittest discover -s tests -v
+          for tool in tools/prepare_hybrid_mapjson.py tools/prepare_hybrid_tileset_includes.py tools/prepare_hybrid_script_includes.py; do
+            grep -Fq "PINNED_UPSTREAM_COMMIT = \"$UPSTREAM_COMMIT\"" "$tool"
+          done
+      - name: Run hybrid map and variable tooling tests
+        run: python -m unittest discover -s tests -p 'test_hybrid_*.py' -v
+      - name: Validate reversible map generator patch
+        run: python tools/prepare_hybrid_mapjson.py --root upstream
+      - name: Validate reversible FRLG tileset includes
+        run: python tools/prepare_hybrid_tileset_includes.py --root upstream
+      - name: Validate reversible FRLG script includes
+        run: python tools/prepare_hybrid_script_includes.py --root upstream
       - name: Audit Kanto and Hoenn map assets
         run: python tools/audit_hybrid_map_assets.py --root upstream --json
       - name: Audit Emerald and FRLG variable namespace
         run: python tools/audit_hybrid_variables.py --root upstream --json
       - name: Record compile gate
         run: |
-          echo "The hybrid compile is intentionally gated until FRLG story variables have a collision-free storage design."
-          echo "This workflow performs static audits only; it does not produce a ROM."
+          echo "Hybrid map generator, tileset and script include anchors have been checked against the pinned source."
+          echo "A full hybrid compile remains blocked until FRLG story variables receive collision-free, save-compatible storage."
+          echo "This workflow performs source audits and patch previews only; it does not produce a ROM."
