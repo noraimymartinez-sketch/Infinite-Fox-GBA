@@ -38,6 +38,7 @@ jobs:
           python tools/verify_base_rom.py --help
           bash -n tools/build_beta_bps.sh
           bash -n tools/prepare_upstream.sh
+      # Apply all fourteen project patches sequentially against the pinned Emerald Expansion revision.
       - name: Checkout pinned upstream engine
         env:
           UPSTREAM_COMMIT: 2055c608d21511b5937f73c437a899497ea6ff08
