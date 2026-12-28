@@ -383,7 +383,7 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("Special_InfiniteRegionsHM01CutCheck", "FIELD_MOVE_CUT", "kantoCutUnlocked", "Special_InfiniteRegionsHM01CutObtained", "P_CAN_FORGET_HIDDEN_MOVE         TRUE"):
         if token not in kanto_block_06:
             errors.append(f"HM01 Cut field integration is missing {token}.")
-    for token in ("SSAnne1FCorridor_InfiniteRegions_EventScript_BoardingGate", "Special_InfiniteRegionsSSAnneDepartedCheck", "Special_InfiniteRegionsSSAnneRivalDefeated", "TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER", "TRAINER_BLUE_SS_ANNE_SQUIRTLE", "Special_InfiniteRegionsSSAnneCaptainHelped", "ITEM_HM01", "removeitem ITEM_SS_TICKET, 1"):
+    for token in ("SSAnne1FCorridor_InfiniteRegions_EventScript_BoardingGate", "Special_InfiniteRegionsSSAnneDepartedCheck", "Special_InfiniteRegionsSSAnneRivalDefeated", "TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER", "TRAINER_BLUE_SS_ANNE_SQUIRTLE", "Special_InfiniteRegionsSSAnneCaptainHelped", "Special_InfiniteRegionsSSAnneRivalDefeatedCheck", "ITEM_HM01", "removeitem ITEM_SS_TICKET, 1"):
         if token not in kanto_block_06:
             errors.append(f"S.S. Anne integration is missing {token}.")
     for token in ("pokemart VermilionMart_InfiniteRegions_Items", "Special_InfiniteRegionsFanClubVoucherClaimed", "ITEM_BIKE_VOUCHER", "Special_InfiniteRegionsOldRodClaimed", "ITEM_OLD_ROD", "EventScript_PkmnCenterNurse_Frlg"):
