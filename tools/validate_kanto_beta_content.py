@@ -6,6 +6,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+def extract_added_file_from_patch(patch_text: str, path: str) -> str:
+    marker = f"diff --git a/{path} b/{path}" + chr(10)
+    if marker not in patch_text:
+        return ""
+    section = patch_text.split(marker, 1)[1].split(chr(10) + "diff --git ", 1)[0]
+    lines = section.splitlines()
+    try:
+        hunk_index = next(i for i, line in enumerate(lines) if line.startswith("@@ "))
+    except StopIteration:
+        return ""
+    return chr(10).join(line[1:] for line in lines[hunk_index + 1:] if line.startswith("+") and not line.startswith("+++"))
+
 def validate(root: Path = ROOT) -> list[str]:
     content = json.loads((root / "data/regions/kanto/first-beta-content.json").read_text(encoding="utf-8"))
     series = (root / "patches/beta/series").read_text(encoding="utf-8")
@@ -18,7 +30,6 @@ def validate(root: Path = ROOT) -> list[str]:
     kanto_milestones = (root / "patches/beta/0008-kanto-regional-milestone-flags.patch").read_text(encoding="utf-8")
     kanto_block_02 = (root / "patches/beta/0009-kanto-route2-viridian-forest-pewter-blockout.patch").read_text(encoding="utf-8")
     trainer_flags = (root / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
-    kanto_block_03 = (root / "patches/beta/0011-kanto-route3-mt-moon-cerulean-blockout.patch").read_text(encoding="utf-8")
     kanto_block_03 = (root / "patches/beta/0011-kanto-route3-mt-moon-cerulean-blockout.patch").read_text(encoding="utf-8")
     milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
@@ -53,6 +64,8 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Beta patch series is missing the Kanto Route 2/Forest/Pewter blockout patch.")
     if "0010-extended-trainer-defeat-flags.patch" not in series:
         errors.append("Beta patch series is missing the extended trainer defeat flag patch.")
+    if "0011-kanto-route3-mt-moon-cerulean-blockout.patch" not in series:
+        errors.append("Beta patch series is missing the Route 3/Mt. Moon/Cerulean patch.")
     for token in (
         "TRAINER_KANTO_ROUTE3_BEN", "TRAINER_KANTO_ROUTE3_JANICE",
         "TRAINER_KANTO_ROUTE3_GREG", "TRAINER_KANTO_ROUTE3_SALLY",
@@ -69,11 +82,21 @@ def validate(root: Path = ROOT) -> list[str]:
         "Special_InfiniteRegionsCeruleanBadgeEarned",
         "Special_InfiniteRegionsCeruleanTmClaimed",
         "Special_InfiniteRegionsMtMoonResearchCompleted",
+        "Special_InfiniteRegionsCeruleanBadgeCheck",
+        "Special_InfiniteRegionsCeruleanTmCheck",
+        "Special_InfiniteRegionsMtMoonResearchCheck",
         "trainerbattle_single TRAINER_KANTO_MISTY",
         "checkitemspace ITEM_TM03", "giveitem ITEM_MOON_STONE",
     ):
         if token not in kanto_block_03:
             errors.append(f"Kanto block 3 patch is missing {token}.")
+        if token.startswith("Special_") and token not in milestone_harness:
+            errors.append(f"Regional harness does not exercise {token}.")
+    for map_name in ("Route3_InfiniteRegions", "Route4_InfiniteRegions", "MtMoon1F_InfiniteRegions", "CeruleanCity_InfiniteRegions", "CeruleanCity_Gym_InfiniteRegions"):
+        if f'"{map_name}"' not in kanto_block_03:
+            errors.append(f"Kanto block 3 map group is missing {map_name}.")
+        if f'data/maps/{map_name}/scripts.inc' not in kanto_block_03:
+            errors.append(f"Kanto block 3 event scripts are not included for {map_name}.")
     for path in (
         "data/maps/Route3_InfiniteRegions/map.json",
         "data/maps/Route4_InfiniteRegions/map.json",
