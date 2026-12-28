@@ -223,7 +223,7 @@ diff --git a/data/maps/VermilionCity_InfiniteRegions/map.json b/data/maps/Vermil
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/VermilionCity_InfiniteRegions/map.json
-@@ -0,0 +1,153 @@
+@@ -0,0 +1,125 @@
 +{
 +  "id": "MAP_INFINITE_REGIONS_VERMILION_CITY",
 +  "name": "VermilionCity_InfiniteRegions",
@@ -264,20 +264,6 @@ new file mode 100644
 +    },
 +    {
 +      "type": "object",
-+      "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
-+      "x": 17,
-+      "y": 9,
-+      "elevation": 3,
-+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
-+      "movement_range_x": 1,
-+      "movement_range_y": 1,
-+      "trainer_type": "TRAINER_TYPE_NONE",
-+      "trainer_sight_or_berry_tree_id": "0",
-+      "script": "VermilionCity_EventScript_OldMan1",
-+      "flag": "0"
-+    },
-+    {
-+      "type": "object",
 +      "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_2",
 +      "x": 36,
 +      "y": 10,
@@ -302,20 +288,6 @@ new file mode 100644
 +      "trainer_type": "TRAINER_TYPE_NONE",
 +      "trainer_sight_or_berry_tree_id": "0",
 +      "script": "VermilionCity_EventScript_Machop",
-+      "flag": "0"
-+    },
-+    {
-+      "type": "object",
-+      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
-+      "x": 31,
-+      "y": 30,
-+      "elevation": 3,
-+      "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
-+      "movement_range_x": 4,
-+      "movement_range_y": 1,
-+      "trainer_type": "TRAINER_TYPE_NONE",
-+      "trainer_sight_or_berry_tree_id": "0",
-+      "script": "VermilionCity_EventScript_Sailor",
 +      "flag": "0"
 +    }
 +  ],
