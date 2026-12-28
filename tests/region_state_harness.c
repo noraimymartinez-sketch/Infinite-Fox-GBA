@@ -67,6 +67,9 @@ int main(void)
     assert(InfiniteRegions_IsRegionUnlocked(INFINITE_REGIONS_REGION_JOHTO));
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, 3));
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
+    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE));
+    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD));
+    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT));
 
     /* Migrate a save created by regional schema version zero. */
     memset(&gTestSaveBlock, 0, sizeof(gTestSaveBlock));
