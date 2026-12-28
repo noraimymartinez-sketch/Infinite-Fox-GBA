@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
-  "beta": "Kanto opening through Route 25 and the Cerulean rival encounter blockout",
+  "beta": "Kanto opening through Route 25 blockout",
   "status": "twelve_engine_patches_authored; sequential_patch_application_build_and_emulator_validation_pending",
   "region": "KANTO",
   "starting_location": "MAP_INFINITE_REGIONS_PALLET_TOWN",
@@ -25,7 +25,12 @@
     "Cerulean Gym: battle Diana and Luis before challenging Misty; record the Cascade Badge in Kanto regional save data and receive TM03 Water Pulse",
     "Cerulean City: after earning the Cascade Badge, challenge the rival before entering Nugget Bridge; the rival team variant follows the Kanto starter selected in Pallet Town",
     "Route 24 / Nugget Bridge: battle six trainers using the pinned FRLG trainer parties",
-    "Route 25: battle nine trainers on the northern route; the Sea Cottage interior and Bill story event remain future work"
+    "Route 25: battle nine trainers on the northern route; the Sea Cottage interior and Bill story event remain future work",
+    "Route 24: challenge six trainers along Nugget Bridge",
+    "Route 24: battle the rival with a team selected to counter the Kanto starter",
+    "Route 24: defeat the Team Rocket member and claim the one-time Nugget reward",
+    "Route 25: challenge nine trainers while traveling toward Bill's Sea Cottage",
+    "Bill's Sea Cottage: speak with Bill about Pokémon storage and cross-region research"
   ],
   "pallet_town_events": [
     {
@@ -115,7 +120,10 @@
     "Tomás and Miguel trainer parties are attached to Route 1 map objects; battle execution still needs emulator testing.",
     "A local compatible Emerald base ROM and trusted SHA-256 are required to create the user's BPS.",
     "Route 3 through Cerulean City use native FRLG Kanto layouts, but map connections, event scripts, trainer battles and badge/TM rewards still require the sequential engine build and emulator playtest.",
-    "Route 24 and Route 25 use native FRLG layouts and existing FRLG trainer definitions; the rival encounter branches on starter identity stored in Kanto regional event flags, and all new event/map behavior still requires sequential engine compilation and emulator playtesting."
+    "Route 24 and Route 25 use native FRLG layouts and existing FRLG trainer definitions; the rival encounter branches on starter identity stored in Kanto regional event flags, and all new event/map behavior still requires sequential engine compilation and emulator playtesting.",
+    "Route 24 and Route 25 use native FRLG Kanto layouts; reciprocal connections and the Bill cottage entrance require sequential engine build and emulator playtesting.",
+    "The Route 24 rival has three trainer-party variants; the chosen Kanto starter is recorded in project-owned regional event flags, not Emerald story variables.",
+    "The Nugget Bridge reward is guarded by a Kanto regional event flag and can be claimed only once; inventory-space handling must be verified in emulator testing."
   ],
   "viridian_city": {
     "map": "MAP_INFINITE_REGIONS_VIRIDIAN_CITY",
@@ -321,54 +329,112 @@
     ]
   },
   "kanto_block_04": {
-    "status": "two_native_fr_lg_route_maps_and_starter_aware_cerulean_rival_event_authored; sequential_patch_application_build_and_emulator_validation_pending",
+    "status": "route24_nugget_bridge_route25_and_bill_cottage_patch_authored; sequential_patch_application_build_and_emulator_validation_pending",
     "maps": [
       {
         "map": "MAP_INFINITE_REGIONS_ROUTE24",
         "layout": "LAYOUT_ROUTE24",
-        "role": "Nugget Bridge with six existing FRLG trainers; connects Cerulean City and Route 25"
+        "role": "Nugget Bridge, six trainers, starter-dependent rival battle and one-time Team Rocket Nugget reward"
       },
       {
         "map": "MAP_INFINITE_REGIONS_ROUTE25",
         "layout": "LAYOUT_ROUTE25",
-        "role": "Nine existing FRLG trainers; northern Kanto route toward the Sea Cottage"
+        "role": "Nine trainers and entrance to Bill's Sea Cottage"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE",
+        "layout": "LAYOUT_ROUTE25_SEA_COTTAGE",
+        "role": "Bill dialogue and return connection to Route 25"
       }
     ],
-    "trainers": {
-      "route24": [
-        "Ethan",
-        "Reli",
-        "Timmy",
-        "Ali",
-        "Cale",
-        "Shane"
-      ],
-      "route25": [
-        "Franklin",
-        "Joey",
-        "Wayne",
-        "Dan",
-        "Kelsey",
-        "Nob",
-        "Flint",
-        "Chad",
-        "Haley"
-      ],
-      "party_source": "Existing trainer parties and trainer scripts from the pinned FRLG engine; no duplicate trainer IDs or party definitions are added."
-    },
-    "rival_battle": {
-      "map": "MAP_INFINITE_REGIONS_CERULEAN_CITY",
-      "gate": "Cascade Badge regional event flag",
-      "trainer_variants": {
-        "BULBASAUR": "TRAINER_RIVAL_CERULEAN_BULBASAUR",
-        "CHARMANDER": "TRAINER_RIVAL_CERULEAN_CHARMANDER",
-        "SQUIRTLE": "TRAINER_RIVAL_CERULEAN_SQUIRTLE"
+    "trainers": [
+      {
+        "id": "TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR",
+        "party": "Pidgeotto Lv. 18; Abra Lv. 16; Rattata Lv. 16; Charmeleon Lv. 20"
       },
-      "persistence": "Kanto starter identity and rival defeat are stored in project-owned regional event flags, not Emerald/FRLG story variables."
-    },
+      {
+        "id": "TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER",
+        "party": "Pidgeotto Lv. 18; Abra Lv. 16; Rattata Lv. 16; Wartortle Lv. 20"
+      },
+      {
+        "id": "TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE",
+        "party": "Pidgeotto Lv. 18; Abra Lv. 16; Rattata Lv. 16; Ivysaur Lv. 20"
+      },
+      {
+        "id": "TRAINER_CALE_KANTO_ROUTE24",
+        "party": "Weedle Lv. 14; Kakuna Lv. 14"
+      },
+      {
+        "id": "TRAINER_ALI_KANTO_ROUTE24",
+        "party": "Oddish Lv. 14; Pidgey Lv. 14"
+      },
+      {
+        "id": "TRAINER_TIMMY_KANTO_ROUTE24",
+        "party": "Sandshrew Lv. 15"
+      },
+      {
+        "id": "TRAINER_RELI_KANTO_ROUTE24",
+        "party": "Bellsprout Lv. 14; Oddish Lv. 14"
+      },
+      {
+        "id": "TRAINER_ETHAN_KANTO_ROUTE24",
+        "party": "Mankey Lv. 15; Growlithe Lv. 15"
+      },
+      {
+        "id": "TRAINER_SHANE_KANTO_ROUTE24",
+        "party": "Mankey Lv. 16"
+      },
+      {
+        "id": "TRAINER_ROCKET_NUGGET_BRIDGE",
+        "party": "Ekans Lv. 15; Zubat Lv. 15"
+      },
+      {
+        "id": "TRAINER_FRANKLIN_KANTO_ROUTE25",
+        "party": "Geodude Lv. 15; Onix Lv. 15"
+      },
+      {
+        "id": "TRAINER_JOEY_KANTO_ROUTE25",
+        "party": "Rattata Lv. 15; Rattata Lv. 15"
+      },
+      {
+        "id": "TRAINER_WAYNE_KANTO_ROUTE25",
+        "party": "Machop Lv. 16; Geodude Lv. 16"
+      },
+      {
+        "id": "TRAINER_DAN_KANTO_ROUTE25",
+        "party": "Ekans Lv. 16; Sandshrew Lv. 16"
+      },
+      {
+        "id": "TRAINER_KELSEY_KANTO_ROUTE25",
+        "party": "Pidgey Lv. 15; Nidoran F Lv. 15"
+      },
+      {
+        "id": "TRAINER_NOB_KANTO_ROUTE25",
+        "party": "Onix Lv. 17"
+      },
+      {
+        "id": "TRAINER_FLINT_KANTO_ROUTE25",
+        "party": "Growlithe Lv. 16; Ponyta Lv. 16"
+      },
+      {
+        "id": "TRAINER_CHAD_KANTO_ROUTE25",
+        "party": "Rattata Lv. 16; Diglett Lv. 16"
+      },
+      {
+        "id": "TRAINER_HALEY_KANTO_ROUTE25",
+        "party": "Oddish Lv. 16; Bellsprout Lv. 16"
+      }
+    ],
+    "regional_events": [
+      "STARTER_BULBASAUR, STARTER_CHARMANDER and STARTER_SQUIRTLE record the chosen starter in Kanto regional save flags.",
+      "NUGGET_BRIDGE_REWARD prevents the Nugget reward from being claimed more than once."
+    ],
     "notes": [
-      "The rival encounter is enabled only after the Cascade Badge is recorded.",
-      "The Sea Cottage interior, Bill event, and the Nugget Bridge Rocket reward sequence are not included in this block."
+      "Route 24 connects north from Cerulean City and east to Route 25; Route 25 connects back west to Route 24.",
+      "The rival battle chooses the counter-starter party using the project-owned Kanto starter flags.",
+      "The Rocket reward checks bag space before setting its one-time regional event flag.",
+      "Bill's Sea Cottage currently contains dialogue only; the SS Ticket and later Bill storyline are not implemented in this block.",
+      "All maps, trainer battles and reward events still require sequential patch application, compilation and emulator playtesting."
     ]
   }
 }
