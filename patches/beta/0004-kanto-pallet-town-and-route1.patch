@@ -19,11 +19,11 @@ diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 diff --git a/data/event_scripts.s b/data/event_scripts.s
 --- a/data/event_scripts.s
 +++ b/data/event_scripts.s
-@@ -1743,2 +1743,4 @@
+@@ -1743,1 +1743,3 @@
  	.include "data/scripts/bxpy.inc" 
 +	.include "data/maps/PalletTown_InfiniteRegions/scripts.inc"
 +	.include "data/maps/Route1_InfiniteRegions/scripts.inc"
- 
+
 diff --git a/data/maps/PalletTown_InfiniteRegions/map.json b/data/maps/PalletTown_InfiniteRegions/map.json
 new file mode 100644
 --- /dev/null
