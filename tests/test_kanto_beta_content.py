@@ -26,6 +26,7 @@ class KantoBetaContentTests(unittest.TestCase):
             "TRAINER_BLUE_CERULEAN_SQUIRTLE",
             "TRAINER_ROCKET_NUGGET_BRIDGE",
             "Special_InfiniteRegionsNuggetBridgeRewardClaimed",
+            "Special_InfiniteRegionsNuggetBridgeTrainersCheck",
             "Special_InfiniteRegionsCascadeBadgeCheck",
             "Special_InfiniteRegionsCeruleanRivalDefeated",
             "CeruleanCity_InfiniteRegions_EventScript_Rival",
