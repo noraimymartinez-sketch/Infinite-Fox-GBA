@@ -82,6 +82,7 @@ class KantoBetaContentTests(unittest.TestCase):
         route6 = [item for item in contract["trainers"] if item["id"].endswith("_ROUTE6")]
         self.assertEqual(len(route6), 6)
         self.assertIn("TRAINER_LT_SURGE_KANTO_GYM", {item["id"] for item in contract["trainers"]})
+        self.assertTrue({"TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER", "TRAINER_BLUE_SS_ANNE_SQUIRTLE"}.issubset({item["id"] for item in contract["trainers"]}))
         self.assertFalse(contract["hm01_cut_policy"]["requires_teaching_move_to_party"])
         self.assertFalse(contract["hm01_cut_policy"]["requires_badge"])
         self.assertTrue(contract["hm01_cut_policy"]["hm_move_can_be_forgotten_in_move_management_menu"])
