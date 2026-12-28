@@ -58,7 +58,23 @@ jobs:
             echo "Checking beta patch: $patch"
             git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
             git -C upstream apply --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
+            if [ "$patch" = "0013-bill-sea-cottage-ss-ticket.patch" ]; then
+              break
+            fi
           done < "$GITHUB_WORKSPACE/patches/beta/series"
+          git -C upstream diff --check
+          tar --exclude=.git -czf /tmp/kanto-pre-0014.tar.gz -C upstream .
+      - name: Upload exact upstream state after patch 0013
+        uses: actions/upload-artifact@v4
+        with:
+          name: kanto-pre-0014-snapshot
+          path: /tmp/kanto-pre-0014.tar.gz
+          if-no-files-found: error
+          retention-days: 3
+      - name: Apply patch 0014 against the cumulative state
+        run: |
+          git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch"
+          git -C upstream apply --verbose "$GITHUB_WORKSPACE/patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch"
           git -C upstream diff --check
       - name: Validate Kanto beta content contract
         run: python -m unittest discover -s tests -p 'test_kanto_beta_content.py' -v
