@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
-  "beta": "Kanto opening and Viridian beta",
-  "status": "six_engine_patches_authored_compile_and_emulator_validation_pending",
+  "beta": "Kanto opening through Pewter City blockout",
+  "status": "nine_engine_patches_authored; patch_application_build_and_emulator_validation_pending",
   "region": "KANTO",
   "starting_location": "MAP_INFINITE_REGIONS_PALLET_TOWN",
   "campaign_flow": [
@@ -12,7 +12,12 @@
     "Pallet Town: enter Professor Lirio's laboratory and choose Bulbasaur, Charmander or Squirtle",
     "Route 1: continue north into the first blockout of Viridian City",
     "Route 1: challenge Tomás, whose party contains Pidgey at level 4",
-    "Route 1: challenge Miguel, whose party contains Rattata at level 4"
+    "Route 1: challenge Miguel, whose party contains Rattata at level 4",
+    "Route 2: challenge Lucas and Maya while traveling between Viridian City and Pewter City",
+    "Viridian Forest: battle three Bug Catchers and complete a one-time optional researcher event",
+    "Pewter City: explore the town and enter the museum and Rock-type gym",
+    "Pewter Museum: claim a one-time Potion souvenir and inspect the second-floor exhibit",
+    "Pewter Gym: battle the gym guide and Brock; record the Pewter Badge in Kanto regional save data"
   ],
   "pallet_town_events": [
     {
@@ -134,6 +139,81 @@
         "id": "INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT",
         "purpose": "Persist completion of an optional Viridian Forest event."
       }
+    ]
+  },
+  "kanto_block_02": {
+    "status": "map_json_and_script_patch_authored_with_temporary_emerald_layouts; build_and_emulator_validation_pending",
+    "maps": [
+      {
+        "map": "MAP_INFINITE_REGIONS_ROUTE2",
+        "layout": "LAYOUT_ROUTE104",
+        "role": "Route 2 connection and two trainers"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_VIRIDIAN_FOREST",
+        "layout": "LAYOUT_PETALBURG_WOODS",
+        "role": "Three Bug Catchers and one optional researcher event"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_PEWTER_CITY",
+        "layout": "LAYOUT_RUSTBORO_CITY",
+        "role": "Town hub, museum and gym entrances"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_PEWTER_MUSEUM_1F",
+        "layout": "LAYOUT_RUSTBORO_CITY_DEVON_CORP_1F",
+        "role": "One-time museum reward"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_PEWTER_MUSEUM_2F",
+        "layout": "LAYOUT_RUSTBORO_CITY_DEVON_CORP_2F",
+        "role": "Fossil exhibit dialogue"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_PEWTER_GYM",
+        "layout": "LAYOUT_RUSTBORO_CITY_GYM",
+        "role": "Gym guide and Brock battle"
+      }
+    ],
+    "trainers": [
+      {
+        "id": "TRAINER_LUCAS_KANTO_ROUTE2",
+        "party": "Rattata Lv. 5"
+      },
+      {
+        "id": "TRAINER_MAYA_KANTO_ROUTE2",
+        "party": "Pidgey Lv. 5"
+      },
+      {
+        "id": "TRAINER_KEVIN_KANTO_FOREST",
+        "party": "Caterpie Lv. 5; Weedle Lv. 5"
+      },
+      {
+        "id": "TRAINER_LUIS_KANTO_FOREST",
+        "party": "Metapod Lv. 6"
+      },
+      {
+        "id": "TRAINER_SARA_KANTO_FOREST",
+        "party": "Caterpie Lv. 6; Weedle Lv. 6"
+      },
+      {
+        "id": "TRAINER_GUIDE_PEWTER_GYM",
+        "party": "Geodude Lv. 10"
+      },
+      {
+        "id": "TRAINER_BROCK_KANTO_GYM",
+        "party": "Geodude Lv. 12; Onix Lv. 14"
+      }
+    ],
+    "regional_events": [
+      "Pewter Badge",
+      "Pewter Museum one-time Potion reward",
+      "Viridian Forest one-time researcher event"
+    ],
+    "notes": [
+      "All six maps use temporary Emerald layouts; final Kanto-specific map graphics and geometry are not present.",
+      "Pewter Badge is stored in Infinite Regions regional event flags, not Emerald/FRLG badge flags.",
+      "The seventh additional trainer ID is 863, keeping the Emerald trainer count at 864, below the existing maximum of 864."
     ]
   }
 }
