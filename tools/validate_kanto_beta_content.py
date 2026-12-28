@@ -19,6 +19,7 @@ def validate(root: Path = ROOT) -> list[str]:
     kanto_block_02 = (root / "patches/beta/0009-kanto-route2-viridian-forest-pewter-blockout.patch").read_text(encoding="utf-8")
     trainer_flags = (root / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
     kanto_block_03 = (root / "patches/beta/0011-kanto-route3-mt-moon-cerulean-blockout.patch").read_text(encoding="utf-8")
+    kanto_block_03 = (root / "patches/beta/0011-kanto-route3-mt-moon-cerulean-blockout.patch").read_text(encoding="utf-8")
     milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
@@ -52,6 +53,8 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Beta patch series is missing the Kanto Route 2/Forest/Pewter blockout patch.")
     if "0010-extended-trainer-defeat-flags.patch" not in series:
         errors.append("Beta patch series is missing the extended trainer defeat flag patch.")
+    if "0011-kanto-route3-mt-moon-cerulean-blockout.patch" not in series:
+        errors.append("Beta patch series is missing the Route 3/Mt. Moon/Cerulean blockout patch.")
     for token in (
         "TRAINER_FLAGS_LEGACY_COUNT 864", "TRAINER_FLAGS_EXTENDED_COUNT 1184",
         "MAX_TRAINERS_COUNT_EMERALD (TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXTENDED_COUNT)",
@@ -89,6 +92,20 @@ def validate(root: Path = ROOT) -> list[str]:
             hunk_index = next(i for i, line in enumerate(lines) if line.startswith("@@ "))
         except StopIteration:
             errors.append(f"Kanto block 2 patch has no file hunk for {path}.")
+            return ""
+        return chr(10).join(line[1:] for line in lines[hunk_index + 1:] if line.startswith("+") and not line.startswith("+++"))
+
+    def extract_added_file_from_patch(patch_text: str, path: str) -> str:
+        marker = f"diff --git a/{path} b/{path}" + chr(10)
+        if marker not in patch_text:
+            errors.append(f"Patch does not create {path}.")
+            return ""
+        section = patch_text.split(marker, 1)[1].split(chr(10) + "diff --git ", 1)[0]
+        lines = section.splitlines()
+        try:
+            hunk_index = next(i for i, line in enumerate(lines) if line.startswith("@@ "))
+        except StopIteration:
+            errors.append(f"Patch has no file hunk for {path}.")
             return ""
         return chr(10).join(line[1:] for line in lines[hunk_index + 1:] if line.startswith("+") and not line.startswith("+++"))
 
@@ -238,6 +255,50 @@ def validate(root: Path = ROOT) -> list[str]:
         if f"data/maps/{name}/scripts.inc" not in kanto_block_03:
             errors.append(f"Kanto block 3 is missing event script include for {name}.")
 
+    for token in (
+        "TRAINER_KANTO_ROUTE3_BEN", "TRAINER_KANTO_ROUTE3_JANICE",
+        "TRAINER_KANTO_ROUTE3_GREG", "TRAINER_KANTO_ROUTE3_SALLY",
+        "TRAINER_KANTO_ROUTE3_COLTON", "TRAINER_KANTO_ROUTE3_ROBIN",
+        "TRAINER_KANTO_ROUTE4_CRISSY", "TRAINER_KANTO_MT_MOON_IRIS",
+        "TRAINER_KANTO_MT_MOON_KENT", "TRAINER_KANTO_MT_MOON_MARCOS",
+        "TRAINER_KANTO_CERULEAN_GYM_LUIS", "TRAINER_KANTO_CERULEAN_GYM_DIANA",
+        "TRAINER_KANTO_MISTY", "MAP_INFINITE_REGIONS_ROUTE3",
+        "MAP_INFINITE_REGIONS_ROUTE4", "MAP_INFINITE_REGIONS_MT_MOON_1F",
+        "MAP_INFINITE_REGIONS_CERULEAN_CITY", "MAP_INFINITE_REGIONS_CERULEAN_CITY_GYM",
+        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_BADGE",
+        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD",
+        "INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH",
+        "Special_InfiniteRegionsCeruleanBadgeEarned",
+        "Special_InfiniteRegionsCeruleanTmClaimed",
+        "Special_InfiniteRegionsMtMoonResearchCompleted",
+        "trainerbattle_single TRAINER_KANTO_MISTY",
+        "checkitemspace ITEM_TM03", "giveitem ITEM_MOON_STONE",
+    ):
+        if token not in kanto_block_03:
+            errors.append(f"Kanto block 3 patch is missing {token}.")
+    for path in (
+        "data/maps/Route3_InfiniteRegions/map.json",
+        "data/maps/Route4_InfiniteRegions/map.json",
+        "data/maps/MtMoon1F_InfiniteRegions/map.json",
+        "data/maps/CeruleanCity_InfiniteRegions/map.json",
+        "data/maps/CeruleanCity_Gym_InfiniteRegions/map.json",
+    ):
+        raw_map = extract_added_file_from_patch(kanto_block_03, path)
+        try:
+            map_data = json.loads(raw_map)
+        except json.JSONDecodeError as exc:
+            errors.append(f"Invalid JSON in {path}: {exc}.")
+            continue
+        if map_data.get("region") != "REGION_KANTO":
+            errors.append(f"{path} must belong to REGION_KANTO.")
+        if not map_data.get("name", "").endswith("_InfiniteRegions"):
+            errors.append(f"{path} must use the InfiniteRegions map namespace.")
+    if "MAP_INFINITE_REGIONS_PEWTER_CITY" not in kanto_block_03 or "MAP_INFINITE_REGIONS_ROUTE4" not in kanto_block_03:
+        errors.append("Route 3 must connect to Pewter and Route 4.")
+    if "MAP_INFINITE_REGIONS_ROUTE3" not in kanto_block_03 or "MAP_INFINITE_REGIONS_CERULEAN_CITY" not in kanto_block_03:
+        errors.append("Route 4 must connect Route 3 with Cerulean City.")
+    if "0001-region-state-foundation.patch" not in series:
+        errors.append("Beta patch series must retain its regional foundation.")
     return errors
 
 def main() -> int:
