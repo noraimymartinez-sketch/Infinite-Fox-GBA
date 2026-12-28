@@ -44,7 +44,7 @@
     {
       "id": "MAP_INFINITE_REGIONS_VERMILION_CITY",
       "layout": "LAYOUT_VERMILION_CITY",
-      "role": "Partial: town blockout only; building and harbor warps are not implemented"
+      "role": "Implemented: town blockout with gym and four building entrances, harbor boarding interaction gated by the S.S. Ticket."
     },
     {
       "id": "MAP_INFINITE_REGIONS_VERMILION_GYM",
@@ -436,7 +436,7 @@
   ],
   "validation_gates": [
     "Sequential application of patches 0001-0014 against the pinned upstream commit.",
-    "JSON and reciprocal warp validation for the six currently implemented maps; separately validate all planned maps when added.",
+    "JSON, warp, and connection validation for all seventeen implemented maps in the Vermilion block; planned maps must be validated when added.",
     "Trainer ID uniqueness and trainer table capacity checks, including exact Route 6 IDs and parties.",
     "Native C harness tests for event persistence, migration, HM01 field access and one-time rewards.",
     "Build the Emerald engine and verify the resulting ROM artifact.",
