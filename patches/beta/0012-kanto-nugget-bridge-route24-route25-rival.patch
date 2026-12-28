@@ -1,7 +1,7 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -883,1 +883,20 @@
+@@ -894,1 +894,20 @@
  #define TRAINER_MISTY_KANTO_GYM           876
 +#define TRAINER_BLUE_CERULEAN_BULBASAUR 877
 +#define TRAINER_BLUE_CERULEAN_CHARMANDER 878
@@ -33,7 +33,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +    INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD,
 +    INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
-@@ -51,1 +56,12 @@
+@@ -62,1 +67,12 @@
  u16 Special_InfiniteRegionsMtMoonResearchCheck(void);
 +u16 Special_InfiniteRegionsKantoStarterBulbasaurChosen(void);
 +u16 Special_InfiniteRegionsKantoStarterBulbasaurCheck(void);
@@ -153,19 +153,19 @@ diff --git a/data/specials.inc b/data/specials.inc
 diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 --- a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 +++ b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
-@@ -16,1 +16,2 @@
+@@ -20,1 +20,2 @@
  	special Special_InfiniteRegionsStarterChosen
 +	special Special_InfiniteRegionsKantoStarterBulbasaurChosen
-@@ -29,1 +30,2 @@
+@@ -33,1 +34,2 @@
  	special Special_InfiniteRegionsStarterChosen
 +	special Special_InfiniteRegionsKantoStarterCharmanderChosen
-@@ -42,1 +44,2 @@
+@@ -46,1 +48,2 @@
  	special Special_InfiniteRegionsStarterChosen
 +	special Special_InfiniteRegionsKantoStarterSquirtleChosen
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
 +++ b/data/maps/map_groups.json
-@@ -1174,1 +1174,4 @@
+@@ -1180,1 +1180,4 @@
 -    "CeruleanGym_InfiniteRegions"
 +    "CeruleanGym_InfiniteRegions",
 +    "Route24_InfiniteRegions",
@@ -189,7 +189,7 @@ diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/Cerulea
 diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/CeruleanCity_InfiniteRegions/map.json
 --- a/data/maps/CeruleanCity_InfiniteRegions/map.json
 +++ b/data/maps/CeruleanCity_InfiniteRegions/map.json
-@@ -23,2 +23,3 @@
+@@ -22,2 +23,3 @@
      { "graphics_id": "OBJ_EVENT_GFX_MAN_3", "x": 12, "y": 30, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_UP", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Citizen", "flag": "0" },
 -    { "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG", "x": 34, "y": 22, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_LEFT", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Lass", "flag": "0" }
 +    { "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG", "x": 34, "y": 22, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_LEFT", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Lass", "flag": "0" },
@@ -197,7 +197,7 @@ diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/Cerulea
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -17190,2 +17190,296 @@
+@@ -17186,2 +17186,296 @@
  Starmie
  Level: 20
 +
@@ -499,7 +499,7 @@ diff --git a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc b/data/maps/Ceru
 +++ b/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
 @@ -25,2 +25,61 @@
  CeruleanCity_InfiniteRegions_Text_GymSign:
- 	.string "CERULEAN CITY POKEMON GYM\\nLEADER: MISTY$"
+ 	.string "CERULEAN CITY POKEMON GYM\nLEADER: MISTY$"
 +CeruleanCity_InfiniteRegions_EventScript_Rival::
 +	lock
 +	faceplayer
@@ -547,15 +547,15 @@ diff --git a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc b/data/maps/Ceru
 +	end
 +
 +CeruleanCity_InfiniteRegions_Text_RivalNotReady:
-+	.string "Todavia no has ganado la MEDALLA CASCADA\\n"
++	.string "Todavia no has ganado la MEDALLA CASCADA\n"
 +	.string "Vuelve despues de vencer a MISTY.$"
 +CeruleanCity_InfiniteRegions_Text_RivalIntro:
-+	.string "He oido que has vencido a MISTY.\\p"
++	.string "He oido que has vencido a MISTY.\p"
 +	.string "Veamos cuanto has mejorado!$"
 +CeruleanCity_InfiniteRegions_Text_RivalDefeat:
 +	.string "Has mejorado mucho, pero esto no termina aqui.$"
 +CeruleanCity_InfiniteRegions_Text_RivalPostBattle:
-+	.string "Me dirijo al PUENTE PEPITA.\\p"
++	.string "Me dirijo al PUENTE PEPITA.\p"
 +	.string "Nos veremos en el camino!$"
 +CeruleanCity_InfiniteRegions_Text_RivalAlreadyDefeated:
 +	.string "Sigue entrenando. Volveremos a combatir.$"
@@ -666,7 +666,7 @@ new file mode 100644
 +	end
 +
 +Route24_InfiniteRegions_Text_BridgeIncomplete:
-+	.string "Vence primero a los cinco entrenadores\\n"
++	.string "Vence primero a los cinco entrenadores\n"
 +	.string "principales del puente.$"
 +Route24_InfiniteRegions_Text_RocketIntro:
 +	.string "El PUENTE PEPITA es territorio del TEAM ROCKET!$"
@@ -705,7 +705,7 @@ new file mode 100644
 +Route24_InfiniteRegions_Text_After:
 +	.string "Seguire entrenando para mejorar.$"
 +Route24_InfiniteRegions_Text_Sign:
-+	.string "PUENTE PEPITA\\nRUTA 24 - RUTA 25$"
++	.string "PUENTE PEPITA\nRUTA 24 - RUTA 25$"
 diff --git a/data/maps/Route25_InfiniteRegions/map.json b/data/maps/Route25_InfiniteRegions/map.json
 new file mode 100644
 --- /dev/null
@@ -886,5 +886,5 @@ new file mode 100644
 +	end
 +
 +BillSeaCottage_InfiniteRegions_Text_Bill:
-+	.string "Soy BILL. Investigo los sistemas de almacenamiento\\n"
++	.string "Soy BILL. Investigo los sistemas de almacenamiento\n"
 +	.string "POKEMON y la transferencia entre regiones.$"
