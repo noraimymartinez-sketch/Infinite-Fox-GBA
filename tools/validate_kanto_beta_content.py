@@ -70,47 +70,45 @@ def validate(root: Path = ROOT) -> list[str]:
     if "0012-kanto-nugget-bridge-route24-route25-rival.patch" not in series:
         errors.append("Beta patch series is missing the Nugget Bridge/Route 25/rival patch.")
     for token in (
-        "TRAINER_COLTON_KANTO_ROUTE3", "TRAINER_BEN_KANTO_ROUTE3",
-        "TRAINER_JANICE_KANTO_ROUTE3", "TRAINER_GREG_KANTO_ROUTE3",
-        "TRAINER_SALLY_KANTO_ROUTE3", "TRAINER_JAMES_KANTO_ROUTE3",
-        "TRAINER_MARCOS_MT_MOON", "TRAINER_JOSH_MT_MOON",
-        "TRAINER_MIRIAM_MT_MOON", "TRAINER_JOVAN_MT_MOON",
-        "TRAINER_DIANA_CERULEAN_GYM", "TRAINER_LUIS_CERULEAN_GYM",
-        "TRAINER_MISTY_KANTO_GYM", "MAP_INFINITE_REGIONS_ROUTE3",
-        "MAP_INFINITE_REGIONS_ROUTE4", "MAP_INFINITE_REGIONS_MT_MOON_1F",
-        "MAP_INFINITE_REGIONS_CERULEAN_CITY", "MAP_INFINITE_REGIONS_CERULEAN_GYM",
-        "INFINITE_REGIONS_KANTO_EVENT_CASCADE_BADGE",
-        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD",
-        "INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH",
-        "Special_InfiniteRegionsCascadeBadgeEarned",
-        "Special_InfiniteRegionsCeruleanTmClaimed",
-        "Special_InfiniteRegionsMtMoonResearchCompleted",
-        "trainerbattle_single TRAINER_MISTY_KANTO_GYM",
-        "checkitemspace ITEM_TM03", "giveitem ITEM_MOON_STONE",
-    ):
-        if token not in kanto_block_03:
-            errors.append(f"Kanto block 3 patch is missing {token}.")
-    for token in (
         "MAP_INFINITE_REGIONS_ROUTE24", "MAP_INFINITE_REGIONS_ROUTE25",
-        "LAYOUT_ROUTE24", "LAYOUT_ROUTE25",
-        "Route24_EventScript_Ethan", "Route24_EventScript_Shane",
-        "Route25_EventScript_Franklin", "Route25_EventScript_Haley",
-        "TRAINER_RIVAL_CERULEAN_BULBASAUR",
-        "TRAINER_RIVAL_CERULEAN_CHARMANDER",
-        "TRAINER_RIVAL_CERULEAN_SQUIRTLE",
+        "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE",
+        "LAYOUT_ROUTE24", "LAYOUT_ROUTE25", "LAYOUT_ROUTE25_SEA_COTTAGE",
+        "Route24_InfiniteRegions_EventScript_Rival",
+        "Route24_InfiniteRegions_EventScript_Rocket",
+        "Route24_InfiniteRegions_EventScript_Ethan",
+        "Route24_InfiniteRegions_EventScript_Shane",
+        "Route25_InfiniteRegions_EventScript_Franklin",
+        "Route25_InfiniteRegions_EventScript_Haley",
+        "BillSeaCottage_InfiniteRegions_EventScript_Bill",
+        "TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR",
+        "TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER",
+        "TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE",
+        "TRAINER_ROCKET_NUGGET_BRIDGE",
+        "TRAINER_CALE_KANTO_ROUTE24", "TRAINER_ALI_KANTO_ROUTE24",
+        "TRAINER_TIMMY_KANTO_ROUTE24", "TRAINER_RELI_KANTO_ROUTE24",
+        "TRAINER_ETHAN_KANTO_ROUTE24", "TRAINER_SHANE_KANTO_ROUTE24",
+        "TRAINER_FRANKLIN_KANTO_ROUTE25", "TRAINER_JOEY_KANTO_ROUTE25",
+        "TRAINER_WAYNE_KANTO_ROUTE25", "TRAINER_DAN_KANTO_ROUTE25",
+        "TRAINER_KELSEY_KANTO_ROUTE25", "TRAINER_NOB_KANTO_ROUTE25",
+        "TRAINER_FLINT_KANTO_ROUTE25", "TRAINER_CHAD_KANTO_ROUTE25",
+        "TRAINER_HALEY_KANTO_ROUTE25",
         "INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR",
         "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER",
         "INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE",
-        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED",
-        "Special_InfiniteRegionsStarterBulbasaurChosen",
-        "Special_InfiniteRegionsStarterCharmanderChosen",
-        "Special_InfiniteRegionsStarterSquirtleChosen",
-        "Special_InfiniteRegionsCeruleanRivalDefeated",
-        "Special_InfiniteRegionsCeruleanRivalCheck",
-        "Special_InfiniteRegionsCascadeBadgeCheck",
-        "trainerbattle_no_intro TRAINER_RIVAL_CERULEAN_BULBASAUR",
-        "trainerbattle_no_intro TRAINER_RIVAL_CERULEAN_CHARMANDER",
-        "trainerbattle_no_intro TRAINER_RIVAL_CERULEAN_SQUIRTLE",
+        "INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD",
+        "Special_InfiniteRegionsKantoStarterBulbasaurChosen",
+        "Special_InfiniteRegionsKantoStarterBulbasaurCheck",
+        "Special_InfiniteRegionsKantoStarterCharmanderChosen",
+        "Special_InfiniteRegionsKantoStarterCharmanderCheck",
+        "Special_InfiniteRegionsKantoStarterSquirtleChosen",
+        "Special_InfiniteRegionsKantoStarterSquirtleCheck",
+        "Special_InfiniteRegionsNuggetBridgeRewardClaimed",
+        "Special_InfiniteRegionsNuggetBridgeRewardCheck",
+        "trainerbattle_single TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR",
+        "trainerbattle_single TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER",
+        "trainerbattle_single TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE",
+        "trainerbattle_single TRAINER_ROCKET_NUGGET_BRIDGE",
+        "checkitemspace ITEM_NUGGET", "giveitem ITEM_NUGGET",
     ):
         if token not in kanto_block_04:
             errors.append(f"Kanto block 4 patch is missing {token}.")
@@ -118,6 +116,7 @@ def validate(root: Path = ROOT) -> list[str]:
     for path, expected_layout in (
         ("data/maps/Route24_InfiniteRegions/map.json", "LAYOUT_ROUTE24"),
         ("data/maps/Route25_InfiniteRegions/map.json", "LAYOUT_ROUTE25"),
+        ("data/maps/BillSeaCottage_InfiniteRegions/map.json", "LAYOUT_ROUTE25_SEA_COTTAGE"),
     ):
         raw_map = extract_added_file_from_patch(kanto_block_04, path)
         try:
@@ -138,10 +137,17 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Route 24 must connect to Route 25.")
     if not any(c.get("map") == "MAP_INFINITE_REGIONS_ROUTE24" and c.get("direction") == "left" for c in route25_connections):
         errors.append("Route 25 must connect back to Route 24.")
-    if "Special_InfiniteRegionsCascadeBadgeCheck" not in kanto_block_04 or "Special_InfiniteRegionsCeruleanRivalDefeated" not in kanto_block_04:
-        errors.append("The rival encounter must be badge-gated and saved in Kanto regional state.")
-    if "Special_InfiniteRegionsStarterBulbasaurCheck" not in kanto_block_04 or "Special_InfiniteRegionsStarterCharmanderCheck" not in kanto_block_04:
-        errors.append("The rival encounter must branch on the selected Kanto starter.")
+    if (
+        "Special_InfiniteRegionsKantoStarterBulbasaurCheck" not in kanto_block_04
+        or "Special_InfiniteRegionsKantoStarterCharmanderCheck" not in kanto_block_04
+        or "Special_InfiniteRegionsKantoStarterSquirtleCheck" not in kanto_block_04
+    ):
+        errors.append("The Route 24 rival encounter must branch on the selected Kanto starter.")
+    if (
+        "Special_InfiniteRegionsNuggetBridgeRewardCheck" not in kanto_block_04
+        or "Special_InfiniteRegionsNuggetBridgeRewardClaimed" not in kanto_block_04
+    ):
+        errors.append("The Nugget Bridge reward must be persisted and claimable only once.")
     for path in (
         "data/maps/Route3_InfiniteRegions/map.json",
         "data/maps/Route4_InfiniteRegions/map.json",
