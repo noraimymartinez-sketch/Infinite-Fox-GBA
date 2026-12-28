@@ -15,6 +15,31 @@ class KantoBetaContentTests(unittest.TestCase):
             self.assertIn(token, patch)
 
 
+
+    def test_nugget_bridge_route25_and_bill_cottage_block_is_present(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0012-kanto-nugget-bridge-route24-route25-rival.patch").read_text(encoding="utf-8")
+        for token in (
+            "MAP_INFINITE_REGIONS_ROUTE24", "MAP_INFINITE_REGIONS_ROUTE25",
+            "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE",
+            "TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR",
+            "TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER",
+            "TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE",
+            "TRAINER_ROCKET_NUGGET_BRIDGE",
+            "Special_InfiniteRegionsNuggetBridgeRewardClaimed",
+            "checkitemspace ITEM_NUGGET", "giveitem ITEM_NUGGET",
+            "BillSeaCottage_InfiniteRegions_EventScript_Bill",
+        ):
+            self.assertIn(token, patch)
+        from validate_kanto_beta_content import extract_added_file_from_patch
+        for path in (
+            "data/maps/Route24_InfiniteRegions/map.json",
+            "data/maps/Route25_InfiniteRegions/map.json",
+            "data/maps/BillSeaCottage_InfiniteRegions/map.json",
+        ):
+            raw = extract_added_file_from_patch(patch, path)
+            self.assertTrue(raw.startswith("{"))
+            self.assertEqual(__import__("json").loads(raw)["region"], "REGION_KANTO")
+
     def test_extended_trainer_flags_preserve_emerald_system_flag_offsets(self):
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
         self.assertIn("TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1", patch)
