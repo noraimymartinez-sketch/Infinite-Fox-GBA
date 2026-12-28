@@ -494,3 +494,81 @@ new file mode 100644
 @@ -0,0 +1,2 @@
 +Route25_InfiniteRegions_MapScripts::
 +	.byte 0
+
+diff --git a/include/constants/opponents.h b/include/constants/opponents.h
+--- a/include/constants/opponents.h
++++ b/include/constants/opponents.h
+@@ -883,1 +883,4 @@
+ #define TRAINER_MISTY_KANTO_GYM           876
++#define TRAINER_RIVAL_CERULEAN_BULBASAUR  877
++#define TRAINER_RIVAL_CERULEAN_CHARMANDER 878
++#define TRAINER_RIVAL_CERULEAN_SQUIRTLE   879
+diff --git a/src/data/trainers.party b/src/data/trainers.party
+--- a/src/data/trainers.party
++++ b/src/data/trainers.party
+@@ -17190,2 +17190,65 @@
+ Starmie
+ Level: 20
++
++=== TRAINER_RIVAL_CERULEAN_BULBASAUR ===
++Name: BLUE
++Class: Rival Early Frlg
++Pic: Rival Early Frlg
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Pidgeotto
++Level: 17
++
++Abra
++Level: 16
++
++Rattata
++Level: 15
++
++Charmeleon
++Level: 18
++
++=== TRAINER_RIVAL_CERULEAN_CHARMANDER ===
++Name: BLUE
++Class: Rival Early Frlg
++Pic: Rival Early Frlg
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Pidgeotto
++Level: 17
++
++Abra
++Level: 16
++
++Rattata
++Level: 15
++
++Wartortle
++Level: 18
++
++=== TRAINER_RIVAL_CERULEAN_SQUIRTLE ===
++Name: BLUE
++Class: Rival Early Frlg
++Pic: Rival Early Frlg
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Pidgeotto
++Level: 17
++
++Abra
++Level: 16
++
++Rattata
++Level: 15
++
++Ivysaur
++Level: 18
