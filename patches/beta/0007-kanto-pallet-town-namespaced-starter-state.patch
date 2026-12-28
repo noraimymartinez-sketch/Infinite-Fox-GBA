@@ -8,8 +8,7 @@ diff --git a/data/specials.inc b/data/specials.inc
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
-@@ -13,6 +13,12 @@ enum InfiniteRegionsRegion
-     INFINITE_REGIONS_REGION_COUNT
+@@ -17,2 +17,8 @@
  };
  
 +// Kanto event flags are stored in its own byte inside SaveBlock3. These
@@ -18,21 +17,15 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +{
 +    INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN,
 +};
-+
- void InfiniteRegions_Init(void);
- bool8 InfiniteRegions_IsRegionValid(u8 region);
- bool8 InfiniteRegions_IsRegionUnlocked(u8 region);
-@@ -29,4 +35,6 @@ bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag);
- bool8 InfiniteRegions_GetEventFlag(u8 region, u8 flag);
+@@ -29,2 +35,4 @@
  void Special_InfiniteRegionsTravel(void);
+ 
 +void Special_InfiniteRegionsStarterChosen(void);
 +void Special_InfiniteRegionsStarterChosenCheck(void);
- 
- #endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
-@@ -127,3 +127,17 @@ void Special_InfiniteRegionsTravel(void)
+@@ -127,3 +127,18 @@
      if (InfiniteRegions_PrepareTravel(region, mapGroup, mapNum, WARP_ID_NONE, 12, 15))
          WarpIntoMap();
  }
@@ -81,8 +74,7 @@ diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/map.json b/data/maps/Palle
 diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 --- a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 +++ b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
-@@ -4,6 +4,8 @@ PalletTown_Lab_InfiniteRegions_EventScript_ProfessorLirio::
- 
+@@ -8,9 +8,12 @@
  PalletTown_Lab_InfiniteRegions_EventScript_Bulbasaur::
  	lock
  	faceplayer
@@ -95,7 +87,7 @@ diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/Pa
 +	special Special_InfiniteRegionsStarterChosen
  	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
  	end
- 
+@@ -19,9 +22,12 @@
  PalletTown_Lab_InfiniteRegions_EventScript_Charmander::
  	lock
  	faceplayer
@@ -108,7 +100,7 @@ diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/Pa
 +	special Special_InfiniteRegionsStarterChosen
  	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
  	end
- 
+@@ -30,9 +36,12 @@
  PalletTown_Lab_InfiniteRegions_EventScript_Squirtle::
  	lock
  	faceplayer
@@ -121,7 +113,7 @@ diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/Pa
 +	special Special_InfiniteRegionsStarterChosen
  	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
  	end
- 
+@@ -41,9 +50,14 @@
  PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen::
  	setflag FLAG_SYS_POKEMON_GET
 -	setflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CHIKORITA
@@ -141,7 +133,9 @@ diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/Pa
  PalletTown_Lab_InfiniteRegions_EventScript_Cancel::
  	showmonpic SPECIES_NONE, 0, 0
  	release
-@@ -70,3 +82,6 @@ PalletTown_Lab_InfiniteRegions_Text_Received:
+ 	end
+@@ -70,3 +84,6 @@
+ PalletTown_Lab_InfiniteRegions_Text_Received:
  	.string "Has elegido a tu primer compañero.\n"
  	.string "Cuida de el en tu viaje por KANTO.$"
 +
