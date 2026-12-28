@@ -74,7 +74,7 @@ diff --git a/data/specials.inc b/data/specials.inc
 --- a/data/specials.inc
 +++ b/data/specials.inc
 @@ -999,1 +999,7 @@
- 	def_special CheckAddCoins
+ 	def_special Special_InfiniteRegionsStarterChosenCheck
 +	def_special Special_InfiniteRegionsPewterBadgeEarned
 +	def_special Special_InfiniteRegionsPewterBadgeCheck
 +	def_special Special_InfiniteRegionsMuseumRewardClaimed
