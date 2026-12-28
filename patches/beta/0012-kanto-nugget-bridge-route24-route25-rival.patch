@@ -25,16 +25,17 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
-@@ -38,2 +38,7 @@
+@@ -38,2 +38,3 @@
      INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH,
-+    INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR,
-+    INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER,
-+    INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE,
-+    INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD,
-+    INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED,
++    INFINITE_REGIONS_KANTO_EVENT_STARTER_CODE_HIGH,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
-@@ -51,1 +56,12 @@
+@@ -51,1 +56,17 @@
  u16 Special_InfiniteRegionsMtMoonResearchCheck(void);
++/* Reserved extended trainer-flag slots store persistent Kanto story events. */
++#define INFINITE_REGIONS_TRAINER_FLAG_CERULEAN_RIVAL_DEFEATED 2044
++#define INFINITE_REGIONS_TRAINER_FLAG_NUGGET_BRIDGE_REWARD    2045
++#define INFINITE_REGIONS_TRAINER_FLAG_BILL_RESCUED            2046
++#define INFINITE_REGIONS_TRAINER_FLAG_SS_TICKET_CLAIMED       2047
 +u16 Special_InfiniteRegionsKantoStarterBulbasaurChosen(void);
 +u16 Special_InfiniteRegionsKantoStarterBulbasaurCheck(void);
 +u16 Special_InfiniteRegionsKantoStarterCharmanderChosen(void);
@@ -49,7 +50,17 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
-@@ -258,3 +258,78 @@
+@@ -140,5 +140,7 @@
+ u16 Special_InfiniteRegionsStarterChosenCheck(void)
+ {
+-    return InfiniteRegions_GetEventFlag(
+-        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN);
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN)
++        || InfiniteRegions_GetEventFlag(
++            INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CODE_HIGH);
+ }
+@@ -258,3 +258,82 @@
      return InfiniteRegions_GetEventFlag(
          INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH);
  }
@@ -57,53 +68,59 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +u16 Special_InfiniteRegionsKantoStarterBulbasaurChosen(void)
 +{
 +    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
-+                                 INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR);
++                                 INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN);
 +    return 0;
 +}
 +
 +u16 Special_InfiniteRegionsKantoStarterBulbasaurCheck(void)
 +{
 +    return InfiniteRegions_GetEventFlag(
-+        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR);
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN)
++        && !InfiniteRegions_GetEventFlag(
++            INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CODE_HIGH);
 +}
 +
 +u16 Special_InfiniteRegionsKantoStarterCharmanderChosen(void)
 +{
 +    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
-+                                 INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER);
++                                 INFINITE_REGIONS_KANTO_EVENT_STARTER_CODE_HIGH);
 +    return 0;
 +}
 +
 +u16 Special_InfiniteRegionsKantoStarterCharmanderCheck(void)
 +{
-+    return InfiniteRegions_GetEventFlag(
-+        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER);
++    return !InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN)
++        && InfiniteRegions_GetEventFlag(
++            INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CODE_HIGH);
 +}
 +
 +u16 Special_InfiniteRegionsKantoStarterSquirtleChosen(void)
 +{
 +    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
-+                                 INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE);
++                                 INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN);
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_STARTER_CODE_HIGH);
 +    return 0;
 +}
 +
 +u16 Special_InfiniteRegionsKantoStarterSquirtleCheck(void)
 +{
 +    return InfiniteRegions_GetEventFlag(
-+        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE);
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN)
++        && InfiniteRegions_GetEventFlag(
++            INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CODE_HIGH);
 +}
 +
 +u16 Special_InfiniteRegionsNuggetBridgeRewardClaimed(void)
 +{
-+    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
-+                                 INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD);
++    InfiniteRegions_SetTrainerDefeated(INFINITE_REGIONS_TRAINER_FLAG_NUGGET_BRIDGE_REWARD);
 +    return 0;
 +}
 +
 +u16 Special_InfiniteRegionsNuggetBridgeRewardCheck(void)
 +{
-+    return InfiniteRegions_GetEventFlag(
-+        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD);
++    return InfiniteRegions_HasTrainerBeenFought(INFINITE_REGIONS_TRAINER_FLAG_NUGGET_BRIDGE_REWARD);
 +}
 +
 +u16 Special_InfiniteRegionsNuggetBridgeTrainersCheck(void)
@@ -118,16 +135,15 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +
 +u16 Special_InfiniteRegionsCeruleanRivalDefeated(void)
 +{
-+    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
-+                                 INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED);
++    InfiniteRegions_SetTrainerDefeated(INFINITE_REGIONS_TRAINER_FLAG_CERULEAN_RIVAL_DEFEATED);
 +    return 0;
 +}
 +
 +u16 Special_InfiniteRegionsCeruleanRivalCheck(void)
 +{
-+    return InfiniteRegions_GetEventFlag(
-+        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED);
++    return InfiniteRegions_HasTrainerBeenFought(INFINITE_REGIONS_TRAINER_FLAG_CERULEAN_RIVAL_DEFEATED);
 +}
+
 diff --git a/data/specials.inc b/data/specials.inc
 --- a/data/specials.inc
 +++ b/data/specials.inc
@@ -153,14 +169,14 @@ diff --git a/data/specials.inc b/data/specials.inc
 diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 --- a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 +++ b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
-@@ -16,1 +16,2 @@
- 	special Special_InfiniteRegionsStarterChosen
+@@ -16,1 +16,1 @@
+-	special Special_InfiniteRegionsStarterChosen
 +	special Special_InfiniteRegionsKantoStarterBulbasaurChosen
-@@ -29,1 +30,2 @@
- 	special Special_InfiniteRegionsStarterChosen
+@@ -29,1 +29,1 @@
+-	special Special_InfiniteRegionsStarterChosen
 +	special Special_InfiniteRegionsKantoStarterCharmanderChosen
-@@ -42,1 +44,2 @@
- 	special Special_InfiniteRegionsStarterChosen
+@@ -42,1 +42,1 @@
+-	special Special_InfiniteRegionsStarterChosen
 +	special Special_InfiniteRegionsKantoStarterSquirtleChosen
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
@@ -499,7 +515,7 @@ diff --git a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc b/data/maps/Ceru
 +++ b/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
 @@ -25,2 +25,61 @@
  CeruleanCity_InfiniteRegions_Text_GymSign:
- 	.string "CERULEAN CITY POKEMON GYM\\nLEADER: MISTY$"
+ 	.string "CERULEAN CITY POKEMON GYM\nLEADER: MISTY$"
 +CeruleanCity_InfiniteRegions_EventScript_Rival::
 +	lock
 +	faceplayer
@@ -547,15 +563,15 @@ diff --git a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc b/data/maps/Ceru
 +	end
 +
 +CeruleanCity_InfiniteRegions_Text_RivalNotReady:
-+	.string "Todavia no has ganado la MEDALLA CASCADA\\n"
++	.string "Todavia no has ganado la MEDALLA CASCADA\n"
 +	.string "Vuelve despues de vencer a MISTY.$"
 +CeruleanCity_InfiniteRegions_Text_RivalIntro:
-+	.string "He oido que has vencido a MISTY.\\p"
++	.string "He oido que has vencido a MISTY.\p"
 +	.string "Veamos cuanto has mejorado!$"
 +CeruleanCity_InfiniteRegions_Text_RivalDefeat:
 +	.string "Has mejorado mucho, pero esto no termina aqui.$"
 +CeruleanCity_InfiniteRegions_Text_RivalPostBattle:
-+	.string "Me dirijo al PUENTE PEPITA.\\p"
++	.string "Me dirijo al PUENTE PEPITA.\p"
 +	.string "Nos veremos en el camino!$"
 +CeruleanCity_InfiniteRegions_Text_RivalAlreadyDefeated:
 +	.string "Sigue entrenando. Volveremos a combatir.$"
@@ -666,7 +682,7 @@ new file mode 100644
 +	end
 +
 +Route24_InfiniteRegions_Text_BridgeIncomplete:
-+	.string "Vence primero a los cinco entrenadores\\n"
++	.string "Vence primero a los cinco entrenadores\n"
 +	.string "principales del puente.$"
 +Route24_InfiniteRegions_Text_RocketIntro:
 +	.string "El PUENTE PEPITA es territorio del TEAM ROCKET!$"
@@ -705,7 +721,7 @@ new file mode 100644
 +Route24_InfiniteRegions_Text_After:
 +	.string "Seguire entrenando para mejorar.$"
 +Route24_InfiniteRegions_Text_Sign:
-+	.string "PUENTE PEPITA\\nRUTA 24 - RUTA 25$"
++	.string "PUENTE PEPITA\nRUTA 24 - RUTA 25$"
 diff --git a/data/maps/Route25_InfiniteRegions/map.json b/data/maps/Route25_InfiniteRegions/map.json
 new file mode 100644
 --- /dev/null
@@ -741,7 +757,7 @@ new file mode 100644
 +    { "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG", "x": 42, "y": 5, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_DOWN", "movement_range_x": 1, "movement_range_y": 1, "trainer_type": "TRAINER_TYPE_NORMAL", "trainer_sight_or_berry_tree_id": "3", "script": "Route25_InfiniteRegions_EventScript_Haley", "flag": "0" }
 +  ],
 +  "warp_events": [
-+    { "x": 51, "y": 4, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE", "dest_warp_id": "0" }
++    { "x": 51, "y": 4, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE", "dest_warp_id": "1" }
 +  ],
 +  "coord_events": [],
 +  "bg_events": [
@@ -886,5 +902,5 @@ new file mode 100644
 +	end
 +
 +BillSeaCottage_InfiniteRegions_Text_Bill:
-+	.string "Soy BILL. Investigo los sistemas de almacenamiento\\n"
++	.string "Soy BILL. Investigo los sistemas de almacenamiento\n"
 +	.string "POKEMON y la transferencia entre regiones.$"

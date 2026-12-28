@@ -68,8 +68,8 @@ int main(void)
     assert(InfiniteRegions_ClearTrainerDefeated(864));
     assert(!InfiniteRegions_HasTrainerBeenFought(864));
     assert(InfiniteRegions_HasTrainerBeenFought(865));
-    assert(InfiniteRegions_SetTrainerDefeated(2047));
-    assert(InfiniteRegions_HasTrainerBeenFought(2047));
+    assert(InfiniteRegions_SetTrainerDefeated(2043));
+    assert(InfiniteRegions_HasTrainerBeenFought(2043));
     assert(!InfiniteRegions_SetTrainerDefeated(2048));
 
     assert(InfiniteRegions_UnlockRegion(INFINITE_REGIONS_REGION_JOHTO));
@@ -93,7 +93,7 @@ int main(void)
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD));
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH));
     assert(InfiniteRegions_HasTrainerBeenFought(865));
-    assert(InfiniteRegions_HasTrainerBeenFought(2047));
+    assert(InfiniteRegions_HasTrainerBeenFought(2043));
 
     /* Migrate a save created by regional schema version zero. */
     memset(&gTestSaveBlock, 0, sizeof(gTestSaveBlock));
@@ -142,6 +142,55 @@ int main(void)
     assert(sWarpStarted);
     assert(sWarpGroup == 2 && sWarpMap == 7 && sWarpId == -1);
     assert(sWarpX == 12 && sWarpY == 15);
+
+
+    /* Starter identity is encoded in the existing eight-bit regional event byte. */
+    memset(&gTestSaveBlock, 0, sizeof(gTestSaveBlock));
+    InfiniteRegions_Init();
+    Special_InfiniteRegionsKantoStarterBulbasaurChosen();
+    assert(Special_InfiniteRegionsStarterChosenCheck() == TRUE);
+    assert(Special_InfiniteRegionsKantoStarterBulbasaurCheck() == TRUE);
+    assert(Special_InfiniteRegionsKantoStarterCharmanderCheck() == FALSE);
+    assert(Special_InfiniteRegionsKantoStarterSquirtleCheck() == FALSE);
+
+    memset(&gTestSaveBlock, 0, sizeof(gTestSaveBlock));
+    InfiniteRegions_Init();
+    Special_InfiniteRegionsKantoStarterCharmanderChosen();
+    assert(Special_InfiniteRegionsStarterChosenCheck() == TRUE);
+    assert(Special_InfiniteRegionsKantoStarterBulbasaurCheck() == FALSE);
+    assert(Special_InfiniteRegionsKantoStarterCharmanderCheck() == TRUE);
+    assert(Special_InfiniteRegionsKantoStarterSquirtleCheck() == FALSE);
+
+    memset(&gTestSaveBlock, 0, sizeof(gTestSaveBlock));
+    InfiniteRegions_Init();
+    Special_InfiniteRegionsKantoStarterSquirtleChosen();
+    assert(Special_InfiniteRegionsStarterChosenCheck() == TRUE);
+    assert(Special_InfiniteRegionsKantoStarterBulbasaurCheck() == FALSE);
+    assert(Special_InfiniteRegionsKantoStarterCharmanderCheck() == FALSE);
+    assert(Special_InfiniteRegionsKantoStarterSquirtleCheck() == TRUE);
+
+    /* The six bridge battles and four reserved story slots persist independently. */
+    assert(!Special_InfiniteRegionsNuggetBridgeTrainersCheck());
+    InfiniteRegions_SetTrainerDefeated(TRAINER_CALE_KANTO_ROUTE24);
+    InfiniteRegions_SetTrainerDefeated(TRAINER_ALI_KANTO_ROUTE24);
+    InfiniteRegions_SetTrainerDefeated(TRAINER_TIMMY_KANTO_ROUTE24);
+    InfiniteRegions_SetTrainerDefeated(TRAINER_RELI_KANTO_ROUTE24);
+    InfiniteRegions_SetTrainerDefeated(TRAINER_ETHAN_KANTO_ROUTE24);
+    InfiniteRegions_SetTrainerDefeated(TRAINER_SHANE_KANTO_ROUTE24);
+    assert(Special_InfiniteRegionsNuggetBridgeTrainersCheck());
+    assert(!Special_InfiniteRegionsCeruleanRivalCheck());
+    Special_InfiniteRegionsCeruleanRivalDefeated();
+    assert(Special_InfiniteRegionsCeruleanRivalCheck());
+    assert(!Special_InfiniteRegionsNuggetBridgeRewardCheck());
+    Special_InfiniteRegionsNuggetBridgeRewardClaimed();
+    assert(Special_InfiniteRegionsNuggetBridgeRewardCheck());
+    assert(!Special_InfiniteRegionsBillRescuedCheck());
+    Special_InfiniteRegionsBillRescued();
+    assert(Special_InfiniteRegionsBillRescuedCheck());
+    assert(!Special_InfiniteRegionsSSTicketClaimedCheck());
+    Special_InfiniteRegionsSSTicketClaimed();
+    assert(Special_InfiniteRegionsSSTicketClaimedCheck());
+    assert(TRAINER_SHANE_KANTO_ROUTE24 < INFINITE_REGIONS_TRAINER_FLAG_CERULEAN_RIVAL_DEFEATED);
 
     puts("Infinite Regions SaveBlock3 migration/persistence/travel C harness: PASS");
     return 0;

@@ -1,12 +1,7 @@
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
-@@ -43,2 +43,4 @@
-     INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED,
-+    INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED,
-+    INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED,
-     INFINITE_REGIONS_KANTO_EVENT_COUNT,
-@@ -62,1 +64,5 @@
+@@ -62,1 +62,5 @@
  u16 Special_InfiniteRegionsCeruleanRivalCheck(void);
 +u16 Special_InfiniteRegionsBillRescued(void);
 +u16 Special_InfiniteRegionsBillRescuedCheck(void);
@@ -16,37 +11,32 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
-@@ -332,3 +332,25 @@
+@@ -332,4 +332,26 @@
  u16 Special_InfiniteRegionsCeruleanRivalCheck(void)
  {
-     return InfiniteRegions_GetEventFlag(
-         INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED);
+     return InfiniteRegions_HasTrainerBeenFought(INFINITE_REGIONS_TRAINER_FLAG_CERULEAN_RIVAL_DEFEATED);
  }
 +
 +u16 Special_InfiniteRegionsBillRescued(void)
 +{
-+    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
-+                                 INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED);
++    InfiniteRegions_SetTrainerDefeated(INFINITE_REGIONS_TRAINER_FLAG_BILL_RESCUED);
 +    return 0;
 +}
 +
 +u16 Special_InfiniteRegionsBillRescuedCheck(void)
 +{
-+    return InfiniteRegions_GetEventFlag(
-+        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED);
++    return InfiniteRegions_HasTrainerBeenFought(INFINITE_REGIONS_TRAINER_FLAG_BILL_RESCUED);
 +}
 +
 +u16 Special_InfiniteRegionsSSTicketClaimed(void)
 +{
-+    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
-+                                 INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED);
++    InfiniteRegions_SetTrainerDefeated(INFINITE_REGIONS_TRAINER_FLAG_SS_TICKET_CLAIMED);
 +    return 0;
 +}
 +
 +u16 Special_InfiniteRegionsSSTicketClaimedCheck(void)
 +{
-+    return InfiniteRegions_GetEventFlag(
-+        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED);
++    return InfiniteRegions_HasTrainerBeenFought(INFINITE_REGIONS_TRAINER_FLAG_SS_TICKET_CLAIMED);
 +}
 
 diff --git a/data/specials.inc b/data/specials.inc
@@ -62,7 +52,7 @@ diff --git a/data/specials.inc b/data/specials.inc
 diff --git a/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc b/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc
 --- a/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc
 +++ b/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc
-@@ -1,13 +1,57 @@
+@@ -1,13 +1,62 @@
  BillSeaCottage_InfiniteRegions_MapScripts::
  	.byte 0
  
@@ -106,26 +96,26 @@ diff --git a/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc b/data/maps/Bi
  	end
  
 -BillSeaCottage_InfiniteRegions_Text_Bill:
--	.string "Soy BILL. Investigo los sistemas de almacenamiento\\n"
+-	.string "Soy BILL. Investigo los sistemas de almacenamiento\n"
 -	.string "POKEMON y la transferencia entre regiones.$"
 +BillSeaCottage_InfiniteRegions_Text_BillNeedsHelp:
-+	.string "Soy BILL. Mi sistema de teletransporte ha fallado.\\p"
-+	.string "Necesito ayuda para reiniciar el equipo.\\p"
++	.string "Soy BILL. Mi sistema de teletransporte ha fallado.\p"
++	.string "Necesito ayuda para reiniciar el equipo.\p"
 +	.string "Puedes ayudarme?$"
 +BillSeaCottage_InfiniteRegions_Text_BillRescued:
-+	.string "El sistema vuelve a funcionar!\\p"
++	.string "El sistema vuelve a funcionar!\p"
 +	.string "Gracias por ayudarme. Tengo algo para ti.$"
 +BillSeaCottage_InfiniteRegions_Text_TicketReceived:
-+	.string "{PLAYER} recibio un S.S. TICKET\\n"
++	.string "{PLAYER} recibio un S.S. TICKET\n"
 +	.string "de BILL.$"
 +BillSeaCottage_InfiniteRegions_Text_BillThanks:
-+	.string "El S.S. ANNE esta en Ciudad Carmin.\\p"
++	.string "El S.S. ANNE esta en Ciudad Carmin.\p"
 +	.string "Este billete te permitira subir a bordo.$"
 +BillSeaCottage_InfiniteRegions_Text_Declined:
-+	.string "De acuerdo. Si cambias de opinion,\\n"
++	.string "De acuerdo. Si cambias de opinion,\n"
 +	.string "puedes hablar conmigo otra vez.$"
 +BillSeaCottage_InfiniteRegions_Text_NoTicketSpace:
-+	.string "No tienes espacio en la mochila.\\p"
++	.string "No tienes espacio en la mochila.\p"
 +	.string "Haz sitio y vuelve para recoger el billete.$"
 +BillSeaCottage_InfiniteRegions_Text_TicketAlreadyClaimed:
 +	.string "Disfruta de tu viaje en el S.S. ANNE!$"
