@@ -305,7 +305,7 @@ new file mode 100644
 +	.string "I'm Bill, a researcher who studies\n"
 +	.string "the link between people and Pokémon.\p"
 +	.string "An experiment has left me stuck in\n"
-+	.string "a strange form. Can you help me? $"
++	.string "a strange form. Can you help me?$"
 +Route25SeaCottage_InfiniteRegions_Text_BillRescued:
 +	.string "That did it! I'm back to normal.\p"
 +	.string "Thank you for helping me!$"
@@ -322,68 +322,4 @@ new file mode 100644
 +	.string "Your Bag is full. Make room and\n"
 +	.string "talk to me again for the ticket.$"
 +Route25SeaCottage_InfiniteRegions_Text_BillAlreadyGaveTicket:
-+	.string "Enjoy your trip aboard the S.S. ANNE!$"
-
-diff --git a/data/maps/Route25SeaCottage_InfiniteRegions/scripts.inc b/data/maps/Route25SeaCottage_InfiniteRegions/scripts.inc
---- a/data/maps/Route25SeaCottage_InfiniteRegions/scripts.inc
-+++ b/data/maps/Route25SeaCottage_InfiniteRegions/scripts.inc
-@@ -1,2 +1,70 @@
- Route25SeaCottage_InfiniteRegions_MapScripts::
- 	.byte 0
-+
-+Route25SeaCottage_InfiniteRegions_EventScript_Bill::
-+	lock
-+	faceplayer
-+	specialvar VAR_RESULT, Special_InfiniteRegionsBillRescuedCheck
-+	compare VAR_RESULT, TRUE
-+	goto_if_eq VAR_RESULT, TRUE, Route25SeaCottage_InfiniteRegions_EventScript_BillOfferTicket
-+	msgbox Route25SeaCottage_InfiniteRegions_Text_BillNeedsHelp, MSGBOX_YESNO
-+	compare VAR_RESULT, NO
-+	goto_if_eq VAR_RESULT, NO, Route25SeaCottage_InfiniteRegions_EventScript_BillDeclined
-+	special Special_InfiniteRegionsBillRescued
-+	msgbox Route25SeaCottage_InfiniteRegions_Text_BillRescued, MSGBOX_DEFAULT
-+
-+Route25SeaCottage_InfiniteRegions_EventScript_BillOfferTicket::
-+	specialvar VAR_RESULT, Special_InfiniteRegionsSSTicketClaimedCheck
-+	compare VAR_RESULT, TRUE
-+	goto_if_eq VAR_RESULT, TRUE, Route25SeaCottage_InfiniteRegions_EventScript_BillAlreadyGaveTicket
-+	checkitemspace ITEM_SS_TICKET
-+	goto_if_eq VAR_RESULT, FALSE, Route25SeaCottage_InfiniteRegions_EventScript_BillNoRoom
-+	giveitem_msg Route25SeaCottage_InfiniteRegions_Text_TicketReceived, ITEM_SS_TICKET, 1
-+	special Special_InfiniteRegionsSSTicketClaimed
-+	msgbox Route25SeaCottage_InfiniteRegions_Text_BillThanks, MSGBOX_DEFAULT
-+	release
-+	end
-+
-+Route25SeaCottage_InfiniteRegions_EventScript_BillDeclined::
-+	msgbox Route25SeaCottage_InfiniteRegions_Text_BillDeclined, MSGBOX_DEFAULT
-+	release
-+	end
-+
-+Route25SeaCottage_InfiniteRegions_EventScript_BillNoRoom::
-+	msgbox Route25SeaCottage_InfiniteRegions_Text_BillNoRoom, MSGBOX_DEFAULT
-+	release
-+	end
-+
-+Route25SeaCottage_InfiniteRegions_EventScript_BillAlreadyGaveTicket::
-+	msgbox Route25SeaCottage_InfiniteRegions_Text_BillAlreadyGaveTicket, MSGBOX_DEFAULT
-+	release
-+	end
-+
-+Route25SeaCottage_InfiniteRegions_Text_BillNeedsHelp:
-+	.string "I'm Bill, a researcher who studies\n"
-+	.string "the link between people and Pokémon.\p"
-+	.string "An experiment has left me stuck in\n"
-+	.string "a strange form. Can you help me?$"
-+Route25SeaCottage_InfiniteRegions_Text_BillRescued:
-+	.string "That did it! I'm back to normal.\p"
-+	.string "Thank you for helping me!$"
-+	.string "The S.S. ANNE is docked at Vermilion.\n"
-+	.string "This ticket should get you aboard.$"
-+	.string "{PLAYER} received an S.S. TICKET\n"
-+	.string "from Bill!$"
-+	.string "I understand. If you change your\n"
-+	.string "mind, come speak to me again.$"
-+	.string "Your Bag is full. Make room and\n"
-+	.string "talk to me again for the ticket.$"
 +	.string "Enjoy your trip aboard the S.S. ANNE!$"
