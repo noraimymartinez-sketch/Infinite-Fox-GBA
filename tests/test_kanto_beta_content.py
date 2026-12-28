@@ -87,6 +87,7 @@ class KantoBetaContentTests(unittest.TestCase):
         self.assertEqual(route6, {"TRAINER_KEIGO_KANTO_ROUTE6", "TRAINER_RICKY_KANTO_ROUTE6", "TRAINER_NANCY_KANTO_ROUTE6", "TRAINER_ELIJAH_KANTO_ROUTE6", "TRAINER_ISABELLE_KANTO_ROUTE6", "TRAINER_JEFF_KANTO_ROUTE6"})
         self.assertIn("TRAINER_LT_SURGE_KANTO_GYM", {item["id"] for item in contract["trainers"]})
         self.assertTrue({"TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER", "TRAINER_BLUE_SS_ANNE_SQUIRTLE"}.issubset({item["id"] for item in contract["trainers"]}))
+        self.assertTrue({"INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE", "INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_SWITCH_ONE", "INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_DOOR_UNLOCKED", "INFINITE_REGIONS_KANTO_EVENT_THUNDER_TM_CLAIMED"}.issubset(set(contract["regional_event_flags"])))
         self.assertFalse(contract["hm01_cut_policy"]["requires_teaching_move_to_party"])
         self.assertFalse(contract["hm01_cut_policy"]["requires_badge"])
         self.assertTrue(contract["hm01_cut_policy"]["hm_move_can_be_forgotten_in_move_management_menu"])
@@ -143,6 +144,9 @@ if __name__ == "__main__":
         self.assertEqual(gym_map["id"], "MAP_INFINITE_REGIONS_VERMILION_GYM")
         self.assertEqual(gym_map["layout"], "LAYOUT_VERMILION_CITY_GYM")
         self.assertEqual(len(gym_map["warp_events"]), 3)
+        city_map = __import__("json").loads(extract_added_file_from_patch(patch, "data/maps/VermilionCity_InfiniteRegions/map.json"))
+        self.assertEqual(city_map["warp_events"][0]["dest_map"], "MAP_INFINITE_REGIONS_VERMILION_GYM")
+        self.assertEqual(gym_map["warp_events"][0]["dest_map"], "MAP_INFINITE_REGIONS_VERMILION_CITY")
         for token in (
             "TRAINER_BAILY_KANTO_GYM", "TRAINER_DWAYNE_KANTO_GYM",
             "TRAINER_TUCKER_KANTO_GYM", "TRAINER_LT_SURGE_KANTO_GYM",
