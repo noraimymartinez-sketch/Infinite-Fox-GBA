@@ -18,7 +18,7 @@ Reviewed upstream on 2026-12-26:
 ## Consequences for Infinite Regions
 
 - Do not describe upstream source as an already playable game.
-- Treat commit `2821e2c716f1052d1b58e3b8180cd43a30b8b103` as the reviewed baseline reference; re-check it before integration because `master` can move.
+- This review inspected commit `2821e2c716f1052d1b58e3b8180cd43a30b8b103` as a historical reference. The active integration/build pin is `2055c608d21511b5937f73c437a899497ea6ff08`, shared by `tools/prepare_upstream.sh`, the beta patch workflow, and hybrid-map tooling. Do not substitute the historical review commit for the active pin.
 - Follow the pinned upstream installation instructions for the selected build environment.
 - Verify the expected base-ROM revision and extraction procedure before attempting a build.
 - Preserve upstream attribution and all third-party notices.
