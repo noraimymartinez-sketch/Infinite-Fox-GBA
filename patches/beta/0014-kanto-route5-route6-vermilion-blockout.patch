@@ -28,8 +28,9 @@ diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/Cerulea
 +++ b/data/maps/CeruleanCity_InfiniteRegions/map.json
 @@ -20,2 +20,3 @@
      { "map": "MAP_INFINITE_REGIONS_ROUTE24", "offset": 12, "direction": "up" },
-     { "map": "MAP_INFINITE_REGIONS_ROUTE4", "offset": 10, "direction": "left" }
-+    ,{ "map": "MAP_INFINITE_REGIONS_ROUTE5", "offset": 0, "direction": "down" }
+-    { "map": "MAP_INFINITE_REGIONS_ROUTE4", "offset": 10, "direction": "left" }
++    { "map": "MAP_INFINITE_REGIONS_ROUTE4", "offset": 10, "direction": "left" },
++    { "map": "MAP_INFINITE_REGIONS_ROUTE5", "offset": 0, "direction": "down" }
 
 diff --git a/data/maps/Route5_InfiniteRegions/map.json b/data/maps/Route5_InfiniteRegions/map.json
 new file mode 100644
