@@ -33,15 +33,16 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +// These specials deliberately use the Kanto byte in the project-owned
 +// regional event array. No Emerald/FRLG story variable or global story flag
 +// is allocated for the starter-selection event.
-+void Special_InfiniteRegionsStarterChosen(void)
++u16 Special_InfiniteRegionsStarterChosen(void)
 +{
 +    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
 +                                 INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN);
++    return 0;
 +}
 +
-+void Special_InfiniteRegionsStarterChosenCheck(void)
++u16 Special_InfiniteRegionsStarterChosenCheck(void)
 +{
-+    gSpecialVar_Result = InfiniteRegions_GetEventFlag(
++    return InfiniteRegions_GetEventFlag(
 +        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN);
 +}
 diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/map.json b/data/maps/PalletTown_Lab_InfiniteRegions/map.json
@@ -113,7 +114,7 @@ diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/Pa
 +	special Special_InfiniteRegionsStarterChosen
  	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
  	end
-@@ -41,11 +50,14 @@
+@@ -41,14 +50,17 @@
  PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen::
  	setflag FLAG_SYS_POKEMON_GET
 -	setflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CHIKORITA
