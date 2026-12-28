@@ -261,3 +261,9 @@ if __name__ == "__main__":
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
         self.assertIn("Special_InfiniteRegionsSSAnneRivalDefeatedCheck", patch)
         self.assertIn("A trainer is still aboard.", patch)
+
+    def test_contract_requires_rival_before_captain(self):
+        contract = json.loads((Path(__file__).resolve().parents[1] / "data/regions/kanto/vermilion-ss-anne-block.json").read_text(encoding="utf-8"))
+        self.assertTrue(contract["ship_progression"]["captain_requires_rival_defeated"])
+        rival = next(item for item in contract["story_events"] if item["id"] == "IR_KANTO_VERMILION_RIVAL_SS_ANNE")
+        self.assertEqual(rival["trigger"], "reach_upper_corridor")
