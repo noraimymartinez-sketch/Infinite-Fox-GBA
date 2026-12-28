@@ -6,7 +6,7 @@
 
 ## Hallazgo directo en el upstream fijado
 
-Revisión: `2821e2c716f1052d1b58e3b8180cd43a30b8b103`.
+Revisión activa: `2055c608d21511b5937f73c437a899497ea6ff08`.
 
 - `include/constants/vars.h` selecciona definiciones distintas según `IS_FRLG`.
 - `include/constants/vars_frlg.h` asigna variables FRLG en el rango `0x4020–0x40FF`.
