@@ -172,6 +172,11 @@ def validate(root: Path = ROOT) -> list[str]:
     ):
         errors.append("The Cerulean City rival encounter must branch on the selected Kanto starter.")
     if (
+        "Special_InfiniteRegionsNuggetBridgeTrainersCheck" not in kanto_block_04
+        or "InfiniteRegions_HasTrainerBeenFought(TRAINER_SHANE_KANTO_ROUTE24)" not in kanto_block_04
+    ):
+        errors.append("The Nugget Bridge reward must require all six Route 24 trainers.")
+    if (
         "Special_InfiniteRegionsNuggetBridgeRewardCheck" not in kanto_block_04
         or "Special_InfiniteRegionsNuggetBridgeRewardClaimed" not in kanto_block_04
     ):
