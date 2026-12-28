@@ -7,7 +7,6 @@
 struct SaveBlock3 gTestSaveBlock;
 struct SaveBlock3 *gSaveBlock3Ptr = &gTestSaveBlock;
 u16 gSpecialVar_0x8004;
-u16 gSpecialVar_Result;
 static bool8 sWarpStarted;
 static s8 sWarpGroup, sWarpMap, sWarpId;
 static s16 sWarpX, sWarpY;
@@ -43,8 +42,7 @@ int main(void)
     assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
     Special_InfiniteRegionsStarterChosen();
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
-    Special_InfiniteRegionsStarterChosenCheck();
-    assert(gSpecialVar_Result == TRUE);
+    assert(Special_InfiniteRegionsStarterChosenCheck() == TRUE);
     assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
 
     assert(InfiniteRegions_UnlockRegion(INFINITE_REGIONS_REGION_JOHTO));
