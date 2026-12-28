@@ -31,6 +31,7 @@ def validate(root: Path = ROOT) -> list[str]:
     kanto_block_02 = (root / "patches/beta/0009-kanto-route2-viridian-forest-pewter-blockout.patch").read_text(encoding="utf-8")
     trainer_flags = (root / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
     kanto_block_03 = (root / "patches/beta/0011-kanto-route3-mt-moon-cerulean-blockout.patch").read_text(encoding="utf-8")
+    kanto_block_04 = (root / "patches/beta/0012-kanto-nugget-bridge-route25-rival.patch").read_text(encoding="utf-8")
     milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
@@ -66,6 +67,8 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Beta patch series is missing the extended trainer defeat flag patch.")
     if "0011-kanto-route3-mt-moon-cerulean-blockout.patch" not in series:
         errors.append("Beta patch series is missing the Route 3/Mt. Moon/Cerulean patch.")
+    if "0012-kanto-nugget-bridge-route25-rival.patch" not in series:
+        errors.append("Beta patch series is missing the Nugget Bridge/Route 25/rival patch.")
     for token in (
         "TRAINER_COLTON_KANTO_ROUTE3", "TRAINER_BEN_KANTO_ROUTE3",
         "TRAINER_JANICE_KANTO_ROUTE3", "TRAINER_GREG_KANTO_ROUTE3",
@@ -87,6 +90,54 @@ def validate(root: Path = ROOT) -> list[str]:
     ):
         if token not in kanto_block_03:
             errors.append(f"Kanto block 3 patch is missing {token}.")
+    for token in (
+        "MAP_INFINITE_REGIONS_ROUTE24", "MAP_INFINITE_REGIONS_ROUTE25",
+        "LAYOUT_ROUTE24", "LAYOUT_ROUTE25",
+        "Route24_EventScript_Ethan", "Route24_EventScript_Shane",
+        "Route25_EventScript_Franklin", "Route25_EventScript_Haley",
+        "TRAINER_RIVAL_CERULEAN_BULBASAUR",
+        "TRAINER_RIVAL_CERULEAN_CHARMANDER",
+        "TRAINER_RIVAL_CERULEAN_SQUIRTLE",
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR",
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER",
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE",
+        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED",
+        "Special_InfiniteRegionsStarterBulbasaurChosen",
+        "Special_InfiniteRegionsStarterCharmanderChosen",
+        "Special_InfiniteRegionsStarterSquirtleChosen",
+        "Special_InfiniteRegionsCeruleanRivalDefeated",
+        "Special_InfiniteRegionsCeruleanRivalCheck",
+        "Special_InfiniteRegionsCascadeBadgeCheck",
+        "trainerbattle_no_intro TRAINER_RIVAL_CERULEAN_BULBASAUR",
+        "trainerbattle_no_intro TRAINER_RIVAL_CERULEAN_CHARMANDER",
+        "trainerbattle_no_intro TRAINER_RIVAL_CERULEAN_SQUIRTLE",
+    ):
+        if token not in kanto_block_04:
+            errors.append(f"Kanto block 4 patch is missing {token}.")
+    for path, expected_layout in (
+        ("data/maps/Route24_InfiniteRegions/map.json", "LAYOUT_ROUTE24"),
+        ("data/maps/Route25_InfiniteRegions/map.json", "LAYOUT_ROUTE25"),
+    ):
+        raw_map = extract_added_file_from_patch(kanto_block_04, path)
+        try:
+            map_data = json.loads(raw_map)
+        except json.JSONDecodeError as exc:
+            errors.append(f"Invalid JSON in {path}: {exc}.")
+            continue
+        if map_data.get("region") != "REGION_KANTO" or map_data.get("layout") != expected_layout:
+            errors.append(f"{path} must use its native Kanto layout.")
+        if not map_data.get("name", "").endswith("_InfiniteRegions"):
+            errors.append(f"{path} must use the InfiniteRegions map namespace.")
+    if '"map": "MAP_INFINITE_REGIONS_CERULEAN_CITY", "offset": -12, "direction": "down"' not in kanto_block_04:
+        errors.append("Route 24 must connect back to Cerulean City.")
+    if '"map": "MAP_INFINITE_REGIONS_ROUTE25", "offset": 0, "direction": "right"' not in kanto_block_04:
+        errors.append("Route 24 must connect to Route 25.")
+    if '"map": "MAP_INFINITE_REGIONS_ROUTE24", "offset": 0, "direction": "left"' not in kanto_block_04:
+        errors.append("Route 25 must connect back to Route 24.")
+    if "Special_InfiniteRegionsCascadeBadgeCheck" not in kanto_block_04 or "Special_InfiniteRegionsCeruleanRivalDefeated" not in kanto_block_04:
+        errors.append("The rival encounter must be badge-gated and saved in Kanto regional state.")
+    if "Special_InfiniteRegionsStarterBulbasaurCheck" not in kanto_block_04 or "Special_InfiniteRegionsStarterCharmanderCheck" not in kanto_block_04:
+        errors.append("The rival encounter must branch on the selected Kanto starter.")
     for path in (
         "data/maps/Route3_InfiniteRegions/map.json",
         "data/maps/Route4_InfiniteRegions/map.json",
@@ -124,7 +175,7 @@ def main() -> int:
         for error in errors:
             print(f"ERROR: {error}")
         return 1
-    print("Kanto beta content contract: OK (Pallet Town through Cerulean City blockout and regional milestones are patched; engine build and emulator validation remain pending).")
+    print("Kanto beta content contract: OK (Pallet Town through Route 25 and the Cerulean rival encounter are patched; engine build and emulator validation remain pending).")
     return 0
 
 if __name__ == "__main__":

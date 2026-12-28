@@ -1,0 +1,496 @@
+diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
+--- a/data/maps/map_groups.json
++++ b/data/maps/map_groups.json
+@@ -1169,5 +1169,7 @@
+     "MtMoon1F_InfiniteRegions",
+     "CeruleanCity_InfiniteRegions",
+-    "CeruleanGym_InfiniteRegions"
++    "CeruleanGym_InfiniteRegions",
++    "Route24_InfiniteRegions",
++    "Route25_InfiniteRegions"
+   ]
+ }
+
+diff --git a/data/event_scripts.s b/data/event_scripts.s
+--- a/data/event_scripts.s
++++ b/data/event_scripts.s
+@@ -1756,2 +1756,4 @@
+ 	.include "data/maps/CeruleanCity_InfiniteRegions/scripts.inc"
+ 	.include "data/maps/CeruleanGym_InfiniteRegions/scripts.inc"
++	.include "data/maps/Route24_InfiniteRegions/scripts.inc"
++	.include "data/maps/Route25_InfiniteRegions/scripts.inc"
+
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+--- a/include/infinite_regions/region_state.h
++++ b/include/infinite_regions/region_state.h
+@@ -37,3 +37,7 @@
+     INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD,
+     INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH,
++    INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR,
++    INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER,
++    INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE,
++    INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED,
+     INFINITE_REGIONS_KANTO_EVENT_COUNT,
+@@ -50,2 +54,10 @@
+ u16 Special_InfiniteRegionsMtMoonResearchCompleted(void);
+ u16 Special_InfiniteRegionsMtMoonResearchCheck(void);
++u16 Special_InfiniteRegionsStarterBulbasaurChosen(void);
++u16 Special_InfiniteRegionsStarterBulbasaurCheck(void);
++u16 Special_InfiniteRegionsStarterCharmanderChosen(void);
++u16 Special_InfiniteRegionsStarterCharmanderCheck(void);
++u16 Special_InfiniteRegionsStarterSquirtleChosen(void);
++u16 Special_InfiniteRegionsStarterSquirtleCheck(void);
++u16 Special_InfiniteRegionsCeruleanRivalDefeated(void);
++u16 Special_InfiniteRegionsCeruleanRivalCheck(void);
+
+diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
+--- a/src/infinite_regions/region_state.c
++++ b/src/infinite_regions/region_state.c
+@@ -258,3 +258,50 @@
+     return InfiniteRegions_GetEventFlag(
+         INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH);
+ }
++
++u16 Special_InfiniteRegionsStarterBulbasaurChosen(void)
++{
++    Special_InfiniteRegionsStarterChosen();
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsStarterBulbasaurCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR);
++}
++
++u16 Special_InfiniteRegionsStarterCharmanderChosen(void)
++{
++    Special_InfiniteRegionsStarterChosen();
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsStarterCharmanderCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER);
++}
++
++u16 Special_InfiniteRegionsStarterSquirtleChosen(void)
++{
++    Special_InfiniteRegionsStarterChosen();
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsStarterSquirtleCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE);
++}
++
++u16 Special_InfiniteRegionsCeruleanRivalDefeated(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsCeruleanRivalCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED);
++}
+
+diff --git a/data/specials.inc b/data/specials.inc
+--- a/data/specials.inc
++++ b/data/specials.inc
+@@ -1015,2 +1015,10 @@
+ 	def_special Special_InfiniteRegionsMtMoonResearchCompleted
+ 	def_special Special_InfiniteRegionsMtMoonResearchCheck
++	def_special Special_InfiniteRegionsStarterBulbasaurChosen
++	def_special Special_InfiniteRegionsStarterBulbasaurCheck
++	def_special Special_InfiniteRegionsStarterCharmanderChosen
++	def_special Special_InfiniteRegionsStarterCharmanderCheck
++	def_special Special_InfiniteRegionsStarterSquirtleChosen
++	def_special Special_InfiniteRegionsStarterSquirtleCheck
++	def_special Special_InfiniteRegionsCeruleanRivalDefeated
++	def_special Special_InfiniteRegionsCeruleanRivalCheck
+
+diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
+--- a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
++++ b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
+@@ -16,3 +16,3 @@
+ 	givemon SPECIES_BULBASAUR, 5
+-	special Special_InfiniteRegionsStarterChosen
++	special Special_InfiniteRegionsStarterBulbasaurChosen
+ 	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
+@@ -30,3 +30,3 @@
+ 	givemon SPECIES_CHARMANDER, 5
+-	special Special_InfiniteRegionsStarterChosen
++	special Special_InfiniteRegionsStarterCharmanderChosen
+ 	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
+@@ -44,3 +44,3 @@
+ 	givemon SPECIES_SQUIRTLE, 5
+-	special Special_InfiniteRegionsStarterChosen
++	special Special_InfiniteRegionsStarterSquirtleChosen
+ 	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
+
+diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/CeruleanCity_InfiniteRegions/map.json
+--- a/data/maps/CeruleanCity_InfiniteRegions/map.json
++++ b/data/maps/CeruleanCity_InfiniteRegions/map.json
+@@ -18,3 +18,4 @@
+   "connections": [
+     { "map": "MAP_INFINITE_REGIONS_ROUTE4", "offset": 10, "direction": "left" }
++    ,{ "map": "MAP_INFINITE_REGIONS_ROUTE24", "offset": 12, "direction": "up" }
+   ],
+@@ -22,2 +23,3 @@
+     { "graphics_id": "OBJ_EVENT_GFX_MAN_3", "x": 12, "y": 30, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_UP", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Citizen", "flag": "0" },
+     { "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG", "x": 34, "y": 22, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_LEFT", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Lass", "flag": "0" }
++    ,{"graphics_id":"OBJ_EVENT_GFX_BLUE","x":22,"y":0,"elevation":3,"movement_type":"MOVEMENT_TYPE_FACE_DOWN","movement_range_x":0,"movement_range_y":0,"trainer_type":"TRAINER_TYPE_NONE","trainer_sight_or_berry_tree_id":"0","script":"CeruleanCity_InfiniteRegions_EventScript_Rival","flag":"0"}
+
+diff --git a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc b/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
+--- a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
++++ b/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
+@@ -25,2 +25,61 @@
+ CeruleanCity_InfiniteRegions_Text_GymSign:
+ 	.string "CERULEAN CITY POKEMON GYM\nLEADER: MISTY$"
++CeruleanCity_InfiniteRegions_EventScript_Rival::
++	lock
++	faceplayer
++	specialvar VAR_RESULT, Special_InfiniteRegionsCascadeBadgeCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_InfiniteRegions_EventScript_RivalReady
++	msgbox CeruleanCity_InfiniteRegions_Text_RivalNotReady, MSGBOX_DEFAULT
++	release
++	end
++
++CeruleanCity_InfiniteRegions_EventScript_RivalReady::
++	specialvar VAR_RESULT, Special_InfiniteRegionsCeruleanRivalCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_InfiniteRegions_EventScript_RivalAlreadyDefeated
++	msgbox CeruleanCity_InfiniteRegions_Text_RivalIntro, MSGBOX_DEFAULT
++	specialvar VAR_RESULT, Special_InfiniteRegionsStarterBulbasaurCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_InfiniteRegions_EventScript_RivalBulbasaur
++	specialvar VAR_RESULT, Special_InfiniteRegionsStarterCharmanderCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_InfiniteRegions_EventScript_RivalCharmander
++	goto CeruleanCity_InfiniteRegions_EventScript_RivalSquirtle
++
++CeruleanCity_InfiniteRegions_EventScript_RivalBulbasaur::
++	trainerbattle_no_intro TRAINER_RIVAL_CERULEAN_BULBASAUR, CeruleanCity_InfiniteRegions_Text_RivalDefeat
++	goto CeruleanCity_InfiniteRegions_EventScript_RivalWon
++
++CeruleanCity_InfiniteRegions_EventScript_RivalCharmander::
++	trainerbattle_no_intro TRAINER_RIVAL_CERULEAN_CHARMANDER, CeruleanCity_InfiniteRegions_Text_RivalDefeat
++	goto CeruleanCity_InfiniteRegions_EventScript_RivalWon
++
++CeruleanCity_InfiniteRegions_EventScript_RivalSquirtle::
++	trainerbattle_no_intro TRAINER_RIVAL_CERULEAN_SQUIRTLE, CeruleanCity_InfiniteRegions_Text_RivalDefeat
++	goto CeruleanCity_InfiniteRegions_EventScript_RivalWon
++
++CeruleanCity_InfiniteRegions_EventScript_RivalWon::
++	special Special_InfiniteRegionsCeruleanRivalDefeated
++	msgbox CeruleanCity_InfiniteRegions_Text_RivalPostBattle, MSGBOX_DEFAULT
++	release
++	end
++
++CeruleanCity_InfiniteRegions_EventScript_RivalAlreadyDefeated::
++	msgbox CeruleanCity_InfiniteRegions_Text_RivalAlreadyDefeated, MSGBOX_DEFAULT
++	release
++	end
++
++CeruleanCity_InfiniteRegions_Text_RivalNotReady:
++	.string "The trainer says: earn the CASCADE BADGE\n"
++	.string "before challenging me.$"
++CeruleanCity_InfiniteRegions_Text_RivalIntro:
++	.string "{RIVAL}: I heard you beat MISTY.\p"
++	.string "Let's see how much stronger we have become!$"
++CeruleanCity_InfiniteRegions_Text_RivalDefeat:
++	.string "{RIVAL}: You are getting stronger!$"
++CeruleanCity_InfiniteRegions_Text_RivalPostBattle:
++	.string "{RIVAL}: I am heading to the bridge.\p"
++	.string "We will meet again on the road ahead!$"
++CeruleanCity_InfiniteRegions_Text_RivalAlreadyDefeated:
++	.string "{RIVAL}: Keep training. I will be ready next time!$"
+
+diff --git a/data/maps/Route24_InfiniteRegions/map.json b/data/maps/Route24_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route24_InfiniteRegions/map.json
+@@ -0,0 +1,111 @@
++{
++  "id": "MAP_INFINITE_REGIONS_ROUTE24",
++  "name": "Route24_InfiniteRegions",
++  "layout": "LAYOUT_ROUTE24",
++  "music": "MUS_RG_ROUTE24",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_ROUTE_24",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_ROUTE",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_CERULEAN_CITY",
++      "offset": -12,
++      "direction": "down"
++    },
++    {
++      "map": "MAP_INFINITE_REGIONS_ROUTE25",
++      "offset": 0,
++      "direction": "right"
++    }
++  ],
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_CAMPER_FRLG",
++      "x": 12,
++      "y": 19,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route24_EventScript_Ethan",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
++      "x": 10,
++      "y": 22,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route24_EventScript_Reli",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
++      "x": 12,
++      "y": 25,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route24_EventScript_Timmy",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
++      "x": 10,
++      "y": 28,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route24_EventScript_Ali",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
++      "x": 12,
++      "y": 31,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route24_EventScript_Cale",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_CAMPER_FRLG",
++      "x": 5,
++      "y": 21,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_UP",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "5",
++      "script": "Route24_EventScript_Shane",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/Route24_InfiniteRegions/scripts.inc b/data/maps/Route24_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route24_InfiniteRegions/scripts.inc
+@@ -0,0 +1,2 @@
++Route24_InfiniteRegions_MapScripts::
++	.byte 0
+
+diff --git a/data/maps/Route25_InfiniteRegions/map.json b/data/maps/Route25_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route25_InfiniteRegions/map.json
+@@ -0,0 +1,145 @@
++{
++  "id": "MAP_INFINITE_REGIONS_ROUTE25",
++  "name": "Route25_InfiniteRegions",
++  "layout": "LAYOUT_ROUTE25",
++  "music": "MUS_RG_ROUTE24",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_ROUTE_25",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_ROUTE",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_ROUTE24",
++      "offset": 0,
++      "direction": "left"
++    }
++  ],
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_HIKER_FRLG",
++      "x": 11,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "4",
++      "script": "Route25_EventScript_Franklin",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
++      "x": 18,
++      "y": 2,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route25_EventScript_Joey",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_HIKER_FRLG",
++      "x": 17,
++      "y": 7,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route25_EventScript_Wayne",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
++      "x": 22,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route25_EventScript_Dan",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_PICNICKER_FRLG",
++      "x": 22,
++      "y": 8,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route25_EventScript_Kelsey",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_HIKER_FRLG",
++      "x": 27,
++      "y": 9,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_UP",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route25_EventScript_Nob",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_CAMPER_FRLG",
++      "x": 28,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route25_EventScript_Flint",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
++      "x": 36,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WALK_DOWN_AND_UP",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route25_EventScript_Chad",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
++      "x": 42,
++      "y": 5,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route25_EventScript_Haley",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/Route25_InfiniteRegions/scripts.inc b/data/maps/Route25_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route25_InfiniteRegions/scripts.inc
+@@ -0,0 +1,2 @@
++Route25_InfiniteRegions_MapScripts::
++	.byte 0

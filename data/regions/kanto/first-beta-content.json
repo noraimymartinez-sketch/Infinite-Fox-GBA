@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
-  "beta": "Kanto opening through Cerulean City blockout",
-  "status": "eleven_engine_patches_authored; sequential_patch_application_build_and_emulator_validation_pending",
+  "beta": "Kanto opening through Route 25 and the Cerulean rival encounter blockout",
+  "status": "twelve_engine_patches_authored; sequential_patch_application_build_and_emulator_validation_pending",
   "region": "KANTO",
   "starting_location": "MAP_INFINITE_REGIONS_PALLET_TOWN",
   "campaign_flow": [
@@ -22,7 +22,10 @@
     "Mt. Moon: explore the native Kanto cave layout, battle four cave trainers and complete a one-time Moon Stone research event",
     "Route 4: cross the cave exit route and continue toward Cerulean City",
     "Cerulean City: explore the town and visit the Water-type gym",
-    "Cerulean Gym: battle Diana and Luis before challenging Misty; record the Cascade Badge in Kanto regional save data and receive TM03 Water Pulse"
+    "Cerulean Gym: battle Diana and Luis before challenging Misty; record the Cascade Badge in Kanto regional save data and receive TM03 Water Pulse",
+    "Cerulean City: after earning the Cascade Badge, challenge the rival before entering Nugget Bridge; the rival team variant follows the Kanto starter selected in Pallet Town",
+    "Route 24 / Nugget Bridge: battle six trainers using the pinned FRLG trainer parties",
+    "Route 25: battle nine trainers on the northern route; the Sea Cottage interior and Bill story event remain future work"
   ],
   "pallet_town_events": [
     {
@@ -111,7 +114,8 @@
     "The travel guide exposes a yes/no destination prompt for Kanto. Other regions remain locked and have no destination maps yet.",
     "Tomás and Miguel trainer parties are attached to Route 1 map objects; battle execution still needs emulator testing.",
     "A local compatible Emerald base ROM and trusted SHA-256 are required to create the user's BPS.",
-    "Route 3 through Cerulean City use native FRLG Kanto layouts, but map connections, event scripts, trainer battles and badge/TM rewards still require the sequential engine build and emulator playtest."
+    "Route 3 through Cerulean City use native FRLG Kanto layouts, but map connections, event scripts, trainer battles and badge/TM rewards still require the sequential engine build and emulator playtest.",
+    "Route 24 and Route 25 use native FRLG layouts and existing FRLG trainer definitions; the rival encounter branches on starter identity stored in Kanto regional event flags, and all new event/map behavior still requires sequential engine compilation and emulator playtesting."
   ],
   "viridian_city": {
     "map": "MAP_INFINITE_REGIONS_VIRIDIAN_CITY",
@@ -314,6 +318,57 @@
       "Maps use native FireRed/LeafGreen Kanto layouts from the pinned upstream engine.",
       "Mt. Moon currently uses its 1F layout with a one-time Moon Stone research reward; deeper floors and Team Rocket events remain future work.",
       "The map and event scripts still require successful patch application, compilation and emulator playtesting."
+    ]
+  },
+  "kanto_block_04": {
+    "status": "two_native_fr_lg_route_maps_and_starter_aware_cerulean_rival_event_authored; sequential_patch_application_build_and_emulator_validation_pending",
+    "maps": [
+      {
+        "map": "MAP_INFINITE_REGIONS_ROUTE24",
+        "layout": "LAYOUT_ROUTE24",
+        "role": "Nugget Bridge with six existing FRLG trainers; connects Cerulean City and Route 25"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_ROUTE25",
+        "layout": "LAYOUT_ROUTE25",
+        "role": "Nine existing FRLG trainers; northern Kanto route toward the Sea Cottage"
+      }
+    ],
+    "trainers": {
+      "route24": [
+        "Ethan",
+        "Reli",
+        "Timmy",
+        "Ali",
+        "Cale",
+        "Shane"
+      ],
+      "route25": [
+        "Franklin",
+        "Joey",
+        "Wayne",
+        "Dan",
+        "Kelsey",
+        "Nob",
+        "Flint",
+        "Chad",
+        "Haley"
+      ],
+      "party_source": "Existing trainer parties and trainer scripts from the pinned FRLG engine; no duplicate trainer IDs or party definitions are added."
+    },
+    "rival_battle": {
+      "map": "MAP_INFINITE_REGIONS_CERULEAN_CITY",
+      "gate": "Cascade Badge regional event flag",
+      "trainer_variants": {
+        "BULBASAUR": "TRAINER_RIVAL_CERULEAN_BULBASAUR",
+        "CHARMANDER": "TRAINER_RIVAL_CERULEAN_CHARMANDER",
+        "SQUIRTLE": "TRAINER_RIVAL_CERULEAN_SQUIRTLE"
+      },
+      "persistence": "Kanto starter identity and rival defeat are stored in project-owned regional event flags, not Emerald/FRLG story variables."
+    },
+    "notes": [
+      "The rival encounter is enabled only after the Cascade Badge is recorded.",
+      "The Sea Cottage interior, Bill event, and the Nugget Bridge Rocket reward sequence are not included in this block."
     ]
   }
 }
