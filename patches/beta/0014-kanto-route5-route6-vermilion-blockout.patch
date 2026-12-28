@@ -376,14 +376,14 @@ new file mode 100644
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE5",
-+      "dest_warp_id": "1"
++      "dest_warp_id": "0"
 +    },
 +    {
 +      "x": 7,
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE5",
-+      "dest_warp_id": "1"
++      "dest_warp_id": "0"
 +    },
 +    {
 +      "x": 7,
@@ -491,14 +491,14 @@ new file mode 100644
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE6",
-+      "dest_warp_id": "1"
++      "dest_warp_id": "0"
 +    },
 +    {
 +      "x": 7,
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE6",
-+      "dest_warp_id": "1"
++      "dest_warp_id": "0"
 +    },
 +    {
 +      "x": 7,
