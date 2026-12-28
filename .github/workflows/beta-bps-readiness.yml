@@ -48,7 +48,7 @@ jobs:
           test "$ACTUAL" = "$UPSTREAM_COMMIT"
           printf '%s\n' "$UPSTREAM_COMMIT" > upstream/.infinite-regions-upstream-commit
           PATCH_COUNT="$(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series | wc -l)"
-          test "$PATCH_COUNT" -eq 8
+          test "$PATCH_COUNT" -eq 9
           while IFS= read -r patch; do
             case "$patch" in ""|"#"*) continue ;; esac
             echo "Checking beta patch: $patch"
@@ -85,4 +85,5 @@ jobs:
           grep -Fxq '0006-viridian-lab-and-regional-travel-menu.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
           grep -Fxq '0007-kanto-pallet-town-namespaced-starter-state.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
           grep -Fxq '0008-kanto-regional-milestone-flags.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
+          grep -Fxq '0009-kanto-route2-viridian-forest-pewter-blockout.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
           echo "Project-specific C patches and trainer data are included. A local compatible base ROM is still required for BPS packaging."
