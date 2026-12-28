@@ -15,7 +15,7 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 +#define TRAINER_JOVAN_MT_MOON               873
 +#define TRAINER_DIANA_CERULEAN_GYM          874
 +#define TRAINER_LUIS_CERULEAN_GYM           875
-+#define TRAINER_MISTY_KANTO_GYM             876
++#define TRAINER_MISTY_KANTO_GYM           876
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
