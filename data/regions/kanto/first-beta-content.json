@@ -505,16 +505,19 @@
     ],
     "vermilion_npcs": [
       "Woman",
+      "Old Man 1",
       "Old Man 2",
-      "Machop"
+      "Machop",
+      "Sailor"
     ],
     "notes": [
       "Route 5 connects north to Cerulean City and reaches Route 6 only through the Underground Path.",
       "The tunnel's original hidden-item events are omitted in this block to avoid depending on shared FRLG global item flags.",
       "Route 6 connects south to Vermilion City; the unfinished Saffron connection is not exposed.",
-      "Vermilion City has no building warps in this block. The Pokémon Center, Mart, Gym, S.S. Anne and Route 11 connections remain future work.",
-      "Compilation, map connectivity, save compatibility and emulator playtesting remain pending.",
-      "The city blockout uses only static townspeople and signs; ship-service dialogue and building entrances are excluded until their maps are implemented."
+      "Vermilion City has no building warps in this block. The Pokémon Center, Mart, Fan Club, Gym, S.S. Anne interior, fishing house and Route 11 connections remain future work.",
+      "The harbor sign checks ITEM_SS_TICKET and explains that boarding is deferred; this block adds no ticket-triggered boarding warp.",
+      "The city blockout includes simple NPC dialogue and a ticket-aware harbor sign; boarding and interior maps are future work.",
+      "Compilation, map connectivity, save compatibility and emulator playtesting remain pending."
     ]
   }
 }
