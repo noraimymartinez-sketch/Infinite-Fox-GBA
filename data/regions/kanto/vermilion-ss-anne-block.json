@@ -272,6 +272,36 @@
         "Nidoran♂ Lv. 19",
         "Nidorino Lv. 19"
       ]
+    },
+    {
+      "id": "TRAINER_BLUE_SS_ANNE_BULBASAUR",
+      "name": "Blue",
+      "party": [
+        "Pidgeotto Lv. 19",
+        "Raticate Lv. 16",
+        "Kadabra Lv. 18",
+        "Charmeleon Lv. 20"
+      ]
+    },
+    {
+      "id": "TRAINER_BLUE_SS_ANNE_CHARMANDER",
+      "name": "Blue",
+      "party": [
+        "Pidgeotto Lv. 19",
+        "Raticate Lv. 16",
+        "Kadabra Lv. 18",
+        "Wartortle Lv. 20"
+      ]
+    },
+    {
+      "id": "TRAINER_BLUE_SS_ANNE_SQUIRTLE",
+      "name": "Blue",
+      "party": [
+        "Pidgeotto Lv. 19",
+        "Raticate Lv. 16",
+        "Kadabra Lv. 18",
+        "Ivysaur Lv. 20"
+      ]
     }
   ],
   "story_events": [
@@ -283,7 +313,7 @@
     {
       "id": "IR_KANTO_VERMILION_RIVAL_SS_ANNE",
       "trigger": "reach_upper_deck",
-      "rule": "One-time rival battle, variant selected from Kanto starter; persist result in regional save data."
+      "rule": "One-time rival battle on the upper deck; choose one of three trainer parties using the stored Kanto starter identity and persist the result in regional save data."
     },
     {
       "id": "IR_KANTO_SS_ANNE_CAPTAIN_HELPED",
