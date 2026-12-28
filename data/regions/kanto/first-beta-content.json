@@ -19,7 +19,7 @@
     "Pewter Museum: claim a one-time Potion souvenir and inspect the second-floor exhibit",
     "Pewter Gym: battle the gym guide and Brock; record the Pewter Badge in Kanto regional save data",
     "Route 3: challenge six trainers with mixed teams as the route climbs toward Mt. Moon",
-    "Mt. Moon: explore the native Kanto cave layout and battle four cave explorers",
+    "Mt. Moon: explore the native Kanto cave layout, battle three cave trainers and complete a one-time Moon Stone research event",
     "Route 4: cross the cave exit route and continue toward Cerulean City",
     "Cerulean City: explore the town and visit the Water-type gym",
     "Cerulean Gym: battle Diana and Luis before challenging Misty; record the Cascade Badge in Kanto regional save data and receive TM03 Water Pulse"
@@ -233,7 +233,7 @@
       {
         "map": "MAP_INFINITE_REGIONS_MT_MOON_1F",
         "layout": "LAYOUT_MT_MOON_1F",
-        "role": "Four cave trainers and two exits to Route 4"
+        "role": "Three cave trainers, a one-time Moon Stone researcher and one exit to Route 4"
       },
       {
         "map": "MAP_INFINITE_REGIONS_ROUTE4",
@@ -312,7 +312,7 @@
     ],
     "notes": [
       "Maps use native FireRed/LeafGreen Kanto layouts from the pinned upstream engine.",
-      "Mt. Moon currently uses its 1F layout and a one-time Moon Stone research reward; deeper floors and Team Rocket events remain future work.",
+      "Mt. Moon currently uses its 1F layout with a one-time Moon Stone research reward; deeper floors and Team Rocket events remain future work.",
       "The map and event scripts still require successful patch application, compilation and emulator playtesting."
     ]
   }
