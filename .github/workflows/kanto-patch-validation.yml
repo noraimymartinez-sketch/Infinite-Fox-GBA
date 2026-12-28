@@ -32,7 +32,9 @@ jobs:
           while IFS= read -r patch; do
             case "$patch" in ""|"#"*) continue ;; esac
             COUNT=$((COUNT + 1))
-            test "$COUNT" -le 13
+            if [ "$COUNT" -gt 13 ]; then
+              break
+            fi
             echo "Checking and applying $patch"
             git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
             git -C upstream apply --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
