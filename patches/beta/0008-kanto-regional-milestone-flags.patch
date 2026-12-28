@@ -1,0 +1,83 @@
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+--- a/include/infinite_regions/region_state.h
++++ b/include/infinite_regions/region_state.h
+@@ -30,11 +30,20 @@
+ enum InfiniteRegionsKantoEventFlag
+ {
+     INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN,
++    INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE,
++    INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD,
++    INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT,
++    INFINITE_REGIONS_KANTO_EVENT_COUNT,
+ };
+ 
+ u16 Special_InfiniteRegionsStarterChosen(void);
+ u16 Special_InfiniteRegionsStarterChosenCheck(void);
++u16 Special_InfiniteRegionsPewterBadgeEarned(void);
++u16 Special_InfiniteRegionsPewterBadgeCheck(void);
++u16 Special_InfiniteRegionsMuseumRewardClaimed(void);
++u16 Special_InfiniteRegionsMuseumRewardCheck(void);
++u16 Special_InfiniteRegionsForestEventCompleted(void);
++u16 Special_InfiniteRegionsForestEventCheck(void);
+ #endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
+diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
+--- a/src/infinite_regions/region_state.c
++++ b/src/infinite_regions/region_state.c
+@@ -140,7 +140,49 @@
+ u16 Special_InfiniteRegionsStarterChosenCheck(void)
+ {
+     return InfiniteRegions_GetEventFlag(
+         INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN);
+ }
++
++// Kanto campaign milestones live in the Kanto byte of the project-owned
++// regional save extension. They never alias Emerald/FRLG story flags.
++u16 Special_InfiniteRegionsPewterBadgeEarned(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsPewterBadgeCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE);
++}
++
++u16 Special_InfiniteRegionsMuseumRewardClaimed(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsMuseumRewardCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD);
++}
++
++u16 Special_InfiniteRegionsForestEventCompleted(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsForestEventCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT);
++}
+diff --git a/data/specials.inc b/data/specials.inc
+--- a/data/specials.inc
++++ b/data/specials.inc
+@@ -999,1 +999,7 @@
+ 	def_special CheckAddCoins
++	def_special Special_InfiniteRegionsPewterBadgeEarned
++	def_special Special_InfiniteRegionsPewterBadgeCheck
++	def_special Special_InfiniteRegionsMuseumRewardClaimed
++	def_special Special_InfiniteRegionsMuseumRewardCheck
++	def_special Special_InfiniteRegionsForestEventCompleted
++	def_special Special_InfiniteRegionsForestEventCheck
