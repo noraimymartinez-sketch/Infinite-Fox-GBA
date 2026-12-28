@@ -1,7 +1,7 @@
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
-@@ -30,11 +30,20 @@
+@@ -30,8 +30,18 @@
  enum InfiniteRegionsKantoEventFlag
  {
      INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN,
@@ -23,7 +23,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
-@@ -140,7 +140,49 @@
+@@ -140,5 +140,46 @@
  u16 Special_InfiniteRegionsStarterChosenCheck(void)
  {
      return InfiniteRegions_GetEventFlag(
