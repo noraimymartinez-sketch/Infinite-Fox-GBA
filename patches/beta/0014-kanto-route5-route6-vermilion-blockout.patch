@@ -2,7 +2,7 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
 @@ -902,1 +902,22 @@
- #define TRAINER_HALEY_KANTO_ROUTE25        895
+ #define TRAINER_HALEY_KANTO_ROUTE25      895
 +#define TRAINER_KEIGO_KANTO_ROUTE6         896
 +#define TRAINER_RICKY_KANTO_ROUTE6         897
 +#define TRAINER_NANCY_KANTO_ROUTE6         898
