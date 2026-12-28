@@ -65,18 +65,18 @@ def validate(root: Path = ROOT) -> list[str]:
             errors.append(f"Kanto block 2 must not reuse global story state: {forbidden}.")
 
     def extract_added_file(path: str) -> str:
-        marker = f"diff --git a/{path} b/{path}\n"
+        marker = f"diff --git a/{path} b/{path}" + chr(10)
         if marker not in kanto_block_02:
             errors.append(f"Kanto block 2 patch does not create {path}.")
             return ""
-        section = kanto_block_02.split(marker, 1)[1].split("\ndiff --git ", 1)[0]
+        section = kanto_block_02.split(marker, 1)[1].split(chr(10) + "diff --git ", 1)[0]
         lines = section.splitlines()
         try:
             hunk_index = next(i for i, line in enumerate(lines) if line.startswith("@@ "))
         except StopIteration:
             errors.append(f"Kanto block 2 patch has no file hunk for {path}.")
             return ""
-        return "\n".join(line[1:] for line in lines[hunk_index + 1:] if line.startswith("+") and not line.startswith("+++"))
+        return chr(10).join(line[1:] for line in lines[hunk_index + 1:] if line.startswith("+") and not line.startswith("+++"))
 
     map_paths = [
         "data/maps/Route2_InfiniteRegions/map.json",
