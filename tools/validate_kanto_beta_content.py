@@ -65,18 +65,18 @@ def validate(root: Path = ROOT) -> list[str]:
             errors.append(f"Kanto block 2 must not reuse global story state: {forbidden}.")
 
     def extract_added_file(path: str) -> str:
-        marker = f"diff --git a/{path} b/{path}\\n"
+        marker = f"diff --git a/{path} b/{path}\n"
         if marker not in kanto_block_02:
             errors.append(f"Kanto block 2 patch does not create {path}.")
             return ""
-        section = kanto_block_02.split(marker, 1)[1].split("\\ndiff --git ", 1)[0]
+        section = kanto_block_02.split(marker, 1)[1].split("\ndiff --git ", 1)[0]
         lines = section.splitlines()
         try:
             hunk_index = next(i for i, line in enumerate(lines) if line.startswith("@@ "))
         except StopIteration:
             errors.append(f"Kanto block 2 patch has no file hunk for {path}.")
             return ""
-        return "\\n".join(line[1:] for line in lines[hunk_index + 1:] if line.startswith("+") and not line.startswith("+++"))
+        return "\n".join(line[1:] for line in lines[hunk_index + 1:] if line.startswith("+") and not line.startswith("+++"))
 
     map_paths = [
         "data/maps/Route2_InfiniteRegions/map.json",
@@ -124,7 +124,7 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN", "Special_InfiniteRegionsStarterChosen", "Special_InfiniteRegionsStarterChosenCheck", "InfiniteRegions_SetEventFlag", "FLAG_SYS_POKEMON_GET"):
         if token not in starter_state:
             errors.append(f"Kanto namespaced starter patch is missing {token}.")
-    starter_additions = "\\n".join(line[1:] for line in starter_state.splitlines() if line.startswith("+") and not line.startswith("+++"))
+    starter_additions = "\n".join(line[1:] for line in starter_state.splitlines() if line.startswith("+") and not line.startswith("+++"))
     if "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL" in starter_additions:
         errors.append("Kanto starter patch must not reuse Hoenn lab hide flags.")
     if "VAR_STARTER_MON" in starter_additions or "VAR_REPEL_STEP_COUNT" in starter_additions:
