@@ -1255,7 +1255,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        return (gSaveBlock3Ptr->infiniteRegionsEventFlags[region] & (1 << flag)) != 0;
 +    return (gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended[region][(flag - 8) / 8] & (1 << ((flag - 8) % 8))) != 0;
  }
-@@ -357,5 +366,69 @@
+@@ -357,5 +366,70 @@
  u16 Special_InfiniteRegionsSSTicketClaimedCheck(void)
  {
      return InfiniteRegions_GetEventFlag(
@@ -1351,7 +1351,7 @@ diff --git a/src/field_move.c b/src/field_move.c
  #include "event_data.h"
 +#include "infinite_regions/region_state.h"
  #include "field_move.h"
-@@ -21,4 +22,6 @@
+@@ -22,4 +23,6 @@
  static bool32 HasBadgeForFieldMove(enum FieldMove fieldMove)
  {
 +    if (fieldMove == FIELD_MOVE_CUT && InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_KANTO)
@@ -1362,10 +1362,10 @@ diff --git a/src/field_move.c b/src/field_move.c
 diff --git a/src/party_menu.c b/src/party_menu.c
 --- a/src/party_menu.c
 +++ b/src/party_menu.c
-@@ -17,1 +17,2 @@
+@@ -21,1 +22,2 @@
  #include "field_move.h"
 +#include "infinite_regions/region_state.h"
-@@ -3042,8 +3043,18 @@
+@@ -2964,9 +2965,14 @@
  static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
  {
 -    u8 i, j;
@@ -1381,7 +1381,7 @@ diff --git a/src/party_menu.c b/src/party_menu.c
  
      // Add field moves to action list
      for (i = 0; i < MAX_MON_MOVES; i++)
-@@ -3054,7 +3065,11 @@
+@@ -2976,9 +2982,12 @@
              if (!FieldMove_IsVisible(j))
                  continue;
  
