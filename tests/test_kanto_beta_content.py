@@ -165,3 +165,23 @@ if __name__ == "__main__":
         self.assertIn("FIELD_MOVE_CUT + MENU_FIELD_MOVES", patch)
         self.assertIn("sPartyMenuInternal->numActions < 5", patch)
         self.assertIn("INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED", patch)
+
+    def test_patch_0014_unified_diff_hunk_counts_are_consistent(self):
+        import re
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        lines = patch.splitlines()
+        for index, line in enumerate(lines):
+            match = re.match(r"^@@ -(\\d+)(?:,(\\d+))? \\+(\\d+)(?:,(\\d+))? @@", line)
+            if match is None:
+                continue
+            old_count = 0
+            new_count = 0
+            for changed in lines[index + 1:]:
+                if changed.startswith("@@ ") or changed.startswith("diff --git "):
+                    break
+                if changed.startswith(" ") or changed.startswith("-"):
+                    old_count += 1
+                if changed.startswith(" ") or changed.startswith("+"):
+                    new_count += 1
+            self.assertEqual(old_count, int(match.group(2) or 1), line)
+            self.assertEqual(new_count, int(match.group(4) or 1), line)
