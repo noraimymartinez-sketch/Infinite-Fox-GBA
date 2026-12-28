@@ -1888,7 +1888,7 @@ diff --git a/data/maps/SSAnne2FCorridor_InfiniteRegions/map.json b/data/maps/SSA
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/SSAnne2FCorridor_InfiniteRegions/map.json
-@@ -0,0 +1,116 @@
+@@ -0,0 +1,88 @@
 +{
 +  "id": "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR",
 +  "name": "SSAnne2FCorridor_InfiniteRegions",
@@ -1974,35 +1974,7 @@ new file mode 100644
 +      "dest_warp_id": "0"
 +    }
 +  ],
-+  "coord_events": [
-+    {
-+      "type": "trigger",
-+      "x": 30,
-+      "y": 6,
-+      "elevation": 3,
-+      "var": "VAR_MAP_SCENE_S_S_ANNE_2F_CORRIDOR",
-+      "var_value": "0",
-+      "script": "SSAnne_2F_Corridor_EventScript_RivalTriggerLeft"
-+    },
-+    {
-+      "type": "trigger",
-+      "x": 31,
-+      "y": 6,
-+      "elevation": 3,
-+      "var": "VAR_MAP_SCENE_S_S_ANNE_2F_CORRIDOR",
-+      "var_value": "0",
-+      "script": "SSAnne_2F_Corridor_EventScript_RivalTriggerMid"
-+    },
-+    {
-+      "type": "trigger",
-+      "x": 32,
-+      "y": 6,
-+      "elevation": 3,
-+      "var": "VAR_MAP_SCENE_S_S_ANNE_2F_CORRIDOR",
-+      "var_value": "0",
-+      "script": "SSAnne_2F_Corridor_EventScript_RivalTriggerRight"
-+    }
-+  ],
++  "coord_events": [],
 +  "bg_events": []
 +}
 diff --git a/data/maps/SSAnneB1FCorridor_InfiniteRegions/map.json b/data/maps/SSAnneB1FCorridor_InfiniteRegions/map.json
