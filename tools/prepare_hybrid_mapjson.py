@@ -11,7 +11,7 @@ import argparse
 import subprocess
 from pathlib import Path
 
-PINNED_UPSTREAM_COMMIT = "2821e2c716f1052d1b58e3b8180cd43a30b8b103"
+PINNED_UPSTREAM_COMMIT = "2055c608d21511b5937f73c437a899497ea6ff08"
 RELATIVE_SOURCE = Path("tools/mapjson/mapjson.cpp")
 
 REPLACEMENTS = (
