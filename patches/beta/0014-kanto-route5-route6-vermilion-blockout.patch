@@ -651,16 +651,16 @@ new file mode 100644
 +VermilionCity_InfiniteRegions_Text_Machop:
 +	.string "MACHOP is helping with the harbor work.$"
 +VermilionCity_InfiniteRegions_Text_Sailor:
-+	.string "The S.S. ANNE is being prepared.\\n"
++	.string "The S.S. ANNE is being prepared.\n"
 +	.string "Please check back when boarding opens.$"
 +VermilionCity_InfiniteRegions_Text_CitySign:
-+	.string "VERMILION CITY\\n"
++	.string "VERMILION CITY\n"
 +	.string "THE PORT OF EXQUISITE SUNSETS$"
 +VermilionCity_InfiniteRegions_Text_HarborNoTicket:
-+	.string "S.S. ANNE HARBOR\\n"
++	.string "S.S. ANNE HARBOR\n"
 +	.string "A valid ticket is required.$"
 +VermilionCity_InfiniteRegions_Text_HarborTicket:
-+	.string "Your S.S. TICKET is valid.\\n"
++	.string "Your S.S. TICKET is valid.\n"
 +	.string "Boarding will open in a later story chapter.$"
 diff --git a/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc b/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc
 new file mode 100644
@@ -677,7 +677,7 @@ new file mode 100644
 +	release
 +	end
 +UndergroundPathNorthEntrance_InfiniteRegions_Text_Saige:
-+	.string "This passage links CERULEAN CITY\\n"
++	.string "This passage links CERULEAN CITY\n"
 +	.string "with VERMILION CITY.$"
 diff --git a/data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/scripts.inc b/data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/scripts.inc
 new file mode 100644
@@ -706,7 +706,7 @@ new file mode 100644
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -17380,2 +17380,74 @@
+@@ -17380,4 +17380,96 @@
  Oddish
  Level: 16
  Bellsprout
