@@ -5,7 +5,7 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-EXPECTED_COMMIT = "2821e2c716f1052d1b58e3e8180cd43a30b8b103"
+EXPECTED_COMMIT = "2055c608d21511b5937f73c437a899497ea6ff08"
 REQUIRED_MARKERS = {
     "src/data/gimmicks.h": ("CanMegaEvolve", "ActivateMegaEvolution", "gGimmicksInfo"),
     "src/data/items.h": ("HOLD_EFFECT_MEGA_STONE",),
