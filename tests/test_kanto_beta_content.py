@@ -9,5 +9,11 @@ class KantoBetaContentTests(unittest.TestCase):
     def test_first_kanto_beta_contract_is_complete(self):
         self.assertEqual(validate(), [])
 
+    def test_extended_trainer_flags_preserve_emerald_system_flag_offsets(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
+        self.assertIn("TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1", patch)
+        self.assertIn("MAX_TRAINERS_COUNT_EMERALD (TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXTENDED_COUNT)", patch)
+        self.assertNotIn("TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1", patch)
+
 if __name__ == "__main__":
     unittest.main()
