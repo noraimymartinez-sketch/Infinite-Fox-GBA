@@ -1,27 +1,28 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -894,1 +894,20 @@
- #define TRAINER_MISTY_KANTO_GYM           876
+@@ -895,2 +895,21 @@
 +#define TRAINER_BLUE_CERULEAN_BULBASAUR 877
 +#define TRAINER_BLUE_CERULEAN_CHARMANDER 878
 +#define TRAINER_BLUE_CERULEAN_SQUIRTLE 879
 +#define TRAINER_CALE_KANTO_ROUTE24       880
 +#define TRAINER_ALI_KANTO_ROUTE24        881
 +#define TRAINER_TIMMY_KANTO_ROUTE24      882
-+#define TRAINER_RELI_KANTO_ROUTE24       883
-+#define TRAINER_ETHAN_KANTO_ROUTE24      884
-+#define TRAINER_SHANE_KANTO_ROUTE24      885
-+#define TRAINER_ROCKET_NUGGET_BRIDGE     886
-+#define TRAINER_FRANKLIN_KANTO_ROUTE25   887
-+#define TRAINER_JOEY_KANTO_ROUTE25       888
-+#define TRAINER_WAYNE_KANTO_ROUTE25      889
-+#define TRAINER_DAN_KANTO_ROUTE25        890
-+#define TRAINER_KELSEY_KANTO_ROUTE25     891
-+#define TRAINER_NOB_KANTO_ROUTE25        892
-+#define TRAINER_FLINT_KANTO_ROUTE25      893
-+#define TRAINER_CHAD_KANTO_ROUTE25       894
-+#define TRAINER_HALEY_KANTO_ROUTE25      895
++#define TRAINER_RELI_KANTO_ROUTE24      883
++#define TRAINER_ETHAN_KANTO_ROUTE24     884
++#define TRAINER_SHANE_KANTO_ROUTE24     885
++#define TRAINER_ROCKET_NUGGET_BRIDGE    886
++#define TRAINER_FRANKLIN_KANTO_ROUTE25  887
++#define TRAINER_JOEY_KANTO_ROUTE25      888
++#define TRAINER_WAYNE_KANTO_ROUTE25     889
++#define TRAINER_DAN_KANTO_ROUTE25       890
++#define TRAINER_KELSEY_KANTO_ROUTE25    891
++#define TRAINER_NOB_KANTO_ROUTE25       892
++#define TRAINER_FLINT_KANTO_ROUTE25     893
++#define TRAINER_CHAD_KANTO_ROUTE25      894
++#define TRAINER_HALEY_KANTO_ROUTE25     895
+ #if IS_FRLG
+ #define TRAINERS_COUNT TRAINERS_COUNT_FRLG
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
@@ -33,8 +34,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +    INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD,
 +    INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
-@@ -62,1 +67,12 @@
- u16 Special_InfiniteRegionsMtMoonResearchCheck(void);
+@@ -63,1 +68,12 @@
 +u16 Special_InfiniteRegionsKantoStarterBulbasaurChosen(void);
 +u16 Special_InfiniteRegionsKantoStarterBulbasaurCheck(void);
 +u16 Special_InfiniteRegionsKantoStarterCharmanderChosen(void);
@@ -46,6 +46,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +u16 Special_InfiniteRegionsNuggetBridgeTrainersCheck(void);
 +u16 Special_InfiniteRegionsCeruleanRivalDefeated(void);
 +u16 Special_InfiniteRegionsCeruleanRivalCheck(void);
+ #endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
@@ -153,24 +154,32 @@ diff --git a/data/specials.inc b/data/specials.inc
 diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 --- a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 +++ b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
-@@ -20,1 +20,2 @@
+@@ -19,3 +19,4 @@
+ 	givemon SPECIES_BULBASAUR, 5
  	special Special_InfiniteRegionsStarterChosen
 +	special Special_InfiniteRegionsKantoStarterBulbasaurChosen
-@@ -33,1 +34,2 @@
+ 	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
+@@ -32,3 +33,4 @@
+ 	givemon SPECIES_CHARMANDER, 5
  	special Special_InfiniteRegionsStarterChosen
 +	special Special_InfiniteRegionsKantoStarterCharmanderChosen
-@@ -46,1 +48,2 @@
+ 	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
+@@ -45,3 +47,4 @@
+ 	givemon SPECIES_SQUIRTLE, 5
  	special Special_InfiniteRegionsStarterChosen
 +	special Special_InfiniteRegionsKantoStarterSquirtleChosen
+ 	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
 +++ b/data/maps/map_groups.json
-@@ -1180,1 +1180,4 @@
+@@ -1180,3 +1180,6 @@
 -    "CeruleanGym_InfiniteRegions"
 +    "CeruleanGym_InfiniteRegions",
 +    "Route24_InfiniteRegions",
 +    "Route25_InfiniteRegions",
 +    "BillSeaCottage_InfiniteRegions"
+   ]
+ }
 diff --git a/data/event_scripts.s b/data/event_scripts.s
 --- a/data/event_scripts.s
 +++ b/data/event_scripts.s
@@ -189,11 +198,12 @@ diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/Cerulea
 diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/CeruleanCity_InfiniteRegions/map.json
 --- a/data/maps/CeruleanCity_InfiniteRegions/map.json
 +++ b/data/maps/CeruleanCity_InfiniteRegions/map.json
-@@ -22,2 +23,3 @@
+@@ -21,3 +22,4 @@
      { "graphics_id": "OBJ_EVENT_GFX_MAN_3", "x": 12, "y": 30, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_UP", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Citizen", "flag": "0" },
 -    { "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG", "x": 34, "y": 22, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_LEFT", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Lass", "flag": "0" }
 +    { "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG", "x": 34, "y": 22, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_LEFT", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Lass", "flag": "0" },
 +    { "local_id": "LOCALID_CERULEAN_RIVAL", "graphics_id": "OBJ_EVENT_GFX_BLUE", "x": 22, "y": 0, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_DOWN", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Rival", "flag": "0" }
+   ],
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
