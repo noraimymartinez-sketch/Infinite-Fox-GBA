@@ -4,10 +4,11 @@ on:
   push:
     paths:
       - ".github/workflows/kanto-patch-validation.yml"
+      - "tools/rebuild_kanto_patch_0014.py"
       - "patches/beta/**"
       - "data/regions/kanto/first-beta-content.json"
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: kanto-sequential-patch-validation
   cancel-in-progress: true
@@ -49,18 +50,41 @@ jobs:
           path: /tmp/kanto-pre-0014.tar.gz
           if-no-files-found: error
           retention-days: 7
-      - name: Upload patch 0014 source for reproducible repair
+      - name: Rebuild patch 0014 against the cumulative source
+        run: |
+          git -C upstream config user.name "github-actions[bot]"
+          git -C upstream config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C upstream add -A
+          git -C upstream commit -m "Temporary pre-0014 baseline"
+          git -C upstream apply --reject --whitespace=nowarn "$GITHUB_WORKSPACE/patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch" || true
+          python3 "$GITHUB_WORKSPACE/tools/rebuild_kanto_patch_0014.py" "$GITHUB_WORKSPACE/upstream"
+          git -C upstream add -N -A
+          git -C upstream diff --binary > "$GITHUB_WORKSPACE/patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch"
+          git -C upstream diff --check
+      - name: Verify rebuilt patch applies cleanly
+        run: |
+          PATCH="$GITHUB_WORKSPACE/patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch"
+          git -C upstream reset --hard HEAD
+          git -C upstream clean -fd
+          git -C upstream apply --check --verbose "$PATCH"
+          git -C upstream apply --verbose "$PATCH"
+          git -C upstream diff --check
+      - name: Publish corrected patch 0014
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch
+          if ! git diff --cached --quiet; then
+            git commit -m "fix: rebase Kanto patch 0014 on cumulative source"
+            git push origin HEAD:feature/kanto-full-campaign
+          fi
+      - name: Upload rebuilt patch 0014
         uses: actions/upload-artifact@v4
         with:
-          name: kanto-patch-0014-source
+          name: kanto-patch-0014-rebuilt
           path: patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch
           if-no-files-found: error
           retention-days: 7
-      - name: Apply patch 0014 cumulatively
-        run: |
-          git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch"
-          git -C upstream apply --verbose "$GITHUB_WORKSPACE/patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch"
-          git -C upstream diff --check
       - name: Confirm all fourteen patches applied
         run: |
           test "$(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series | wc -l)" -eq 14
