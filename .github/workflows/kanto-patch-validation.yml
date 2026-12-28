@@ -49,6 +49,13 @@ jobs:
           path: /tmp/kanto-pre-0014.tar.gz
           if-no-files-found: error
           retention-days: 7
+      - name: Upload patch 0014 source for reproducible repair
+        uses: actions/upload-artifact@v4
+        with:
+          name: kanto-patch-0014-source
+          path: patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch
+          if-no-files-found: error
+          retention-days: 7
       - name: Apply patch 0014 cumulatively
         run: |
           git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch"
