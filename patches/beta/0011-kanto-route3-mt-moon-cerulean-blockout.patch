@@ -96,6 +96,15 @@ diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 +    "CeruleanCity_Gym_InfiniteRegions"
    ]
  }
+diff --git a/data/maps/PewterCity_InfiniteRegions/map.json b/data/maps/PewterCity_InfiniteRegions/map.json
+--- a/data/maps/PewterCity_InfiniteRegions/map.json
++++ b/data/maps/PewterCity_InfiniteRegions/map.json
+@@ -16,4 +16,5 @@
+   "connections": [
+     { "map": "MAP_INFINITE_REGIONS_ROUTE2", "offset": 0, "direction": "down" },
++    { "map": "MAP_INFINITE_REGIONS_ROUTE3", "offset": 10, "direction": "right" }
+   ],
+   "object_events": [
 diff --git a/data/event_scripts.s b/data/event_scripts.s
 --- a/data/event_scripts.s
 +++ b/data/event_scripts.s
