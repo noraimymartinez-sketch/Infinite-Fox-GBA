@@ -392,6 +392,8 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("Step onto the pier to board.$", "The S.S. ANNE has departed.", "Special_InfiniteRegionsSSAnneDepartedCheck"):
         if token not in kanto_block_06:
             errors.append(f"S.S. Anne harbor messaging is missing {token}.")
+    if not vermilion.get("ship_progression", {}).get("captain_requires_rival_defeated"):
+        errors.append("S.S. Anne captain progression must require the rival encounter first.")
     if '"dest_map": "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB"' not in kanto_block_06:
         errors.append("Pallet Town must connect to the implemented Oak Lab map.")
     required_kanto_events = {
