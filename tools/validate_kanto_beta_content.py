@@ -15,6 +15,8 @@ def validate(root: Path = ROOT) -> list[str]:
     trainers = (root / "patches/beta/0003-kanto-trainer-parties.patch").read_text(encoding="utf-8")
     expansion = (root / "patches/beta/0006-viridian-lab-and-regional-travel-menu.patch").read_text(encoding="utf-8")
     starter_state = (root / "patches/beta/0007-kanto-pallet-town-namespaced-starter-state.patch").read_text(encoding="utf-8")
+    kanto_milestones = (root / "patches/beta/0008-kanto-regional-milestone-flags.patch").read_text(encoding="utf-8")
+    milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
         errors.append("Kanto beta must start in Pallet Town.")
@@ -41,6 +43,13 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("MAP_INFINITE_REGIONS_VIRIDIAN_CITY", "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB", "Special_InfiniteRegionsTravel", "givemon SPECIES_BULBASAUR, 5", "givemon SPECIES_CHARMANDER, 5", "givemon SPECIES_SQUIRTLE, 5"):
         if token not in expansion:
             errors.append(f"Kanto expansion patch is missing {token}.")
+    if "0008-kanto-regional-milestone-flags.patch" not in series:
+        errors.append("Beta patch series is missing the Kanto milestone flag patch.")
+    for token in ("INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE", "INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD", "INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT", "Special_InfiniteRegionsPewterBadgeEarned", "Special_InfiniteRegionsPewterBadgeCheck", "Special_InfiniteRegionsMuseumRewardClaimed", "Special_InfiniteRegionsMuseumRewardCheck", "Special_InfiniteRegionsForestEventCompleted", "Special_InfiniteRegionsForestEventCheck"):
+        if token not in kanto_milestones:
+            errors.append(f"Kanto milestone patch is missing {token}.")
+        if token not in milestone_harness and token.startswith("Special_"):
+            errors.append(f"Regional state harness does not exercise {token}.")
     for token in ("INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN", "Special_InfiniteRegionsStarterChosen", "Special_InfiniteRegionsStarterChosenCheck", "InfiniteRegions_SetEventFlag", "FLAG_SYS_POKEMON_GET"):
         if token not in starter_state:
             errors.append(f"Kanto namespaced starter patch is missing {token}.")
