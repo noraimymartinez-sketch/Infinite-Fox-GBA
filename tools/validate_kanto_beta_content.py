@@ -361,7 +361,7 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("HM01 Cut field access must not require teaching the move, a badge, or the Move Deleter.")
     if cut_policy.get("hm_move_can_be_forgotten_in_move_management_menu") is not True:
         errors.append("HM moves must remain forgettable through the Pokémon move-management menu.")
-    for token in ("Special_InfiniteRegionsHM01CutCheck", "FIELD_MOVE_CUT", "kantoCutUnlocked", "Special_InfiniteRegionsHM01CutObtained"):
+    for token in ("Special_InfiniteRegionsHM01CutCheck", "FIELD_MOVE_CUT", "kantoCutUnlocked", "Special_InfiniteRegionsHM01CutObtained", "P_CAN_FORGET_HIDDEN_MOVE         TRUE"):
         if token not in kanto_block_06:
             errors.append(f"HM01 Cut field integration is missing {token}.")
     required_kanto_events = {
