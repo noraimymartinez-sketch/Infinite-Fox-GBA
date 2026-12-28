@@ -295,6 +295,8 @@ def validate(root: Path = ROOT) -> list[str]:
             errors.append(f"{path} must use the InfiniteRegions map namespace.")
     if "MAP_INFINITE_REGIONS_PEWTER_CITY" not in kanto_block_03 or "MAP_INFINITE_REGIONS_ROUTE4" not in kanto_block_03:
         errors.append("Route 3 must connect to Pewter and Route 4.")
+    if '"map": "MAP_INFINITE_REGIONS_ROUTE3", "offset": 10, "direction": "right"' not in kanto_block_03:
+        errors.append("Pewter City must provide the reciprocal Route 3 connection.")
     if "MAP_INFINITE_REGIONS_ROUTE3" not in kanto_block_03 or "MAP_INFINITE_REGIONS_CERULEAN_CITY" not in kanto_block_03:
         errors.append("Route 4 must connect Route 3 with Cerulean City.")
     if "0001-region-state-foundation.patch" not in series:
