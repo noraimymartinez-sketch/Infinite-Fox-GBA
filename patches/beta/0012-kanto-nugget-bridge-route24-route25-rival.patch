@@ -165,10 +165,10 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +
 +=== TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR ===
 +Name: BLUE
-+Class: Rival
-+Pic: Blue
++Class: Rival Early Frlg
++Pic: Rival Early Frlg
 +Gender: Male
-+Music: Rival
++Music: Male
 +Double Battle: No
 +AI: Basic Trainer
 +
@@ -186,10 +186,10 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +
 +=== TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER ===
 +Name: BLUE
-+Class: Rival
-+Pic: Blue
++Class: Rival Early Frlg
++Pic: Rival Early Frlg
 +Gender: Male
-+Music: Rival
++Music: Male
 +Double Battle: No
 +AI: Basic Trainer
 +
@@ -207,10 +207,10 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +
 +=== TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE ===
 +Name: BLUE
-+Class: Rival
-+Pic: Blue
++Class: Rival Early Frlg
++Pic: Rival Early Frlg
 +Gender: Male
-+Music: Rival
++Music: Male
 +Double Battle: No
 +AI: Basic Trainer
 +
@@ -312,10 +312,10 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +
 +=== TRAINER_ROCKET_NUGGET_BRIDGE ===
 +Name: GRUNT
-+Class: Team Rocket
-+Pic: Team Rocket
++Class: Team Rocket Frlg
++Pic: Rocket Grunt M Frlg
 +Gender: Male
-+Music: Grunt
++Music: Dangerous
 +Double Battle: No
 +AI: Basic Trainer
 +
