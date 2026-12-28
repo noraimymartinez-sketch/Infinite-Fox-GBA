@@ -87,12 +87,13 @@ diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
 +++ b/data/maps/map_groups.json
 @@ -1169,3 +1169,8 @@
-     "PewterCity_Gym_InfiniteRegions"
-+    ,"Route3_InfiniteRegions"
-+    ,"Route4_InfiniteRegions"
-+    ,"MtMoon1F_InfiniteRegions"
-+    ,"CeruleanCity_InfiniteRegions"
-+    ,"CeruleanCity_Gym_InfiniteRegions"
+-    "PewterCity_Gym_InfiniteRegions"
++    "PewterCity_Gym_InfiniteRegions",
++    "Route3_InfiniteRegions",
++    "Route4_InfiniteRegions",
++    "MtMoon1F_InfiniteRegions",
++    "CeruleanCity_InfiniteRegions",
++    "CeruleanCity_Gym_InfiniteRegions"
    ]
  }
 diff --git a/data/event_scripts.s b/data/event_scripts.s
