@@ -9,7 +9,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
 @@ -30,1 +30,11 @@
-+ 
++
 +// Kanto event flags are stored in its own byte inside SaveBlock3. These
 +// indexes are never mapped onto Emerald or FRLG VAR_*/FLAG_* identifiers.
 +enum InfiniteRegionsKantoEventFlag
