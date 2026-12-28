@@ -7,6 +7,7 @@ enum InfiniteRegionsKantoEventFlag
     INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE,
     INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD,
     INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT,
+    INFINITE_REGIONS_KANTO_EVENT_CASCADE_BADGE,
     INFINITE_REGIONS_KANTO_EVENT_COUNT,
 };
 enum InfiniteRegionsRegion
@@ -39,4 +40,6 @@ u16 Special_InfiniteRegionsMuseumRewardClaimed(void);
 u16 Special_InfiniteRegionsMuseumRewardCheck(void);
 u16 Special_InfiniteRegionsForestEventCompleted(void);
 u16 Special_InfiniteRegionsForestEventCheck(void);
+u16 Special_InfiniteRegionsCascadeBadgeEarned(void);
+u16 Special_InfiniteRegionsCascadeBadgeCheck(void);
 #endif
