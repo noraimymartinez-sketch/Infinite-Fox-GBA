@@ -3,9 +3,9 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 +++ b/include/constants/opponents.h
 @@ -883,1 +883,20 @@
  #define TRAINER_MISTY_KANTO_GYM           876
-+#define TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR 877
-+#define TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER 878
-+#define TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE 879
++#define TRAINER_BLUE_CERULEAN_BULBASAUR 877
++#define TRAINER_BLUE_CERULEAN_CHARMANDER 878
++#define TRAINER_BLUE_CERULEAN_SQUIRTLE 879
 +#define TRAINER_CALE_KANTO_ROUTE24       880
 +#define TRAINER_ALI_KANTO_ROUTE24        881
 +#define TRAINER_TIMMY_KANTO_ROUTE24      882
@@ -31,6 +31,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +    INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER,
 +    INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE,
 +    INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD,
++    INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
 @@ -51,1 +56,11 @@
  u16 Special_InfiniteRegionsMtMoonResearchCheck(void);
@@ -42,6 +43,9 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +u16 Special_InfiniteRegionsKantoStarterSquirtleCheck(void);
 +u16 Special_InfiniteRegionsNuggetBridgeRewardClaimed(void);
 +u16 Special_InfiniteRegionsNuggetBridgeRewardCheck(void);
++u16 Special_InfiniteRegionsNuggetBridgeTrainersCheck(void);
++u16 Special_InfiniteRegionsCeruleanRivalDefeated(void);
++u16 Special_InfiniteRegionsCeruleanRivalCheck(void);
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
@@ -101,6 +105,28 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +    return InfiniteRegions_GetEventFlag(
 +        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD);
 +}
++
++u16 Special_InfiniteRegionsNuggetBridgeTrainersCheck(void)
++{
++    return InfiniteRegions_HasTrainerBeenFought(TRAINER_CALE_KANTO_ROUTE24)
++        && InfiniteRegions_HasTrainerBeenFought(TRAINER_ALI_KANTO_ROUTE24)
++        && InfiniteRegions_HasTrainerBeenFought(TRAINER_TIMMY_KANTO_ROUTE24)
++        && InfiniteRegions_HasTrainerBeenFought(TRAINER_RELI_KANTO_ROUTE24)
++        && InfiniteRegions_HasTrainerBeenFought(TRAINER_ETHAN_KANTO_ROUTE24);
++}
++
++u16 Special_InfiniteRegionsCeruleanRivalDefeated(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsCeruleanRivalCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED);
++}
 diff --git a/data/specials.inc b/data/specials.inc
 --- a/data/specials.inc
 +++ b/data/specials.inc
@@ -119,7 +145,10 @@ diff --git a/data/specials.inc b/data/specials.inc
 +	def_special Special_InfiniteRegionsKantoStarterSquirtleChosen
 +	def_special Special_InfiniteRegionsKantoStarterSquirtleCheck
 +	def_special Special_InfiniteRegionsNuggetBridgeRewardClaimed
-+	def_special Special_InfiniteRegionsNuggetBridgeRewardCheck
++\tdef_special Special_InfiniteRegionsNuggetBridgeRewardCheck
++\tdef_special Special_InfiniteRegionsNuggetBridgeTrainersCheck
++\tdef_special Special_InfiniteRegionsCeruleanRivalDefeated
++\tdef_special Special_InfiniteRegionsCeruleanRivalCheck
 diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 --- a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 +++ b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
@@ -156,6 +185,14 @@ diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/Cerulea
    "connections": [
 +    { "map": "MAP_INFINITE_REGIONS_ROUTE24", "offset": 12, "direction": "up" },
      { "map": "MAP_INFINITE_REGIONS_ROUTE4", "offset": 10, "direction": "left" }
+diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/CeruleanCity_InfiniteRegions/map.json
+--- a/data/maps/CeruleanCity_InfiniteRegions/map.json
++++ b/data/maps/CeruleanCity_InfiniteRegions/map.json
+@@ -23,2 +23,3 @@
+     { "graphics_id": "OBJ_EVENT_GFX_MAN_3", "x": 12, "y": 30, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_UP", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Citizen", "flag": "0" },
+-    { "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG", "x": 34, "y": 22, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_LEFT", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Lass", "flag": "0" }
++    { "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG", "x": 34, "y": 22, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_LEFT", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Lass", "flag": "0" },
++    { "local_id": "LOCALID_CERULEAN_RIVAL", "graphics_id": "OBJ_EVENT_GFX_BLUE", "x": 22, "y": 0, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_DOWN", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "CeruleanCity_InfiniteRegions_EventScript_Rival", "flag": "0" }
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
@@ -163,7 +200,7 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
  Starmie
  Level: 20
 +
-+=== TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR ===
++=== TRAINER_BLUE_CERULEAN_BULBASAUR ===
 +Name: BLUE
 +Class: Rival Early Frlg
 +Pic: Rival Early Frlg
@@ -184,7 +221,7 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +Charmeleon
 +Level: 20
 +
-+=== TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER ===
++=== TRAINER_BLUE_CERULEAN_CHARMANDER ===
 +Name: BLUE
 +Class: Rival Early Frlg
 +Pic: Rival Early Frlg
@@ -205,7 +242,7 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +Wartortle
 +Level: 20
 +
-+=== TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE ===
++=== TRAINER_BLUE_CERULEAN_SQUIRTLE ===
 +Name: BLUE
 +Class: Rival Early Frlg
 +Pic: Rival Early Frlg
@@ -456,11 +493,76 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +
 +Bellsprout
 +Level: 16
+diff --git a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc b/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
+--- a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
++++ b/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
+@@ -25,2 +25,60 @@
+ CeruleanCity_InfiniteRegions_Text_GymSign:
+ 	.string "CERULEAN CITY POKEMON GYM\\nLEADER: MISTY$"
++CeruleanCity_InfiniteRegions_EventScript_Rival::
++	lock
++	faceplayer
++	specialvar VAR_RESULT, Special_InfiniteRegionsCascadeBadgeCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_InfiniteRegions_EventScript_RivalReady
++	msgbox CeruleanCity_InfiniteRegions_Text_RivalNotReady, MSGBOX_DEFAULT
++	release
++	end
++
++CeruleanCity_InfiniteRegions_EventScript_RivalReady::
++	specialvar VAR_RESULT, Special_InfiniteRegionsCeruleanRivalCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_InfiniteRegions_EventScript_RivalAlreadyDefeated
++	msgbox CeruleanCity_InfiniteRegions_Text_RivalIntro, MSGBOX_DEFAULT
++	specialvar VAR_RESULT, Special_InfiniteRegionsKantoStarterBulbasaurCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_InfiniteRegions_EventScript_RivalBulbasaur
++	specialvar VAR_RESULT, Special_InfiniteRegionsKantoStarterCharmanderCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_InfiniteRegions_EventScript_RivalCharmander
++	goto CeruleanCity_InfiniteRegions_EventScript_RivalSquirtle
++
++CeruleanCity_InfiniteRegions_EventScript_RivalBulbasaur::
++	trainerbattle_no_intro TRAINER_BLUE_CERULEAN_BULBASAUR, CeruleanCity_InfiniteRegions_Text_RivalDefeat
++	goto CeruleanCity_InfiniteRegions_EventScript_RivalWon
++
++CeruleanCity_InfiniteRegions_EventScript_RivalCharmander::
++	trainerbattle_no_intro TRAINER_BLUE_CERULEAN_CHARMANDER, CeruleanCity_InfiniteRegions_Text_RivalDefeat
++	goto CeruleanCity_InfiniteRegions_EventScript_RivalWon
++
++CeruleanCity_InfiniteRegions_EventScript_RivalSquirtle::
++	trainerbattle_no_intro TRAINER_BLUE_CERULEAN_SQUIRTLE, CeruleanCity_InfiniteRegions_Text_RivalDefeat
++	goto CeruleanCity_InfiniteRegions_EventScript_RivalWon
++
++CeruleanCity_InfiniteRegions_EventScript_RivalWon::
++	special Special_InfiniteRegionsCeruleanRivalDefeated
++	msgbox CeruleanCity_InfiniteRegions_Text_RivalPostBattle, MSGBOX_DEFAULT
++	release
++	end
++
++CeruleanCity_InfiniteRegions_EventScript_RivalAlreadyDefeated::
++	msgbox CeruleanCity_InfiniteRegions_Text_RivalAlreadyDefeated, MSGBOX_DEFAULT
++	release
++	end
++
++CeruleanCity_InfiniteRegions_Text_RivalNotReady:
++	.string "Todavia no has ganado la MEDALLA CASCADA\\n"
++	.string "Vuelve despues de vencer a MISTY.$"
++CeruleanCity_InfiniteRegions_Text_RivalIntro:
++	.string "He oido que has vencido a MISTY.\\p"
++	.string "Veamos cuanto has mejorado!$"
++CeruleanCity_InfiniteRegions_Text_RivalDefeat:
++	.string "Has mejorado mucho, pero esto no termina aqui.$"
++CeruleanCity_InfiniteRegions_Text_RivalPostBattle:
++	.string "Me dirijo al PUENTE PEPITA.\\p"
++	.string "Nos veremos en el camino!$"
++CeruleanCity_InfiniteRegions_Text_RivalAlreadyDefeated:
++	.string "Sigue entrenando. Volveremos a combatir.$"
 diff --git a/data/maps/Route24_InfiniteRegions/map.json b/data/maps/Route24_InfiniteRegions/map.json
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/Route24_InfiniteRegions/map.json
-@@ -0,0 +1,44 @@
+@@ -0,0 +1,34 @@
 +{
 +  "id": "MAP_INFINITE_REGIONS_ROUTE24",
 +  "name": "Route24_InfiniteRegions",
@@ -481,7 +583,6 @@ new file mode 100644
 +    { "map": "MAP_INFINITE_REGIONS_ROUTE25", "offset": 0, "direction": "right" }
 +  ],
 +  "object_events": [
-+    { "graphics_id": "OBJ_EVENT_GFX_BLUE", "x": 12, "y": 11, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_DOWN", "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "Route24_InfiniteRegions_EventScript_Rival", "flag": "0" },
 +    { "graphics_id": "OBJ_EVENT_GFX_MAN", "x": 12, "y": 15, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_LEFT", "movement_range_x": 1, "movement_range_y": 1, "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": "Route24_InfiniteRegions_EventScript_Rocket", "flag": "0" },
 +    { "graphics_id": "OBJ_EVENT_GFX_CAMPER_FRLG", "x": 12, "y": 19, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_LEFT", "movement_range_x": 1, "movement_range_y": 1, "trainer_type": "TRAINER_TYPE_NORMAL", "trainer_sight_or_berry_tree_id": "2", "script": "Route24_InfiniteRegions_EventScript_Ethan", "flag": "0" },
 +    { "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG", "x": 10, "y": 22, "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_RIGHT", "movement_range_x": 1, "movement_range_y": 1, "trainer_type": "TRAINER_TYPE_NORMAL", "trainer_sight_or_berry_tree_id": "2", "script": "Route24_InfiniteRegions_EventScript_Reli", "flag": "0" },
@@ -500,42 +601,27 @@ diff --git a/data/maps/Route24_InfiniteRegions/scripts.inc b/data/maps/Route24_I
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/Route24_InfiniteRegions/scripts.inc
-@@ -0,0 +1,118 @@
+@@ -0,0 +1,103 @@
 +Route24_InfiniteRegions_MapScripts::
 +	.byte 0
 +
-+Route24_InfiniteRegions_EventScript_Rival::
-+	specialvar VAR_RESULT, Special_InfiniteRegionsKantoStarterBulbasaurCheck
-+	goto_if_eq VAR_RESULT, TRUE, Route24_InfiniteRegions_EventScript_RivalBulbasaur
-+	specialvar VAR_RESULT, Special_InfiniteRegionsKantoStarterCharmanderCheck
-+	goto_if_eq VAR_RESULT, TRUE, Route24_InfiniteRegions_EventScript_RivalCharmander
-+	specialvar VAR_RESULT, Special_InfiniteRegionsKantoStarterSquirtleCheck
-+	goto_if_eq VAR_RESULT, TRUE, Route24_InfiniteRegions_EventScript_RivalSquirtle
-+	msgbox Route24_InfiniteRegions_Text_RivalNoStarter, MSGBOX_DEFAULT
-+	end
-+
-+Route24_InfiniteRegions_EventScript_RivalBulbasaur::
-+	trainerbattle_single TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR, Route24_InfiniteRegions_Text_RivalIntro, Route24_InfiniteRegions_Text_RivalDefeat
-+	msgbox Route24_InfiniteRegions_Text_RivalAfter, MSGBOX_AUTOCLOSE
-+	end
-+
-+Route24_InfiniteRegions_EventScript_RivalCharmander::
-+	trainerbattle_single TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER, Route24_InfiniteRegions_Text_RivalIntro, Route24_InfiniteRegions_Text_RivalDefeat
-+	msgbox Route24_InfiniteRegions_Text_RivalAfter, MSGBOX_AUTOCLOSE
-+	end
-+
-+Route24_InfiniteRegions_EventScript_RivalSquirtle::
-+	trainerbattle_single TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE, Route24_InfiniteRegions_Text_RivalIntro, Route24_InfiniteRegions_Text_RivalDefeat
-+	msgbox Route24_InfiniteRegions_Text_RivalAfter, MSGBOX_AUTOCLOSE
-+	end
-+
 +Route24_InfiniteRegions_EventScript_Rocket::
++	lock
++	faceplayer
 +	specialvar VAR_RESULT, Special_InfiniteRegionsNuggetBridgeRewardCheck
 +	goto_if_eq VAR_RESULT, TRUE, Route24_InfiniteRegions_EventScript_RocketDone
-+	trainerbattle_single TRAINER_ROCKET_NUGGET_BRIDGE, Route24_InfiniteRegions_Text_RocketIntro, Route24_InfiniteRegions_Text_RocketDefeat
++	specialvar VAR_RESULT, Special_InfiniteRegionsNuggetBridgeTrainersCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq Route24_InfiniteRegions_EventScript_RocketReady
++	msgbox Route24_InfiniteRegions_Text_BridgeIncomplete, MSGBOX_DEFAULT
++	release
++	end
++
++Route24_InfiniteRegions_EventScript_RocketReady::
 +	checkitemspace ITEM_NUGGET
 +	compare VAR_RESULT, FALSE
 +	goto_if_eq Route24_InfiniteRegions_EventScript_RocketNoRoom
++	trainerbattle_single TRAINER_ROCKET_NUGGET_BRIDGE, Route24_InfiniteRegions_Text_RocketIntro, Route24_InfiniteRegions_Text_RocketDefeat
 +	giveitem ITEM_NUGGET
 +	special Special_InfiniteRegionsNuggetBridgeRewardClaimed
 +	msgbox Route24_InfiniteRegions_Text_RocketReward, MSGBOX_DEFAULT
@@ -578,15 +664,9 @@ new file mode 100644
 +	msgbox Route24_InfiniteRegions_Text_Sign, MSGBOX_SIGN
 +	end
 +
-+Route24_InfiniteRegions_Text_RivalIntro:
-+	.string "No te quedes atras.\\n"
-+	.string "Veamos quien ha entrenado mejor!$"
-+Route24_InfiniteRegions_Text_RivalDefeat:
-+	.string "Esta vez has ganado, pero no siempre sera asi.$"
-+Route24_InfiniteRegions_Text_RivalAfter:
-+	.string "Nos veremos en la proxima ciudad.$"
-+Route24_InfiniteRegions_Text_RivalNoStarter:
-+	.string "Vuelve cuando hayas elegido tu primer POKEMON.$"
++Route24_InfiniteRegions_Text_BridgeIncomplete:
++	.string "Vence primero a los cinco entrenadores\\n"
++	.string "principales del puente.$"
 +Route24_InfiniteRegions_Text_RocketIntro:
 +	.string "El PUENTE PEPITA es territorio del TEAM ROCKET!$"
 +Route24_InfiniteRegions_Text_RocketDefeat:
@@ -629,7 +709,7 @@ diff --git a/data/maps/Route25_InfiniteRegions/map.json b/data/maps/Route25_Infi
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/Route25_InfiniteRegions/map.json
-@@ -0,0 +1,45 @@
+@@ -0,0 +1,37 @@
 +{
 +  "id": "MAP_INFINITE_REGIONS_ROUTE25",
 +  "name": "Route25_InfiniteRegions",
@@ -671,7 +751,7 @@ diff --git a/data/maps/Route25_InfiniteRegions/scripts.inc b/data/maps/Route25_I
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/Route25_InfiniteRegions/scripts.inc
-@@ -0,0 +1,79 @@
+@@ -0,0 +1,83 @@
 +Route25_InfiniteRegions_MapScripts::
 +	.byte 0
 +
@@ -759,7 +839,7 @@ diff --git a/data/maps/BillSeaCottage_InfiniteRegions/map.json b/data/maps/BillS
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/BillSeaCottage_InfiniteRegions/map.json
-@@ -0,0 +1,28 @@
+@@ -0,0 +1,29 @@
 +{
 +  "id": "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE",
 +  "name": "BillSeaCottage_InfiniteRegions",
@@ -785,7 +865,9 @@ new file mode 100644
 +    { "x": 8, "y": 9, "elevation": 3, "dest_map": "MAP_INFINITE_REGIONS_ROUTE25", "dest_warp_id": "0" }
 +  ],
 +  "coord_events": [],
-+  "bg_events": []
++  "bg_events": [
++    { "type": "sign", "x": 13, "y": 5, "elevation": 0, "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY", "script": "Route24_InfiniteRegions_EventScript_Sign" }
++  ]
 +}
 diff --git a/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc b/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc
 new file mode 100644
