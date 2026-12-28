@@ -39,13 +39,15 @@ jobs:
           bash -n tools/build_beta_bps.sh
           bash -n tools/prepare_upstream.sh
       # Apply all fourteen project patches sequentially against the pinned Emerald Expansion revision.
-      # Re-run after correcting the unified-diff hunk metadata in patch 0012.
+      # Fetch only the pinned engine revision to keep checkout bounded and reproducible.
       - name: Checkout pinned upstream engine
         env:
           UPSTREAM_COMMIT: 2055c608d21511b5937f73c437a899497ea6ff08
         run: |
-          git clone --no-checkout https://github.com/rh-hideout/pokeemerald-expansion.git upstream
-          git -C upstream checkout --detach "$UPSTREAM_COMMIT"
+          git init upstream
+          git -C upstream remote add origin https://github.com/rh-hideout/pokeemerald-expansion.git
+          git -C upstream fetch --no-tags --depth=1 origin "$UPSTREAM_COMMIT"
+          git -C upstream checkout --detach FETCH_HEAD
           ACTUAL="$(git -C upstream rev-parse HEAD)"
           test "$ACTUAL" = "$UPSTREAM_COMMIT"
           printf '%s\n' "$UPSTREAM_COMMIT" > upstream/.infinite-regions-upstream-commit
