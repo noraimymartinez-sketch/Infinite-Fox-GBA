@@ -1,6 +1,6 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
-++ b/include/constants/opponents.h
++++ b/include/constants/opponents.h
 @@ -870,1 +870,14 @@
  #define TRAINER_BROCK_KANTO_GYM             863
 +#define TRAINER_KANTO_ROUTE3_BEN            864
@@ -18,25 +18,28 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 +#define TRAINER_KANTO_MISTY                 876
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
-++ b/include/infinite_regions/region_state.h
-@@ -30,4 +30,6 @@
++++ b/include/infinite_regions/region_state.h
+@@ -30,4 +30,7 @@
      INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD,
      INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT,
 +    INFINITE_REGIONS_KANTO_EVENT_CERULEAN_BADGE,
++    INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD,
 +    INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
  };
-@@ -42,2 +44,6 @@
+@@ -42,2 +44,8 @@
  u16 Special_InfiniteRegionsForestEventCompleted(void);
  u16 Special_InfiniteRegionsForestEventCheck(void);
 +u16 Special_InfiniteRegionsCeruleanBadgeEarned(void);
 +u16 Special_InfiniteRegionsCeruleanBadgeCheck(void);
++u16 Special_InfiniteRegionsCeruleanTmClaimed(void);
++u16 Special_InfiniteRegionsCeruleanTmCheck(void);
 +u16 Special_InfiniteRegionsMtMoonResearchCompleted(void);
 +u16 Special_InfiniteRegionsMtMoonResearchCheck(void);
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
-++ b/src/infinite_regions/region_state.c
-@@ -219,4 +219,30 @@
++++ b/src/infinite_regions/region_state.c
+@@ -219,4 +219,43 @@
      flagIndex = trainerId - TRAINER_FLAGS_LEGACY_COUNT;
      gSaveBlock3Ptr->infiniteRegionsTrainerFlags[flagIndex / 8] &= ~(1 << (flagIndex % 8));
      return TRUE;
@@ -55,6 +58,19 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_BADGE);
 +}
 +
++u16 Special_InfiniteRegionsCeruleanTmClaimed(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsCeruleanTmCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD);
++}
++
 +u16 Special_InfiniteRegionsMtMoonResearchCompleted(void)
 +{
 +    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
@@ -69,7 +85,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +}
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
-++ b/data/maps/map_groups.json
++++ b/data/maps/map_groups.json
 @@ -1169,3 +1169,8 @@
      "PewterCity_Gym_InfiniteRegions"
 +    ,"Route3_InfiniteRegions"
@@ -81,7 +97,7 @@ diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
  }
 diff --git a/data/event_scripts.s b/data/event_scripts.s
 --- a/data/event_scripts.s
-++ b/data/event_scripts.s
++++ b/data/event_scripts.s
 @@ -1752,1 +1752,6 @@
  	.include "data/maps/PewterCity_Gym_InfiniteRegions/scripts.inc"
 +	.include "data/maps/Route3_InfiniteRegions/scripts.inc"
@@ -91,7 +107,7 @@ diff --git a/data/event_scripts.s b/data/event_scripts.s
 +	.include "data/maps/CeruleanCity_Gym_InfiniteRegions/scripts.inc"
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
-++ b/src/data/trainers.party
++++ b/src/data/trainers.party
 @@ -17000,2 +17000,187 @@
  Onix
  Level: 14
@@ -675,7 +691,7 @@ diff --git a/data/maps/CeruleanCity_Gym_InfiniteRegions/scripts.inc b/data/maps/
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/CeruleanCity_Gym_InfiniteRegions/scripts.inc
-@@ -0,0 +1,63 @@
+@@ -0,0 +1,76 @@
 +CeruleanCity_Gym_InfiniteRegions_MapScripts::
 +	.byte 0
 +
@@ -696,12 +712,23 @@ new file mode 100644
 +	goto_if_eq CeruleanCity_Gym_InfiniteRegions_EventScript_MistyAfter
 +	special Special_InfiniteRegionsCeruleanBadgeEarned
 +	msgbox CeruleanCity_Gym_InfiniteRegions_Text_Badge, MSGBOX_DEFAULT
-+	giveitem ITEM_TM03
-+	msgbox CeruleanCity_Gym_InfiniteRegions_Text_TM, MSGBOX_DEFAULT
-+	end
-+
+++
 +CeruleanCity_Gym_InfiniteRegions_EventScript_MistyAfter::
++	special Special_InfiniteRegionsCeruleanTmCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq CeruleanCity_Gym_InfiniteRegions_EventScript_MistyPostReward
++	checkitemspace ITEM_TM03
++	compare VAR_RESULT, FALSE
++	goto_if_eq CeruleanCity_Gym_InfiniteRegions_EventScript_NoRoom
++	giveitem ITEM_TM03
++	special Special_InfiniteRegionsCeruleanTmClaimed
++	msgbox CeruleanCity_Gym_InfiniteRegions_Text_TM, MSGBOX_DEFAULT
++CeruleanCity_Gym_InfiniteRegions_EventScript_MistyPostReward::
 +	msgbox CeruleanCity_Gym_InfiniteRegions_Text_MistyAfter, MSGBOX_DEFAULT
++	end
+++
++CeruleanCity_Gym_InfiniteRegions_EventScript_NoRoom::
++	msgbox CeruleanCity_Gym_InfiniteRegions_Text_NoRoom, MSGBOX_DEFAULT
 +	end
 +
 +CeruleanCity_Gym_InfiniteRegions_EventScript_Guide::
@@ -734,6 +761,8 @@ new file mode 100644
 +	.string "You received TM03 WATER PULSE!$"
 +CeruleanCity_Gym_InfiniteRegions_Text_MistyAfter:
 +	.string "Train hard and keep improving your team!$"
++CeruleanCity_Gym_InfiniteRegions_Text_NoRoom:
++	.string "Make room in your BAG to receive your TM!$"
 +CeruleanCity_Gym_InfiniteRegions_Text_Guide:
 +	.string "MISTY specializes in WATER-type POKEMON.\p"
 +	.string "GRASS and ELECTRIC moves are useful here.$"
