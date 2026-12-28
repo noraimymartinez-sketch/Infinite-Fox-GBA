@@ -849,12 +849,12 @@ new file mode 100644
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -17861,4 +17861,345 @@
+@@ -17861,5 +17861,347 @@
  Oddish
  Level: 16
  Bellsprout
  Level: 16
-
+ 
 +=== TRAINER_KEIGO_KANTO_ROUTE6 ===
 +Name: KEIGO
 +Class: Bug Catcher
@@ -1196,7 +1196,7 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +
 +Raichu
 +Level: 24
-
++
 diff --git a/data/maps/VermilionGym_InfiniteRegions/map.json b/data/maps/VermilionGym_InfiniteRegions/map.json
 new file mode 100644
 --- /dev/null
