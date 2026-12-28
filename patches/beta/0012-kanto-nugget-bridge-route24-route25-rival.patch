@@ -49,7 +49,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
-@@ -258,3 +258,77 @@
+@@ -258,3 +258,78 @@
      return InfiniteRegions_GetEventFlag(
          INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH);
  }
@@ -112,7 +112,8 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        && InfiniteRegions_HasTrainerBeenFought(TRAINER_ALI_KANTO_ROUTE24)
 +        && InfiniteRegions_HasTrainerBeenFought(TRAINER_TIMMY_KANTO_ROUTE24)
 +        && InfiniteRegions_HasTrainerBeenFought(TRAINER_RELI_KANTO_ROUTE24)
-+        && InfiniteRegions_HasTrainerBeenFought(TRAINER_ETHAN_KANTO_ROUTE24);
++        && InfiniteRegions_HasTrainerBeenFought(TRAINER_ETHAN_KANTO_ROUTE24)
++        && InfiniteRegions_HasTrainerBeenFought(TRAINER_SHANE_KANTO_ROUTE24);
 +}
 +
 +u16 Special_InfiniteRegionsCeruleanRivalDefeated(void)
