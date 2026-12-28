@@ -81,8 +81,8 @@ class KantoBetaContentTests(unittest.TestCase):
         import json
         path = Path(__file__).resolve().parents[1] / "data/regions/kanto/vermilion-ss-anne-block.json"
         contract = json.loads(path.read_text(encoding="utf-8"))
-        self.assertEqual(len(contract["maps"]), 7)
-        self.assertEqual(len(contract["planned_maps"]), 4)
+        self.assertEqual(len(contract["maps"]), 13)
+        self.assertEqual(len(contract["planned_maps"]), 0)
         route6 = {item["id"] for item in contract["trainers"] if item["id"].endswith("_ROUTE6")}
         self.assertEqual(route6, {"TRAINER_KEIGO_KANTO_ROUTE6", "TRAINER_RICKY_KANTO_ROUTE6", "TRAINER_NANCY_KANTO_ROUTE6", "TRAINER_ELIJAH_KANTO_ROUTE6", "TRAINER_ISABELLE_KANTO_ROUTE6", "TRAINER_JEFF_KANTO_ROUTE6"})
         self.assertIn("TRAINER_LT_SURGE_KANTO_GYM", {item["id"] for item in contract["trainers"]})
@@ -186,3 +186,32 @@ if __name__ == "__main__":
                     new_count += 1
             self.assertEqual(old_count, int(match.group(2) or 1), line)
             self.assertEqual(new_count, int(match.group(4) or 1), line)
+
+    def test_ss_anne_ship_story_maps_trainers_and_boarding_contract(self):
+        import json
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        from validate_kanto_beta_content import extract_added_file_from_patch
+        expected = {
+            "data/maps/SSAnne1FCorridor_InfiniteRegions/map.json": ("MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR", "LAYOUT_SSANNE_1F_CORRIDOR"),
+            "data/maps/SSAnne2FCorridor_InfiniteRegions/map.json": ("MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR", "LAYOUT_SSANNE_2F_CORRIDOR"),
+            "data/maps/SSAnneB1FCorridor_InfiniteRegions/map.json": ("MAP_INFINITE_REGIONS_SS_ANNE_B1F_CORRIDOR", "LAYOUT_SSANNE_B1F_CORRIDOR"),
+            "data/maps/SSAnneDeck_InfiniteRegions/map.json": ("MAP_INFINITE_REGIONS_SS_ANNE_DECK", "LAYOUT_SSANNE_DECK"),
+            "data/maps/SSAnneCaptainsOffice_InfiniteRegions/map.json": ("MAP_INFINITE_REGIONS_SS_ANNE_CAPTAINS_OFFICE", "LAYOUT_SSANNE_CAPTAINS_OFFICE"),
+            "data/maps/SSAnneKitchen_InfiniteRegions/map.json": ("MAP_INFINITE_REGIONS_SS_ANNE_KITCHEN", "LAYOUT_SSANNE_KITCHEN"),
+        }
+        for path, (map_id, layout) in expected.items():
+            data = json.loads(extract_added_file_from_patch(patch, path))
+            self.assertEqual((data["id"], data["layout"]), (map_id, layout))
+        for trainer_id in (
+            "TRAINER_SAILOR_DYLAN_SS_ANNE", "TRAINER_SAILOR_HARRY_SS_ANNE",
+            "TRAINER_GENTLEMAN_THOMAS_SS_ANNE", "TRAINER_GENTLEMAN_ARTHUR_SS_ANNE",
+            "TRAINER_LADY_JULIA_SS_ANNE", "TRAINER_FISHERMAN_DALE_SS_ANNE",
+            "TRAINER_SAILOR_EDWARD_SS_ANNE", "TRAINER_GENTLEMAN_BROOKS_SS_ANNE",
+            "TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER",
+            "TRAINER_BLUE_SS_ANNE_SQUIRTLE",
+        ):
+            self.assertIn("=== " + trainer_id + " ===", patch)
+        self.assertIn("removeitem ITEM_SS_TICKET, 1", patch)
+        self.assertIn("Special_InfiniteRegionsSSAnneDepartedCheck", patch)
+        self.assertIn("Special_InfiniteRegionsSSAnneRivalDefeated", patch)
+        self.assertIn("Special_InfiniteRegionsSSAnneCaptainHelped", patch)
