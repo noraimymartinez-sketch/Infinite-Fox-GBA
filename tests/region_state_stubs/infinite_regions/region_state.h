@@ -7,7 +7,7 @@ enum InfiniteRegionsKantoEventFlag
     INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE,
     INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD,
     INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT,
-    INFINITE_REGIONS_KANTO_EVENT_CERULEAN_BADGE,
+    INFINITE_REGIONS_KANTO_EVENT_CASCADE_BADGE,
     INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD,
     INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH,
     INFINITE_REGIONS_KANTO_EVENT_COUNT,
@@ -42,8 +42,8 @@ u16 Special_InfiniteRegionsMuseumRewardClaimed(void);
 u16 Special_InfiniteRegionsMuseumRewardCheck(void);
 u16 Special_InfiniteRegionsForestEventCompleted(void);
 u16 Special_InfiniteRegionsForestEventCheck(void);
-u16 Special_InfiniteRegionsCeruleanBadgeEarned(void);
-u16 Special_InfiniteRegionsCeruleanBadgeCheck(void);
+u16 Special_InfiniteRegionsCascadeBadgeEarned(void);
+u16 Special_InfiniteRegionsCascadeBadgeCheck(void);
 u16 Special_InfiniteRegionsCeruleanTmClaimed(void);
 u16 Special_InfiniteRegionsCeruleanTmCheck(void);
 u16 Special_InfiniteRegionsMtMoonResearchCompleted(void);
