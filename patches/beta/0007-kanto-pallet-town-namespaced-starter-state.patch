@@ -47,7 +47,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/map.json b/data/maps/PalletTown_Lab_InfiniteRegions/map.json
 --- a/data/maps/PalletTown_Lab_InfiniteRegions/map.json
 +++ b/data/maps/PalletTown_Lab_InfiniteRegions/map.json
-@@ -53,7 +53,7 @@
+@@ -53,6 +53,6 @@
        "movement_range_y": 0,
        "trainer_type": "TRAINER_TYPE_NONE",
        "trainer_sight_or_berry_tree_id": "0",
@@ -55,7 +55,7 @@ diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/map.json b/data/maps/Palle
 -      "flag": "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CHIKORITA"
 +      "flag": "0"
      },
-@@ -67,7 +67,7 @@
+@@ -67,6 +67,6 @@
        "movement_range_y": 0,
        "trainer_type": "TRAINER_TYPE_NONE",
        "trainer_sight_or_berry_tree_id": "0",
@@ -63,7 +63,7 @@ diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/map.json b/data/maps/Palle
 -      "flag": "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CYNDAQUIL"
 +      "flag": "0"
      },
-@@ -81,7 +81,7 @@
+@@ -81,6 +81,6 @@
        "movement_range_y": 0,
        "trainer_type": "TRAINER_TYPE_NONE",
        "trainer_sight_or_berry_tree_id": "0",
@@ -113,7 +113,7 @@ diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/Pa
 +	special Special_InfiniteRegionsStarterChosen
  	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
  	end
-@@ -41,9 +50,13 @@
+@@ -41,11 +50,14 @@
  PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen::
  	setflag FLAG_SYS_POKEMON_GET
 -	setflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CHIKORITA
