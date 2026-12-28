@@ -28,7 +28,7 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
 +++ b/data/maps/map_groups.json
-@@ -1177,1 +1177,14 @@
+@@ -1177,1 +1177,18 @@
 -    "BillSeaCottage_InfiniteRegions"
 +    "BillSeaCottage_InfiniteRegions",
 +    "Route5_InfiniteRegions",
@@ -43,12 +43,16 @@ diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 +    "SSAnneB1FCorridor_InfiniteRegions",
 +    "SSAnneDeck_InfiniteRegions",
 +    "SSAnneCaptainsOffice_InfiniteRegions",
-+    "SSAnneKitchen_InfiniteRegions"
++    "SSAnneKitchen_InfiniteRegions",
++    "VermilionPokemonCenter_InfiniteRegions",
++    "VermilionMart_InfiniteRegions",
++    "VermilionFanClub_InfiniteRegions",
++    "VermilionFishingHouse_InfiniteRegions"
 
 diff --git a/data/event_scripts.s b/data/event_scripts.s
 --- a/data/event_scripts.s
 +++ b/data/event_scripts.s
-@@ -1760,1 +1760,14 @@
+@@ -1760,1 +1760,18 @@
  	.include "data/maps/BillSeaCottage_InfiniteRegions/scripts.inc"
 +	.include "data/maps/Route5_InfiniteRegions/scripts.inc"
 +	.include "data/maps/Route6_InfiniteRegions/scripts.inc"
@@ -63,6 +67,10 @@ diff --git a/data/event_scripts.s b/data/event_scripts.s
 +	.include "data/maps/SSAnneDeck_InfiniteRegions/scripts.inc"
 +	.include "data/maps/SSAnneCaptainsOffice_InfiniteRegions/scripts.inc"
 +	.include "data/maps/SSAnneKitchen_InfiniteRegions/scripts.inc"
++	.include "data/maps/VermilionPokemonCenter_InfiniteRegions/scripts.inc"
++	.include "data/maps/VermilionMart_InfiniteRegions/scripts.inc"
++	.include "data/maps/VermilionFanClub_InfiniteRegions/scripts.inc"
++	.include "data/maps/VermilionFishingHouse_InfiniteRegions/scripts.inc"
 
 diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/CeruleanCity_InfiniteRegions/map.json
 --- a/data/maps/CeruleanCity_InfiniteRegions/map.json
@@ -264,7 +272,7 @@ diff --git a/data/maps/VermilionCity_InfiniteRegions/map.json b/data/maps/Vermil
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/VermilionCity_InfiniteRegions/map.json
-@@ -0,0 +1,117 @@
+@@ -0,0 +1,145 @@
 +{
 +  "id": "MAP_INFINITE_REGIONS_VERMILION_CITY",
 +  "name": "VermilionCity_InfiniteRegions",
@@ -360,6 +368,34 @@ new file mode 100644
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
 +      "dest_warp_id": "2"
++    },
++    {
++      "x": 9,
++      "y": 6,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_FISHING_HOUSE",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 15,
++      "y": 6,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_POKEMON_CENTER_1F",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 12,
++      "y": 17,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_FAN_CLUB",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 29,
++      "y": 17,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_MART",
++      "dest_warp_id": "0"
 +    }
 +  ],
 +  "coord_events": [],
@@ -1437,7 +1473,7 @@ diff --git a/include/global.h b/include/global.h
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
-@@ -43,2 +43,10 @@
+@@ -43,2 +43,12 @@
      INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED,
 +    INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_SWITCH_ONE,
 +    INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_DOOR_UNLOCKED,
@@ -1447,8 +1483,10 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +    INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_RIVAL_DEFEATED,
 +    INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_CAPTAIN_HELPED,
 +    INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_BOARDED,
++    INFINITE_REGIONS_KANTO_EVENT_FAN_CLUB_VOUCHER,
++    INFINITE_REGIONS_KANTO_EVENT_OLD_ROD,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
-@@ -64,1 +68,18 @@
+@@ -64,1 +68,22 @@
  u16 Special_InfiniteRegionsSSTicketClaimedCheck(void);
 +u16 Special_InfiniteRegionsThunderGymSwitchOne(void);
 +u16 Special_InfiniteRegionsThunderGymSwitchOneCheck(void);
@@ -1467,6 +1505,10 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +u16 Special_InfiniteRegionsSSAnneBoarded(void);
 +u16 Special_InfiniteRegionsSSAnneBoardedCheck(void);
 +u16 Special_InfiniteRegionsSSAnneDepartedCheck(void);
++u16 Special_InfiniteRegionsFanClubVoucherClaimed(void);
++u16 Special_InfiniteRegionsFanClubVoucherCheck(void);
++u16 Special_InfiniteRegionsOldRodClaimed(void);
++u16 Special_InfiniteRegionsOldRodClaimedCheck(void);
 
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
@@ -1509,7 +1551,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        return (gSaveBlock3Ptr->infiniteRegionsEventFlags[region] & (1 << flag)) != 0;
 +    return (gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended[region][(flag - 8) / 8] & (1 << ((flag - 8) % 8))) != 0;
  }
-@@ -357,5 +366,115 @@
+@@ -357,5 +366,141 @@
  u16 Special_InfiniteRegionsSSTicketClaimedCheck(void)
  {
      return InfiniteRegions_GetEventFlag(
@@ -1627,10 +1669,37 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        && Special_InfiniteRegionsHM01CutCheck();
 +}
 
++
++u16 Special_InfiniteRegionsFanClubVoucherClaimed(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_FAN_CLUB_VOUCHER);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsFanClubVoucherCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_FAN_CLUB_VOUCHER);
++}
++
++u16 Special_InfiniteRegionsOldRodClaimed(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_OLD_ROD);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsOldRodClaimedCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_OLD_ROD);
++}
+
 diff --git a/data/specials.inc b/data/specials.inc
 --- a/data/specials.inc
 +++ b/data/specials.inc
-@@ -1027,1 +1027,18 @@
+@@ -1027,1 +1027,22 @@
  	def_special Special_InfiniteRegionsSSTicketClaimedCheck
 +	def_special Special_InfiniteRegionsThunderGymSwitchOne
 +	def_special Special_InfiniteRegionsThunderGymSwitchOneCheck
@@ -1649,6 +1718,10 @@ diff --git a/data/specials.inc b/data/specials.inc
 +	def_special Special_InfiniteRegionsSSAnneBoarded
 +	def_special Special_InfiniteRegionsSSAnneBoardedCheck
 +	def_special Special_InfiniteRegionsSSAnneDepartedCheck
++	def_special Special_InfiniteRegionsFanClubVoucherClaimed
++	def_special Special_InfiniteRegionsFanClubVoucherCheck
++	def_special Special_InfiniteRegionsOldRodClaimed
++	def_special Special_InfiniteRegionsOldRodClaimedCheck
 
 diff --git a/src/field_move.c b/src/field_move.c
 --- a/src/field_move.c
@@ -2428,3 +2501,623 @@ new file mode 100644
 @@ -0,0 +1,2 @@
 +SSAnneKitchen_InfiniteRegions_MapScripts::
 +	.byte 0
+
+diff --git a/data/maps/VermilionPokemonCenter_InfiniteRegions/map.json b/data/maps/VermilionPokemonCenter_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionPokemonCenter_InfiniteRegions/map.json
+@@ -0,0 +1,116 @@
++{
++  "id": "MAP_INFINITE_REGIONS_VERMILION_POKEMON_CENTER_1F",
++  "name": "VermilionPokemonCenter_InfiniteRegions",
++  "layout": "LAYOUT_POKEMON_CENTER_1F_FRLG",
++  "music": "MUS_RG_POKE_CENTER",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_VERMILION_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "local_id": "LOCALID_VERMILION_NURSE",
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_NURSE_FRLG",
++      "x": 7,
++      "y": 2,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionPokemonCenter_InfiniteRegions_EventScript_Nurse",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_MAN",
++      "x": 4,
++      "y": 8,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionPokemonCenter_InfiniteRegions_EventScript_Man",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_HIKER_FRLG",
++      "x": 12,
++      "y": 5,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionPokemonCenter_InfiniteRegions_EventScript_Hiker",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
++      "x": 14,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionPokemonCenter_InfiniteRegions_EventScript_Youngster",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F",
++      "x": 6,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionPokemonCenter_InfiniteRegions_EventScript_VSSeekerWoman",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 6,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "5"
++    },
++    {
++      "x": 7,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "5"
++    },
++    {
++      "x": 8,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "5"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/VermilionMart_InfiniteRegions/map.json b/data/maps/VermilionMart_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionMart_InfiniteRegions/map.json
+@@ -0,0 +1,87 @@
++{
++  "id": "MAP_INFINITE_REGIONS_VERMILION_MART",
++  "name": "VermilionMart_InfiniteRegions",
++  "layout": "LAYOUT_MART_FRLG",
++  "music": "MUS_RG_POKE_CENTER",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_VERMILION_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_CLERK",
++      "x": 2,
++      "y": 3,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionMart_InfiniteRegions_EventScript_Clerk",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F",
++      "x": 4,
++      "y": 2,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionMart_InfiniteRegions_EventScript_CooltrainerF",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN",
++      "x": 9,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 2,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionMart_InfiniteRegions_EventScript_BaldingMan",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 3,
++      "y": 7,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "7"
++    },
++    {
++      "x": 4,
++      "y": 7,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "7"
++    },
++    {
++      "x": 5,
++      "y": 7,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "7"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/VermilionFanClub_InfiniteRegions/map.json b/data/maps/VermilionFanClub_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionFanClub_InfiniteRegions/map.json
+@@ -0,0 +1,131 @@
++{
++  "id": "MAP_INFINITE_REGIONS_VERMILION_FAN_CLUB",
++  "name": "VermilionFanClub_InfiniteRegions",
++  "layout": "LAYOUT_VERMILION_CITY_POKEMON_FAN_CLUB",
++  "music": "MUS_RG_VERMILLION",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_VERMILION_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN_FRLG",
++      "x": 5,
++      "y": 4,
++      "elevation": 4,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionFanClub_InfiniteRegions_EventScript_Chairman",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_WORKER_F",
++      "x": 6,
++      "y": 4,
++      "elevation": 4,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionFanClub_InfiniteRegions_EventScript_WorkerF",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_PIKACHU_FRLG",
++      "x": 7,
++      "y": 6,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionFanClub_InfiniteRegions_EventScript_Pikachu",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SEEL",
++      "x": 4,
++      "y": 6,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionFanClub_InfiniteRegions_EventScript_Seel",
++      "flag": "0"
++    },
++    {
++      "local_id": "LOCALID_POKEMON_FAN_CLUB_WOMAN",
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_WOMAN_1_FRLG",
++      "x": 4,
++      "y": 5,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionFanClub_InfiniteRegions_EventScript_Woman",
++      "flag": "0"
++    },
++    {
++      "local_id": "LOCALID_POKEMON_FAN_CLUB_FAT_MAN",
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_FAT_MAN_FRLG",
++      "x": 7,
++      "y": 5,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionFanClub_InfiniteRegions_EventScript_FatMan",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 4,
++      "y": 10,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "6"
++    },
++    {
++      "x": 5,
++      "y": 10,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "6"
++    },
++    {
++      "x": 6,
++      "y": 10,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "6"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/VermilionFishingHouse_InfiniteRegions/map.json b/data/maps/VermilionFishingHouse_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionFishingHouse_InfiniteRegions/map.json
+@@ -0,0 +1,59 @@
++{
++  "id": "MAP_INFINITE_REGIONS_VERMILION_FISHING_HOUSE",
++  "name": "VermilionFishingHouse_InfiniteRegions",
++  "layout": "LAYOUT_HOUSE1_FRLG",
++  "music": "MUS_RG_FUCHSIA",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_VERMILION_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_FISHER",
++      "x": 4,
++      "y": 5,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionFishingHouse_InfiniteRegions_EventScript_FishingGuru",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 3,
++      "y": 7,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "4"
++    },
++    {
++      "x": 4,
++      "y": 7,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "4"
++    },
++    {
++      "x": 5,
++      "y": 7,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "4"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/VermilionPokemonCenter_InfiniteRegions/scripts.inc b/data/maps/VermilionPokemonCenter_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionPokemonCenter_InfiniteRegions/scripts.inc
+@@ -0,0 +1,34 @@
++VermilionPokemonCenter_InfiniteRegions_MapScripts::
++	map_script MAP_SCRIPT_ON_TRANSITION, VermilionPokemonCenter_InfiniteRegions_EventScript_SetRespawn
++	.byte 0
++
++VermilionPokemonCenter_InfiniteRegions_EventScript_SetRespawn::
++	setrespawn HEAL_LOCATION_VERMILION_CITY
++	end
++VermilionPokemonCenter_InfiniteRegions_EventScript_Nurse::
++	lock
++	faceplayer
++	call EventScript_PkmnCenterNurse_Frlg
++	release
++	end
++VermilionPokemonCenter_InfiniteRegions_EventScript_Man::
++	msgbox VermilionPokemonCenter_InfiniteRegions_Text_Man, MSGBOX_NPC
++	end
++VermilionPokemonCenter_InfiniteRegions_EventScript_Hiker::
++	msgbox VermilionPokemonCenter_InfiniteRegions_Text_Hiker, MSGBOX_NPC
++	end
++VermilionPokemonCenter_InfiniteRegions_EventScript_Youngster::
++	msgbox VermilionPokemonCenter_InfiniteRegions_Text_Youngster, MSGBOX_NPC
++	end
++VermilionPokemonCenter_InfiniteRegions_EventScript_VSSeekerWoman::
++	msgbox VermilionPokemonCenter_InfiniteRegions_Text_Woman, MSGBOX_NPC
++	end
++
++VermilionPokemonCenter_InfiniteRegions_Text_Man:
++	.string "The POKéMON CENTER is a safe place to rest.$"
++VermilionPokemonCenter_InfiniteRegions_Text_Hiker:
++	.string "A strong TRAINER knows when to heal.$"
++VermilionPokemonCenter_InfiniteRegions_Text_Youngster:
++	.string "Different types have different strengths.$"
++VermilionPokemonCenter_InfiniteRegions_Text_Woman:
++	.string "Good luck on your journey through KANTO!$"
+
+diff --git a/data/maps/VermilionMart_InfiniteRegions/scripts.inc b/data/maps/VermilionMart_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionMart_InfiniteRegions/scripts.inc
+@@ -0,0 +1,34 @@
++VermilionMart_InfiniteRegions_MapScripts::
++	.byte 0
++
++VermilionMart_InfiniteRegions_EventScript_Clerk::
++	lock
++	faceplayer
++	message gText_HowMayIServeYou
++	waitmessage
++	pokemart VermilionMart_InfiniteRegions_Items
++	msgbox gText_PleaseComeAgain
++	release
++	end
++VermilionMart_InfiniteRegions_EventScript_CooltrainerF::
++	msgbox VermilionMart_InfiniteRegions_Text_Cooltrainer, MSGBOX_NPC
++	end
++VermilionMart_InfiniteRegions_EventScript_BaldingMan::
++	msgbox VermilionMart_InfiniteRegions_Text_Man, MSGBOX_NPC
++	end
++
++	.align 2
++VermilionMart_InfiniteRegions_Items::
++	.2byte ITEM_POKE_BALL
++	.2byte ITEM_SUPER_POTION
++	.2byte ITEM_ANTIDOTE
++	.2byte ITEM_PARALYZE_HEAL
++	.2byte ITEM_AWAKENING
++	.2byte ITEM_ICE_HEAL
++	.2byte ITEM_REPEL
++	.2byte ITEM_NONE
++
++VermilionMart_InfiniteRegions_Text_Cooltrainer:
++	.string "I always carry items for emergencies.$"
++VermilionMart_InfiniteRegions_Text_Man:
++	.string "Prepare well before challenging a GYM.$"
+
+diff --git a/data/maps/VermilionFanClub_InfiniteRegions/scripts.inc b/data/maps/VermilionFanClub_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionFanClub_InfiniteRegions/scripts.inc
+@@ -0,0 +1,69 @@
++VermilionFanClub_InfiniteRegions_MapScripts::
++	.byte 0
++
++VermilionFanClub_InfiniteRegions_EventScript_Chairman::
++	lock
++	faceplayer
++	specialvar VAR_RESULT, Special_InfiniteRegionsFanClubVoucherCheck
++	goto_if_eq VAR_RESULT, TRUE, VermilionFanClub_InfiniteRegions_EventScript_AlreadyClaimed
++	msgbox VermilionFanClub_InfiniteRegions_Text_ChairmanStory, MSGBOX_YESNO
++	goto_if_eq VAR_RESULT, YES, VermilionFanClub_InfiniteRegions_EventScript_ClaimVoucher
++	msgbox VermilionFanClub_InfiniteRegions_Text_ComeBack
++	release
++	end
++VermilionFanClub_InfiniteRegions_EventScript_ClaimVoucher::
++	checkitemspace ITEM_BIKE_VOUCHER
++	goto_if_eq VAR_RESULT, FALSE, VermilionFanClub_InfiniteRegions_EventScript_NoRoom
++	giveitem_msg VermilionFanClub_InfiniteRegions_Text_VoucherReceived, ITEM_BIKE_VOUCHER, 1, MUS_RG_OBTAIN_KEY_ITEM
++	special Special_InfiniteRegionsFanClubVoucherClaimed
++	msgbox VermilionFanClub_InfiniteRegions_Text_VoucherExplain
++	release
++	end
++VermilionFanClub_InfiniteRegions_EventScript_NoRoom::
++	msgbox VermilionFanClub_InfiniteRegions_Text_NoRoom
++	release
++	end
++VermilionFanClub_InfiniteRegions_EventScript_AlreadyClaimed::
++	msgbox VermilionFanClub_InfiniteRegions_Text_AlreadyClaimed
++	release
++	end
++VermilionFanClub_InfiniteRegions_EventScript_WorkerF::
++	msgbox VermilionFanClub_InfiniteRegions_Text_Worker, MSGBOX_NPC
++	end
++VermilionFanClub_InfiniteRegions_EventScript_Pikachu::
++	msgbox VermilionFanClub_InfiniteRegions_Text_Pikachu, MSGBOX_NPC
++	end
++VermilionFanClub_InfiniteRegions_EventScript_Seel::
++	msgbox VermilionFanClub_InfiniteRegions_Text_Seel, MSGBOX_NPC
++	end
++VermilionFanClub_InfiniteRegions_EventScript_Woman::
++	msgbox VermilionFanClub_InfiniteRegions_Text_Woman, MSGBOX_NPC
++	end
++VermilionFanClub_InfiniteRegions_EventScript_FatMan::
++	msgbox VermilionFanClub_InfiniteRegions_Text_FatMan, MSGBOX_NPC
++	end
++
++VermilionFanClub_InfiniteRegions_Text_ChairmanStory:
++	.string "I adore POKéMON! I have collected stories\n"
++	.string "about them for many years. Would you like\n"
++	.string "to hear about my favorite POKéMON?$"
++VermilionFanClub_InfiniteRegions_Text_VoucherReceived:
++	.string "{PLAYER} received a BIKE VOUCHER.$"
++VermilionFanClub_InfiniteRegions_Text_VoucherExplain:
++	.string "Take the BIKE VOUCHER to the BIKE SHOP.$"
++VermilionFanClub_InfiniteRegions_Text_NoRoom:
++	.string "Make room in your BAG and come back.$"
++VermilionFanClub_InfiniteRegions_Text_AlreadyClaimed:
++	.string "Thank you for listening to my stories.$"
++VermilionFanClub_InfiniteRegions_Text_ComeBack:
++	.string "Come back whenever you wish.$"
++VermilionFanClub_InfiniteRegions_Text_Worker:
++	.string "The chairman really loves POKéMON.$"
++VermilionFanClub_InfiniteRegions_Text_Pikachu:
++	.string "Pika-pika!$"
++VermilionFanClub_InfiniteRegions_Text_Seel:
++	.string "Seel!$"
++VermilionFanClub_InfiniteRegions_Text_Woman:
++	.string "The chairman's stories are wonderful.$"
++VermilionFanClub_InfiniteRegions_Text_FatMan:
++	.string "I enjoy spending time with my POKéMON.$"
+
+diff --git a/data/maps/VermilionFishingHouse_InfiniteRegions/scripts.inc b/data/maps/VermilionFishingHouse_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionFishingHouse_InfiniteRegions/scripts.inc
+@@ -0,0 +1,42 @@
++VermilionFishingHouse_InfiniteRegions_MapScripts::
++	.byte 0
++
++VermilionFishingHouse_InfiniteRegions_EventScript_FishingGuru::
++	lock
++	faceplayer
++	specialvar VAR_RESULT, Special_InfiniteRegionsOldRodClaimedCheck
++	goto_if_eq VAR_RESULT, TRUE, VermilionFishingHouse_InfiniteRegions_EventScript_AlreadyGotRod
++	msgbox VermilionFishingHouse_InfiniteRegions_Text_Question, MSGBOX_YESNO
++	goto_if_eq VAR_RESULT, YES, VermilionFishingHouse_InfiniteRegions_EventScript_GiveRod
++	msgbox VermilionFishingHouse_InfiniteRegions_Text_Decline
++	release
++	end
++VermilionFishingHouse_InfiniteRegions_EventScript_GiveRod::
++	checkitemspace ITEM_OLD_ROD
++	goto_if_eq VAR_RESULT, FALSE, VermilionFishingHouse_InfiniteRegions_EventScript_NoRoom
++	additem ITEM_OLD_ROD
++	msgreceiveditem VermilionFishingHouse_InfiniteRegions_Text_RodReceived, ITEM_OLD_ROD
++	special Special_InfiniteRegionsOldRodClaimed
++	msgbox VermilionFishingHouse_InfiniteRegions_Text_Explain
++	release
++	end
++VermilionFishingHouse_InfiniteRegions_EventScript_NoRoom::
++	msgbox VermilionFishingHouse_InfiniteRegions_Text_NoRoom
++	release
++	end
++VermilionFishingHouse_InfiniteRegions_EventScript_AlreadyGotRod::
++	msgbox VermilionFishingHouse_InfiniteRegions_Text_AlreadyGotRod
++	release
++	end
++VermilionFishingHouse_InfiniteRegions_Text_Question:
++	.string "I'm the FISHING GURU! Do you like to fish?$"
++VermilionFishingHouse_InfiniteRegions_Text_RodReceived:
++	.string "{PLAYER} received an OLD ROD.$"
++VermilionFishingHouse_InfiniteRegions_Text_Explain:
++	.string "Use the OLD ROD near water to fish.$"
++VermilionFishingHouse_InfiniteRegions_Text_NoRoom:
++	.string "Make room in your BAG and come back.$"
++VermilionFishingHouse_InfiniteRegions_Text_AlreadyGotRod:
++	.string "How are the fish biting?$"
++VermilionFishingHouse_InfiniteRegions_Text_Decline:
++	.string "Fishing can be fun. Maybe another time.$"
