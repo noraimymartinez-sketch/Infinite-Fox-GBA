@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
-  "beta": "Kanto opening through Route 25 blockout",
-  "status": "twelve_engine_patches_authored; sequential_patch_application_build_and_emulator_validation_pending",
+  "beta": "Kanto opening through Bill's Sea Cottage and the S.S. Ticket event",
+  "status": "thirteen_engine_patches_authored; sequential_patch_application_build_and_emulator_validation_pending",
   "region": "KANTO",
   "starting_location": "MAP_INFINITE_REGIONS_PALLET_TOWN",
   "campaign_flow": [
@@ -24,13 +24,11 @@
     "Cerulean City: explore the town and visit the Water-type gym",
     "Cerulean Gym: battle Diana and Luis before challenging Misty; record the Cascade Badge in Kanto regional save data and receive TM03 Water Pulse",
     "Cerulean City: after earning the Cascade Badge, challenge the rival before entering Nugget Bridge; the rival team variant follows the Kanto starter selected in Pallet Town",
-    "Route 24 / Nugget Bridge: battle six trainers using the pinned FRLG trainer parties",
-    "Route 25: battle nine trainers on the northern route; the Sea Cottage interior and Bill story event remain future work",
-    "Route 24: challenge six trainers along Nugget Bridge",
-    "Route 24: battle the rival with a team selected to counter the Kanto starter",
-    "Route 24: defeat the Team Rocket member and claim the one-time Nugget reward",
-    "Route 25: challenge nine trainers while traveling toward Bill's Sea Cottage",
-    "Bill's Sea Cottage: speak with Bill about Pokémon storage and cross-region research"
+    "Cerulean City: after earning the Cascade Badge, challenge the rival; the team variant counters the Kanto starter chosen in Pallet Town",
+    "Route 24 / Nugget Bridge: defeat the five main bridge trainers and the optional sixth trainer; the Team Rocket member becomes challengeable after the five main trainers",
+    "Route 24 / Nugget Bridge: defeat the Team Rocket member and claim the one-time Nugget reward",
+    "Route 25: battle nine trainers while traveling north toward Bill's Sea Cottage",
+    "Bill's Sea Cottage: help Bill restore his teleporter system and receive the S.S. Ticket once; if the Bag is full, make room and return to claim it"
   ],
   "pallet_town_events": [
     {
@@ -123,7 +121,8 @@
     "Route 24 and Route 25 use native FRLG layouts and existing FRLG trainer definitions; the rival encounter branches on starter identity stored in Kanto regional event flags, and all new event/map behavior still requires sequential engine compilation and emulator playtesting.",
     "Route 24 and Route 25 use native FRLG Kanto layouts; reciprocal connections and the Bill cottage entrance require sequential engine build and emulator playtesting.",
     "The Route 24 rival has three trainer-party variants; the chosen Kanto starter is recorded in project-owned regional event flags, not Emerald story variables.",
-    "The Nugget Bridge reward is guarded by a Kanto regional event flag and can be claimed only once; inventory-space handling must be verified in emulator testing."
+    "The Nugget Bridge reward is guarded by a Kanto regional event flag and can be claimed only once; inventory-space handling must be verified in emulator testing.",
+    "The Bill rescue and S.S. Ticket claim are stored in Kanto regional event flags; a full Bag must not consume the one-time reward."
   ],
   "viridian_city": {
     "map": "MAP_INFINITE_REGIONS_VIRIDIAN_CITY",
@@ -433,8 +432,28 @@
       "Route 24 connects north from Cerulean City and east to Route 25; Route 25 connects back west to Route 24.",
       "The rival battle chooses the counter-starter party using the project-owned Kanto starter flags.",
       "The Rocket reward checks bag space before setting its one-time regional event flag.",
-      "Bill's Sea Cottage currently contains dialogue only; the SS Ticket and later Bill storyline are not implemented in this block.",
+      "Bill's Sea Cottage receives its full rescue/reward interaction in patch 0013; the later S.S. Anne interior and story are still future work.",
       "All maps, trainer battles and reward events still require sequential patch application, compilation and emulator playtesting."
+    ]
+  },
+  "kanto_block_05": {
+    "status": "bill_teleporter_rescue_and_one_time_ss_ticket_reward_authored; sequential_patch_application_build_and_emulator_validation_pending",
+    "map": "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE",
+    "layout": "LAYOUT_ROUTE25_SEA_COTTAGE",
+    "events": [
+      "Bill asks the player to help restore his malfunctioning teleporter system.",
+      "Accepting records INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED in project-owned regional save data.",
+      "Bill awards ITEM_SS_TICKET once; the ticket-claimed flag is set only after the item is successfully given.",
+      "If the Bag has no room, the player can make room and speak to Bill again without losing the reward."
+    ],
+    "flags": [
+      "INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED",
+      "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED"
+    ],
+    "notes": [
+      "The existing Bill Sea Cottage map and native LAYOUT_ROUTE25_SEA_COTTAGE are reused; no duplicate map or trainer IDs are introduced.",
+      "The S.S. Ticket points toward the S.S. Anne in Vermilion City, but the ship interior, boarding sequence and later Bill storyline are not part of this block.",
+      "Compilation, save persistence checks and emulator playtesting remain pending."
     ]
   }
 }
