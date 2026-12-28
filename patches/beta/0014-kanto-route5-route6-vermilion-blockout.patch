@@ -768,7 +768,7 @@ new file mode 100644
 +	goto_if_eq VAR_RESULT, FALSE, VermilionCity_InfiniteRegions_EventScript_BoardingNoTicket
 +	removeitem ITEM_SS_TICKET, 1
 +	special Special_InfiniteRegionsSSAnneBoarded
-+	warp MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR, 19, 1
++	warp MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR, 19, 2
 +	end
 +VermilionCity_InfiniteRegions_EventScript_BoardingNoTicket::
 +	msgbox VermilionCity_InfiniteRegions_Text_HarborNoTicket, MSGBOX_DEFAULT
