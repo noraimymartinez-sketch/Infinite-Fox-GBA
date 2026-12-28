@@ -16,7 +16,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
-@@ -332,3 +332,25 @@
+@@ -332,5 +332,31 @@
  u16 Special_InfiniteRegionsCeruleanRivalCheck(void)
  {
      return InfiniteRegions_GetEventFlag(
@@ -62,7 +62,7 @@ diff --git a/data/specials.inc b/data/specials.inc
 diff --git a/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc b/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc
 --- a/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc
 +++ b/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc
-@@ -1,13 +1,57 @@
+@@ -1,13 +1,62 @@
  BillSeaCottage_InfiniteRegions_MapScripts::
  	.byte 0
  
