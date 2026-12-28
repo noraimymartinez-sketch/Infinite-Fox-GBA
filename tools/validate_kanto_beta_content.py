@@ -55,7 +55,7 @@ def validate(root: Path = ROOT) -> list[str]:
         "TRAINER_LUCAS_KANTO_ROUTE2", "TRAINER_MAYA_KANTO_ROUTE2",
         "TRAINER_KEVIN_KANTO_FOREST", "TRAINER_LUIS_KANTO_FOREST",
         "TRAINER_SARA_KANTO_FOREST", "TRAINER_GUIDE_PEWTER_GYM",
-        "TRAINER_BROCK_KANTO_GYM", "Special_InfiniteRegionsPewterBadgeEarned",
+        "TRAINER_BROCK_KANTO_GYM", "TRAINERS_COUNT_EMERALD     864", "Special_InfiniteRegionsPewterBadgeEarned",
         "Special_InfiniteRegionsMuseumRewardClaimed", "Special_InfiniteRegionsForestEventCompleted",
     ):
         if token not in kanto_block_02:
@@ -101,6 +101,21 @@ def validate(root: Path = ROOT) -> list[str]:
             errors.append(f"{path} must use the InfiniteRegions map namespace.")
     if len(parsed_maps) != 6:
         errors.append("Kanto block 2 must create exactly six unique maps.")
+    known_destinations = set(parsed_maps) | {"MAP_INFINITE_REGIONS_VIRIDIAN_CITY"}
+    for map_id, map_data in parsed_maps.items():
+        for warp in map_data.get("warp_events", []):
+            if warp.get("dest_map") not in known_destinations:
+                errors.append(f"{map_id} has an unresolved warp destination: {warp.get('dest_map')}.")
+    for map_name in (
+        "Route2_InfiniteRegions", "ViridianForest_InfiniteRegions", "PewterCity_InfiniteRegions",
+        "PewterCity_Museum1F_InfiniteRegions", "PewterCity_Museum2F_InfiniteRegions",
+        "PewterCity_Gym_InfiniteRegions",
+    ):
+        if map_name not in kanto_block_02:
+            errors.append(f"Kanto block 2 map group is missing {map_name}.")
+        include_path = f'data/maps/{map_name}/scripts.inc'
+        if include_path not in kanto_block_02:
+            errors.append(f"data/event_scripts.s does not include {include_path}.")
     route2 = parsed_maps.get("MAP_INFINITE_REGIONS_ROUTE2", {})
     route2_connections = {c.get("map") for c in route2.get("connections", [])}
     if not {"MAP_INFINITE_REGIONS_PEWTER_CITY", "MAP_INFINITE_REGIONS_VIRIDIAN_CITY"}.issubset(route2_connections):
@@ -140,7 +155,7 @@ def main() -> int:
         for error in errors:
             print(f"ERROR: {error}")
         return 1
-    print("Kanto beta content contract: OK (Pallet Town/Route 1 and namespaced starter state are patched; compile and emulator validation remain pending).")
+    print("Kanto beta content contract: OK (Pallet Town through Pewter City blockout and regional milestone flags are patched; engine build and emulator validation remain pending).")
     return 0
 
 if __name__ == "__main__":
