@@ -730,166 +730,202 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -17000,2 +17000,3 @@
+@@ -17000,2 +17000,187 @@
  Onix
  Level: 14
 +=== TRAINER_COLTON_KANTO_ROUTE3 ===
-Name: COLTON
-Class: Bug Catcher
-Pic: Bug Catcher
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-Weedle
-Level: 10
-Kakuna
-Level: 10
-=== TRAINER_BEN_KANTO_ROUTE3 ===
-Name: BEN
-Class: Youngster
-Pic: Youngster
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-Spearow
-Level: 11
-=== TRAINER_JANICE_KANTO_ROUTE3 ===
-Name: JANICE
-Class: Lass
-Pic: Lass
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer
-Jigglypuff
-Level: 10
-Clefairy
-Level: 10
-=== TRAINER_GREG_KANTO_ROUTE3 ===
-Name: GREG
-Class: Bug Catcher
-Pic: Bug Catcher
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-Caterpie
-Level: 10
-Weedle
-Level: 10
-=== TRAINER_SALLY_KANTO_ROUTE3 ===
-Name: SALLY
-Class: Lass
-Pic: Lass
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer
-Oddish
-Level: 12
-=== TRAINER_JAMES_KANTO_ROUTE3 ===
-Name: JAMES
-Class: Bug Catcher
-Pic: Bug Catcher
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-Paras
-Level: 11
-Venonat
-Level: 11
-=== TRAINER_MARCOS_MT_MOON ===
-Name: MARCOS
-Class: Hiker
-Pic: Hiker
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-Geodude
-Level: 12
-Onix
-Level: 12
-=== TRAINER_JOSH_MT_MOON ===
-Name: JOSH
-Class: Youngster
-Pic: Youngster
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-Rattata
-Level: 12
-Sandshrew
-Level: 12
-=== TRAINER_MIRIAM_MT_MOON ===
-Name: MIRIAM
-Class: Lass
-Pic: Lass
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer
-Clefairy
-Level: 13
-=== TRAINER_JOVAN_MT_MOON ===
-Name: JOVAN
-Class: Super Nerd
-Pic: Super Nerd
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-Magnemite
-Level: 14
-Voltorb
-Level: 14
-=== TRAINER_DIANA_CERULEAN_GYM ===
-Name: DIANA
-Class: Picnicker
-Pic: Picnicker
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer
-Goldeen
-Level: 17
-Staryu
-Level: 17
-=== TRAINER_LUIS_CERULEAN_GYM ===
-Name: LUIS
-Class: Swimmer
-Pic: Swimmer
-Gender: Male
-Music: Male
-Double Battle: No
-AI: Basic Trainer
-Horsea
-Level: 17
-Shellder
-Level: 17
-=== TRAINER_MISTY_KANTO_GYM ===
-Name: MISTY
-Class: Leader
-Pic: Misty
-Gender: Female
-Music: Female
-Double Battle: No
-AI: Basic Trainer
-Staryu
-Level: 18
-Starmie
-Level: 20
++Name: COLTON
++Class: Bug Catcher
++Pic: Bug Catcher
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Weedle
++Level: 10
++
++Kakuna
++Level: 10
++
++=== TRAINER_BEN_KANTO_ROUTE3 ===
++Name: BEN
++Class: Youngster
++Pic: Youngster
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Spearow
++Level: 11
++
++=== TRAINER_JANICE_KANTO_ROUTE3 ===
++Name: JANICE
++Class: Lass
++Pic: Lass
++Gender: Female
++Music: Female
++Double Battle: No
++AI: Basic Trainer
++
++Jigglypuff
++Level: 10
++
++Clefairy
++Level: 10
++
++=== TRAINER_GREG_KANTO_ROUTE3 ===
++Name: GREG
++Class: Bug Catcher
++Pic: Bug Catcher
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Caterpie
++Level: 10
++
++Weedle
++Level: 10
++
++=== TRAINER_SALLY_KANTO_ROUTE3 ===
++Name: SALLY
++Class: Lass
++Pic: Lass
++Gender: Female
++Music: Female
++Double Battle: No
++AI: Basic Trainer
++
++Oddish
++Level: 12
++
++=== TRAINER_JAMES_KANTO_ROUTE3 ===
++Name: JAMES
++Class: Bug Catcher
++Pic: Bug Catcher
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Paras
++Level: 11
++
++Venonat
++Level: 11
++
++=== TRAINER_MARCOS_MT_MOON ===
++Name: MARCOS
++Class: Hiker
++Pic: Hiker
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Geodude
++Level: 12
++
++Onix
++Level: 12
++
++=== TRAINER_JOSH_MT_MOON ===
++Name: JOSH
++Class: Youngster
++Pic: Youngster
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Rattata
++Level: 12
++
++Sandshrew
++Level: 12
++
++=== TRAINER_MIRIAM_MT_MOON ===
++Name: MIRIAM
++Class: Lass
++Pic: Lass
++Gender: Female
++Music: Female
++Double Battle: No
++AI: Basic Trainer
++
++Clefairy
++Level: 13
++
++=== TRAINER_JOVAN_MT_MOON ===
++Name: JOVAN
++Class: Super Nerd
++Pic: Super Nerd
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Magnemite
++Level: 14
++
++Voltorb
++Level: 14
++
++=== TRAINER_DIANA_CERULEAN_GYM ===
++Name: DIANA
++Class: Picnicker
++Pic: Picnicker
++Gender: Female
++Music: Female
++Double Battle: No
++AI: Basic Trainer
++
++Goldeen
++Level: 17
++
++Staryu
++Level: 17
++
++=== TRAINER_LUIS_CERULEAN_GYM ===
++Name: LUIS
++Class: Swimmer
++Pic: Swimmer
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Horsea
++Level: 17
++
++Shellder
++Level: 17
++
++=== TRAINER_MISTY_KANTO_GYM ===
++Name: MISTY
++Class: Leader
++Pic: Leader Misty
++Gender: Female
++Music: Female
++Double Battle: No
++AI: Basic Trainer
++
++Staryu
++Level: 18
++
++Starmie
++Level: 20
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
 @@ -34,2 +34,3 @@
      INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT,
-     INFINITE_REGIONS_KANTO_EVENT_COUNT,
+-    INFINITE_REGIONS_KANTO_EVENT_COUNT,
 +    INFINITE_REGIONS_KANTO_EVENT_CASCADE_BADGE,
++    INFINITE_REGIONS_KANTO_EVENT_COUNT,
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
