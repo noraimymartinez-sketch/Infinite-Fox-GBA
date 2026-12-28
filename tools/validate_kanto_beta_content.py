@@ -331,7 +331,7 @@ def validate(root: Path = ROOT) -> list[str]:
     if planned_layouts != expected_planned:
         errors.append("Vermilion planned maps must use the exact native FRLG layouts.")
     if vermilion.get("status") != "kanto_vermilion_content_implemented_validation_pending":
-        errors.append("Vermilion contract status must accurately report the incomplete engine implementation.")
+        errors.append("Vermilion contract status must report content implementation with build and emulator validation still pending.")
     trainer_ids = [item.get("id") for item in vermilion.get("trainers", [])]
     if len(trainer_ids) != len(set(trainer_ids)) or any(not item for item in trainer_ids):
         errors.append("Vermilion/S.S. Anne trainer IDs must be present and unique.")
@@ -413,6 +413,7 @@ def validate(root: Path = ROOT) -> list[str]:
         "INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_DOOR_UNLOCKED",
         "INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE",
         "INFINITE_REGIONS_KANTO_EVENT_THUNDER_TM_CLAIMED",
+        "INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED",
         "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_RIVAL_DEFEATED",
         "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_CAPTAIN_HELPED",
         "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_BOARDED",
