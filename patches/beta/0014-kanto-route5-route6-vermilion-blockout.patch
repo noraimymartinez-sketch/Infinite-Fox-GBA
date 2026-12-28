@@ -1,7 +1,7 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -902,1 +902,7 @@
+@@ -902,1 +902,11 @@
  #define TRAINER_HALEY_KANTO_ROUTE25        895
 +#define TRAINER_KEIGO_KANTO_ROUTE6         896
 +#define TRAINER_RICKY_KANTO_ROUTE6         897
@@ -17,7 +17,7 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
 +++ b/data/maps/map_groups.json
-@@ -1177,1 +1177,7 @@
+@@ -1177,1 +1177,8 @@
 -    "BillSeaCottage_InfiniteRegions"
 +    "BillSeaCottage_InfiniteRegions",
 +    "Route5_InfiniteRegions",
@@ -31,7 +31,7 @@ diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 diff --git a/data/event_scripts.s b/data/event_scripts.s
 --- a/data/event_scripts.s
 +++ b/data/event_scripts.s
-@@ -1760,1 +1760,7 @@
+@@ -1760,1 +1760,8 @@
  	.include "data/maps/BillSeaCottage_InfiniteRegions/scripts.inc"
 +	.include "data/maps/Route5_InfiniteRegions/scripts.inc"
 +	.include "data/maps/Route6_InfiniteRegions/scripts.inc"
@@ -719,7 +719,7 @@ new file mode 100644
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -17380,4 +17380,164 @@
+@@ -17380,4 +17380,160 @@
  Oddish
  Level: 16
  Bellsprout
@@ -1226,7 +1226,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        if (gSaveBlock3Ptr->infiniteRegionsVersion < 3)
 +            memset(gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended, 0, sizeof(gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended));
          gSaveBlock3Ptr->infiniteRegionsVersion = INFINITE_REGIONS_SAVE_VERSION;
-@@ -102,13 +105,20 @@
+@@ -102,16 +105,21 @@
  bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag)
  {
      InfiniteRegions_Init();
@@ -1252,7 +1252,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        return (gSaveBlock3Ptr->infiniteRegionsEventFlags[region] & (1 << flag)) != 0;
 +    return (gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended[region][(flag - 8) / 8] & (1 << ((flag - 8) % 8))) != 0;
  }
-@@ -357,3 +366,67 @@
+@@ -357,5 +366,57 @@
  u16 Special_InfiniteRegionsSSTicketClaimedCheck(void)
  {
      return InfiniteRegions_GetEventFlag(
