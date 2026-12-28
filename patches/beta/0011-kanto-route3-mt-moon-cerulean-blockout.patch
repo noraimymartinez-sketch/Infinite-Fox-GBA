@@ -1,8 +1,8 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -870,1 +870,14 @@
- #define TRAINER_BROCK_KANTO_GYM             863
+@@ -878,1 +878,14 @@
+ #define MAX_TRAINERS_COUNT_EMERALD (TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXTENDED_COUNT)
 +#define TRAINER_COLTON_KANTO_ROUTE3         864
 +#define TRAINER_BEN_KANTO_ROUTE3            865
 +#define TRAINER_JANICE_KANTO_ROUTE3         866
@@ -27,15 +27,15 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +    INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
  };
-@@ -42,2 +44,8 @@
- u16 Special_InfiniteRegionsForestEventCompleted(void);
- u16 Special_InfiniteRegionsForestEventCheck(void);
+@@ -48,2 +51,8 @@
+ bool8 InfiniteRegions_ClearTrainerDefeated(u16 trainerId);
 +u16 Special_InfiniteRegionsCascadeBadgeEarned(void);
 +u16 Special_InfiniteRegionsCascadeBadgeCheck(void);
 +u16 Special_InfiniteRegionsCeruleanTmClaimed(void);
 +u16 Special_InfiniteRegionsCeruleanTmCheck(void);
 +u16 Special_InfiniteRegionsMtMoonResearchCompleted(void);
 +u16 Special_InfiniteRegionsMtMoonResearchCheck(void);
+ #endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
@@ -101,7 +101,8 @@ diff --git a/data/maps/PewterCity_InfiniteRegions/map.json b/data/maps/PewterCit
 +++ b/data/maps/PewterCity_InfiniteRegions/map.json
 @@ -16,4 +16,5 @@
    "connections": [
-     { "map": "MAP_INFINITE_REGIONS_ROUTE2", "offset": 0, "direction": "down" },
+-    { "map": "MAP_INFINITE_REGIONS_ROUTE2", "offset": 0, "direction": "down" }
++    { "map": "MAP_INFINITE_REGIONS_ROUTE2", "offset": 0, "direction": "down" },
 +    { "map": "MAP_INFINITE_REGIONS_ROUTE3", "offset": 10, "direction": "right" }
    ],
    "object_events": [
