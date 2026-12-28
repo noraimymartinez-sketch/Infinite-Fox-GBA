@@ -6,12 +6,14 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +    INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED,
 +    INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
-@@ -62,1 +64,5 @@
+@@ -62,2 +62,6 @@
  u16 Special_InfiniteRegionsCeruleanRivalCheck(void);
++#endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
 +u16 Special_InfiniteRegionsBillRescued(void);
 +u16 Special_InfiniteRegionsBillRescuedCheck(void);
 +u16 Special_InfiniteRegionsSSTicketClaimed(void);
 +u16 Special_InfiniteRegionsSSTicketClaimedCheck(void);
++#endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
 
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
