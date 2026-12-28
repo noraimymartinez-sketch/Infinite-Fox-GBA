@@ -271,9 +271,13 @@ def validate(root: Path = ROOT) -> list[str]:
     implemented_city_destinations = {
         "MAP_INFINITE_REGIONS_VERMILION_GYM",
         "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
+        "MAP_INFINITE_REGIONS_VERMILION_POKEMON_CENTER_1F",
+        "MAP_INFINITE_REGIONS_VERMILION_MART",
+        "MAP_INFINITE_REGIONS_VERMILION_FAN_CLUB",
+        "MAP_INFINITE_REGIONS_VERMILION_FISHING_HOUSE",
     }
     if any(w.get("dest_map") not in implemented_city_destinations for w in city_warps):
-        errors.append("Vermilion City may expose only the implemented gym and S.S. Anne interiors until the remaining buildings are patched.")
+        errors.append("Vermilion City may expose only the implemented gym, S.S. Anne and city-service interiors.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_VERMILION_GYM" for w in city_warps):
         errors.append("Vermilion City must connect to the implemented Vermilion Gym.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR" for w in city_warps):
@@ -313,12 +317,12 @@ def validate(root: Path = ROOT) -> list[str]:
     }
     actual_maps = {item.get("id") for item in vermilion.get("maps", [])}
     if actual_maps != required_maps:
-        errors.append("Vermilion contract must list all thirteen implemented Kanto maps through the S.S. Anne.")
+        errors.append("Vermilion contract must list all seventeen implemented Kanto maps through the S.S. Anne and city services.")
     planned_layouts = {item.get("id"): item.get("layout") for item in vermilion.get("planned_maps", [])}
     expected_planned = {}
     if planned_layouts != expected_planned:
         errors.append("Vermilion planned maps must use the exact native FRLG layouts.")
-    if vermilion.get("status") != "partial_gym_hm01_and_ss_anne_implemented_city_buildings_pending":
+    if vermilion.get("status") != "kanto_vermilion_content_implemented_validation_pending":
         errors.append("Vermilion contract status must accurately report the incomplete engine implementation.")
     trainer_ids = [item.get("id") for item in vermilion.get("trainers", [])]
     if len(trainer_ids) != len(set(trainer_ids)) or any(not item for item in trainer_ids):
@@ -374,6 +378,9 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("SSAnne1FCorridor_InfiniteRegions_EventScript_BoardingGate", "Special_InfiniteRegionsSSAnneDepartedCheck", "Special_InfiniteRegionsSSAnneRivalDefeated", "TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER", "TRAINER_BLUE_SS_ANNE_SQUIRTLE", "Special_InfiniteRegionsSSAnneCaptainHelped", "ITEM_HM01", "removeitem ITEM_SS_TICKET, 1"):
         if token not in kanto_block_06:
             errors.append(f"S.S. Anne integration is missing {token}.")
+    for token in ("pokemart VermilionMart_InfiniteRegions_Items", "Special_InfiniteRegionsFanClubVoucherClaimed", "ITEM_BIKE_VOUCHER", "Special_InfiniteRegionsOldRodClaimed", "ITEM_OLD_ROD", "EventScript_PkmnCenterNurse_Frlg"):
+        if token not in kanto_block_06:
+            errors.append(f"Vermilion city services are missing {token}.")
     required_kanto_events = {
         "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN",
         "INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE",
@@ -396,6 +403,8 @@ def validate(root: Path = ROOT) -> list[str]:
         "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_RIVAL_DEFEATED",
         "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_CAPTAIN_HELPED",
         "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_BOARDED",
+        "INFINITE_REGIONS_KANTO_EVENT_FAN_CLUB_VOUCHER",
+        "INFINITE_REGIONS_KANTO_EVENT_OLD_ROD",
     }
     regional_events = vermilion.get("regional_event_flags", [])
     if not required_kanto_events.issubset(set(regional_events)):
@@ -414,7 +423,7 @@ def main() -> int:
         for error in errors:
             print(f"ERROR: {error}")
         return 1
-    print("Kanto beta content contract: OK (Pallet Town through S.S. Anne story maps, rival, captain and HM01 field integration are patched; city buildings, engine build and emulator validation remain pending).")
+    print("Kanto beta content contract: OK (Pallet Town through Vermilion city services, gym, S.S. Anne, rival, captain and HM01 field integration are patched; engine build and emulator validation remain pending).")
     return 0
 
 if __name__ == "__main__":
