@@ -778,7 +778,7 @@ new file mode 100644
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -17380,4 +17380,160 @@
+@@ -17380,4 +17380,345 @@
  Oddish
  Level: 16
  Bellsprout
@@ -1509,7 +1509,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        return (gSaveBlock3Ptr->infiniteRegionsEventFlags[region] & (1 << flag)) != 0;
 +    return (gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended[region][(flag - 8) / 8] & (1 << ((flag - 8) % 8))) != 0;
  }
-@@ -357,5 +366,127 @@
+@@ -357,5 +366,115 @@
  u16 Special_InfiniteRegionsSSTicketClaimedCheck(void)
  {
      return InfiniteRegions_GetEventFlag(
@@ -1830,8 +1830,8 @@ new file mode 100644
 +      "local_id": "LOCALID_SS_ANNE_RIVAL",
 +      "type": "object",
 +      "graphics_id": "OBJ_EVENT_GFX_BLUE",
-+      "x": 30,
-+      "y": 2,
++      "x": 26,
++      "y": 3,
 +      "elevation": 3,
 +      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
 +      "movement_range_x": 1,
@@ -1924,7 +1924,6 @@ new file mode 100644
 +  ],
 +  "bg_events": []
 +}
-
 diff --git a/data/maps/SSAnneB1FCorridor_InfiniteRegions/map.json b/data/maps/SSAnneB1FCorridor_InfiniteRegions/map.json
 new file mode 100644
 --- /dev/null
