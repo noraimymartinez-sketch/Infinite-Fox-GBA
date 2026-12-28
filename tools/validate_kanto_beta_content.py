@@ -288,20 +288,50 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append(f"Vermilion/S.S. Anne content contract is missing or invalid: {exc}.")
         vermilion = {}
     required_maps = {
-        "MAP_INFINITE_REGIONS_ROUTE5", "MAP_INFINITE_REGIONS_UNDERGROUND_PATH",
-        "MAP_INFINITE_REGIONS_ROUTE6", "MAP_INFINITE_REGIONS_VERMILION_CITY",
-        "MAP_INFINITE_REGIONS_VERMILION_GYM", "MAP_INFINITE_REGIONS_SS_ANNE_1F",
-        "MAP_INFINITE_REGIONS_SS_ANNE_2F", "MAP_INFINITE_REGIONS_SS_ANNE_B1F",
-        "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
+        "MAP_INFINITE_REGIONS_ROUTE5",
+        "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
+        "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+        "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
+        "MAP_INFINITE_REGIONS_ROUTE6",
+        "MAP_INFINITE_REGIONS_VERMILION_CITY",
     }
     actual_maps = {item.get("id") for item in vermilion.get("maps", [])}
     if actual_maps != required_maps:
-        errors.append("Vermilion/S.S. Anne contract must define exactly the nine planned Kanto maps.")
+        errors.append("Vermilion contract must distinguish the six currently implemented maps.")
+    planned_layouts = {item.get("id"): item.get("layout") for item in vermilion.get("planned_maps", [])}
+    expected_planned = {
+        "MAP_INFINITE_REGIONS_VERMILION_GYM": "LAYOUT_VERMILION_CITY_GYM",
+        "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR": "LAYOUT_SSANNE_1F_CORRIDOR",
+        "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR": "LAYOUT_SSANNE_2F_CORRIDOR",
+        "MAP_INFINITE_REGIONS_SS_ANNE_B1F_CORRIDOR": "LAYOUT_SSANNE_B1F_CORRIDOR",
+        "MAP_INFINITE_REGIONS_SS_ANNE_DECK": "LAYOUT_SSANNE_DECK",
+    }
+    if planned_layouts != expected_planned:
+        errors.append("Vermilion planned maps must use the exact native FRLG layouts.")
+    if vermilion.get("status") != "partial_engine_patch_present_gym_ss_anne_and_hm01_pending":
+        errors.append("Vermilion contract status must accurately report the incomplete engine implementation.")
     trainer_ids = [item.get("id") for item in vermilion.get("trainers", [])]
     if len(trainer_ids) != len(set(trainer_ids)) or any(not item for item in trainer_ids):
         errors.append("Vermilion/S.S. Anne trainer IDs must be present and unique.")
-    if len([item for item in vermilion.get("trainers", []) if item.get("id", "").endswith("_ROUTE6")]) != 6:
-        errors.append("Route 6 must define six trainers.")
+    expected_route6 = {
+        "TRAINER_KEIGO_KANTO_ROUTE6", "TRAINER_RICKY_KANTO_ROUTE6",
+        "TRAINER_NANCY_KANTO_ROUTE6", "TRAINER_ELIJAH_KANTO_ROUTE6",
+        "TRAINER_ISABELLE_KANTO_ROUTE6", "TRAINER_JEFF_KANTO_ROUTE6",
+    }
+    actual_route6 = {item.get("id") for item in vermilion.get("trainers", []) if item.get("id", "").endswith("_ROUTE6")}
+    if actual_route6 != expected_route6:
+        errors.append("Route 6 contract trainer IDs must match the six trainer IDs implemented in patch 0014.")
+    route6_parties = {item.get("id"): item.get("party") for item in vermilion.get("trainers", []) if item.get("id") in expected_route6}
+    expected_parties = {
+        "TRAINER_KEIGO_KANTO_ROUTE6": ["Weedle Lv. 16", "Caterpie Lv. 16", "Weedle Lv. 16"],
+        "TRAINER_RICKY_KANTO_ROUTE6": ["Squirtle Lv. 20"],
+        "TRAINER_NANCY_KANTO_ROUTE6": ["Oddish Lv. 18", "Pidgey Lv. 18"],
+        "TRAINER_ELIJAH_KANTO_ROUTE6": ["Weedle Lv. 18", "Kakuna Lv. 18", "Venonat Lv. 18"],
+        "TRAINER_ISABELLE_KANTO_ROUTE6": ["Pidgey Lv. 18", "Nidoran F Lv. 18"],
+        "TRAINER_JEFF_KANTO_ROUTE6": ["Spearow Lv. 16", "Raticate Lv. 16"],
+    }
+    if route6_parties != expected_parties:
+        errors.append("Route 6 contract parties must match src/data/trainers.party in patch 0014.")
     if "TRAINER_LT_SURGE_KANTO_GYM" not in trainer_ids:
         errors.append("Vermilion Gym contract must include Lt. Surge.")
     rival_variants = {"TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER", "TRAINER_BLUE_SS_ANNE_SQUIRTLE"}
