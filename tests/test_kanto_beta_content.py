@@ -267,3 +267,12 @@ if __name__ == "__main__":
         self.assertTrue(contract["ship_progression"]["captain_requires_rival_defeated"])
         rival = next(item for item in contract["story_events"] if item["id"] == "IR_KANTO_VERMILION_RIVAL_SS_ANNE")
         self.assertEqual(rival["trigger"], "reach_upper_corridor")
+
+    def test_ss_anne_boarding_requires_and_consumes_ticket_only_on_success(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        self.assertIn("VermilionCity_InfiniteRegions_EventScript_BoardSSAnne::", patch)
+        self.assertIn("checkitem ITEM_SS_TICKET", patch)
+        self.assertIn("removeitem ITEM_SS_TICKET, 1", patch)
+        self.assertIn("Special_InfiniteRegionsSSAnneBoarded", patch)
+        self.assertIn("warp MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR, 19, 1", patch)
+        self.assertIn('"x": 24,\n+      "y": 33', patch)
