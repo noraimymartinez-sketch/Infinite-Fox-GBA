@@ -9,6 +9,10 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 +#define TRAINER_ELIJAH_KANTO_ROUTE6        899
 +#define TRAINER_ISABELLE_KANTO_ROUTE6      900
 +#define TRAINER_JEFF_KANTO_ROUTE6          901
++#define TRAINER_BAILY_KANTO_GYM             902
++#define TRAINER_DWAYNE_KANTO_GYM            903
++#define TRAINER_TUCKER_KANTO_GYM            904
++#define TRAINER_LT_SURGE_KANTO_GYM          905
 
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
@@ -21,7 +25,8 @@ diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 +    "VermilionCity_InfiniteRegions",
 +    "UndergroundPathNorthEntrance_InfiniteRegions",
 +    "UndergroundPathNorthSouthTunnel_InfiniteRegions",
-+    "UndergroundPathSouthEntrance_InfiniteRegions"
++    "UndergroundPathSouthEntrance_InfiniteRegions",
++    "VermilionGym_InfiniteRegions"
 
 diff --git a/data/event_scripts.s b/data/event_scripts.s
 --- a/data/event_scripts.s
@@ -34,6 +39,7 @@ diff --git a/data/event_scripts.s b/data/event_scripts.s
 +	.include "data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc"
 +	.include "data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/scripts.inc"
 +	.include "data/maps/UndergroundPathSouthEntrance_InfiniteRegions/scripts.inc"
++	.include "data/maps/VermilionGym_InfiniteRegions/scripts.inc"
 
 diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/CeruleanCity_InfiniteRegions/map.json
 --- a/data/maps/CeruleanCity_InfiniteRegions/map.json
@@ -235,7 +241,7 @@ diff --git a/data/maps/VermilionCity_InfiniteRegions/map.json b/data/maps/Vermil
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/VermilionCity_InfiniteRegions/map.json
-@@ -0,0 +1,125 @@
+@@ -0,0 +1,96 @@
 +{
 +  "id": "MAP_INFINITE_REGIONS_VERMILION_CITY",
 +  "name": "VermilionCity_InfiniteRegions",
@@ -303,7 +309,15 @@ new file mode 100644
 +      "flag": "0"
 +    }
 +  ],
-+  "warp_events": [],
++  "warp_events": [
++    {
++      "x": 14,
++      "y": 25,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_GYM",
++      "dest_warp_id": "0"
++    }
++  ],
 +  "coord_events": [],
 +  "bg_events": [
 +    {
@@ -324,7 +338,6 @@ new file mode 100644
 +    }
 +  ]
 +}
-
 diff --git a/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/map.json b/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/map.json
 new file mode 100644
 --- /dev/null
@@ -706,7 +719,7 @@ new file mode 100644
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -17380,4 +17380,96 @@
+@@ -17380,4 +17380,164 @@
  Oddish
  Level: 16
  Bellsprout
@@ -804,3 +817,510 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +
 +Raticate
 +Level: 16
++
++=== TRAINER_BAILY_KANTO_GYM ===
++Name: BAILY
++Class: Hiker
++Pic: Hiker
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Magnemite
++Level: 18
++
++Voltorb
++Level: 18
++
++=== TRAINER_DWAYNE_KANTO_GYM ===
++Name: DWAYNE
++Class: Sailor
++Pic: Sailor
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Pikachu
++Level: 19
++
++Magnemite
++Level: 19
++
++=== TRAINER_TUCKER_KANTO_GYM ===
++Name: TUCKER
++Class: Gentleman
++Pic: Gentleman
++Gender: Male
++Music: Rich
++Double Battle: No
++AI: Basic Trainer
++
++Voltorb
++Level: 20
++
++Magnemite
++Level: 20
++
++=== TRAINER_LT_SURGE_KANTO_GYM ===
++Name: LT. SURGE
++Class: Leader
++Pic: Leader Wattson
++Gender: Male
++Music: Male
++Items: Super Potion / Super Potion
++Double Battle: No
++AI: Basic Trainer
++
++Voltorb
++Level: 21
++
++Pikachu
++Level: 21
++
++Raichu
++Level: 24
+
+diff --git a/data/maps/VermilionGym_InfiniteRegions/map.json b/data/maps/VermilionGym_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionGym_InfiniteRegions/map.json
+@@ -0,0 +1,148 @@
++{
++  "id": "MAP_INFINITE_REGIONS_VERMILION_GYM",
++  "name": "VermilionGym_InfiniteRegions",
++  "layout": "LAYOUT_VERMILION_CITY_GYM",
++  "music": "MUS_RG_GYM",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_VERMILION_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_GYM",
++  "connections": null,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_LT_SURGE",
++      "x": 5,
++      "y": 2,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionGym_InfiniteRegions_EventScript_LtSurge",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN",
++      "x": 2,
++      "y": 11,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "VermilionGym_InfiniteRegions_EventScript_Baily",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 8,
++      "y": 13,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "VermilionGym_InfiniteRegions_EventScript_Dwayne",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_GYM_GUY",
++      "x": 4,
++      "y": 17,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionGym_InfiniteRegions_EventScript_GymGuy",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN_FRLG",
++      "x": 7,
++      "y": 8,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "VermilionGym_InfiniteRegions_EventScript_Tucker",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 4,
++      "y": 19,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 5,
++      "y": 19,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 6,
++      "y": 19,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "0"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": [
++    {
++      "type": "sign",
++      "x": 1,
++      "y": 10,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "VermilionGym_InfiniteRegions_EventScript_SwitchOne"
++    },
++    {
++      "type": "sign",
++      "x": 3,
++      "y": 10,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "VermilionGym_InfiniteRegions_EventScript_SwitchTwo"
++    },
++    {
++      "type": "sign",
++      "x": 3,
++      "y": 17,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "VermilionGym_InfiniteRegions_EventScript_GymStatue"
++    },
++    {
++      "type": "sign",
++      "x": 7,
++      "y": 17,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "VermilionGym_InfiniteRegions_EventScript_GymStatue"
++    }
++  ]
++}
+
+diff --git a/data/maps/VermilionGym_InfiniteRegions/scripts.inc b/data/maps/VermilionGym_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionGym_InfiniteRegions/scripts.inc
+@@ -0,0 +1,136 @@
++VermilionGym_InfiniteRegions_MapScripts::
++	.byte 0
++
++VermilionGym_InfiniteRegions_EventScript_SwitchOne::
++	specialvar VAR_RESULT, Special_InfiniteRegionsThunderGymSwitchOneCheck
++	goto_if_eq VAR_RESULT, TRUE, VermilionGym_InfiniteRegions_EventScript_SwitchOneAlready
++	special Special_InfiniteRegionsThunderGymSwitchOne
++	msgbox VermilionGym_InfiniteRegions_Text_SwitchOne, MSGBOX_DEFAULT
++	end
++VermilionGym_InfiniteRegions_EventScript_SwitchOneAlready::
++	msgbox VermilionGym_InfiniteRegions_Text_SwitchOneAlready, MSGBOX_DEFAULT
++	end
++
++VermilionGym_InfiniteRegions_EventScript_SwitchTwo::
++	specialvar VAR_RESULT, Special_InfiniteRegionsThunderGymDoorUnlockedCheck
++	goto_if_eq VAR_RESULT, TRUE, VermilionGym_InfiniteRegions_EventScript_DoorAlreadyOpen
++	specialvar VAR_RESULT, Special_InfiniteRegionsThunderGymSwitchOneCheck
++	goto_if_eq VAR_RESULT, FALSE, VermilionGym_InfiniteRegions_EventScript_WrongSwitch
++	special Special_InfiniteRegionsThunderGymDoorUnlocked
++	msgbox VermilionGym_InfiniteRegions_Text_DoorOpened, MSGBOX_DEFAULT
++	end
++VermilionGym_InfiniteRegions_EventScript_WrongSwitch::
++	msgbox VermilionGym_InfiniteRegions_Text_WrongSwitch, MSGBOX_DEFAULT
++	end
++VermilionGym_InfiniteRegions_EventScript_DoorAlreadyOpen::
++	msgbox VermilionGym_InfiniteRegions_Text_DoorAlreadyOpen, MSGBOX_DEFAULT
++	end
++
++VermilionGym_InfiniteRegions_EventScript_LtSurge::
++	specialvar VAR_RESULT, Special_InfiniteRegionsThunderBadgeCheck
++	goto_if_eq VAR_RESULT, TRUE, VermilionGym_InfiniteRegions_EventScript_GiveTM
++	specialvar VAR_RESULT, Special_InfiniteRegionsThunderGymDoorUnlockedCheck
++	goto_if_eq VAR_RESULT, FALSE, VermilionGym_InfiniteRegions_EventScript_DoorLocked
++	trainerbattle_single TRAINER_LT_SURGE_KANTO_GYM, VermilionGym_InfiniteRegions_Text_SurgeIntro, VermilionGym_InfiniteRegions_Text_SurgeDefeat, VermilionGym_InfiniteRegions_EventScript_DefeatedSurge
++	end
++VermilionGym_InfiniteRegions_EventScript_DefeatedSurge::
++	special Special_InfiniteRegionsThunderBadgeEarned
++	goto VermilionGym_InfiniteRegions_EventScript_GiveTM
++	end
++VermilionGym_InfiniteRegions_EventScript_GiveTM::
++	specialvar VAR_RESULT, Special_InfiniteRegionsThunderTmClaimedCheck
++	goto_if_eq VAR_RESULT, TRUE, VermilionGym_InfiniteRegions_EventScript_PostVictory
++	checkitemspace ITEM_TM34
++	goto_if_eq VAR_RESULT, FALSE, VermilionGym_InfiniteRegions_EventScript_NoTmSpace
++	giveitem_msg VermilionGym_InfiniteRegions_Text_TmReceived, ITEM_TM34, 1
++	special Special_InfiniteRegionsThunderTmClaimed
++	msgbox VermilionGym_InfiniteRegions_Text_TmExplain, MSGBOX_DEFAULT
++	release
++	end
++VermilionGym_InfiniteRegions_EventScript_NoTmSpace::
++	msgbox VermilionGym_InfiniteRegions_Text_NoTmSpace, MSGBOX_DEFAULT
++	release
++	end
++VermilionGym_InfiniteRegions_EventScript_PostVictory::
++	msgbox VermilionGym_InfiniteRegions_Text_PostVictory, MSGBOX_DEFAULT
++	release
++	end
++VermilionGym_InfiniteRegions_EventScript_DoorLocked::
++	msgbox VermilionGym_InfiniteRegions_Text_DoorLocked, MSGBOX_DEFAULT
++	end
++
++VermilionGym_InfiniteRegions_EventScript_Baily::
++	trainerbattle_single TRAINER_BAILY_KANTO_GYM, VermilionGym_InfiniteRegions_Text_BailyIntro, VermilionGym_InfiniteRegions_Text_BailyDefeat
++	msgbox VermilionGym_InfiniteRegions_Text_BailyAfter, MSGBOX_AUTOCLOSE
++	end
++VermilionGym_InfiniteRegions_EventScript_Dwayne::
++	trainerbattle_single TRAINER_DWAYNE_KANTO_GYM, VermilionGym_InfiniteRegions_Text_DwayneIntro, VermilionGym_InfiniteRegions_Text_DwayneDefeat
++	msgbox VermilionGym_InfiniteRegions_Text_DwayneAfter, MSGBOX_AUTOCLOSE
++	end
++VermilionGym_InfiniteRegions_EventScript_Tucker::
++	trainerbattle_single TRAINER_TUCKER_KANTO_GYM, VermilionGym_InfiniteRegions_Text_TuckerIntro, VermilionGym_InfiniteRegions_Text_TuckerDefeat
++	msgbox VermilionGym_InfiniteRegions_Text_TuckerAfter, MSGBOX_AUTOCLOSE
++	end
++VermilionGym_InfiniteRegions_EventScript_GymGuy::
++	lock
++	faceplayer
++	msgbox VermilionGym_InfiniteRegions_Text_GymGuy, MSGBOX_DEFAULT
++	release
++	end
++VermilionGym_InfiniteRegions_EventScript_GymStatue::
++	specialvar VAR_RESULT, Special_InfiniteRegionsThunderBadgeCheck
++	goto_if_eq VAR_RESULT, TRUE, VermilionGym_InfiniteRegions_EventScript_StatueWon
++	msgbox VermilionGym_InfiniteRegions_Text_Statue, MSGBOX_SIGN
++	end
++VermilionGym_InfiniteRegions_EventScript_StatueWon::
++	msgbox VermilionGym_InfiniteRegions_Text_StatueWon, MSGBOX_SIGN
++	end
++
++VermilionGym_InfiniteRegions_Text_SwitchOne:
++	.string "Has encontrado el primer interruptor.$"
++VermilionGym_InfiniteRegions_Text_SwitchOneAlready:
++	.string "Este interruptor ya esta activado.$"
++VermilionGym_InfiniteRegions_Text_WrongSwitch:
++	.string "No ocurre nada. Busca el primer interruptor.$"
++VermilionGym_InfiniteRegions_Text_DoorOpened:
++	.string "El segundo interruptor ha abierto la barrera.$"
++VermilionGym_InfiniteRegions_Text_DoorAlreadyOpen:
++	.string "La barrera ya esta abierta.$"
++VermilionGym_InfiniteRegions_Text_DoorLocked:
++	.string "La barrera electrica sigue cerrada.$"
++VermilionGym_InfiniteRegions_Text_SurgeIntro:
++	.string "Soy LT. SURGE. Demuestrame tu fuerza.$"
++VermilionGym_InfiniteRegions_Text_SurgeDefeat:
++	.string "Impresionante. Has ganado la MEDALLA TRUENO.$"
++VermilionGym_InfiniteRegions_Text_TmReceived:
++	.string "{PLAYER} recibio la MT34 de LT. SURGE.$"
++VermilionGym_InfiniteRegions_Text_TmExplain:
++	.string "La MT34 contiene ONDA VOLTIO.$"
++VermilionGym_InfiniteRegions_Text_NoTmSpace:
++	.string "No tienes espacio. Vuelve cuando tengas sitio.$"
++VermilionGym_InfiniteRegions_Text_PostVictory:
++	.string "La MEDALLA TRUENO es tuya. Sigue entrenando.$"
++VermilionGym_InfiniteRegions_Text_BailyIntro:
++	.string "No subestimes a los expertos en electricidad.$"
++VermilionGym_InfiniteRegions_Text_BailyDefeat:
++	.string "Me has sorprendido.$"
++VermilionGym_InfiniteRegions_Text_BailyAfter:
++	.string "LT. SURGE entrena sin descanso.$"
++VermilionGym_InfiniteRegions_Text_DwayneIntro:
++	.string "El combate empieza ahora.$"
++VermilionGym_InfiniteRegions_Text_DwayneDefeat:
++	.string "Buen combate.$"
++VermilionGym_InfiniteRegions_Text_DwayneAfter:
++	.string "Los interruptores estan ocultos entre los cubos.$"
++VermilionGym_InfiniteRegions_Text_TuckerIntro:
++	.string "LT. SURGE exige disciplina.$"
++VermilionGym_InfiniteRegions_Text_TuckerDefeat:
++	.string "Has luchado muy bien.$"
++VermilionGym_InfiniteRegions_Text_TuckerAfter:
++	.string "No olvides resolver el mecanismo de seguridad.$"
++VermilionGym_InfiniteRegions_Text_GymGuy:
++	.string "Busca los interruptores de los cubos para abrir la barrera.$"
++VermilionGym_InfiniteRegions_Text_Statue:
++	.string "GIMNASIO DE CIUDAD CARMIN\nLIDER: LT. SURGE$"
++VermilionGym_InfiniteRegions_Text_StatueWon:
++	.string "El entrenador ha vencido a LT. SURGE.$"
+
+diff --git a/include/global.h b/include/global.h
+--- a/include/global.h
++++ b/include/global.h
+@@ -315,3 +315,4 @@
+     u8 infiniteRegionsUnlockedMask;
+     u8 infiniteRegionsEventFlags[8];
+     u8 infiniteRegionsTrainerFlags[TRAINER_FLAGS_EXTENDED_BYTES];
++    u8 infiniteRegionsEventFlagsExtended[8][7];
+@@ -318,1 +319,1 @@
+-}; /* max size 1624 bytes */
++}; /* max size 1680 bytes */
+
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+--- a/include/infinite_regions/region_state.h
++++ b/include/infinite_regions/region_state.h
+@@ -43,2 +43,6 @@
+     INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED,
++    INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_SWITCH_ONE,
++    INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_DOOR_UNLOCKED,
++    INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE,
++    INFINITE_REGIONS_KANTO_EVENT_THUNDER_TM_CLAIMED,
+     INFINITE_REGIONS_KANTO_EVENT_COUNT,
+@@ -64,1 +68,9 @@
+ u16 Special_InfiniteRegionsSSTicketClaimedCheck(void);
++u16 Special_InfiniteRegionsThunderGymSwitchOne(void);
++u16 Special_InfiniteRegionsThunderGymSwitchOneCheck(void);
++u16 Special_InfiniteRegionsThunderGymDoorUnlocked(void);
++u16 Special_InfiniteRegionsThunderGymDoorUnlockedCheck(void);
++u16 Special_InfiniteRegionsThunderBadgeEarned(void);
++u16 Special_InfiniteRegionsThunderBadgeCheck(void);
++u16 Special_InfiniteRegionsThunderTmClaimed(void);
++u16 Special_InfiniteRegionsThunderTmClaimedCheck(void);
+
+diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
+--- a/src/infinite_regions/region_state.c
++++ b/src/infinite_regions/region_state.c
+@@ -7,1 +7,1 @@
+-#define INFINITE_REGIONS_SAVE_VERSION 2
++#define INFINITE_REGIONS_SAVE_VERSION 3
+@@ -31,4 +31,7 @@
+         if (gSaveBlock3Ptr->infiniteRegionsCurrent >= INFINITE_REGIONS_REGION_COUNT)
+             gSaveBlock3Ptr->infiniteRegionsCurrent = INFINITE_REGIONS_REGION_KANTO;
+-        memset(gSaveBlock3Ptr->infiniteRegionsTrainerFlags, 0, sizeof(gSaveBlock3Ptr->infiniteRegionsTrainerFlags));
++        if (gSaveBlock3Ptr->infiniteRegionsVersion < 2)
++            memset(gSaveBlock3Ptr->infiniteRegionsTrainerFlags, 0, sizeof(gSaveBlock3Ptr->infiniteRegionsTrainerFlags));
++        if (gSaveBlock3Ptr->infiniteRegionsVersion < 3)
++            memset(gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended, 0, sizeof(gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended));
+         gSaveBlock3Ptr->infiniteRegionsVersion = INFINITE_REGIONS_SAVE_VERSION;
+@@ -102,13 +105,20 @@
+ bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag)
+ {
+     InfiniteRegions_Init();
+-    if (gSaveBlock3Ptr == NULL || !InfiniteRegions_IsRegionValid(region) || flag >= 8)
++    if (gSaveBlock3Ptr == NULL || !InfiniteRegions_IsRegionValid(region) || flag >= 64)
+         return FALSE;
+-    gSaveBlock3Ptr->infiniteRegionsEventFlags[region] |= (1 << flag);
++    if (flag < 8)
++        gSaveBlock3Ptr->infiniteRegionsEventFlags[region] |= (1 << flag);
++    else
++        gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended[region][(flag - 8) / 8] |= (1 << ((flag - 8) % 8));
+     return TRUE;
+ }
+ 
+ bool8 InfiniteRegions_GetEventFlag(u8 region, u8 flag)
+ {
+     InfiniteRegions_Init();
+-    if (gSaveBlock3Ptr == NULL || !InfiniteRegions_IsRegionValid(region) || flag >= 8)
++    if (gSaveBlock3Ptr == NULL || !InfiniteRegions_IsRegionValid(region) || flag >= 64)
+         return FALSE;
+-    return (gSaveBlock3Ptr->infiniteRegionsEventFlags[region] & (1 << flag)) != 0;
++    if (flag < 8)
++        return (gSaveBlock3Ptr->infiniteRegionsEventFlags[region] & (1 << flag)) != 0;
++    return (gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended[region][(flag - 8) / 8] & (1 << ((flag - 8) % 8))) != 0;
+ }
+@@ -357,3 +366,67 @@
+ u16 Special_InfiniteRegionsSSTicketClaimedCheck(void)
+ {
+     return InfiniteRegions_GetEventFlag(
+         INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED);
+ }
++
++u16 Special_InfiniteRegionsThunderGymSwitchOne(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_SWITCH_ONE);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsThunderGymSwitchOneCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_SWITCH_ONE);
++}
++
++u16 Special_InfiniteRegionsThunderGymDoorUnlocked(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_DOOR_UNLOCKED);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsThunderGymDoorUnlockedCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_DOOR_UNLOCKED);
++}
++
++u16 Special_InfiniteRegionsThunderBadgeEarned(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsThunderBadgeCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE);
++}
++
++u16 Special_InfiniteRegionsThunderTmClaimed(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_THUNDER_TM_CLAIMED);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsThunderTmClaimedCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_THUNDER_TM_CLAIMED);
++}
+
+diff --git a/data/specials.inc b/data/specials.inc
+--- a/data/specials.inc
++++ b/data/specials.inc
+@@ -1027,1 +1027,9 @@
+ 	def_special Special_InfiniteRegionsSSTicketClaimedCheck
++	def_special Special_InfiniteRegionsThunderGymSwitchOne
++	def_special Special_InfiniteRegionsThunderGymSwitchOneCheck
++	def_special Special_InfiniteRegionsThunderGymDoorUnlocked
++	def_special Special_InfiniteRegionsThunderGymDoorUnlockedCheck
++	def_special Special_InfiniteRegionsThunderBadgeEarned
++	def_special Special_InfiniteRegionsThunderBadgeCheck
++	def_special Special_InfiniteRegionsThunderTmClaimed
++	def_special Special_InfiniteRegionsThunderTmClaimedCheck
