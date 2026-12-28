@@ -69,6 +69,7 @@ class KantoBetaContentTests(unittest.TestCase):
             self.assertEqual(data["layout"], layout)
             if path == "data/maps/VermilionCity_InfiniteRegions/map.json":
                 self.assertEqual(data["warp_events"], [])
+                self.assertEqual(data["coord_events"], [])
         for token in (
             "MAP_INFINITE_REGIONS_ROUTE5", "MAP_INFINITE_REGIONS_ROUTE6",
             "MAP_INFINITE_REGIONS_VERMILION_CITY",
