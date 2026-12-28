@@ -256,3 +256,8 @@ if __name__ == "__main__":
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
         self.assertIn('"dest_map": "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB"', patch)
         self.assertIn('"x": 16,\n+      "y": 13', patch)
+
+    def test_ss_anne_captain_requires_rival_encounter(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        self.assertIn("Special_InfiniteRegionsSSAnneRivalDefeatedCheck", patch)
+        self.assertIn("A trainer is still aboard.", patch)
