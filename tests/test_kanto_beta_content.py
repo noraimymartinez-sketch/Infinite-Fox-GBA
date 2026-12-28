@@ -21,11 +21,14 @@ class KantoBetaContentTests(unittest.TestCase):
         for token in (
             "MAP_INFINITE_REGIONS_ROUTE24", "MAP_INFINITE_REGIONS_ROUTE25",
             "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE",
-            "TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR",
-            "TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER",
-            "TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE",
+            "TRAINER_BLUE_CERULEAN_BULBASAUR",
+            "TRAINER_BLUE_CERULEAN_CHARMANDER",
+            "TRAINER_BLUE_CERULEAN_SQUIRTLE",
             "TRAINER_ROCKET_NUGGET_BRIDGE",
             "Special_InfiniteRegionsNuggetBridgeRewardClaimed",
+            "Special_InfiniteRegionsCascadeBadgeCheck",
+            "Special_InfiniteRegionsCeruleanRivalDefeated",
+            "CeruleanCity_InfiniteRegions_EventScript_Rival",
             "checkitemspace ITEM_NUGGET", "giveitem ITEM_NUGGET",
             "BillSeaCottage_InfiniteRegions_EventScript_Bill",
         ):
