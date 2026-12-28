@@ -107,14 +107,17 @@ class KantoBetaContentTests(unittest.TestCase):
             name: json.loads(extract_added_file_from_patch(patch, f"data/maps/{name}/map.json"))
             for name in names
         }
+        self.assertEqual(len(maps["Route5_InfiniteRegions"]["warp_events"]), 1)
         self.assertEqual(maps["Route5_InfiniteRegions"]["warp_events"][0]["dest_warp_id"], "1")
         north = maps["UndergroundPathNorthEntrance_InfiniteRegions"]["warp_events"]
+        self.assertEqual(len(north), 4)
         self.assertTrue(all(w["dest_map"] == "MAP_INFINITE_REGIONS_ROUTE5" and w["dest_warp_id"] == "0" for w in north[:3]))
         self.assertEqual((north[3]["dest_map"], north[3]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL", "0"))
         tunnel = maps["UndergroundPathNorthSouthTunnel_InfiniteRegions"]["warp_events"]
         self.assertEqual((tunnel[0]["dest_map"], tunnel[0]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE", "3"))
         self.assertEqual((tunnel[1]["dest_map"], tunnel[1]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE", "3"))
         south = maps["UndergroundPathSouthEntrance_InfiniteRegions"]["warp_events"]
+        self.assertEqual(len(south), 4)
         self.assertTrue(all(w["dest_map"] == "MAP_INFINITE_REGIONS_ROUTE6" and w["dest_warp_id"] == "0" for w in south[:3]))
         self.assertEqual((south[3]["dest_map"], south[3]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL", "1"))
         route6 = maps["Route6_InfiniteRegions"]["warp_events"]
