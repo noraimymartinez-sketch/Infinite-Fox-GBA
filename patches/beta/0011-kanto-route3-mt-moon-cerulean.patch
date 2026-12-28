@@ -1,0 +1,918 @@
+diff --git a/data/maps/Route3_InfiniteRegions/map.json b/data/maps/Route3_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route3_InfiniteRegions/map.json
+@@ -0,0 +1,118 @@
++{
++  "id": "MAP_INFINITE_REGIONS_ROUTE3",
++  "name": "Route3_InfiniteRegions",
++  "layout": "LAYOUT_ROUTE3",
++  "music": "MUS_RG_ROUTE3",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_ROUTE_3",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_ROUTE",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_PEWTER_CITY",
++      "offset": -10,
++      "direction": "left"
++    },
++    {
++      "map": "MAP_INFINITE_REGIONS_ROUTE4",
++      "offset": 60,
++      "direction": "up"
++    }
++  ],
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
++      "x": 12,
++      "y": 6,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route3_InfiniteRegions_EventScript_Colton",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
++      "x": 17,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route3_InfiniteRegions_EventScript_Ben",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
++      "x": 19,
++      "y": 9,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "5",
++      "script": "Route3_InfiniteRegions_EventScript_Janice",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
++      "x": 25,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "Route3_InfiniteRegions_EventScript_Greg",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
++      "x": 30,
++      "y": 3,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "5",
++      "script": "Route3_InfiniteRegions_EventScript_Sally",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
++      "x": 32,
++      "y": 6,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "4",
++      "script": "Route3_InfiniteRegions_EventScript_James",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [],
++  "coord_events": [],
++  "bg_events": []
++}
+diff --git a/data/maps/MtMoon1F_InfiniteRegions/map.json b/data/maps/MtMoon1F_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/MtMoon1F_InfiniteRegions/map.json
+@@ -0,0 +1,94 @@
++{
++  "id": "MAP_INFINITE_REGIONS_MT_MOON_1F",
++  "name": "MtMoon1F_InfiniteRegions",
++  "layout": "LAYOUT_MT_MOON_1F",
++  "music": "MUS_RG_MT_MOON",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_MT_MOON",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_UNDERGROUND",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_HIKER_FRLG",
++      "x": 7,
++      "y": 10,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
++      "movement_range_x": 2,
++      "movement_range_y": 2,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "1",
++      "script": "MtMoon1F_InfiniteRegions_EventScript_Marcos",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
++      "x": 13,
++      "y": 17,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "4",
++      "script": "MtMoon1F_InfiniteRegions_EventScript_Josh",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_LASS_FRLG",
++      "x": 33,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "2",
++      "script": "MtMoon1F_InfiniteRegions_EventScript_Miriam",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST",
++      "x": 30,
++      "y": 35,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "4",
++      "script": "MtMoon1F_InfiniteRegions_EventScript_Jovan",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 5,
++      "y": 6,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_ROUTE4",
++      "dest_warp_id": "1"
++    },
++    {
++      "x": 18,
++      "y": 37,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_ROUTE4",
++      "dest_warp_id": "0"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+diff --git a/data/maps/Route4_InfiniteRegions/map.json b/data/maps/Route4_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route4_InfiniteRegions/map.json
+@@ -0,0 +1,63 @@
++{
++  "id": "MAP_INFINITE_REGIONS_ROUTE4",
++  "name": "Route4_InfiniteRegions",
++  "layout": "LAYOUT_ROUTE4",
++  "music": "MUS_RG_ROUTE3",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_ROUTE_4",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_ROUTE",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_ROUTE3",
++      "offset": -60,
++      "direction": "down"
++    },
++    {
++      "map": "MAP_INFINITE_REGIONS_CERULEAN_CITY",
++      "offset": -10,
++      "direction": "right"
++    }
++  ],
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_WOMAN_1_FRLG",
++      "x": 9,
++      "y": 8,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "Route4_InfiniteRegions_EventScript_Woman",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 19,
++      "y": 5,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_MT_MOON_1F",
++      "dest_warp_id": "1"
++    },
++    {
++      "x": 32,
++      "y": 5,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_MT_MOON_1F",
++      "dest_warp_id": "0"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/CeruleanCity_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/CeruleanCity_InfiniteRegions/map.json
+@@ -0,0 +1,65 @@
++{
++  "id": "MAP_INFINITE_REGIONS_CERULEAN_CITY",
++  "name": "CeruleanCity_InfiniteRegions",
++  "layout": "LAYOUT_CERULEAN_CITY",
++  "music": "MUS_RG_FUCHSIA",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_CERULEAN_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_TOWN",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_ROUTE4",
++      "offset": 10,
++      "direction": "left"
++    }
++  ],
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_LITTLE_BOY_FRLG",
++      "x": 16,
++      "y": 21,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 3,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "CeruleanCity_InfiniteRegions_EventScript_Boy",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN",
++      "x": 9,
++      "y": 23,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "CeruleanCity_InfiniteRegions_EventScript_Citizen",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 31,
++      "y": 21,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_CERULEAN_GYM",
++      "dest_warp_id": "0"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+diff --git a/data/maps/CeruleanCity_Gym_InfiniteRegions/map.json b/data/maps/CeruleanCity_Gym_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/CeruleanCity_Gym_InfiniteRegions/map.json
+@@ -0,0 +1,101 @@
++{
++  "id": "MAP_INFINITE_REGIONS_CERULEAN_GYM",
++  "name": "CeruleanCity_Gym_InfiniteRegions",
++  "layout": "LAYOUT_CERULEAN_CITY_GYM",
++  "music": "MUS_RG_GYM",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_CERULEAN_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_GYM",
++  "connections": null,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER",
++      "x": 10,
++      "y": 12,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "1",
++      "script": "CeruleanCity_Gym_InfiniteRegions_EventScript_Luis",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_PICNICKER_FRLG",
++      "x": 4,
++      "y": 7,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "4",
++      "script": "CeruleanCity_Gym_InfiniteRegions_EventScript_Diana",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_MISTY",
++      "x": 8,
++      "y": 6,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "CeruleanCity_Gym_InfiniteRegions_EventScript_Misty",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_GYM_GUY",
++      "x": 7,
++      "y": 16,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "CeruleanCity_Gym_InfiniteRegions_EventScript_GymGuy",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 7,
++      "y": 18,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_CERULEAN_CITY",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 8,
++      "y": 18,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_CERULEAN_CITY",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 9,
++      "y": 18,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_CERULEAN_CITY",
++      "dest_warp_id": "0"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+diff --git a/data/maps/Route3_InfiniteRegions/scripts.inc b/data/maps/Route3_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route3_InfiniteRegions/scripts.inc
+@@ -0,0 +1,61 @@
++Route3_InfiniteRegions_MapScripts::
++	.byte 0
++
++Route3_InfiniteRegions_EventScript_Colton::
++	trainerbattle_single TRAINER_COLTON_KANTO_ROUTE3, Route3_InfiniteRegions_Text_ColtonIntro, Route3_InfiniteRegions_Text_ColtonDefeat
++	msgbox Route3_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++Route3_InfiniteRegions_EventScript_Ben::
++	trainerbattle_single TRAINER_BEN_KANTO_ROUTE3, Route3_InfiniteRegions_Text_BenIntro, Route3_InfiniteRegions_Text_BenDefeat
++	msgbox Route3_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++Route3_InfiniteRegions_EventScript_Janice::
++	trainerbattle_single TRAINER_JANICE_KANTO_ROUTE3, Route3_InfiniteRegions_Text_JaniceIntro, Route3_InfiniteRegions_Text_JaniceDefeat
++	msgbox Route3_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++Route3_InfiniteRegions_EventScript_Greg::
++	trainerbattle_single TRAINER_GREG_KANTO_ROUTE3, Route3_InfiniteRegions_Text_GregIntro, Route3_InfiniteRegions_Text_GregDefeat
++	msgbox Route3_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++Route3_InfiniteRegions_EventScript_Sally::
++	trainerbattle_single TRAINER_SALLY_KANTO_ROUTE3, Route3_InfiniteRegions_Text_SallyIntro, Route3_InfiniteRegions_Text_SallyDefeat
++	msgbox Route3_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++Route3_InfiniteRegions_EventScript_James::
++	trainerbattle_single TRAINER_JAMES_KANTO_ROUTE3, Route3_InfiniteRegions_Text_JamesIntro, Route3_InfiniteRegions_Text_JamesDefeat
++	msgbox Route3_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++Route3_InfiniteRegions_Text_ColtonIntro:
++	.string "Vi que atravesaste el BOSQUE VERDE.\n"
++	.string "Ahora prueba tu estrategia!$"
++Route3_InfiniteRegions_Text_ColtonDefeat:
++	.string "Mis insectos necesitan mas practica.$"
++Route3_InfiniteRegions_Text_BenIntro:
++	.string "Me encantan las rutas soleadas!\n"
++	.string "Vamos a combatir!$"
++Route3_InfiniteRegions_Text_BenDefeat:
++	.string "No esperaba perder.$"
++Route3_InfiniteRegions_Text_JaniceIntro:
++	.string "Mis POKEMON y yo estamos listos!$"
++Route3_InfiniteRegions_Text_JaniceDefeat:
++	.string "Que combate tan intenso!$"
++Route3_InfiniteRegions_Text_GregIntro:
++	.string "Entreno a mis POKEMON desde hace dias.$"
++Route3_InfiniteRegions_Text_GregDefeat:
++	.string "Debo seguir entrenando.$"
++Route3_InfiniteRegions_Text_SallyIntro:
++	.string "No subestimes a mis POKEMON!$"
++Route3_InfiniteRegions_Text_SallyDefeat:
++	.string "Has ganado esta vez.$"
++Route3_InfiniteRegions_Text_JamesIntro:
++	.string "Acabo de capturar nuevos POKEMON.$"
++Route3_InfiniteRegions_Text_JamesDefeat:
++	.string "Necesitan mas experiencia.$"
++Route3_InfiniteRegions_Text_After:
++	.string "La ruta hacia MONTE MOON continua.$"
+diff --git a/data/maps/MtMoon1F_InfiniteRegions/scripts.inc b/data/maps/MtMoon1F_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/MtMoon1F_InfiniteRegions/scripts.inc
+@@ -0,0 +1,41 @@
++MtMoon1F_InfiniteRegions_MapScripts::
++	.byte 0
++
++MtMoon1F_InfiniteRegions_EventScript_Marcos::
++	trainerbattle_single TRAINER_MARCOS_MT_MOON, MtMoon1F_InfiniteRegions_Text_MarcosIntro, MtMoon1F_InfiniteRegions_Text_MarcosDefeat
++	msgbox MtMoon1F_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++MtMoon1F_InfiniteRegions_EventScript_Josh::
++	trainerbattle_single TRAINER_JOSH_MT_MOON, MtMoon1F_InfiniteRegions_Text_JoshIntro, MtMoon1F_InfiniteRegions_Text_JoshDefeat
++	msgbox MtMoon1F_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++MtMoon1F_InfiniteRegions_EventScript_Miriam::
++	trainerbattle_single TRAINER_MIRIAM_MT_MOON, MtMoon1F_InfiniteRegions_Text_MiriamIntro, MtMoon1F_InfiniteRegions_Text_MiriamDefeat
++	msgbox MtMoon1F_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++MtMoon1F_InfiniteRegions_EventScript_Jovan::
++	trainerbattle_single TRAINER_JOVAN_MT_MOON, MtMoon1F_InfiniteRegions_Text_JovanIntro, MtMoon1F_InfiniteRegions_Text_JovanDefeat
++	msgbox MtMoon1F_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++MtMoon1F_InfiniteRegions_Text_MarcosIntro:
++	.string "Este lugar esta lleno de misterios.$"
++MtMoon1F_InfiniteRegions_Text_MarcosDefeat:
++	.string "Las rocas no me protegieron.$"
++MtMoon1F_InfiniteRegions_Text_JoshIntro:
++	.string "Vine a explorar MONTE MOON.$"
++MtMoon1F_InfiniteRegions_Text_JoshDefeat:
++	.string "Me perdi en esta cueva.$"
++MtMoon1F_InfiniteRegions_Text_MiriamIntro:
++	.string "He oido que hay fosiles muy raros.$"
++MtMoon1F_InfiniteRegions_Text_MiriamDefeat:
++	.string "Necesito estudiar mas.$"
++MtMoon1F_InfiniteRegions_Text_JovanIntro:
++	.string "Estoy investigando la energia mineral.$"
++MtMoon1F_InfiniteRegions_Text_JovanDefeat:
++	.string "Mis calculos no fueron suficientes.$"
++MtMoon1F_InfiniteRegions_Text_After:
++	.string "El camino hacia CIUDAD CELESTE esta cerca.$"
+diff --git a/data/maps/Route4_InfiniteRegions/scripts.inc b/data/maps/Route4_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route4_InfiniteRegions/scripts.inc
+@@ -0,0 +1,10 @@
++Route4_InfiniteRegions_MapScripts::
++	.byte 0
++
++Route4_InfiniteRegions_EventScript_Woman::
++	msgbox Route4_InfiniteRegions_Text_Woman, MSGBOX_NPC
++	end
++
++Route4_InfiniteRegions_Text_Woman:
++	.string "La entrada de MONTE MOON conecta\n"
++	.string "con CIUDAD CELESTE.$"
+diff --git a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc b/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
+@@ -0,0 +1,17 @@
++CeruleanCity_InfiniteRegions_MapScripts::
++	.byte 0
++
++CeruleanCity_InfiniteRegions_EventScript_Boy::
++	msgbox CeruleanCity_InfiniteRegions_Text_Boy, MSGBOX_NPC
++	end
++
++CeruleanCity_InfiniteRegions_EventScript_Citizen::
++	msgbox CeruleanCity_InfiniteRegions_Text_Citizen, MSGBOX_NPC
++	end
++
++CeruleanCity_InfiniteRegions_Text_Boy:
++	.string "El gimnasio de aqui usa POKEMON\n"
++	.string "de tipo AGUA.$"
++CeruleanCity_InfiniteRegions_Text_Citizen:
++	.string "CIUDAD CELESTE es famosa por sus\n"
++	.string "canales y su gimnasio.$"
+diff --git a/data/maps/CeruleanCity_Gym_InfiniteRegions/scripts.inc b/data/maps/CeruleanCity_Gym_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/CeruleanCity_Gym_InfiniteRegions/scripts.inc
+@@ -0,0 +1,71 @@
++CeruleanCity_Gym_InfiniteRegions_MapScripts::
++	.byte 0
++
++CeruleanCity_Gym_InfiniteRegions_EventScript_Luis::
++	trainerbattle_single TRAINER_LUIS_CERULEAN_GYM, CeruleanCity_Gym_InfiniteRegions_Text_LuisIntro, CeruleanCity_Gym_InfiniteRegions_Text_LuisDefeat
++	msgbox CeruleanCity_Gym_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++CeruleanCity_Gym_InfiniteRegions_EventScript_Diana::
++	trainerbattle_single TRAINER_DIANA_CERULEAN_GYM, CeruleanCity_Gym_InfiniteRegions_Text_DianaIntro, CeruleanCity_Gym_InfiniteRegions_Text_DianaDefeat
++	msgbox CeruleanCity_Gym_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++CeruleanCity_Gym_InfiniteRegions_EventScript_Misty::
++	trainerbattle_single TRAINER_MISTY_KANTO_GYM, CeruleanCity_Gym_InfiniteRegions_Text_MistyIntro, CeruleanCity_Gym_InfiniteRegions_Text_MistyDefeat
++	special Special_InfiniteRegionsCascadeBadgeEarned
++	msgbox CeruleanCity_Gym_InfiniteRegions_Text_MistyAfter, MSGBOX_DEFAULT
++	checkitemspace ITEM_TM03
++	compare VAR_RESULT, FALSE
++	goto_if_eq CeruleanCity_Gym_InfiniteRegions_EventScript_NoRoom
++	giveitem ITEM_TM03
++	msgbox CeruleanCity_Gym_InfiniteRegions_Text_TMReward, MSGBOX_DEFAULT
++	release
++	end
++
++CeruleanCity_Gym_InfiniteRegions_EventScript_NoRoom::
++	msgbox CeruleanCity_Gym_InfiniteRegions_Text_NoRoom, MSGBOX_DEFAULT
++	release
++	end
++
++CeruleanCity_Gym_InfiniteRegions_EventScript_GymGuy::
++	lock
++	faceplayer
++	special Special_InfiniteRegionsCascadeBadgeCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq CeruleanCity_Gym_InfiniteRegions_EventScript_GymGuyWon
++	msgbox CeruleanCity_Gym_InfiniteRegions_Text_GymGuy, MSGBOX_DEFAULT
++	release
++	end
++
++CeruleanCity_Gym_InfiniteRegions_EventScript_GymGuyWon::
++	msgbox CeruleanCity_Gym_InfiniteRegions_Text_GymGuyWon, MSGBOX_DEFAULT
++	release
++	end
++
++CeruleanCity_Gym_InfiniteRegions_Text_LuisIntro:
++	.string "El agua puede ser poderosa!$"
++CeruleanCity_Gym_InfiniteRegions_Text_LuisDefeat:
++	.string "Debo entrenar mas.$"
++CeruleanCity_Gym_InfiniteRegions_Text_DianaIntro:
++	.string "MISTY me ha ensenado mucho!$"
++CeruleanCity_Gym_InfiniteRegions_Text_DianaDefeat:
++	.string "Has superado mi estrategia.$"
++CeruleanCity_Gym_InfiniteRegions_Text_After:
++	.string "MISTY es una entrenadora formidable.$"
++CeruleanCity_Gym_InfiniteRegions_Text_MistyIntro:
++	.string "Soy MISTY, lider del gimnasio!\n"
++	.string "Mi equipo de AGUA no se rendira!$"
++CeruleanCity_Gym_InfiniteRegions_Text_MistyDefeat:
++	.string "Has demostrado ser un gran rival.$"
++CeruleanCity_Gym_InfiniteRegions_Text_MistyAfter:
++	.string "Te concedo la MEDALLA CASCADA.$"
++CeruleanCity_Gym_InfiniteRegions_Text_TMReward:
++	.string "Has recibido la MT03 AGUA PULSO.$"
++CeruleanCity_Gym_InfiniteRegions_Text_NoRoom:
++	.string "No tienes espacio para la MT03.$"
++CeruleanCity_Gym_InfiniteRegions_Text_GymGuy:
++	.string "MISTY usa POKEMON de tipo AGUA.\n"
++	.string "Prueba con ataques ELECTRICOS.$"
++CeruleanCity_Gym_InfiniteRegions_Text_GymGuyWon:
++	.string "Has derrotado a MISTY. Felicidades!$"
+diff --git a/data/event_scripts.s b/data/event_scripts.s
+--- a/data/event_scripts.s
++++ b/data/event_scripts.s
+@@ -799,1 +799,6 @@
+ 	.include "data/maps/CeruleanCity_Frlg/scripts.inc"
++	.include "data/maps/Route3_InfiniteRegions/scripts.inc"
++	.include "data/maps/Route4_InfiniteRegions/scripts.inc"
++	.include "data/maps/MtMoon1F_InfiniteRegions/scripts.inc"
++	.include "data/maps/CeruleanCity_InfiniteRegions/scripts.inc"
++	.include "data/maps/CeruleanCity_Gym_InfiniteRegions/scripts.inc"
+diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
+--- a/data/maps/map_groups.json
++++ b/data/maps/map_groups.json
+@@ -1173,1 +1173,6 @@
+     "PewterCity_Gym_InfiniteRegions"
++    "Route3_InfiniteRegions",
++    "MtMoon1F_InfiniteRegions",
++    "Route4_InfiniteRegions",
++    "CeruleanCity_InfiniteRegions",
++    "CeruleanCity_Gym_InfiniteRegions"
+diff --git a/include/constants/opponents.h b/include/constants/opponents.h
+--- a/include/constants/opponents.h
++++ b/include/constants/opponents.h
+@@ -870,1 +870,14 @@
+ #define TRAINER_BROCK_KANTO_GYM             863
++#define TRAINER_COLTON_KANTO_ROUTE3                864
++#define TRAINER_BEN_KANTO_ROUTE3                   865
++#define TRAINER_JANICE_KANTO_ROUTE3                866
++#define TRAINER_GREG_KANTO_ROUTE3                  867
++#define TRAINER_SALLY_KANTO_ROUTE3                 868
++#define TRAINER_JAMES_KANTO_ROUTE3                 869
++#define TRAINER_MARCOS_MT_MOON                     870
++#define TRAINER_JOSH_MT_MOON                       871
++#define TRAINER_MIRIAM_MT_MOON                     872
++#define TRAINER_JOVAN_MT_MOON                      873
++#define TRAINER_DIANA_CERULEAN_GYM                 874
++#define TRAINER_LUIS_CERULEAN_GYM                  875
++#define TRAINER_MISTY_KANTO_GYM                    876
+diff --git a/src/data/trainers.party b/src/data/trainers.party
+--- a/src/data/trainers.party
++++ b/src/data/trainers.party
+@@ -17000,2 +17000,3 @@
+ Onix
+ Level: 14
++=== TRAINER_COLTON_KANTO_ROUTE3 ===
+Name: COLTON
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+Weedle
+Level: 10
+Kakuna
+Level: 10
+=== TRAINER_BEN_KANTO_ROUTE3 ===
+Name: BEN
+Class: Youngster
+Pic: Youngster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+Spearow
+Level: 11
+=== TRAINER_JANICE_KANTO_ROUTE3 ===
+Name: JANICE
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+Jigglypuff
+Level: 10
+Clefairy
+Level: 10
+=== TRAINER_GREG_KANTO_ROUTE3 ===
+Name: GREG
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+Caterpie
+Level: 10
+Weedle
+Level: 10
+=== TRAINER_SALLY_KANTO_ROUTE3 ===
+Name: SALLY
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+Oddish
+Level: 12
+=== TRAINER_JAMES_KANTO_ROUTE3 ===
+Name: JAMES
+Class: Bug Catcher
+Pic: Bug Catcher
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+Paras
+Level: 11
+Venonat
+Level: 11
+=== TRAINER_MARCOS_MT_MOON ===
+Name: MARCOS
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+Geodude
+Level: 12
+Onix
+Level: 12
+=== TRAINER_JOSH_MT_MOON ===
+Name: JOSH
+Class: Youngster
+Pic: Youngster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+Rattata
+Level: 12
+Sandshrew
+Level: 12
+=== TRAINER_MIRIAM_MT_MOON ===
+Name: MIRIAM
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+Clefairy
+Level: 13
+=== TRAINER_JOVAN_MT_MOON ===
+Name: JOVAN
+Class: Super Nerd
+Pic: Super Nerd
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+Magnemite
+Level: 14
+Voltorb
+Level: 14
+=== TRAINER_DIANA_CERULEAN_GYM ===
+Name: DIANA
+Class: Picnicker
+Pic: Picnicker
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+Goldeen
+Level: 17
+Staryu
+Level: 17
+=== TRAINER_LUIS_CERULEAN_GYM ===
+Name: LUIS
+Class: Swimmer
+Pic: Swimmer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+Horsea
+Level: 17
+Shellder
+Level: 17
+=== TRAINER_MISTY_KANTO_GYM ===
+Name: MISTY
+Class: Leader
+Pic: Misty
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+Staryu
+Level: 18
+Starmie
+Level: 20
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+--- a/include/infinite_regions/region_state.h
++++ b/include/infinite_regions/region_state.h
+@@ -34,2 +34,3 @@
+     INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT,
+     INFINITE_REGIONS_KANTO_EVENT_COUNT,
++    INFINITE_REGIONS_KANTO_EVENT_CASCADE_BADGE,
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+--- a/include/infinite_regions/region_state.h
++++ b/include/infinite_regions/region_state.h
+@@ -48,1 +48,3 @@
+ u16 Special_InfiniteRegionsForestEventCheck(void);
++u16 Special_InfiniteRegionsCascadeBadgeEarned(void);
++u16 Special_InfiniteRegionsCascadeBadgeCheck(void);
+diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
+--- a/src/infinite_regions/region_state.c
++++ b/src/infinite_regions/region_state.c
+@@ -222,2 +222,15 @@
+         INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT);
+ }
++
++u16 Special_InfiniteRegionsCascadeBadgeEarned(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_CASCADE_BADGE);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsCascadeBadgeCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CASCADE_BADGE);
++}
