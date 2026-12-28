@@ -19,7 +19,7 @@ permissions:
   contents: read
 concurrency:
   group: beta-bps-readiness
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   verify-beta-toolchain:
     runs-on: ubuntu-latest
