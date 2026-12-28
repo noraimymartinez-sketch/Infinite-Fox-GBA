@@ -47,7 +47,7 @@ p = "src/data/trainers.party"
 rej = read(p + ".rej").splitlines()
 adds = "\n".join(x[1:] for x in rej if x.startswith("+") and not x.startswith("+++"))
 assert adds and "TRAINER_LT_SURGE_KANTO_GYM" in adds
-write(p, read(p).rstrip() + "\n\n" + adds + "\n")
+write(p, read(p).rstrip() + "\n\n" + adds.rstrip() + "\n")
 Path(str(root / p) + ".rej").unlink()
 
 p = "include/global.h"
