@@ -81,7 +81,7 @@ class KantoBetaContentTests(unittest.TestCase):
         import json
         path = Path(__file__).resolve().parents[1] / "data/regions/kanto/vermilion-ss-anne-block.json"
         contract = json.loads(path.read_text(encoding="utf-8"))
-        self.assertEqual(len(contract["maps"]), 13)
+        self.assertEqual(len(contract["maps"]), 17)
         self.assertEqual(len(contract["planned_maps"]), 0)
         route6 = {item["id"] for item in contract["trainers"] if item["id"].endswith("_ROUTE6")}
         self.assertEqual(route6, {"TRAINER_KEIGO_KANTO_ROUTE6", "TRAINER_RICKY_KANTO_ROUTE6", "TRAINER_NANCY_KANTO_ROUTE6", "TRAINER_ELIJAH_KANTO_ROUTE6", "TRAINER_ISABELLE_KANTO_ROUTE6", "TRAINER_JEFF_KANTO_ROUTE6"})
@@ -215,3 +215,30 @@ if __name__ == "__main__":
         self.assertIn("Special_InfiniteRegionsSSAnneDepartedCheck", patch)
         self.assertIn("Special_InfiniteRegionsSSAnneRivalDefeated", patch)
         self.assertIn("Special_InfiniteRegionsSSAnneCaptainHelped", patch)
+
+    def test_vermilion_city_services_maps_and_retry_safe_rewards(self):
+        import json
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        from validate_kanto_beta_content import extract_added_file_from_patch
+        expected = {
+            "data/maps/VermilionPokemonCenter_InfiniteRegions/map.json": ("MAP_INFINITE_REGIONS_VERMILION_POKEMON_CENTER_1F", "LAYOUT_POKEMON_CENTER_1F_FRLG"),
+            "data/maps/VermilionMart_InfiniteRegions/map.json": ("MAP_INFINITE_REGIONS_VERMILION_MART", "LAYOUT_MART_FRLG"),
+            "data/maps/VermilionFanClub_InfiniteRegions/map.json": ("MAP_INFINITE_REGIONS_VERMILION_FAN_CLUB", "LAYOUT_VERMILION_CITY_POKEMON_FAN_CLUB"),
+            "data/maps/VermilionFishingHouse_InfiniteRegions/map.json": ("MAP_INFINITE_REGIONS_VERMILION_FISHING_HOUSE", "LAYOUT_HOUSE1_FRLG"),
+        }
+        for path, expected_identity in expected.items():
+            data = json.loads(extract_added_file_from_patch(patch, path))
+            self.assertEqual((data["id"], data["layout"]), expected_identity)
+        for token in (
+            "Special_InfiniteRegionsFanClubVoucherClaimed",
+            "Special_InfiniteRegionsFanClubVoucherCheck",
+            "Special_InfiniteRegionsOldRodClaimed",
+            "Special_InfiniteRegionsOldRodClaimedCheck",
+            "checkitemspace ITEM_BIKE_VOUCHER",
+            "checkitemspace ITEM_OLD_ROD",
+            "ITEM_BIKE_VOUCHER",
+            "ITEM_OLD_ROD",
+            "pokemart VermilionMart_InfiniteRegions_Items",
+            "EventScript_PkmnCenterNurse_Frlg",
+        ):
+            self.assertIn(token, patch)
