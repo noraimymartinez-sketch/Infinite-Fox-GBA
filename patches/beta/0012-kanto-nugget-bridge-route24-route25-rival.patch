@@ -25,7 +25,7 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
-@@ -38,1 +38,6 @@
+@@ -38,2 +38,7 @@
      INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH,
 +    INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR,
 +    INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER,
@@ -33,7 +33,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +    INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD,
 +    INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
-@@ -51,1 +56,11 @@
+@@ -51,1 +56,12 @@
  u16 Special_InfiniteRegionsMtMoonResearchCheck(void);
 +u16 Special_InfiniteRegionsKantoStarterBulbasaurChosen(void);
 +u16 Special_InfiniteRegionsKantoStarterBulbasaurCheck(void);
@@ -49,7 +49,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
-@@ -258,1 +258,57 @@
+@@ -258,3 +258,77 @@
      return InfiniteRegions_GetEventFlag(
          INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH);
  }
@@ -130,7 +130,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 diff --git a/data/specials.inc b/data/specials.inc
 --- a/data/specials.inc
 +++ b/data/specials.inc
-@@ -1005,1 +1005,15 @@
+@@ -1005,1 +1005,18 @@
  	def_special Special_InfiniteRegionsForestEventCheck
 +	def_special Special_InfiniteRegionsCascadeBadgeEarned
 +	def_special Special_InfiniteRegionsCascadeBadgeCheck
@@ -145,10 +145,10 @@ diff --git a/data/specials.inc b/data/specials.inc
 +	def_special Special_InfiniteRegionsKantoStarterSquirtleChosen
 +	def_special Special_InfiniteRegionsKantoStarterSquirtleCheck
 +	def_special Special_InfiniteRegionsNuggetBridgeRewardClaimed
-+\tdef_special Special_InfiniteRegionsNuggetBridgeRewardCheck
-+\tdef_special Special_InfiniteRegionsNuggetBridgeTrainersCheck
-+\tdef_special Special_InfiniteRegionsCeruleanRivalDefeated
-+\tdef_special Special_InfiniteRegionsCeruleanRivalCheck
++	def_special Special_InfiniteRegionsNuggetBridgeRewardCheck
++	def_special Special_InfiniteRegionsNuggetBridgeTrainersCheck
++	def_special Special_InfiniteRegionsCeruleanRivalDefeated
++	def_special Special_InfiniteRegionsCeruleanRivalCheck
 diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 --- a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
 +++ b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
@@ -181,7 +181,7 @@ diff --git a/data/event_scripts.s b/data/event_scripts.s
 diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/CeruleanCity_InfiniteRegions/map.json
 --- a/data/maps/CeruleanCity_InfiniteRegions/map.json
 +++ b/data/maps/CeruleanCity_InfiniteRegions/map.json
-@@ -20,1 +20,2 @@
+@@ -20,2 +20,3 @@
    "connections": [
 +    { "map": "MAP_INFINITE_REGIONS_ROUTE24", "offset": 12, "direction": "up" },
      { "map": "MAP_INFINITE_REGIONS_ROUTE4", "offset": 10, "direction": "left" }
@@ -196,7 +196,7 @@ diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/Cerulea
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -17190,2 +17190,208 @@
+@@ -17190,2 +17190,296 @@
  Starmie
  Level: 20
 +
@@ -496,7 +496,7 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 diff --git a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc b/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
 --- a/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
 +++ b/data/maps/CeruleanCity_InfiniteRegions/scripts.inc
-@@ -25,2 +25,60 @@
+@@ -25,2 +25,61 @@
  CeruleanCity_InfiniteRegions_Text_GymSign:
  	.string "CERULEAN CITY POKEMON GYM\\nLEADER: MISTY$"
 +CeruleanCity_InfiniteRegions_EventScript_Rival::
