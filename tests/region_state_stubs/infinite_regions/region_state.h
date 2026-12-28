@@ -27,6 +27,6 @@ u8 InfiniteRegions_GetCurrentRegion(void);
 u8 InfiniteRegions_GetUnlockedRegionMask(void);
 bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag);
 bool8 InfiniteRegions_GetEventFlag(u8 region, u8 flag);
-void Special_InfiniteRegionsStarterChosen(void);
+u16 Special_InfiniteRegionsStarterChosen(void);
 u16 Special_InfiniteRegionsStarterChosenCheck(void);
 #endif
