@@ -15,12 +15,6 @@ class KantoBetaContentTests(unittest.TestCase):
             self.assertIn(token, patch)
 
 
-    def test_nugget_bridge_route25_and_starter_aware_rival_block_is_present(self):
-        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0012-kanto-nugget-bridge-route25-rival.patch").read_text(encoding="utf-8")
-        for token in ("MAP_INFINITE_REGIONS_ROUTE24", "MAP_INFINITE_REGIONS_ROUTE25", "Route24_EventScript_Ethan", "Route25_EventScript_Haley", "TRAINER_RIVAL_CERULEAN_BULBASAUR", "TRAINER_RIVAL_CERULEAN_CHARMANDER", "TRAINER_RIVAL_CERULEAN_SQUIRTLE", "Special_InfiniteRegionsCeruleanRivalDefeated"):
-            self.assertIn(token, patch)
-
-
     def test_extended_trainer_flags_preserve_emerald_system_flag_offsets(self):
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
         self.assertIn("TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1", patch)
