@@ -1,7 +1,7 @@
  b/data/event_scripts.s
 --- a/data/event_scripts.s
 +++ b/data/event_scripts.s
-@@ -1746,4 +1746,10 @@
+@@ -1746,3 +1746,9 @@
  	.include "data/maps/Route1_InfiniteRegions/scripts.inc"
  	.include "data/maps/ViridianCity_InfiniteRegions/scripts.inc"
  	.include "data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc"
@@ -559,7 +559,7 @@ new file mode 100644
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -16908,0 +16909,86 @@
+@@ -16908,0 +16909,93 @@
 +
 +=== TRAINER_LUCAS_KANTO_ROUTE2 ===
 +Name: LUCAS
@@ -656,7 +656,7 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -853,8 +853,15 @@
+@@ -853,10 +853,17 @@
  #define TRAINER_BRENDAN_PLACEHOLDER         853
  #define TRAINER_MAY_PLACEHOLDER             854
  #define TRAINER_TOMAS_KANTO_ROUTE1          855
@@ -678,7 +678,7 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
 +++ b/data/maps/map_groups.json
-@@ -1163,5 +1163,11 @@
+@@ -1163,7 +1163,13 @@
    "gMapGroup_InfiniteRegionsKanto": [
      "PalletTown_InfiniteRegions",
      "Route1_InfiniteRegions",
