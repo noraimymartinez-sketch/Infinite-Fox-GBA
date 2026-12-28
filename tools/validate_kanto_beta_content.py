@@ -17,6 +17,7 @@ def validate(root: Path = ROOT) -> list[str]:
     starter_state = (root / "patches/beta/0007-kanto-pallet-town-namespaced-starter-state.patch").read_text(encoding="utf-8")
     kanto_milestones = (root / "patches/beta/0008-kanto-regional-milestone-flags.patch").read_text(encoding="utf-8")
     kanto_block_02 = (root / "patches/beta/0009-kanto-route2-viridian-forest-pewter-blockout.patch").read_text(encoding="utf-8")
+    trainer_flags = (root / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
     milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
@@ -48,6 +49,18 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Beta patch series is missing the Kanto milestone flag patch.")
     if "0009-kanto-route2-viridian-forest-pewter-blockout.patch" not in series:
         errors.append("Beta patch series is missing the Kanto Route 2/Forest/Pewter blockout patch.")
+    if "0010-extended-trainer-defeat-flags.patch" not in series:
+        errors.append("Beta patch series is missing the extended trainer defeat flag patch.")
+    for token in (
+        "TRAINER_FLAGS_LEGACY_COUNT 864", "TRAINER_FLAGS_EXTENDED_COUNT 1184",
+        "MAX_TRAINERS_COUNT_EMERALD (TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXTENDED_COUNT)",
+        "TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1",
+        "infiniteRegionsTrainerFlags", "INFINITE_REGIONS_SAVE_VERSION 2",
+        "InfiniteRegions_HasTrainerBeenFought", "InfiniteRegions_SetTrainerDefeated",
+        "InfiniteRegions_ClearTrainerDefeated", "HasTrainerBeenFought(temp->params.opponentA)",
+    ):
+        if token not in trainer_flags:
+            errors.append(f"Extended trainer flag patch is missing {token}.")
     for token in (
         "MAP_INFINITE_REGIONS_ROUTE2", "MAP_INFINITE_REGIONS_VIRIDIAN_FOREST",
         "MAP_INFINITE_REGIONS_PEWTER_CITY", "MAP_INFINITE_REGIONS_PEWTER_MUSEUM_1F",
