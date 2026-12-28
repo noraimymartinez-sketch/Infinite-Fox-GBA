@@ -242,3 +242,10 @@ if __name__ == "__main__":
             "EventScript_PkmnCenterNurse_Frlg",
         ):
             self.assertIn(token, patch)
+
+    def test_harbor_sign_matches_the_implemented_ship_boarding_state(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        self.assertIn("Special_InfiniteRegionsSSAnneDepartedCheck", patch)
+        self.assertIn("Step onto the pier to board.$", patch)
+        self.assertIn("The S.S. ANNE has departed.", patch)
+        self.assertNotIn("Boarding will open in a later story chapter.", patch)
