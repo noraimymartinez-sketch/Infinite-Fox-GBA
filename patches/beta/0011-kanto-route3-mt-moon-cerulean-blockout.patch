@@ -2,7 +2,7 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
 @@ -878,1 +878,14 @@
- #define MAX_TRAINERS_COUNT_EMERALD (TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXTENDED_COUNT)
+ #define MAX_TRAINERS_COUNT_EMERALD 2048
 +#define TRAINER_COLTON_KANTO_ROUTE3         864
 +#define TRAINER_BEN_KANTO_ROUTE3            865
 +#define TRAINER_JANICE_KANTO_ROUTE3         866
