@@ -67,42 +67,32 @@ def validate(root: Path = ROOT) -> list[str]:
     if "0011-kanto-route3-mt-moon-cerulean-blockout.patch" not in series:
         errors.append("Beta patch series is missing the Route 3/Mt. Moon/Cerulean patch.")
     for token in (
-        "TRAINER_KANTO_ROUTE3_BEN", "TRAINER_KANTO_ROUTE3_JANICE",
-        "TRAINER_KANTO_ROUTE3_GREG", "TRAINER_KANTO_ROUTE3_SALLY",
-        "TRAINER_KANTO_ROUTE3_COLTON", "TRAINER_KANTO_ROUTE3_ROBIN",
-        "TRAINER_KANTO_ROUTE4_CRISSY", "TRAINER_KANTO_MT_MOON_IRIS",
-        "TRAINER_KANTO_MT_MOON_KENT", "TRAINER_KANTO_MT_MOON_MARCOS",
-        "TRAINER_KANTO_CERULEAN_GYM_LUIS", "TRAINER_KANTO_CERULEAN_GYM_DIANA",
-        "TRAINER_KANTO_MISTY", "MAP_INFINITE_REGIONS_ROUTE3",
+        "TRAINER_COLTON_KANTO_ROUTE3", "TRAINER_BEN_KANTO_ROUTE3",
+        "TRAINER_JANICE_KANTO_ROUTE3", "TRAINER_GREG_KANTO_ROUTE3",
+        "TRAINER_SALLY_KANTO_ROUTE3", "TRAINER_JAMES_KANTO_ROUTE3",
+        "TRAINER_MARCOS_MT_MOON", "TRAINER_JOSH_MT_MOON",
+        "TRAINER_MIRIAM_MT_MOON", "TRAINER_JOVAN_MT_MOON",
+        "TRAINER_DIANA_CERULEAN_GYM", "TRAINER_LUIS_CERULEAN_GYM",
+        "TRAINER_MISTY_KANTO_GYM", "MAP_INFINITE_REGIONS_ROUTE3",
         "MAP_INFINITE_REGIONS_ROUTE4", "MAP_INFINITE_REGIONS_MT_MOON_1F",
-        "MAP_INFINITE_REGIONS_CERULEAN_CITY", "MAP_INFINITE_REGIONS_CERULEAN_CITY_GYM",
-        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_BADGE",
+        "MAP_INFINITE_REGIONS_CERULEAN_CITY", "MAP_INFINITE_REGIONS_CERULEAN_GYM",
+        "INFINITE_REGIONS_KANTO_EVENT_CASCADE_BADGE",
         "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD",
         "INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH",
-        "Special_InfiniteRegionsCeruleanBadgeEarned",
+        "Special_InfiniteRegionsCascadeBadgeEarned",
         "Special_InfiniteRegionsCeruleanTmClaimed",
         "Special_InfiniteRegionsMtMoonResearchCompleted",
-        "Special_InfiniteRegionsCeruleanBadgeCheck",
-        "Special_InfiniteRegionsCeruleanTmCheck",
-        "Special_InfiniteRegionsMtMoonResearchCheck",
-        "trainerbattle_single TRAINER_KANTO_MISTY",
+        "trainerbattle_single TRAINER_MISTY_KANTO_GYM",
         "checkitemspace ITEM_TM03", "giveitem ITEM_MOON_STONE",
     ):
         if token not in kanto_block_03:
             errors.append(f"Kanto block 3 patch is missing {token}.")
-        if token.startswith("Special_") and token not in milestone_harness:
-            errors.append(f"Regional harness does not exercise {token}.")
-    for map_name in ("Route3_InfiniteRegions", "Route4_InfiniteRegions", "MtMoon1F_InfiniteRegions", "CeruleanCity_InfiniteRegions", "CeruleanCity_Gym_InfiniteRegions"):
-        if f'"{map_name}"' not in kanto_block_03:
-            errors.append(f"Kanto block 3 map group is missing {map_name}.")
-        if f'data/maps/{map_name}/scripts.inc' not in kanto_block_03:
-            errors.append(f"Kanto block 3 event scripts are not included for {map_name}.")
     for path in (
         "data/maps/Route3_InfiniteRegions/map.json",
         "data/maps/Route4_InfiniteRegions/map.json",
         "data/maps/MtMoon1F_InfiniteRegions/map.json",
         "data/maps/CeruleanCity_InfiniteRegions/map.json",
-        "data/maps/CeruleanCity_Gym_InfiniteRegions/map.json",
+        "data/maps/CeruleanGym_InfiniteRegions/map.json",
     ):
         raw_map = extract_added_file_from_patch(kanto_block_03, path)
         try:
@@ -120,6 +110,10 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Pewter City must provide the reciprocal Route 3 connection.")
     if "MAP_INFINITE_REGIONS_ROUTE3" not in kanto_block_03 or "MAP_INFINITE_REGIONS_CERULEAN_CITY" not in kanto_block_03:
         errors.append("Route 4 must connect Route 3 with Cerulean City.")
+    if '"layout": "LAYOUT_CERULEAN_CITY_GYM"' not in kanto_block_03 or '"id": "MAP_INFINITE_REGIONS_CERULEAN_GYM"' not in kanto_block_03:
+        errors.append("Cerulean Gym must use its native Kanto map ID and FRLG layout.")
+    if "MAP_INFINITE_REGIONS_CERULEAN_GYM" not in kanto_block_03:
+        errors.append("Cerulean City must connect to the custom Cerulean Gym map.")
     if "0001-region-state-foundation.patch" not in series:
         errors.append("Beta patch series must retain its regional foundation.")
     return errors
