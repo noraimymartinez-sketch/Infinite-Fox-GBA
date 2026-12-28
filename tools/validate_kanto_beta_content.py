@@ -277,6 +277,38 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("The southern Underground Path entrance must connect to the tunnel.")
     if "MAP_INFINITE_REGIONS_ROUTE5" not in kanto_block_06 or '"direction": "down"' not in kanto_block_06:
         errors.append("Cerulean City must connect south to Route 5.")
+    vermilion_path = root / "data/regions/kanto/vermilion-ss-anne-block.json"
+    try:
+        vermilion = json.loads(vermilion_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        errors.append(f"Vermilion/S.S. Anne content contract is missing or invalid: {exc}.")
+        vermilion = {}
+    required_maps = {
+        "MAP_INFINITE_REGIONS_ROUTE5", "MAP_INFINITE_REGIONS_UNDERGROUND_PATH",
+        "MAP_INFINITE_REGIONS_ROUTE6", "MAP_INFINITE_REGIONS_VERMILION_CITY",
+        "MAP_INFINITE_REGIONS_VERMILION_GYM", "MAP_INFINITE_REGIONS_SS_ANNE_1F",
+        "MAP_INFINITE_REGIONS_SS_ANNE_2F", "MAP_INFINITE_REGIONS_SS_ANNE_B1F",
+        "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
+    }
+    actual_maps = {item.get("id") for item in vermilion.get("maps", [])}
+    if actual_maps != required_maps:
+        errors.append("Vermilion/S.S. Anne contract must define exactly the nine planned Kanto maps.")
+    trainer_ids = [item.get("id") for item in vermilion.get("trainers", [])]
+    if len(trainer_ids) != len(set(trainer_ids)) or any(not item for item in trainer_ids):
+        errors.append("Vermilion/S.S. Anne trainer IDs must be present and unique.")
+    if len([item for item in vermilion.get("trainers", []) if item.get("id", "").endswith("_ROUTE6")]) != 6:
+        errors.append("Route 6 must define six trainers.")
+    if "TRAINER_LT_SURGE_KANTO_GYM" not in trainer_ids:
+        errors.append("Vermilion Gym contract must include Lt. Surge.")
+    if not {"INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED", "INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE"}.issubset(set(vermilion.get("regional_event_flags", []))):
+        errors.append("HM01 Cut and Thunder Badge must have independent Kanto regional event flags.")
+    cut_policy = vermilion.get("hm01_cut_policy", {})
+    if cut_policy.get("requires_teaching_move_to_party") is not False or cut_policy.get("requires_badge") is not False or cut_policy.get("move_deleter_required") is not False:
+        errors.append("HM01 Cut field access must not require teaching the move, a badge, or the Move Deleter.")
+    if cut_policy.get("hm_move_can_be_forgotten_in_move_management_menu") is not True:
+        errors.append("HM moves must remain forgettable through the Pokémon move-management menu.")
+    if not vermilion.get("validation_gates"):
+        errors.append("Vermilion/S.S. Anne contract must define build and emulator validation gates.")
     if "0001-region-state-foundation.patch" not in series:
         errors.append("Beta patch series must retain its regional foundation.")
     return errors
