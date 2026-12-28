@@ -314,6 +314,10 @@ def validate(root: Path = ROOT) -> list[str]:
         "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
         "MAP_INFINITE_REGIONS_SS_ANNE_CAPTAINS_OFFICE",
         "MAP_INFINITE_REGIONS_SS_ANNE_KITCHEN",
+        "MAP_INFINITE_REGIONS_VERMILION_POKEMON_CENTER_1F",
+        "MAP_INFINITE_REGIONS_VERMILION_MART",
+        "MAP_INFINITE_REGIONS_VERMILION_FAN_CLUB",
+        "MAP_INFINITE_REGIONS_VERMILION_FISHING_HOUSE",
     }
     actual_maps = {item.get("id") for item in vermilion.get("maps", [])}
     if actual_maps != required_maps:
