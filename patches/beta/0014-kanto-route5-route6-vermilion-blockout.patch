@@ -689,7 +689,7 @@ diff --git a/data/maps/VermilionCity_InfiniteRegions/scripts.inc b/data/maps/Ver
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/VermilionCity_InfiniteRegions/scripts.inc
-@@ -0,0 +1,80 @@
+@@ -0,0 +1,88 @@
 +VermilionCity_InfiniteRegions_MapScripts::
 +	.byte 0
 +
@@ -739,12 +739,17 @@ new file mode 100644
 +	msgbox VermilionCity_InfiniteRegions_Text_CitySign, MSGBOX_SIGN
 +	end
 +VermilionCity_InfiniteRegions_EventScript_HarborSign::
++	specialvar VAR_RESULT, Special_InfiniteRegionsSSAnneDepartedCheck
++	goto_if_eq VAR_RESULT, TRUE, VermilionCity_InfiniteRegions_EventScript_HarborDeparted
 +	checkitem ITEM_SS_TICKET
 +	goto_if_eq VAR_RESULT, TRUE, VermilionCity_InfiniteRegions_EventScript_HarborTicket
 +	msgbox VermilionCity_InfiniteRegions_Text_HarborNoTicket, MSGBOX_SIGN
 +	end
 +VermilionCity_InfiniteRegions_EventScript_HarborTicket::
 +	msgbox VermilionCity_InfiniteRegions_Text_HarborTicket, MSGBOX_SIGN
++	end
++VermilionCity_InfiniteRegions_EventScript_HarborDeparted::
++	msgbox VermilionCity_InfiniteRegions_Text_HarborDeparted, MSGBOX_SIGN
 +	end
 +
 +VermilionCity_InfiniteRegions_Text_Woman:
@@ -769,7 +774,10 @@ new file mode 100644
 +	.string "A valid ticket is required.$"
 +VermilionCity_InfiniteRegions_Text_HarborTicket:
 +	.string "Your S.S. TICKET is valid.\n"
-+	.string "Boarding will open in a later story chapter.$"
++	.string "Step onto the pier to board.$"
++VermilionCity_InfiniteRegions_Text_HarborDeparted:
++	.string "The S.S. ANNE has departed.\n"
++	.string "The ship will not return.$"
 diff --git a/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc b/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc
 new file mode 100644
 --- /dev/null
