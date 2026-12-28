@@ -21,7 +21,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
  void Special_InfiniteRegionsTravel(void);
  
 +void Special_InfiniteRegionsStarterChosen(void);
-+void Special_InfiniteRegionsStarterChosenCheck(void);
++u16 Special_InfiniteRegionsStarterChosenCheck(void);
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
 +++ b/src/infinite_regions/region_state.c
