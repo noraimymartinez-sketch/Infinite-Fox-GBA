@@ -81,9 +81,10 @@ class KantoBetaContentTests(unittest.TestCase):
         import json
         path = Path(__file__).resolve().parents[1] / "data/regions/kanto/vermilion-ss-anne-block.json"
         contract = json.loads(path.read_text(encoding="utf-8"))
-        self.assertEqual(len(contract["maps"]), 9)
-        route6 = [item for item in contract["trainers"] if item["id"].endswith("_ROUTE6")]
-        self.assertEqual(len(route6), 6)
+        self.assertEqual(len(contract["maps"]), 6)
+        self.assertEqual(len(contract["planned_maps"]), 5)
+        route6 = {item["id"] for item in contract["trainers"] if item["id"].endswith("_ROUTE6")}
+        self.assertEqual(route6, {"TRAINER_KEIGO_KANTO_ROUTE6", "TRAINER_RICKY_KANTO_ROUTE6", "TRAINER_NANCY_KANTO_ROUTE6", "TRAINER_ELIJAH_KANTO_ROUTE6", "TRAINER_ISABELLE_KANTO_ROUTE6", "TRAINER_JEFF_KANTO_ROUTE6"})
         self.assertIn("TRAINER_LT_SURGE_KANTO_GYM", {item["id"] for item in contract["trainers"]})
         self.assertTrue({"TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER", "TRAINER_BLUE_SS_ANNE_SQUIRTLE"}.issubset({item["id"] for item in contract["trainers"]}))
         self.assertFalse(contract["hm01_cut_policy"]["requires_teaching_move_to_party"])
