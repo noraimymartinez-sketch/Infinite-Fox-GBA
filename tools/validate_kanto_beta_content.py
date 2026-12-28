@@ -267,8 +267,11 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Route 6 must connect south to Vermilion City.")
     if not any(c.get("map") == "MAP_INFINITE_REGIONS_ROUTE6" and c.get("direction") == "up" for c in vermilion.get("connections", [])):
         errors.append("Vermilion City must connect north to Route 6.")
-    if vermilion.get("warp_events"):
-        errors.append("Vermilion City must not expose unfinished building or ship interiors in this block.")
+    city_warps = vermilion.get("warp_events", [])
+    if any(w.get("dest_map") != "MAP_INFINITE_REGIONS_VERMILION_GYM" for w in city_warps):
+        errors.append("Vermilion City may expose only the implemented gym interior until the other buildings and ship are patched.")
+    if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_VERMILION_GYM" for w in city_warps):
+        errors.append("Vermilion City must connect to the implemented Vermilion Gym.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE" for w in r5.get("warp_events", [])):
         errors.append("Route 5 must provide access to the northern Underground Path entrance.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE" for w in r6.get("warp_events", [])):
@@ -358,8 +361,31 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("HM01 Cut field access must not require teaching the move, a badge, or the Move Deleter.")
     if cut_policy.get("hm_move_can_be_forgotten_in_move_management_menu") is not True:
         errors.append("HM moves must remain forgettable through the Pokémon move-management menu.")
-    if len(vermilion.get("regional_event_flags", [])) < 16:
-        errors.append("Regional Kanto event flag contract must include the expanded event storage requirements.")
+    required_kanto_events = {
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN",
+        "INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE",
+        "INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD",
+        "INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT",
+        "INFINITE_REGIONS_KANTO_EVENT_CASCADE_BADGE",
+        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD",
+        "INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH",
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR",
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER",
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE",
+        "INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD",
+        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED",
+        "INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED",
+        "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED",
+        "INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_SWITCH_ONE",
+        "INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_DOOR_UNLOCKED",
+        "INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE",
+        "INFINITE_REGIONS_KANTO_EVENT_THUNDER_TM_CLAIMED",
+    }
+    regional_events = vermilion.get("regional_event_flags", [])
+    if not required_kanto_events.issubset(set(regional_events)):
+        errors.append("Regional Kanto event flag contract must list every implemented event-state bit.")
+    if len(regional_events) > 64:
+        errors.append("Regional Kanto event flag contract exceeds the 64-bit per-region event capacity.")
     if not vermilion.get("validation_gates"):
         errors.append("Vermilion/S.S. Anne contract must define build and emulator validation gates.")
     if "0001-region-state-foundation.patch" not in series:
