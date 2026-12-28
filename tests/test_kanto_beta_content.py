@@ -27,6 +27,7 @@ class KantoBetaContentTests(unittest.TestCase):
             "TRAINER_ROCKET_NUGGET_BRIDGE",
             "Special_InfiniteRegionsNuggetBridgeRewardClaimed",
             "Special_InfiniteRegionsNuggetBridgeTrainersCheck",
+            "InfiniteRegions_HasTrainerBeenFought(TRAINER_SHANE_KANTO_ROUTE24)",
             "Special_InfiniteRegionsCascadeBadgeCheck",
             "Special_InfiniteRegionsCeruleanRivalDefeated",
             "CeruleanCity_InfiniteRegions_EventScript_Rival",
