@@ -68,6 +68,13 @@ jobs:
         run: |
           test -s upstream/pokeemerald.gba
           sha256sum upstream/pokeemerald.gba
+      - name: Upload beta engine build for BPS packaging
+        uses: actions/upload-artifact@v4
+        with:
+          name: infinite-regions-beta-build
+          path: upstream/pokeemerald.gba
+          if-no-files-found: error
+          retention-days: 7
       - name: Confirm beta patch gate
         run: |
           grep -Fxq '0001-region-state-foundation.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
