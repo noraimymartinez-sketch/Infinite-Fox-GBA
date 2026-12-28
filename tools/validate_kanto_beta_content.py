@@ -16,6 +16,7 @@ def validate(root: Path = ROOT) -> list[str]:
     expansion = (root / "patches/beta/0006-viridian-lab-and-regional-travel-menu.patch").read_text(encoding="utf-8")
     starter_state = (root / "patches/beta/0007-kanto-pallet-town-namespaced-starter-state.patch").read_text(encoding="utf-8")
     kanto_milestones = (root / "patches/beta/0008-kanto-regional-milestone-flags.patch").read_text(encoding="utf-8")
+    kanto_block_02 = (root / "patches/beta/0009-kanto-route2-viridian-forest-pewter-blockout.patch").read_text(encoding="utf-8")
     milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
@@ -45,6 +46,23 @@ def validate(root: Path = ROOT) -> list[str]:
             errors.append(f"Kanto expansion patch is missing {token}.")
     if "0008-kanto-regional-milestone-flags.patch" not in series:
         errors.append("Beta patch series is missing the Kanto milestone flag patch.")
+    if "0009-kanto-route2-viridian-forest-pewter-blockout.patch" not in series:
+        errors.append("Beta patch series is missing the Kanto Route 2/Forest/Pewter blockout patch.")
+    for token in (
+        "MAP_INFINITE_REGIONS_ROUTE2", "MAP_INFINITE_REGIONS_VIRIDIAN_FOREST",
+        "MAP_INFINITE_REGIONS_PEWTER_CITY", "MAP_INFINITE_REGIONS_PEWTER_MUSEUM_1F",
+        "MAP_INFINITE_REGIONS_PEWTER_MUSEUM_2F", "MAP_INFINITE_REGIONS_PEWTER_GYM",
+        "TRAINER_LUCAS_KANTO_ROUTE2", "TRAINER_MAYA_KANTO_ROUTE2",
+        "TRAINER_KEVIN_KANTO_FOREST", "TRAINER_LUIS_KANTO_FOREST",
+        "TRAINER_SARA_KANTO_FOREST", "TRAINER_GUIDE_PEWTER_GYM",
+        "TRAINER_BROCK_KANTO_GYM", "Special_InfiniteRegionsPewterBadgeEarned",
+        "Special_InfiniteRegionsMuseumRewardClaimed", "Special_InfiniteRegionsForestEventCompleted",
+    ):
+        if token not in kanto_block_02:
+            errors.append(f"Kanto block 2 patch is missing {token}.")
+    for forbidden in ("FLAG_BADGE01_GET", "FLAG_DEFEATED_BROCK", "VAR_MAP_SCENE_PEWTER_CITY"):
+        if forbidden in kanto_block_02:
+            errors.append(f"Kanto block 2 must not reuse global story state: {forbidden}.")
     for token in ("INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE", "INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD", "INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT", "Special_InfiniteRegionsPewterBadgeEarned", "Special_InfiniteRegionsPewterBadgeCheck", "Special_InfiniteRegionsMuseumRewardClaimed", "Special_InfiniteRegionsMuseumRewardCheck", "Special_InfiniteRegionsForestEventCompleted", "Special_InfiniteRegionsForestEventCheck"):
         if token not in kanto_milestones:
             errors.append(f"Kanto milestone patch is missing {token}.")
