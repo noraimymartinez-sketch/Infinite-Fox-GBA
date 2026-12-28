@@ -251,3 +251,8 @@ if __name__ == "__main__":
         self.assertIn("Step onto the pier to board.$", patch)
         self.assertIn("The S.S. ANNE has departed.", patch)
         self.assertNotIn("Boarding will open in a later story chapter.", patch)
+
+    def test_pallet_town_has_a_reciprocal_oak_lab_entry(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        self.assertIn('"dest_map": "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB"', patch)
+        self.assertIn('"x": 16,\n+      "y": 13', patch)
