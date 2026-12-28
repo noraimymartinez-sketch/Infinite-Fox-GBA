@@ -63,6 +63,59 @@ def validate(root: Path = ROOT) -> list[str]:
     for forbidden in ("FLAG_BADGE01_GET", "FLAG_DEFEATED_BROCK", "VAR_MAP_SCENE_PEWTER_CITY"):
         if forbidden in kanto_block_02:
             errors.append(f"Kanto block 2 must not reuse global story state: {forbidden}.")
+
+    def extract_added_file(path: str) -> str:
+        marker = f"diff --git a/{path} b/{path}\\n"
+        if marker not in kanto_block_02:
+            errors.append(f"Kanto block 2 patch does not create {path}.")
+            return ""
+        section = kanto_block_02.split(marker, 1)[1].split("\\ndiff --git ", 1)[0]
+        lines = section.splitlines()
+        try:
+            hunk_index = next(i for i, line in enumerate(lines) if line.startswith("@@ "))
+        except StopIteration:
+            errors.append(f"Kanto block 2 patch has no file hunk for {path}.")
+            return ""
+        return "\\n".join(line[1:] for line in lines[hunk_index + 1:] if line.startswith("+") and not line.startswith("+++"))
+
+    map_paths = [
+        "data/maps/Route2_InfiniteRegions/map.json",
+        "data/maps/ViridianForest_InfiniteRegions/map.json",
+        "data/maps/PewterCity_InfiniteRegions/map.json",
+        "data/maps/PewterCity_Museum1F_InfiniteRegions/map.json",
+        "data/maps/PewterCity_Museum2F_InfiniteRegions/map.json",
+        "data/maps/PewterCity_Gym_InfiniteRegions/map.json",
+    ]
+    parsed_maps = {}
+    for path in map_paths:
+        raw_map = extract_added_file(path)
+        try:
+            map_data = json.loads(raw_map)
+        except json.JSONDecodeError as exc:
+            errors.append(f"Invalid JSON in {path}: {exc}.")
+            continue
+        parsed_maps[map_data.get("id")] = map_data
+        if map_data.get("region") != "REGION_KANTO":
+            errors.append(f"{path} must belong to REGION_KANTO.")
+        if not map_data.get("name", "").endswith("_InfiniteRegions"):
+            errors.append(f"{path} must use the InfiniteRegions map namespace.")
+    if len(parsed_maps) != 6:
+        errors.append("Kanto block 2 must create exactly six unique maps.")
+    route2 = parsed_maps.get("MAP_INFINITE_REGIONS_ROUTE2", {})
+    route2_connections = {c.get("map") for c in route2.get("connections", [])}
+    if not {"MAP_INFINITE_REGIONS_PEWTER_CITY", "MAP_INFINITE_REGIONS_VIRIDIAN_CITY"}.issubset(route2_connections):
+        errors.append("Route 2 must connect Viridian City and Pewter City.")
+    expected_script_paths = [
+        "data/maps/Route2_InfiniteRegions/scripts.inc",
+        "data/maps/ViridianForest_InfiniteRegions/scripts.inc",
+        "data/maps/PewterCity_InfiniteRegions/scripts.inc",
+        "data/maps/PewterCity_Museum1F_InfiniteRegions/scripts.inc",
+        "data/maps/PewterCity_Museum2F_InfiniteRegions/scripts.inc",
+        "data/maps/PewterCity_Gym_InfiniteRegions/scripts.inc",
+    ]
+    for path in expected_script_paths:
+        if not extract_added_file(path).strip():
+            errors.append(f"Kanto block 2 is missing event scripts for {path}.")
     for token in ("INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE", "INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD", "INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT", "Special_InfiniteRegionsPewterBadgeEarned", "Special_InfiniteRegionsPewterBadgeCheck", "Special_InfiniteRegionsMuseumRewardClaimed", "Special_InfiniteRegionsMuseumRewardCheck", "Special_InfiniteRegionsForestEventCompleted", "Special_InfiniteRegionsForestEventCheck"):
         if token not in kanto_milestones:
             errors.append(f"Kanto milestone patch is missing {token}.")
