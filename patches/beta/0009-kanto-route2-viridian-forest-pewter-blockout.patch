@@ -1,0 +1,695 @@
+ b/data/event_scripts.s
+--- a/data/event_scripts.s
++++ b/data/event_scripts.s
+@@ -1746,4 +1746,10 @@
+ 	.include "data/maps/Route1_InfiniteRegions/scripts.inc"
+ 	.include "data/maps/ViridianCity_InfiniteRegions/scripts.inc"
+ 	.include "data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc"
++	.include "data/maps/Route2_InfiniteRegions/scripts.inc"
++	.include "data/maps/ViridianForest_InfiniteRegions/scripts.inc"
++	.include "data/maps/PewterCity_InfiniteRegions/scripts.inc"
++	.include "data/maps/PewterCity_Museum1F_InfiniteRegions/scripts.inc"
++	.include "data/maps/PewterCity_Museum2F_InfiniteRegions/scripts.inc"
++	.include "data/maps/PewterCity_Gym_InfiniteRegions/scripts.inc"
+diff --git a/data/maps/ViridianCity_InfiniteRegions/map.json b/data/maps/ViridianCity_InfiniteRegions/map.json
+--- a/data/maps/ViridianCity_InfiniteRegions/map.json
++++ b/data/maps/ViridianCity_InfiniteRegions/map.json
+@@ -18,7 +18,12 @@
+   "connections": [
+     {
+       "map": "MAP_INFINITE_REGIONS_ROUTE1",
+       "offset": 0,
+       "direction": "down"
++    },
++    {
++      "map": "MAP_INFINITE_REGIONS_ROUTE2",
++      "offset": 0,
++      "direction": "up"
+     }
+   ],
+diff --git a/data/maps/Route2_InfiniteRegions/map.json b/data/maps/Route2_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route2_InfiniteRegions/map.json
+@@ -0,0 +1,54 @@
++{
++  "id": "MAP_INFINITE_REGIONS_ROUTE2",
++  "name": "Route2_InfiniteRegions",
++  "layout": "LAYOUT_ROUTE104",
++  "music": "MUS_ROUTE104",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_ROUTE_2",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_ROUTE",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    { "map": "MAP_INFINITE_REGIONS_PEWTER_CITY", "offset": 0, "direction": "up" },
++    { "map": "MAP_INFINITE_REGIONS_VIRIDIAN_CITY", "offset": 0, "direction": "down" }
++  ],
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
++      "x": 15, "y": 60, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 0, "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route2_InfiniteRegions_EventScript_Lucas",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_LASS",
++      "x": 31, "y": 24, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 0, "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route2_InfiniteRegions_EventScript_Maya",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    { "x": 10, "y": 30, "elevation": 3, "dest_map": "MAP_INFINITE_REGIONS_VIRIDIAN_FOREST", "dest_warp_id": "0" },
++    { "x": 11, "y": 30, "elevation": 3, "dest_map": "MAP_INFINITE_REGIONS_VIRIDIAN_FOREST", "dest_warp_id": "1" }
++  ],
++  "coord_events": [],
++  "bg_events": [
++    {
++      "type": "sign", "x": 9, "y": 35, "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "Route2_InfiniteRegions_EventScript_Sign"
++    }
++  ]
++}
+diff --git a/data/maps/Route2_InfiniteRegions/scripts.inc b/data/maps/Route2_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route2_InfiniteRegions/scripts.inc
+@@ -0,0 +1,33 @@
++Route2_InfiniteRegions_MapScripts::
++	.byte 0
++
++Route2_InfiniteRegions_EventScript_Lucas::
++	trainerbattle_single TRAINER_LUCAS_KANTO_ROUTE2, Route2_InfiniteRegions_Text_LucasIntro, Route2_InfiniteRegions_Text_LucasDefeat
++	msgbox Route2_InfiniteRegions_Text_LucasAfter, MSGBOX_AUTOCLOSE
++	end
++
++Route2_InfiniteRegions_EventScript_Maya::
++	trainerbattle_single TRAINER_MAYA_KANTO_ROUTE2, Route2_InfiniteRegions_Text_MayaIntro, Route2_InfiniteRegions_Text_MayaDefeat
++	msgbox Route2_InfiniteRegions_Text_MayaAfter, MSGBOX_AUTOCLOSE
++	end
++
++Route2_InfiniteRegions_EventScript_Sign::
++	msgbox Route2_InfiniteRegions_Text_Sign, MSGBOX_SIGN
++	end
++
++Route2_InfiniteRegions_Text_LucasIntro:
++	.string "Mi equipo esta creciendo.\n"
++	.string "Vamos a combatir!$"
++Route2_InfiniteRegions_Text_LucasDefeat:
++	.string "Necesito entrenar un poco mas.$"
++Route2_InfiniteRegions_Text_LucasAfter:
++	.string "La practica hace al maestro.$"
++Route2_InfiniteRegions_Text_MayaIntro:
++	.string "No subestimes a mis POKEMON!$"
++Route2_InfiniteRegions_Text_MayaDefeat:
++	.string "Vaya, que buen combate.$"
++Route2_InfiniteRegions_Text_MayaAfter:
++	.string "Nos veremos en otra ruta.$"
++Route2_InfiniteRegions_Text_Sign:
++	.string "RUTA 2\n"
++	.string "CIUDAD VERDE - CIUDAD PLATEADA$"
+diff --git a/data/maps/ViridianForest_InfiniteRegions/map.json b/data/maps/ViridianForest_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/ViridianForest_InfiniteRegions/map.json
+@@ -0,0 +1,71 @@
++{
++  "id": "MAP_INFINITE_REGIONS_VIRIDIAN_FOREST",
++  "name": "ViridianForest_InfiniteRegions",
++  "layout": "LAYOUT_PETALBURG_WOODS",
++  "music": "MUS_PETALBURG_WOODS",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_VIRIDIAN_FOREST",
++  "requires_flash": false,
++  "weather": "WEATHER_SHADE",
++  "map_type": "MAP_TYPE_ROUTE",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER",
++      "x": 7, "y": 32, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN_LEFT_AND_RIGHT",
++      "movement_range_x": 0, "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "ViridianForest_InfiniteRegions_EventScript_Kevin",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER",
++      "x": 4, "y": 14, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN_UP_AND_RIGHT",
++      "movement_range_x": 0, "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "ViridianForest_InfiniteRegions_EventScript_Luis",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER",
++      "x": 15, "y": 19, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
++      "movement_range_x": 1, "movement_range_y": 2,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "ViridianForest_InfiniteRegions_EventScript_Sara",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_BOY_2",
++      "x": 30, "y": 34, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
++      "movement_range_x": 2, "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "ViridianForest_InfiniteRegions_EventScript_Researcher",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    { "x": 14, "y": 5, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_ROUTE2", "dest_warp_id": "0" },
++    { "x": 15, "y": 5, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_ROUTE2", "dest_warp_id": "1" }
++  ],
++  "coord_events": [],
++  "bg_events": [
++    {
++      "type": "sign", "x": 14, "y": 32, "elevation": 3,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "ViridianForest_InfiniteRegions_EventScript_Sign"
++    }
++  ]
++}
+diff --git a/data/maps/ViridianForest_InfiniteRegions/scripts.inc b/data/maps/ViridianForest_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/ViridianForest_InfiniteRegions/scripts.inc
+@@ -0,0 +1,67 @@
++ViridianForest_InfiniteRegions_MapScripts::
++	.byte 0
++
++ViridianForest_InfiniteRegions_EventScript_Kevin::
++	trainerbattle_single TRAINER_KEVIN_KANTO_FOREST, ViridianForest_InfiniteRegions_Text_KevinIntro, ViridianForest_InfiniteRegions_Text_KevinDefeat
++	msgbox ViridianForest_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++ViridianForest_InfiniteRegions_EventScript_Luis::
++	trainerbattle_single TRAINER_LUIS_KANTO_FOREST, ViridianForest_InfiniteRegions_Text_LuisIntro, ViridianForest_InfiniteRegions_Text_LuisDefeat
++	msgbox ViridianForest_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++ViridianForest_InfiniteRegions_EventScript_Sara::
++	trainerbattle_single TRAINER_SARA_KANTO_FOREST, ViridianForest_InfiniteRegions_Text_SaraIntro, ViridianForest_InfiniteRegions_Text_SaraDefeat
++	msgbox ViridianForest_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++
++ViridianForest_InfiniteRegions_EventScript_Researcher::
++	lock
++	faceplayer
++	special Special_InfiniteRegionsForestEventCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq ViridianForest_InfiniteRegions_EventScript_ResearcherDone
++	msgbox ViridianForest_InfiniteRegions_Text_Researcher, MSGBOX_DEFAULT
++	giveitem ITEM_POTION
++	special Special_InfiniteRegionsForestEventCompleted
++	msgbox ViridianForest_InfiniteRegions_Text_ResearcherThanks, MSGBOX_DEFAULT
++	release
++	end
++
++ViridianForest_InfiniteRegions_EventScript_ResearcherDone::
++	msgbox ViridianForest_InfiniteRegions_Text_ResearcherDone, MSGBOX_DEFAULT
++	release
++	end
++
++ViridianForest_InfiniteRegions_EventScript_Sign::
++	msgbox ViridianForest_InfiniteRegions_Text_Sign, MSGBOX_SIGN
++	end
++
++ViridianForest_InfiniteRegions_Text_KevinIntro:
++	.string "Mira lo que he encontrado entre\n"
++	.string "los arboles!$"
++ViridianForest_InfiniteRegions_Text_KevinDefeat:
++	.string "Mis insectos necesitan practica.$"
++ViridianForest_InfiniteRegions_Text_LuisIntro:
++	.string "Los POKEMON de tipo BICHO son\n"
++	.string "muy interesantes!$"
++ViridianForest_InfiniteRegions_Text_LuisDefeat:
++	.string "Has ganado esta vez.$"
++ViridianForest_InfiniteRegions_Text_SaraIntro:
++	.string "No te dejare pasar tan facilmente!$"
++ViridianForest_InfiniteRegions_Text_SaraDefeat:
++	.string "Mi equipo aun puede mejorar.$"
++ViridianForest_InfiniteRegions_Text_After:
++	.string "Voy a seguir investigando el bosque.$"
++ViridianForest_InfiniteRegions_Text_Researcher:
++	.string "He perdido una medicina durante\n"
++	.string "mi investigacion. Puedes ayudarme?\p"
++	.string "Gracias! Toma esta POCION.$"
++ViridianForest_InfiniteRegions_Text_ResearcherThanks:
++	.string "Tu ayuda ha sido muy valiosa.$"
++ViridianForest_InfiniteRegions_Text_ResearcherDone:
++	.string "Ya me ayudaste antes. Gracias!$"
++ViridianForest_InfiniteRegions_Text_Sign:
++	.string "BOSQUE VERDE\n"
++	.string "Un hogar para muchos POKEMON.$"
+diff --git a/data/maps/PewterCity_InfiniteRegions/map.json b/data/maps/PewterCity_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PewterCity_InfiniteRegions/map.json
+@@ -0,0 +1,43 @@
++{
++  "id": "MAP_INFINITE_REGIONS_PEWTER_CITY",
++  "name": "PewterCity_InfiniteRegions",
++  "layout": "LAYOUT_RUSTBORO_CITY",
++  "music": "MUS_RUSTBORO",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_PEWTER_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_CITY",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    { "map": "MAP_INFINITE_REGIONS_ROUTE2", "offset": 0, "direction": "down" }
++  ],
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_MAN_3",
++      "x": 26, "y": 23, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
++      "movement_range_x": 1, "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "PewterCity_InfiniteRegions_EventScript_Citizen",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    { "x": 27, "y": 19, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_PEWTER_GYM", "dest_warp_id": "0" },
++    { "x": 11, "y": 15, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_PEWTER_MUSEUM_1F", "dest_warp_id": "0" }
++  ],
++  "coord_events": [],
++  "bg_events": [
++    {
++      "type": "sign", "x": 19, "y": 27, "elevation": 3,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "PewterCity_InfiniteRegions_EventScript_Sign"
++    }
++  ]
++}
+diff --git a/data/maps/PewterCity_InfiniteRegions/scripts.inc b/data/maps/PewterCity_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PewterCity_InfiniteRegions/scripts.inc
+@@ -0,0 +1,17 @@
++PewterCity_InfiniteRegions_MapScripts::
++	.byte 0
++
++PewterCity_InfiniteRegions_EventScript_Citizen::
++	msgbox PewterCity_InfiniteRegions_Text_Citizen, MSGBOX_NPC
++	end
++
++PewterCity_InfiniteRegions_EventScript_Sign::
++	msgbox PewterCity_InfiniteRegions_Text_Sign, MSGBOX_SIGN
++	end
++
++PewterCity_InfiniteRegions_Text_Citizen:
++	.string "CIUDAD PLATEADA es conocida por\n"
++	.string "su gimnasio de tipo ROCA.$"
++PewterCity_InfiniteRegions_Text_Sign:
++	.string "CIUDAD PLATEADA\n"
++	.string "La ciudad de piedra.$"
+diff --git a/data/maps/PewterCity_Museum1F_InfiniteRegions/map.json b/data/maps/PewterCity_Museum1F_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PewterCity_Museum1F_InfiniteRegions/map.json
+@@ -0,0 +1,35 @@
++{
++  "id": "MAP_INFINITE_REGIONS_PEWTER_MUSEUM_1F",
++  "name": "PewterCity_Museum1F_InfiniteRegions",
++  "layout": "LAYOUT_RUSTBORO_CITY_DEVON_CORP_1F",
++  "music": "MUS_RUSTBORO",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_PEWTER_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_DEVON_EMPLOYEE",
++      "x": 2, "y": 6, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
++      "movement_range_x": 1, "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "PewterCity_Museum1F_InfiniteRegions_EventScript_Guide",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    { "x": 5, "y": 8, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_PEWTER_CITY", "dest_warp_id": "1" },
++    { "x": 14, "y": 1, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_PEWTER_MUSEUM_2F", "dest_warp_id": "0" }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+diff --git a/data/maps/PewterCity_Museum1F_InfiniteRegions/scripts.inc b/data/maps/PewterCity_Museum1F_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PewterCity_Museum1F_InfiniteRegions/scripts.inc
+@@ -0,0 +1,28 @@
++PewterCity_Museum1F_InfiniteRegions_MapScripts::
++	.byte 0
++
++PewterCity_Museum1F_InfiniteRegions_EventScript_Guide::
++	lock
++	faceplayer
++	special Special_InfiniteRegionsMuseumRewardCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq PewterCity_Museum1F_InfiniteRegions_EventScript_RewardDone
++	msgbox PewterCity_Museum1F_InfiniteRegions_Text_Guide, MSGBOX_DEFAULT
++	giveitem ITEM_POTION
++	special Special_InfiniteRegionsMuseumRewardClaimed
++	msgbox PewterCity_Museum1F_InfiniteRegions_Text_Thanks, MSGBOX_DEFAULT
++	release
++	end
++
++PewterCity_Museum1F_InfiniteRegions_EventScript_RewardDone::
++	msgbox PewterCity_Museum1F_InfiniteRegions_Text_Done, MSGBOX_DEFAULT
++	release
++	end
++
++PewterCity_Museum1F_InfiniteRegions_Text_Guide:
++	.string "Gracias por visitar el museo.\n"
++	.string "Acepta esta POCION como recuerdo.$"
++PewterCity_Museum1F_InfiniteRegions_Text_Thanks:
++	.string "Disfruta la exposicion.$"
++PewterCity_Museum1F_InfiniteRegions_Text_Done:
++	.string "Ya recibiste tu recuerdo.$"
+diff --git a/data/maps/PewterCity_Museum2F_InfiniteRegions/map.json b/data/maps/PewterCity_Museum2F_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PewterCity_Museum2F_InfiniteRegions/map.json
+@@ -0,0 +1,34 @@
++{
++  "id": "MAP_INFINITE_REGIONS_PEWTER_MUSEUM_2F",
++  "name": "PewterCity_Museum2F_InfiniteRegions",
++  "layout": "LAYOUT_RUSTBORO_CITY_DEVON_CORP_2F",
++  "music": "MUS_RUSTBORO",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_PEWTER_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_1",
++      "x": 6, "y": 5, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_UP",
++      "movement_range_x": 0, "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "PewterCity_Museum2F_InfiniteRegions_EventScript_Scientist",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    { "x": 14, "y": 1, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_PEWTER_MUSEUM_1F", "dest_warp_id": "1" }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+diff --git a/data/maps/PewterCity_Museum2F_InfiniteRegions/scripts.inc b/data/maps/PewterCity_Museum2F_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PewterCity_Museum2F_InfiniteRegions/scripts.inc
+@@ -0,0 +1,13 @@
++PewterCity_Museum2F_InfiniteRegions_MapScripts::
++	.byte 0
++
++PewterCity_Museum2F_InfiniteRegions_EventScript_Scientist::
++	lock
++	faceplayer
++	msgbox PewterCity_Museum2F_InfiniteRegions_Text_Scientist, MSGBOX_DEFAULT
++	release
++	end
++
++PewterCity_Museum2F_InfiniteRegions_Text_Scientist:
++	.string "Aqui estudiamos los fosiles y\n"
++	.string "la historia de los POKEMON.$"
+diff --git a/data/maps/PewterCity_Gym_InfiniteRegions/map.json b/data/maps/PewterCity_Gym_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PewterCity_Gym_InfiniteRegions/map.json
+@@ -0,0 +1,45 @@
++{
++  "id": "MAP_INFINITE_REGIONS_PEWTER_GYM",
++  "name": "PewterCity_Gym_InfiniteRegions",
++  "layout": "LAYOUT_RUSTBORO_CITY_GYM",
++  "music": "MUS_GYM",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_PEWTER_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": false,
++  "show_map_name": false,
++  "battle_scene": "MAP_BATTLE_SCENE_GYM",
++  "connections": null,
++  "object_events": [
++    {
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
++      "x": 3, "y": 9, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 0, "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "PewterCity_Gym_InfiniteRegions_EventScript_Helper",
++      "flag": "0"
++    },
++    {
++      "graphics_id": "OBJ_EVENT_GFX_ROXANNE",
++      "x": 5, "y": 2, "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 0, "movement_range_y": 0,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "PewterCity_Gym_InfiniteRegions_EventScript_Brock",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    { "x": 5, "y": 19, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_PEWTER_CITY", "dest_warp_id": "0" },
++    { "x": 6, "y": 19, "elevation": 0, "dest_map": "MAP_INFINITE_REGIONS_PEWTER_CITY", "dest_warp_id": "0" }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+diff --git a/data/maps/PewterCity_Gym_InfiniteRegions/scripts.inc b/data/maps/PewterCity_Gym_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/PewterCity_Gym_InfiniteRegions/scripts.inc
+@@ -0,0 +1,29 @@
++PewterCity_Gym_InfiniteRegions_MapScripts::
++	.byte 0
++
++PewterCity_Gym_InfiniteRegions_EventScript_Helper::
++	trainerbattle_single TRAINER_GUIDE_PEWTER_GYM, PewterCity_Gym_InfiniteRegions_Text_HelperIntro, PewterCity_Gym_InfiniteRegions_Text_HelperDefeat
++	msgbox PewterCity_Gym_InfiniteRegions_Text_HelperAfter, MSGBOX_AUTOCLOSE
++	end
++
++PewterCity_Gym_InfiniteRegions_EventScript_Brock::
++	trainerbattle_single TRAINER_BROCK_KANTO_GYM, PewterCity_Gym_InfiniteRegions_Text_BrockIntro, PewterCity_Gym_InfiniteRegions_Text_BrockDefeat
++	special Special_InfiniteRegionsPewterBadgeEarned
++	msgbox PewterCity_Gym_InfiniteRegions_Text_BrockAfter, MSGBOX_DEFAULT
++	end
++
++PewterCity_Gym_InfiniteRegions_Text_HelperIntro:
++	.string "El gimnasio de CIUDAD PLATEADA\n"
++	.string "pone a prueba tu estrategia.$"
++PewterCity_Gym_InfiniteRegions_Text_HelperDefeat:
++	.string "Buen combate.$"
++PewterCity_Gym_InfiniteRegions_Text_HelperAfter:
++	.string "El tipo ROCA resiste muchos golpes.$"
++PewterCity_Gym_InfiniteRegions_Text_BrockIntro:
++	.string "Soy BROCK, lider de este gimnasio.\n"
++	.string "Demuestrame tu fuerza!$"
++PewterCity_Gym_InfiniteRegions_Text_BrockDefeat:
++	.string "Has demostrado tu determinacion.$"
++PewterCity_Gym_InfiniteRegions_Text_BrockAfter:
++	.string "Te concedo la medalla de CIUDAD\n"
++	.string "PLATEADA. Tu aventura continua!$"
+diff --git a/src/data/trainers.party b/src/data/trainers.party
+--- a/src/data/trainers.party
++++ b/src/data/trainers.party
+@@ -16908,0 +16909,86 @@
++
++=== TRAINER_LUCAS_KANTO_ROUTE2 ===
++Name: LUCAS
++Class: Youngster
++Pic: Youngster
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Rattata
++Level: 5
++
++=== TRAINER_MAYA_KANTO_ROUTE2 ===
++Name: MAYA
++Class: Lass
++Pic: Lass
++Gender: Female
++Music: Female
++Double Battle: No
++AI: Basic Trainer
++
++Pidgey
++Level: 5
++
++=== TRAINER_KEVIN_KANTO_FOREST ===
++Name: KEVIN
++Class: Bug Catcher
++Pic: Bug Catcher
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Caterpie
++Level: 5
++
++Weedle
++Level: 5
++
++=== TRAINER_LUIS_KANTO_FOREST ===
++Name: LUIS
++Class: Bug Catcher
++Pic: Bug Catcher
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Metapod
++Level: 6
++
++=== TRAINER_SARA_KANTO_FOREST ===
++Name: SARA
++Class: Bug Catcher
++Pic: Bug Catcher
++Gender: Female
++Music: Female
++Double Battle: No
++AI: Basic Trainer
++
++Caterpie
++Level: 6
++
++Weedle
++Level: 6
++
++=== TRAINER_GUIDE_PEWTER_GYM ===
++Name: GYM GUIDE
++Class: Camper
++Pic: Camper
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Geodude
++Level: 10
++
++=== TRAINER_BROCK_KANTO_GYM ===
++Name: BROCK
++Class: Leader
++Pic: Hiker
++Gender: Male
++Music: Gym Leader
++Double Battle: No
++AI: Basic Trainer
++
++Geodude
++Level: 12
++
++Onix
++Level: 14
+diff --git a/include/constants/opponents.h b/include/constants/opponents.h
+--- a/include/constants/opponents.h
++++ b/include/constants/opponents.h
+@@ -853,8 +853,15 @@
+ #define TRAINER_BRENDAN_PLACEHOLDER         853
+ #define TRAINER_MAY_PLACEHOLDER             854
+ #define TRAINER_TOMAS_KANTO_ROUTE1          855
+ #define TRAINER_MIGUEL_KANTO_ROUTE1         856
++#define TRAINER_LUCAS_KANTO_ROUTE2          857
++#define TRAINER_MAYA_KANTO_ROUTE2           858
++#define TRAINER_KEVIN_KANTO_FOREST          859
++#define TRAINER_LUIS_KANTO_FOREST           860
++#define TRAINER_SARA_KANTO_FOREST           861
++#define TRAINER_GUIDE_PEWTER_GYM            862
++#define TRAINER_BROCK_KANTO_GYM             863
+ 
+ // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 9 additional trainers before trainer flag space overflows
+ //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
+ //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
+ 
+-#define TRAINERS_COUNT_EMERALD     857
++#define TRAINERS_COUNT_EMERALD     864
+diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
+--- a/data/maps/map_groups.json
++++ b/data/maps/map_groups.json
+@@ -1163,5 +1163,11 @@
+   "gMapGroup_InfiniteRegionsKanto": [
+     "PalletTown_InfiniteRegions",
+     "Route1_InfiniteRegions",
+     "ViridianCity_InfiniteRegions",
+-    "PalletTown_Lab_InfiniteRegions"
++    "PalletTown_Lab_InfiniteRegions",
++    "Route2_InfiniteRegions",
++    "ViridianForest_InfiniteRegions",
++    "PewterCity_InfiniteRegions",
++    "PewterCity_Museum1F_InfiniteRegions",
++    "PewterCity_Museum2F_InfiniteRegions",
++    "PewterCity_Gym_InfiniteRegions"
+   ]
+ }
