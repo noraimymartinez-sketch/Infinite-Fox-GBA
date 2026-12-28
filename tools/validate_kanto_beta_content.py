@@ -280,10 +280,14 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Vermilion City may expose only the implemented gym, S.S. Anne and city-service interiors.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_VERMILION_GYM" for w in city_warps):
         errors.append("Vermilion City must connect to the implemented Vermilion Gym.")
-    if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR" for w in city_warps):
-        errors.append("Vermilion City must connect to the implemented S.S. Anne boarding gate.")
-    if len(city_warps) != 8:
-        errors.append("Vermilion City must expose the gym, three harbor tiles and four implemented building entrances.")
+    city_coord_events = vermilion.get("coord_events", [])
+    if len(city_warps) != 5:
+        errors.append("Vermilion City must expose only the gym and four implemented building entrances as unconditional warps.")
+    if any(w.get("dest_map") == "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR" for w in city_warps):
+        errors.append("S.S. Anne boarding must not bypass the ticket-gated harbor coordinate events.")
+    boarding_events = [event for event in city_coord_events if event.get("script") == "VermilionCity_InfiniteRegions_EventScript_BoardSSAnne"]
+    if len(boarding_events) != 3 or {(event.get("x"), event.get("y")) for event in boarding_events} != {(22, 33), (23, 33), (24, 33)}:
+        errors.append("All three harbor approaches must use the ticket-gated S.S. Anne boarding event.")
     if any(item.get("status") != "implemented" for item in vermilion.get("vermilion_city_buildings", [])):
         errors.append("Every Vermilion city service listed in the contract must be implemented in patch 0014.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE" for w in r5.get("warp_events", [])):
@@ -389,7 +393,7 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("pokemart VermilionMart_InfiniteRegions_Items", "Special_InfiniteRegionsFanClubVoucherClaimed", "ITEM_BIKE_VOUCHER", "Special_InfiniteRegionsOldRodClaimed", "ITEM_OLD_ROD", "EventScript_PkmnCenterNurse_Frlg"):
         if token not in kanto_block_06:
             errors.append(f"Vermilion city services are missing {token}.")
-    for token in ("Step onto the pier to board.$", "The S.S. ANNE has departed.", "Special_InfiniteRegionsSSAnneDepartedCheck"):
+    for token in ("Step onto the pier to board.$", "The S.S. ANNE has departed.", "Special_InfiniteRegionsSSAnneDepartedCheck", "removeitem ITEM_SS_TICKET, 1", "Special_InfiniteRegionsSSAnneBoarded", "warp MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR, 19, 1"):
         if token not in kanto_block_06:
             errors.append(f"S.S. Anne harbor messaging is missing {token}.")
     if not vermilion.get("ship_progression", {}).get("captain_requires_rival_defeated"):
