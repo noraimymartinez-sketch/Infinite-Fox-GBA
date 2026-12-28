@@ -74,6 +74,20 @@ class KantoBetaContentTests(unittest.TestCase):
         ):
             self.assertIn(token, patch)
 
+    def test_vermilion_route6_gym_ss_anne_and_cut_contract(self):
+        import json
+        path = Path(__file__).resolve().parents[1] / "data/regions/kanto/vermilion-ss-anne-block.json"
+        contract = json.loads(path.read_text(encoding="utf-8"))
+        self.assertEqual(len(contract["maps"]), 9)
+        route6 = [item for item in contract["trainers"] if item["id"].endswith("_ROUTE6")]
+        self.assertEqual(len(route6), 6)
+        self.assertIn("TRAINER_LT_SURGE_KANTO_GYM", {item["id"] for item in contract["trainers"]})
+        self.assertFalse(contract["hm01_cut_policy"]["requires_teaching_move_to_party"])
+        self.assertFalse(contract["hm01_cut_policy"]["requires_badge"])
+        self.assertTrue(contract["hm01_cut_policy"]["hm_move_can_be_forgotten_in_move_management_menu"])
+        self.assertIn("INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED", contract["regional_event_flags"])
+        self.assertIn("INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE", contract["regional_event_flags"])
+
     def test_extended_trainer_flags_preserve_emerald_system_flag_offsets(self):
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
         self.assertIn("TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1", patch)
