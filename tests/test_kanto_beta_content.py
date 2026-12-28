@@ -45,6 +45,11 @@ class KantoBetaContentTests(unittest.TestCase):
             self.assertTrue(raw.startswith("{"))
             self.assertEqual(__import__("json").loads(raw)["region"], "REGION_KANTO")
 
+    def test_bill_sea_cottage_rescue_and_ticket_reward_are_present(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0013-bill-sea-cottage-ss-ticket.patch").read_text(encoding="utf-8")
+        for token in ("INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED", "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED", "Special_InfiniteRegionsBillRescued", "Special_InfiniteRegionsSSTicketClaimed", "checkitemspace ITEM_SS_TICKET", "giveitem_msg BillSeaCottage_InfiniteRegions_Text_TicketReceived, ITEM_SS_TICKET, 1", "BillSeaCottage_InfiniteRegions_EventScript_NoTicketSpace"):
+            self.assertIn(token, patch)
+
     def test_extended_trainer_flags_preserve_emerald_system_flag_offsets(self):
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
         self.assertIn("TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1", patch)
