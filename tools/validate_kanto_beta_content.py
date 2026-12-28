@@ -33,6 +33,7 @@ def validate(root: Path = ROOT) -> list[str]:
     kanto_block_03 = (root / "patches/beta/0011-kanto-route3-mt-moon-cerulean-blockout.patch").read_text(encoding="utf-8")
     kanto_block_04 = (root / "patches/beta/0012-kanto-nugget-bridge-route24-route25-rival.patch").read_text(encoding="utf-8")
     kanto_block_05 = (root / "patches/beta/0013-bill-sea-cottage-ss-ticket.patch").read_text(encoding="utf-8")
+    kanto_block_06 = (root / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
     milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
     listed_patches = [line.strip() for line in series.splitlines() if line.strip() and not line.lstrip().startswith("#")]
@@ -77,6 +78,8 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Beta patch series is missing the Nugget Bridge/Route 25/rival patch.")
     if "0013-bill-sea-cottage-ss-ticket.patch" not in series:
         errors.append("Beta patch series is missing the Bill Sea Cottage/S.S. Ticket patch.")
+    if "0014-kanto-route5-route6-vermilion-blockout.patch" not in series:
+        errors.append("Beta patch series is missing the Route 5/Route 6/Vermilion blockout patch.")
     for token in (
         "MAP_INFINITE_REGIONS_ROUTE24", "MAP_INFINITE_REGIONS_ROUTE25",
         "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE",
@@ -213,6 +216,67 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Cerulean Gym must use its native Kanto map ID and FRLG layout.")
     if "MAP_INFINITE_REGIONS_CERULEAN_GYM" not in kanto_block_03:
         errors.append("Cerulean City must connect to the custom Cerulean Gym map.")
+    for token in (
+        "MAP_INFINITE_REGIONS_ROUTE5", "MAP_INFINITE_REGIONS_ROUTE6",
+        "MAP_INFINITE_REGIONS_VERMILION_CITY",
+        "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
+        "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+        "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
+        "LAYOUT_ROUTE5", "LAYOUT_ROUTE6", "LAYOUT_VERMILION_CITY",
+        "LAYOUT_UNDERGROUND_PATH_ENTRANCE", "LAYOUT_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+        "Route5_InfiniteRegions_MapScripts",
+        "Route6_InfiniteRegions_MapScripts",
+        "VermilionCity_InfiniteRegions_MapScripts",
+        "UndergroundPathNorthEntrance_InfiniteRegions_MapScripts",
+        "UndergroundPathNorthSouthTunnel_InfiniteRegions_MapScripts",
+        "UndergroundPathSouthEntrance_InfiniteRegions_MapScripts",
+    ):
+        if token not in kanto_block_06:
+            errors.append(f"Kanto block 6 patch is missing {token}.")
+    block6_maps = {}
+    for path, expected_layout in (
+        ("data/maps/Route5_InfiniteRegions/map.json", "LAYOUT_ROUTE5"),
+        ("data/maps/Route6_InfiniteRegions/map.json", "LAYOUT_ROUTE6"),
+        ("data/maps/VermilionCity_InfiniteRegions/map.json", "LAYOUT_VERMILION_CITY"),
+        ("data/maps/UndergroundPathNorthEntrance_InfiniteRegions/map.json", "LAYOUT_UNDERGROUND_PATH_ENTRANCE"),
+        ("data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/map.json", "LAYOUT_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL"),
+        ("data/maps/UndergroundPathSouthEntrance_InfiniteRegions/map.json", "LAYOUT_UNDERGROUND_PATH_ENTRANCE"),
+    ):
+        raw_map = extract_added_file_from_patch(kanto_block_06, path)
+        try:
+            map_data = json.loads(raw_map)
+        except json.JSONDecodeError as exc:
+            errors.append(f"Invalid JSON in {path}: {exc}.")
+            continue
+        block6_maps[path] = map_data
+        if map_data.get("region") != "REGION_KANTO" or map_data.get("layout") != expected_layout:
+            errors.append(f"{path} must use its native Kanto layout.")
+        if not map_data.get("name", "").endswith("_InfiniteRegions"):
+            errors.append(f"{path} must use the InfiniteRegions map namespace.")
+    r5 = block6_maps.get("data/maps/Route5_InfiniteRegions/map.json", {})
+    r6 = block6_maps.get("data/maps/Route6_InfiniteRegions/map.json", {})
+    vermilion = block6_maps.get("data/maps/VermilionCity_InfiniteRegions/map.json", {})
+    north = block6_maps.get("data/maps/UndergroundPathNorthEntrance_InfiniteRegions/map.json", {})
+    tunnel = block6_maps.get("data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/map.json", {})
+    south = block6_maps.get("data/maps/UndergroundPathSouthEntrance_InfiniteRegions/map.json", {})
+    if not any(c.get("map") == "MAP_INFINITE_REGIONS_CERULEAN_CITY" and c.get("direction") == "up" for c in r5.get("connections", [])):
+        errors.append("Route 5 must connect north to Cerulean City.")
+    if not any(c.get("map") == "MAP_INFINITE_REGIONS_VERMILION_CITY" and c.get("direction") == "down" for c in r6.get("connections", [])):
+        errors.append("Route 6 must connect south to Vermilion City.")
+    if not any(c.get("map") == "MAP_INFINITE_REGIONS_ROUTE6" and c.get("direction") == "up" for c in vermilion.get("connections", [])):
+        errors.append("Vermilion City must connect north to Route 6.")
+    if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE" for w in r5.get("warp_events", [])):
+        errors.append("Route 5 must provide access to the northern Underground Path entrance.")
+    if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE" for w in r6.get("warp_events", [])):
+        errors.append("Route 6 must provide access to the southern Underground Path entrance.")
+    if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL" for w in north.get("warp_events", [])):
+        errors.append("The northern Underground Path entrance must connect to the tunnel.")
+    if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE" for w in tunnel.get("warp_events", [])) or not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE" for w in tunnel.get("warp_events", [])):
+        errors.append("The Underground Path tunnel must connect both entrances.")
+    if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL" for w in south.get("warp_events", [])):
+        errors.append("The southern Underground Path entrance must connect to the tunnel.")
+    if "MAP_INFINITE_REGIONS_ROUTE5" not in kanto_block_06 or '"direction": "down"' not in kanto_block_06:
+        errors.append("Cerulean City must connect south to Route 5.")
     if "0001-region-state-foundation.patch" not in series:
         errors.append("Beta patch series must retain its regional foundation.")
     return errors
@@ -223,7 +287,7 @@ def main() -> int:
         for error in errors:
             print(f"ERROR: {error}")
         return 1
-    print("Kanto beta content contract: OK (Pallet Town through Bill’s Sea Cottage and the S.S. Ticket event are patched; engine build and emulator validation remain pending).")
+    print("Kanto beta content contract: OK (Pallet Town through Vermilion City blockout and the S.S. Ticket event are patched; engine build and emulator validation remain pending).")
     return 0
 
 if __name__ == "__main__":
