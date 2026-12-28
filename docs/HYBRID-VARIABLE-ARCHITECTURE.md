@@ -24,6 +24,8 @@ Es una auditoría de solo lectura. No cambia el upstream ni genera alias. Tiene 
 
 ## Decisión técnica
 
-El flujo de compilación híbrida completa queda pausado hasta diseñar almacenamiento separado y compatible con las partidas guardadas. Próximo enfoque seguro: prototipo de una localidad Kanto con eventos propios y estado aislado, sin importar en bloque todos los scripts FRLG. Después habrá que probar guardado/carga, viajes entre regiones y que los eventos de una región no alteren el progreso de otra.
+El flujo de compilación híbrida completa queda pausado hasta diseñar almacenamiento separado y compatible con las partidas guardadas. Para el primer bloque de Pueblo Paleta se utiliza el byte `infiniteRegionsEventFlags[INFINITE_REGIONS_REGION_KANTO]` ya reservado en SaveBlock3. El parche `0007-kanto-pallet-town-namespaced-starter-state.patch` asigna el bit `INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN` y consulta/actualiza ese bit mediante especiales C. Los tres objetos iniciales dejan de utilizar las banderas `FLAG_HIDE_LITTLEROOT...` de Hoenn. El único indicador global que se conserva es `FLAG_SYS_POKEMON_GET`, que representa el estado general del jugador de haber recibido un Pokémon, no un avance narrativo de Hoenn. No se importan scripts FRLG ni se asignan identificadores `VAR_*` de Emerald/FRLG.
+
+El harness C se amplía para comprobar que la elección de inicial se conserva al simular guardado/carga y que el bit de Kanto no modifica el byte de eventos de Johto. Esta prueba unitaria no sustituye una partida real ni el recorrido en emulador. La compilación de la serie completa se ejecuta con siete parches; el mapa y los layouts siguen siendo bloques temporales Emerald.
 
 No se ha generado una ROM híbrida ni un parche BPS final.
