@@ -105,6 +105,7 @@ def validate(root: Path = ROOT) -> list[str]:
         "Special_InfiniteRegionsKantoStarterSquirtleCheck",
         "Special_InfiniteRegionsNuggetBridgeRewardClaimed",
         "Special_InfiniteRegionsNuggetBridgeRewardCheck",
+        "Special_InfiniteRegionsNuggetBridgeTrainersCheck",
         "Special_InfiniteRegionsCeruleanRivalDefeated",
         "Special_InfiniteRegionsCeruleanRivalCheck",
         "Special_InfiniteRegionsCascadeBadgeCheck",
@@ -152,7 +153,7 @@ def validate(root: Path = ROOT) -> list[str]:
         or "Special_InfiniteRegionsKantoStarterCharmanderCheck" not in kanto_block_04
         or "Special_InfiniteRegionsKantoStarterSquirtleCheck" not in kanto_block_04
     ):
-        errors.append("The Route 24 rival encounter must branch on the selected Kanto starter.")
+        errors.append("The Cerulean City rival encounter must branch on the selected Kanto starter.")
     if (
         "Special_InfiniteRegionsNuggetBridgeRewardCheck" not in kanto_block_04
         or "Special_InfiniteRegionsNuggetBridgeRewardClaimed" not in kanto_block_04
