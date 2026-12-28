@@ -1,8 +1,7 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -902,1 +902,22 @@
- #define TRAINER_HALEY_KANTO_ROUTE25      895
+@@ -914,2 +914,23 @@
 +#define TRAINER_KEIGO_KANTO_ROUTE6         896
 +#define TRAINER_RICKY_KANTO_ROUTE6         897
 +#define TRAINER_NANCY_KANTO_ROUTE6         898
@@ -24,11 +23,13 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 +#define TRAINER_BLUE_SS_ANNE_BULBASAUR              914
 +#define TRAINER_BLUE_SS_ANNE_CHARMANDER             915
 +#define TRAINER_BLUE_SS_ANNE_SQUIRTLE               916
+ #if IS_FRLG
+ #define TRAINERS_COUNT TRAINERS_COUNT_FRLG
 
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
 +++ b/data/maps/map_groups.json
-@@ -1177,1 +1177,18 @@
+@@ -1183,1 +1183,18 @@
 -    "BillSeaCottage_InfiniteRegions"
 +    "BillSeaCottage_InfiniteRegions",
 +    "Route5_InfiniteRegions",
@@ -52,7 +53,7 @@ diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 diff --git a/data/event_scripts.s b/data/event_scripts.s
 --- a/data/event_scripts.s
 +++ b/data/event_scripts.s
-@@ -1760,1 +1760,18 @@
+@@ -1761,1 +1761,18 @@
  	.include "data/maps/BillSeaCottage_InfiniteRegions/scripts.inc"
 +	.include "data/maps/Route5_InfiniteRegions/scripts.inc"
 +	.include "data/maps/Route6_InfiniteRegions/scripts.inc"
@@ -822,7 +823,7 @@ new file mode 100644
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -17380,4 +17380,345 @@
+@@ -17861,4 +17861,345 @@
  Oddish
  Level: 16
  Bellsprout
@@ -1494,8 +1495,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +    INFINITE_REGIONS_KANTO_EVENT_FAN_CLUB_VOUCHER,
 +    INFINITE_REGIONS_KANTO_EVENT_OLD_ROD,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
-@@ -64,1 +68,22 @@
- u16 Special_InfiniteRegionsSSTicketClaimedCheck(void);
+@@ -85,1 +85,22 @@
 +u16 Special_InfiniteRegionsThunderGymSwitchOne(void);
 +u16 Special_InfiniteRegionsThunderGymSwitchOneCheck(void);
 +u16 Special_InfiniteRegionsThunderGymDoorUnlocked(void);
@@ -1517,6 +1517,7 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +u16 Special_InfiniteRegionsFanClubVoucherCheck(void);
 +u16 Special_InfiniteRegionsOldRodClaimed(void);
 +u16 Special_InfiniteRegionsOldRodClaimedCheck(void);
+ #endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
 
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
