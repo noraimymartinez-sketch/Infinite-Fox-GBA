@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
   "block": "Kanto: Route 5 through S.S. Anne and Vermilion Gym",
-  "status": "partial_gym_hm01_and_ss_anne_implemented_city_buildings_pending",
+  "status": "kanto_vermilion_content_implemented_validation_pending",
   "progression": {
     "prerequisite": "Cascade Badge, Cerulean rival encounter and S.S. Ticket",
     "route_order": [
@@ -80,6 +80,26 @@
       "id": "MAP_INFINITE_REGIONS_SS_ANNE_KITCHEN",
       "layout": "LAYOUT_SSANNE_KITCHEN",
       "role": "Implemented: kitchen interior and corridor connection"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_VERMILION_POKEMON_CENTER_1F",
+      "layout": "LAYOUT_POKEMON_CENTER_1F_FRLG",
+      "role": "Implemented: healing service and Kanto respawn point"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_VERMILION_MART",
+      "layout": "LAYOUT_MART_FRLG",
+      "role": "Implemented: standard Kanto campaign shop inventory"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_VERMILION_FAN_CLUB",
+      "layout": "LAYOUT_VERMILION_CITY_POKEMON_FAN_CLUB",
+      "role": "Implemented: chairman story and retry-safe one-time Bike Voucher"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_VERMILION_FISHING_HOUSE",
+      "layout": "LAYOUT_HOUSE1_FRLG",
+      "role": "Implemented: retry-safe one-time Old Rod handoff"
     }
   ],
   "connections": [
@@ -132,27 +152,37 @@
   "vermilion_city_buildings": [
     {
       "name": "Pokémon Center",
-      "event": "healing and standard services"
+      "event": "healing and standard services",
+      "map": "MAP_INFINITE_REGIONS_VERMILION_POKEMON_CENTER_1F",
+      "status": "implemented"
     },
     {
       "name": "Poké Mart",
-      "event": "standard shop inventory for current campaign tier"
+      "event": "standard shop inventory for current campaign tier",
+      "map": "MAP_INFINITE_REGIONS_VERMILION_MART",
+      "status": "implemented"
     },
     {
       "name": "Pokémon Fan Club",
-      "event": "chairman dialogue and one-time Bike Voucher reward"
+      "event": "chairman dialogue and one-time Bike Voucher reward",
+      "map": "MAP_INFINITE_REGIONS_VERMILION_FAN_CLUB",
+      "status": "implemented"
     },
     {
       "name": "Harbor",
-      "event": "S.S. Ticket check and boarding"
+      "event": "S.S. Ticket check and boarding",
+      "status": "implemented"
     },
     {
       "name": "Vermilion Gym",
-      "event": "Lt. Surge challenge entrance"
+      "event": "Lt. Surge challenge entrance",
+      "status": "implemented"
     },
     {
       "name": "Fishing house",
-      "event": "Old Rod handoff, once only"
+      "event": "Old Rod handoff, once only",
+      "map": "MAP_INFINITE_REGIONS_VERMILION_FISHING_HOUSE",
+      "status": "implemented"
     }
   ],
   "trainers": [
