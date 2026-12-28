@@ -1,7 +1,7 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -870,5 +870,9 @@
+@@ -870,5 +870,8 @@
 -#define TRAINERS_COUNT_EMERALD     864
 -#define MAX_TRAINERS_COUNT_EMERALD 864
 +#define TRAINER_FLAGS_LEGACY_COUNT 864
