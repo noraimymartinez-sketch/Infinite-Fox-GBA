@@ -109,7 +109,10 @@ class KantoBetaContentTests(unittest.TestCase):
         }
         self.assertEqual(maps["Route5_InfiniteRegions"]["warp_events"][0]["dest_warp_id"], "1")
         north = maps["UndergroundPathNorthEntrance_InfiniteRegions"]["warp_events"]
-        self.assertTrue(all(w["dest_map"] == "MAP_INFINITE_REGIONS_ROUTE5" and w["dest_warp_id"] == "0" for w in north[:3]))
+        self.assertEqual(
+            [(w["dest_map"], w["dest_warp_id"]) for w in north[:3]],
+            [("MAP_INFINITE_REGIONS_ROUTE5", "0")] * 3,
+        )
         self.assertEqual((north[3]["dest_map"], north[3]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL", "0"))
         tunnel = maps["UndergroundPathNorthSouthTunnel_InfiniteRegions"]["warp_events"]
         self.assertEqual((tunnel[0]["dest_map"], tunnel[0]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE", "3"))
