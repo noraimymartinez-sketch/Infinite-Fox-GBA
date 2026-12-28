@@ -368,8 +368,8 @@
     },
     {
       "id": "IR_KANTO_VERMILION_RIVAL_SS_ANNE",
-      "trigger": "reach_upper_deck",
-      "rule": "One-time rival battle on the upper deck; choose one of three trainer parties using the stored Kanto starter identity and persist the result in regional save data."
+      "trigger": "reach_upper_corridor",
+      "rule": "One-time rival battle in the S.S. Anne 2F corridor; choose one of three Blue trainer parties using the stored Kanto starter identity, persist the result regionally, and require this victory before the captain can grant HM01."
     },
     {
       "id": "IR_KANTO_SS_ANNE_CAPTAIN_HELPED",
@@ -454,6 +454,7 @@
   "ship_progression": {
     "boarding": "Requires S.S. Ticket; the ticket is removed only after the 1F boarding transition succeeds.",
     "departure": "The ship departs after both captain-helped and HM01-obtained regional flags are set.",
-    "rival": "The 2F encounter selects the matching Blue party for Bulbasaur, Charmander or Squirtle."
+    "rival": "The 2F corridor encounter selects the matching Blue party for Bulbasaur, Charmander or Squirtle and must be completed before the captain event.",
+    "captain_requires_rival_defeated": true
   }
 }
