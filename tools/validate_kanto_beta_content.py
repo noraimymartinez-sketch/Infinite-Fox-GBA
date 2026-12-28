@@ -268,10 +268,16 @@ def validate(root: Path = ROOT) -> list[str]:
     if not any(c.get("map") == "MAP_INFINITE_REGIONS_ROUTE6" and c.get("direction") == "up" for c in vermilion.get("connections", [])):
         errors.append("Vermilion City must connect north to Route 6.")
     city_warps = vermilion.get("warp_events", [])
-    if any(w.get("dest_map") != "MAP_INFINITE_REGIONS_VERMILION_GYM" for w in city_warps):
-        errors.append("Vermilion City may expose only the implemented gym interior until the other buildings and ship are patched.")
+    implemented_city_destinations = {
+        "MAP_INFINITE_REGIONS_VERMILION_GYM",
+        "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
+    }
+    if any(w.get("dest_map") not in implemented_city_destinations for w in city_warps):
+        errors.append("Vermilion City may expose only the implemented gym and S.S. Anne interiors until the remaining buildings are patched.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_VERMILION_GYM" for w in city_warps):
         errors.append("Vermilion City must connect to the implemented Vermilion Gym.")
+    if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR" for w in city_warps):
+        errors.append("Vermilion City must connect to the implemented S.S. Anne boarding gate.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE" for w in r5.get("warp_events", [])):
         errors.append("Route 5 must provide access to the northern Underground Path entrance.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE" for w in r6.get("warp_events", [])):
