@@ -73,16 +73,16 @@ def validate(root: Path = ROOT) -> list[str]:
         "MAP_INFINITE_REGIONS_ROUTE24", "MAP_INFINITE_REGIONS_ROUTE25",
         "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE",
         "LAYOUT_ROUTE24", "LAYOUT_ROUTE25", "LAYOUT_ROUTE25_SEA_COTTAGE",
-        "Route24_InfiniteRegions_EventScript_Rival",
+        "CeruleanCity_InfiniteRegions_EventScript_Rival",
         "Route24_InfiniteRegions_EventScript_Rocket",
         "Route24_InfiniteRegions_EventScript_Ethan",
         "Route24_InfiniteRegions_EventScript_Shane",
         "Route25_InfiniteRegions_EventScript_Franklin",
         "Route25_InfiniteRegions_EventScript_Haley",
         "BillSeaCottage_InfiniteRegions_EventScript_Bill",
-        "TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR",
-        "TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER",
-        "TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE",
+        "TRAINER_BLUE_CERULEAN_BULBASAUR",
+        "TRAINER_BLUE_CERULEAN_CHARMANDER",
+        "TRAINER_BLUE_CERULEAN_SQUIRTLE",
         "TRAINER_ROCKET_NUGGET_BRIDGE",
         "TRAINER_CALE_KANTO_ROUTE24", "TRAINER_ALI_KANTO_ROUTE24",
         "TRAINER_TIMMY_KANTO_ROUTE24", "TRAINER_RELI_KANTO_ROUTE24",
@@ -96,6 +96,7 @@ def validate(root: Path = ROOT) -> list[str]:
         "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER",
         "INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE",
         "INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD",
+        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED",
         "Special_InfiniteRegionsKantoStarterBulbasaurChosen",
         "Special_InfiniteRegionsKantoStarterBulbasaurCheck",
         "Special_InfiniteRegionsKantoStarterCharmanderChosen",
@@ -104,9 +105,12 @@ def validate(root: Path = ROOT) -> list[str]:
         "Special_InfiniteRegionsKantoStarterSquirtleCheck",
         "Special_InfiniteRegionsNuggetBridgeRewardClaimed",
         "Special_InfiniteRegionsNuggetBridgeRewardCheck",
-        "trainerbattle_single TRAINER_BLUE_KANTO_ROUTE24_BULBASAUR",
-        "trainerbattle_single TRAINER_BLUE_KANTO_ROUTE24_CHARMANDER",
-        "trainerbattle_single TRAINER_BLUE_KANTO_ROUTE24_SQUIRTLE",
+        "Special_InfiniteRegionsCeruleanRivalDefeated",
+        "Special_InfiniteRegionsCeruleanRivalCheck",
+        "Special_InfiniteRegionsCascadeBadgeCheck",
+        "trainerbattle_no_intro TRAINER_BLUE_CERULEAN_BULBASAUR",
+        "trainerbattle_no_intro TRAINER_BLUE_CERULEAN_CHARMANDER",
+        "trainerbattle_no_intro TRAINER_BLUE_CERULEAN_SQUIRTLE",
         "trainerbattle_single TRAINER_ROCKET_NUGGET_BRIDGE",
         "checkitemspace ITEM_NUGGET", "giveitem ITEM_NUGGET",
     ):
@@ -137,6 +141,12 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Route 24 must connect to Route 25.")
     if not any(c.get("map") == "MAP_INFINITE_REGIONS_ROUTE24" and c.get("direction") == "left" for c in route25_connections):
         errors.append("Route 25 must connect back to Route 24.")
+    if (
+        "Special_InfiniteRegionsCascadeBadgeCheck" not in kanto_block_04
+        or "Special_InfiniteRegionsCeruleanRivalCheck" not in kanto_block_04
+        or "Special_InfiniteRegionsCeruleanRivalDefeated" not in kanto_block_04
+    ):
+        errors.append("The Cerulean rival encounter must be badge-gated and persisted in Kanto regional state.")
     if (
         "Special_InfiniteRegionsKantoStarterBulbasaurCheck" not in kanto_block_04
         or "Special_InfiniteRegionsKantoStarterCharmanderCheck" not in kanto_block_04
