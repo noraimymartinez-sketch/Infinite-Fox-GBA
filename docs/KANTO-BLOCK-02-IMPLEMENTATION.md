@@ -1,6 +1,6 @@
 # Bloque 2 de Kanto: Ruta 2, Bosque Verde y Ciudad Plateada
 
-**Estado:** auditoría de compatibilidad completada; integración jugable pendiente.  
+**Estado:** mapas, scripts y equipos de entrenadores añadidos al parche 0009; aplicación consecutiva, compilación y prueba en emulador pendientes.  
 **Rama objetivo:** `feature/kanto-full-campaign`.  
 **Base del motor:** `rh-hideout/pokeemerald-expansion` en `2055c608d21511b5937f73c437a899497ea6ff08`.
 
@@ -37,7 +37,7 @@ Los mapas originales FRLG de estas zonas existen en el upstream, pero sus script
 - Variables de escena como `VAR_MAP_SCENE_PEWTER_CITY` y `VAR_MAP_SCENE_PEWTER_CITY_MUSEUM_1F`.
 - Banderas globales como `FLAG_BADGE01_GET`, `FLAG_DEFEATED_BROCK`, `FLAG_GOT_TM39_FROM_BROCK`, `FLAG_GOT_OLD_AMBER`, `FLAG_GOT_HM05` y `FLAG_DID_MIMIEN_TRADE`.
 
-Por tanto, el parche 0008 debe crear mapas y scripts propios. No debe copiar los scripts FRLG de Ciudad Plateada, del museo ni del gimnasio. Tampoco debe asignar variables de historia Emerald/FRLG para recordar la medalla, recompensas o progreso de Kanto.
+Por tanto, los parches 0008 y 0009 separan el estado regional de la creación de mapas y scripts propios. El parche 0008 añade las banderas regionales; el 0009 crea los seis mapas y sus eventos. No debe copiar los scripts FRLG de Ciudad Plateada, del museo ni del gimnasio. Tampoco debe asignar variables de historia Emerald/FRLG para recordar la medalla, recompensas o progreso de Kanto.
 
 ## Estado regional de Kanto
 
@@ -74,14 +74,14 @@ Los equipos, niveles, objetos, movimientos y recompensas se definirán en `src/d
 - Las dos plantas del museo deben tener warps de ida y vuelta correctamente emparejados.
 - El gimnasio debe regresar a Ciudad Plateada sin alterar el mapa de origen del guardado.
 
-## Puertas de validación del parche 0008
+## Puertas de validación de los parches 0008–0009
 
 1. Los seis mapas propios aparecen en el grupo de mapas Kanto de Infinite Regions y tienen scripts incluidos en `data/event_scripts.s`.
 2. Cada conexión y cada warp apunta a un mapa existente y a un índice de warp válido.
 3. Ningún script nuevo utiliza las variables de escena o banderas globales FRLG/Emerald enumeradas en la auditoría.
 4. La medalla y los eventos secundarios se guardan en los flags regionales de Kanto y sobreviven a guardar/cerrar/cargar.
 5. Los siete entrenadores nuevos, si se usan todos, no exceden el límite de IDs disponible.
-6. Los parches 0001–0008 se aplican consecutivamente al commit upstream fijado.
+6. Los parches 0001–0009 se aplican consecutivamente al commit upstream fijado.
 7. La compilación completa y los tests automatizados pasan.
 8. Se prueba manualmente en emulador la ruta Ciudad Verde → Ruta 2 → Bosque Verde → Ruta 2 → Ciudad Plateada, incluyendo museo, gimnasio y persistencia de la medalla.
 
