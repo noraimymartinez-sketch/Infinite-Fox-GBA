@@ -120,7 +120,7 @@ diff --git a/data/event_scripts.s b/data/event_scripts.s
 diff --git a/src/data/trainers.party b/src/data/trainers.party
 --- a/src/data/trainers.party
 +++ b/src/data/trainers.party
-@@ -17000,2 +17000,190 @@
+@@ -17000,2 +17000,189 @@
  Onix
  Level: 14
 +
@@ -310,7 +310,6 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +
 +Starmie
 +Level: 20
-+
 diff --git a/data/maps/Route3_InfiniteRegions/map.json b/data/maps/Route3_InfiniteRegions/map.json
 new file mode 100644
 --- /dev/null
