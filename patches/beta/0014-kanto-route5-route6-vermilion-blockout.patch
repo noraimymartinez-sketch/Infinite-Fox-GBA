@@ -1395,3 +1395,10 @@ diff --git a/src/party_menu.c b/src/party_menu.c
                  break;
              }
          }
+
+diff --git a/include/config/pokemon.h b/include/config/pokemon.h
+--- a/include/config/pokemon.h
++++ b/include/config/pokemon.h
+@@ -57,1 +57,1 @@
+-#define P_CAN_FORGET_HIDDEN_MOVE         FALSE       // If TRUE, Pokémon can forget any move, even if it is an HM.
++#define P_CAN_FORGET_HIDDEN_MOVE         TRUE        // If TRUE, Pokémon can forget any move, even if it is an HM.
