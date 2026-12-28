@@ -274,5 +274,5 @@ if __name__ == "__main__":
         self.assertIn("checkitem ITEM_SS_TICKET", patch)
         self.assertIn("removeitem ITEM_SS_TICKET, 1", patch)
         self.assertIn("Special_InfiniteRegionsSSAnneBoarded", patch)
-        self.assertIn("warp MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR, 19, 1", patch)
+        self.assertIn("warp MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR, 19, 2", patch)
         self.assertIn('"x": 24,\n+      "y": 33', patch)
