@@ -1,3 +1,15 @@
+diff --git a/include/constants/opponents.h b/include/constants/opponents.h
+--- a/include/constants/opponents.h
++++ b/include/constants/opponents.h
+@@ -902,1 +902,7 @@
+ #define TRAINER_HALEY_KANTO_ROUTE25        895
++#define TRAINER_KEIGO_KANTO_ROUTE6         896
++#define TRAINER_RICKY_KANTO_ROUTE6         897
++#define TRAINER_NANCY_KANTO_ROUTE6         898
++#define TRAINER_ELIJAH_KANTO_ROUTE6        899
++#define TRAINER_ISABELLE_KANTO_ROUTE6      900
++#define TRAINER_JEFF_KANTO_ROUTE6          901
+
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
 +++ b/data/maps/map_groups.json
@@ -67,7 +79,7 @@ new file mode 100644
 +      "y": 31,
 +      "elevation": 0,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
-+      "dest_warp_id": "1"
++      "dest_warp_id": "4"
 +    }
 +  ],
 +  "coord_events": [],
@@ -78,7 +90,7 @@ new file mode 100644
 +      "y": 32,
 +      "elevation": 0,
 +      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-+      "script": "Route5_EventScript_UndergroundPathSign"
++      "script": "Route5_InfiniteRegions_EventScript_UndergroundPathSign"
 +    }
 +  ]
 +}
@@ -123,7 +135,7 @@ new file mode 100644
 +      "movement_range_y": 1,
 +      "trainer_type": "TRAINER_TYPE_NORMAL",
 +      "trainer_sight_or_berry_tree_id": "5",
-+      "script": "Route6_EventScript_Keigo",
++      "script": "Route6_InfiniteRegions_EventScript_Keigo",
 +      "flag": "0"
 +    },
 +    {
@@ -137,7 +149,7 @@ new file mode 100644
 +      "movement_range_y": 1,
 +      "trainer_type": "TRAINER_TYPE_NORMAL",
 +      "trainer_sight_or_berry_tree_id": "0",
-+      "script": "Route6_EventScript_Ricky",
++      "script": "Route6_InfiniteRegions_EventScript_Ricky",
 +      "flag": "0"
 +    },
 +    {
@@ -151,7 +163,7 @@ new file mode 100644
 +      "movement_range_y": 1,
 +      "trainer_type": "TRAINER_TYPE_NORMAL",
 +      "trainer_sight_or_berry_tree_id": "0",
-+      "script": "Route6_EventScript_Nancy",
++      "script": "Route6_InfiniteRegions_EventScript_Nancy",
 +      "flag": "0"
 +    },
 +    {
@@ -165,7 +177,7 @@ new file mode 100644
 +      "movement_range_y": 1,
 +      "trainer_type": "TRAINER_TYPE_NORMAL",
 +      "trainer_sight_or_berry_tree_id": "3",
-+      "script": "Route6_EventScript_Elijah",
++      "script": "Route6_InfiniteRegions_EventScript_Elijah",
 +      "flag": "0"
 +    },
 +    {
@@ -179,7 +191,7 @@ new file mode 100644
 +      "movement_range_y": 1,
 +      "trainer_type": "TRAINER_TYPE_NORMAL",
 +      "trainer_sight_or_berry_tree_id": "3",
-+      "script": "Route6_EventScript_Isabelle",
++      "script": "Route6_InfiniteRegions_EventScript_Isabelle",
 +      "flag": "0"
 +    },
 +    {
@@ -193,7 +205,7 @@ new file mode 100644
 +      "movement_range_y": 1,
 +      "trainer_type": "TRAINER_TYPE_NORMAL",
 +      "trainer_sight_or_berry_tree_id": "3",
-+      "script": "Route6_EventScript_Jeff",
++      "script": "Route6_InfiniteRegions_EventScript_Jeff",
 +      "flag": "0"
 +    }
 +  ],
@@ -203,7 +215,7 @@ new file mode 100644
 +      "y": 13,
 +      "elevation": 0,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
-+      "dest_warp_id": "1"
++      "dest_warp_id": "4"
 +    }
 +  ],
 +  "coord_events": [],
@@ -214,7 +226,7 @@ new file mode 100644
 +      "y": 15,
 +      "elevation": 0,
 +      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-+      "script": "Route6_EventScript_UndergroundPathSign"
++      "script": "Route6_InfiniteRegions_EventScript_UndergroundPathSign"
 +    }
 +  ]
 +}
@@ -259,7 +271,7 @@ new file mode 100644
 +      "movement_range_y": 1,
 +      "trainer_type": "TRAINER_TYPE_NONE",
 +      "trainer_sight_or_berry_tree_id": "0",
-+      "script": "VermilionCity_EventScript_Woman",
++      "script": "VermilionCity_InfiniteRegions_EventScript_Woman",
 +      "flag": "0"
 +    },
 +    {
@@ -273,7 +285,7 @@ new file mode 100644
 +      "movement_range_y": 1,
 +      "trainer_type": "TRAINER_TYPE_NONE",
 +      "trainer_sight_or_berry_tree_id": "0",
-+      "script": "VermilionCity_EventScript_OldMan2",
++      "script": "VermilionCity_InfiniteRegions_EventScript_OldMan2",
 +      "flag": "0"
 +    },
 +    {
@@ -287,49 +299,12 @@ new file mode 100644
 +      "movement_range_y": 2,
 +      "trainer_type": "TRAINER_TYPE_NONE",
 +      "trainer_sight_or_berry_tree_id": "0",
-+      "script": "VermilionCity_EventScript_Machop",
++      "script": "VermilionCity_InfiniteRegions_EventScript_Machop",
 +      "flag": "0"
 +    }
 +  ],
 +  "warp_events": [],
-+  "coord_events": [
-+    {
-+      "type": "trigger",
-+      "x": 22,
-+      "y": 33,
-+      "elevation": 0,
-+      "var": "VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER",
-+      "var_value": "0",
-+      "script": "VermilionCity_EventScript_CheckTicketLeft"
-+    },
-+    {
-+      "type": "trigger",
-+      "x": 23,
-+      "y": 33,
-+      "elevation": 0,
-+      "var": "VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER",
-+      "var_value": "0",
-+      "script": "VermilionCity_EventScript_CheckTicketRight"
-+    },
-+    {
-+      "type": "trigger",
-+      "x": 22,
-+      "y": 32,
-+      "elevation": 0,
-+      "var": "VAR_TEMP_1",
-+      "var_value": "0",
-+      "script": "VermilionCity_EventScript_ExitedTicketCheck"
-+    },
-+    {
-+      "type": "trigger",
-+      "x": 23,
-+      "y": 32,
-+      "elevation": 0,
-+      "var": "VAR_TEMP_1",
-+      "var_value": "0",
-+      "script": "VermilionCity_EventScript_ExitedTicketCheck"
-+    }
-+  ],
++  "coord_events": [],
 +  "bg_events": [
 +    {
 +      "type": "sign",
@@ -337,7 +312,7 @@ new file mode 100644
 +      "y": 6,
 +      "elevation": 0,
 +      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-+      "script": "VermilionCity_EventScript_CitySign"
++      "script": "VermilionCity_InfiniteRegions_EventScript_CitySign"
 +    },
 +    {
 +      "type": "sign",
@@ -345,7 +320,7 @@ new file mode 100644
 +      "y": 18,
 +      "elevation": 0,
 +      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-+      "script": "VermilionCity_EventScript_HarborSign"
++      "script": "VermilionCity_InfiniteRegions_EventScript_HarborSign"
 +    }
 +  ]
 +}
@@ -384,7 +359,7 @@ new file mode 100644
 +      "movement_range_y": 1,
 +      "trainer_type": "TRAINER_TYPE_NONE",
 +      "trainer_sight_or_berry_tree_id": "0",
-+      "script": "UndergroundPath_NorthEntrance_EventScript_Saige",
++      "script": "UndergroundPathNorthEntrance_InfiniteRegions_EventScript_Saige",
 +      "flag": "0"
 +    }
 +  ],
@@ -394,28 +369,28 @@ new file mode 100644
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE5",
-+      "dest_warp_id": "0"
++      "dest_warp_id": "1"
 +    },
 +    {
 +      "x": 6,
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE5",
-+      "dest_warp_id": "0"
++      "dest_warp_id": "1"
 +    },
 +    {
 +      "x": 7,
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE5",
-+      "dest_warp_id": "0"
++      "dest_warp_id": "1"
 +    },
 +    {
 +      "x": 7,
 +      "y": 4,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
-+      "dest_warp_id": "0"
++      "dest_warp_id": "1"
 +    }
 +  ],
 +  "coord_events": [],
@@ -451,14 +426,14 @@ new file mode 100644
 +      "y": 3,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
-+      "dest_warp_id": "3"
++      "dest_warp_id": "4"
 +    },
 +    {
 +      "x": 3,
 +      "y": 60,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
-+      "dest_warp_id": "3"
++      "dest_warp_id": "4"
 +    }
 +  ],
 +  "coord_events": [],
@@ -486,7 +461,7 @@ new file mode 100644
 +  "show_map_name": true,
 +  "floor_number": 0,
 +  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
-+  "connections": 0,
++  "connections": null,
 +  "object_events": [
 +    {
 +      "type": "object",
@@ -499,7 +474,7 @@ new file mode 100644
 +      "movement_range_y": 1,
 +      "trainer_type": "TRAINER_TYPE_NONE",
 +      "trainer_sight_or_berry_tree_id": "0",
-+      "script": "UndergroundPath_SouthEntrance_EventScript_Woman",
++      "script": "UndergroundPathSouthEntrance_InfiniteRegions_EventScript_Woman",
 +      "flag": "0"
 +    }
 +  ],
@@ -509,28 +484,28 @@ new file mode 100644
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE6",
-+      "dest_warp_id": "0"
++      "dest_warp_id": "1"
 +    },
 +    {
 +      "x": 6,
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE6",
-+      "dest_warp_id": "0"
++      "dest_warp_id": "1"
 +    },
 +    {
 +      "x": 7,
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE6",
-+      "dest_warp_id": "0"
++      "dest_warp_id": "1"
 +    },
 +    {
 +      "x": 7,
 +      "y": 4,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
-+      "dest_warp_id": "1"
++      "dest_warp_id": "2"
 +    }
 +  ],
 +  "coord_events": [],
@@ -541,34 +516,169 @@ diff --git a/data/maps/Route5_InfiniteRegions/scripts.inc b/data/maps/Route5_Inf
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/Route5_InfiniteRegions/scripts.inc
-@@ -0,0 +1,2 @@
+@@ -0,0 +1,10 @@
 +Route5_InfiniteRegions_MapScripts::
 +	.byte 0
-
++
++Route5_InfiniteRegions_EventScript_UndergroundPathSign::
++	msgbox Route5_InfiniteRegions_Text_UndergroundPathSign, MSGBOX_SIGN
++	end
++
++Route5_InfiniteRegions_Text_UndergroundPathSign:
++	.string "PASADIZO SUBTERRANEO\n"
++	.string "CERULEAN CITY - VERMILION CITY$"
 diff --git a/data/maps/Route6_InfiniteRegions/scripts.inc b/data/maps/Route6_InfiniteRegions/scripts.inc
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/Route6_InfiniteRegions/scripts.inc
-@@ -0,0 +1,2 @@
+@@ -0,0 +1,60 @@
 +Route6_InfiniteRegions_MapScripts::
 +	.byte 0
-
++
++Route6_InfiniteRegions_EventScript_Keigo::
++	trainerbattle_single TRAINER_KEIGO_KANTO_ROUTE6, Route6_InfiniteRegions_Text_KeigoIntro, Route6_InfiniteRegions_Text_KeigoDefeat
++	msgbox Route6_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++Route6_InfiniteRegions_EventScript_Ricky::
++	trainerbattle_single TRAINER_RICKY_KANTO_ROUTE6, Route6_InfiniteRegions_Text_RickyIntro, Route6_InfiniteRegions_Text_RickyDefeat
++	msgbox Route6_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++Route6_InfiniteRegions_EventScript_Nancy::
++	trainerbattle_single TRAINER_NANCY_KANTO_ROUTE6, Route6_InfiniteRegions_Text_NancyIntro, Route6_InfiniteRegions_Text_NancyDefeat
++	msgbox Route6_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++Route6_InfiniteRegions_EventScript_Elijah::
++	trainerbattle_single TRAINER_ELIJAH_KANTO_ROUTE6, Route6_InfiniteRegions_Text_ElijahIntro, Route6_InfiniteRegions_Text_ElijahDefeat
++	msgbox Route6_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++Route6_InfiniteRegions_EventScript_Isabelle::
++	trainerbattle_single TRAINER_ISABELLE_KANTO_ROUTE6, Route6_InfiniteRegions_Text_IsabelleIntro, Route6_InfiniteRegions_Text_IsabelleDefeat
++	msgbox Route6_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++Route6_InfiniteRegions_EventScript_Jeff::
++	trainerbattle_single TRAINER_JEFF_KANTO_ROUTE6, Route6_InfiniteRegions_Text_JeffIntro, Route6_InfiniteRegions_Text_JeffDefeat
++	msgbox Route6_InfiniteRegions_Text_After, MSGBOX_AUTOCLOSE
++	end
++Route6_InfiniteRegions_EventScript_UndergroundPathSign::
++	msgbox Route6_InfiniteRegions_Text_UndergroundPathSign, MSGBOX_SIGN
++	end
++
++Route6_InfiniteRegions_Text_KeigoIntro:
++	.string "BUG POKEMON are everywhere!$"
++Route6_InfiniteRegions_Text_KeigoDefeat:
++	.string "My bugs need more practice.$"
++Route6_InfiniteRegions_Text_RickyIntro:
++	.string "Let's see how you handle my team!$"
++Route6_InfiniteRegions_Text_RickyDefeat:
++	.string "You were too strong!$"
++Route6_InfiniteRegions_Text_NancyIntro:
++	.string "A battle makes a walk more fun!$"
++Route6_InfiniteRegions_Text_NancyDefeat:
++	.string "I will keep training.$"
++Route6_InfiniteRegions_Text_ElijahIntro:
++	.string "My BUG POKEMON are ready!$"
++Route6_InfiniteRegions_Text_ElijahDefeat:
++	.string "You caught me off guard!$"
++Route6_InfiniteRegions_Text_IsabelleIntro:
++	.string "Let's have a friendly battle!$"
++Route6_InfiniteRegions_Text_IsabelleDefeat:
++	.string "That was a close match!$"
++Route6_InfiniteRegions_Text_JeffIntro:
++	.string "I won't back down!$"
++Route6_InfiniteRegions_Text_JeffDefeat:
++	.string "I need to get stronger.$"
++Route6_InfiniteRegions_Text_After:
++	.string "The UNDERGROUND PATH connects the two routes.$"
++Route6_InfiniteRegions_Text_UndergroundPathSign:
++	.string "UNDERGROUND PATH\n"
++	.string "CERULEAN CITY - VERMILION CITY$"
 diff --git a/data/maps/VermilionCity_InfiniteRegions/scripts.inc b/data/maps/VermilionCity_InfiniteRegions/scripts.inc
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/VermilionCity_InfiniteRegions/scripts.inc
-@@ -0,0 +1,2 @@
+@@ -0,0 +1,65 @@
 +VermilionCity_InfiniteRegions_MapScripts::
 +	.byte 0
-
++
++VermilionCity_InfiniteRegions_EventScript_Woman::
++	lock
++	faceplayer
++	msgbox VermilionCity_InfiniteRegions_Text_Woman, MSGBOX_DEFAULT
++	release
++	end
++VermilionCity_InfiniteRegions_EventScript_OldMan1::
++	lock
++	faceplayer
++	msgbox VermilionCity_InfiniteRegions_Text_OldMan1, MSGBOX_DEFAULT
++	release
++	end
++VermilionCity_InfiniteRegions_EventScript_OldMan2::
++	lock
++	faceplayer
++	msgbox VermilionCity_InfiniteRegions_Text_OldMan2, MSGBOX_DEFAULT
++	release
++	end
++VermilionCity_InfiniteRegions_EventScript_Machop::
++	lock
++	faceplayer
++	msgbox VermilionCity_InfiniteRegions_Text_Machop, MSGBOX_DEFAULT
++	release
++	end
++VermilionCity_InfiniteRegions_EventScript_Sailor::
++	lock
++	faceplayer
++	msgbox VermilionCity_InfiniteRegions_Text_Sailor, MSGBOX_DEFAULT
++	release
++	end
++VermilionCity_InfiniteRegions_EventScript_CitySign::
++	msgbox VermilionCity_InfiniteRegions_Text_CitySign, MSGBOX_SIGN
++	end
++VermilionCity_InfiniteRegions_EventScript_HarborSign::
++	checkitem ITEM_SS_TICKET
++	goto_if_eq VAR_RESULT, TRUE, VermilionCity_InfiniteRegions_EventScript_HarborTicket
++	msgbox VermilionCity_InfiniteRegions_Text_HarborNoTicket, MSGBOX_SIGN
++	end
++VermilionCity_InfiniteRegions_EventScript_HarborTicket::
++	msgbox VermilionCity_InfiniteRegions_Text_HarborTicket, MSGBOX_SIGN
++	end
++
++VermilionCity_InfiniteRegions_Text_Woman:
++	.string "The sea breeze is lovely today.$"
++VermilionCity_InfiniteRegions_Text_OldMan1:
++	.string "VERMILION CITY is a busy port.$"
++VermilionCity_InfiniteRegions_Text_OldMan2:
++	.string "The road south is a peaceful walk.$"
++VermilionCity_InfiniteRegions_Text_Machop:
++	.string "MACHOP is helping with the harbor work.$"
++VermilionCity_InfiniteRegions_Text_Sailor:
++	.string "The S.S. ANNE is being prepared.\\n"
++	.string "Please check back when boarding opens.$"
++VermilionCity_InfiniteRegions_Text_CitySign:
++	.string "VERMILION CITY\\n"
++	.string "THE PORT OF EXQUISITE SUNSETS$"
++VermilionCity_InfiniteRegions_Text_HarborNoTicket:
++	.string "S.S. ANNE HARBOR\\n"
++	.string "A valid ticket is required.$"
++VermilionCity_InfiniteRegions_Text_HarborTicket:
++	.string "Your S.S. TICKET is valid.\\n"
++	.string "Boarding will open in a later story chapter.$"
 diff --git a/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc b/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc
-@@ -0,0 +1,2 @@
+@@ -0,0 +1,12 @@
 +UndergroundPathNorthEntrance_InfiniteRegions_MapScripts::
 +	.byte 0
-
++
++UndergroundPathNorthEntrance_InfiniteRegions_EventScript_Saige::
++	lock
++	faceplayer
++	msgbox UndergroundPathNorthEntrance_InfiniteRegions_Text_Saige, MSGBOX_DEFAULT
++	release
++	end
++UndergroundPathNorthEntrance_InfiniteRegions_Text_Saige:
++	.string "This passage links CERULEAN CITY\\n"
++	.string "with VERMILION CITY.$"
 diff --git a/data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/scripts.inc b/data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/scripts.inc
 new file mode 100644
 --- /dev/null
@@ -576,11 +686,121 @@ new file mode 100644
 @@ -0,0 +1,2 @@
 +UndergroundPathNorthSouthTunnel_InfiniteRegions_MapScripts::
 +	.byte 0
-
 diff --git a/data/maps/UndergroundPathSouthEntrance_InfiniteRegions/scripts.inc b/data/maps/UndergroundPathSouthEntrance_InfiniteRegions/scripts.inc
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/UndergroundPathSouthEntrance_InfiniteRegions/scripts.inc
-@@ -0,0 +1,2 @@
+@@ -0,0 +1,11 @@
 +UndergroundPathSouthEntrance_InfiniteRegions_MapScripts::
 +	.byte 0
++
++UndergroundPathSouthEntrance_InfiniteRegions_EventScript_Woman::
++	lock
++	faceplayer
++	msgbox UndergroundPathSouthEntrance_InfiniteRegions_Text_Woman, MSGBOX_DEFAULT
++	release
++	end
++UndergroundPathSouthEntrance_InfiniteRegions_Text_Woman:
++	.string "You are close to VERMILION CITY.$"
+
+diff --git a/src/data/trainers.party b/src/data/trainers.party
+--- a/src/data/trainers.party
++++ b/src/data/trainers.party
+@@ -17380,2 +17380,74 @@
+ Oddish
+ Level: 16
+ Bellsprout
+ Level: 16
+
++=== TRAINER_KEIGO_KANTO_ROUTE6 ===
++Name: KEIGO
++Class: Bug Catcher
++Pic: Bug Catcher
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Weedle
++Level: 16
++
++Caterpie
++Level: 16
++
++Weedle
++Level: 16
++
++=== TRAINER_RICKY_KANTO_ROUTE6 ===
++Name: RICKY
++Class: Camper
++Pic: Camper
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Squirtle
++Level: 20
++
++=== TRAINER_NANCY_KANTO_ROUTE6 ===
++Name: NANCY
++Class: Picnicker
++Pic: Picnicker
++Gender: Female
++Music: Female
++Double Battle: No
++AI: Basic Trainer
++
++Oddish
++Level: 18
++
++Pidgey
++Level: 18
++
++=== TRAINER_ELIJAH_KANTO_ROUTE6 ===
++Name: ELIJAH
++Class: Bug Catcher
++Pic: Bug Catcher
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Weedle
++Level: 18
++
++Kakuna
++Level: 18
++
++Venonat
++Level: 18
++
++=== TRAINER_ISABELLE_KANTO_ROUTE6 ===
++Name: ISABELLE
++Class: Picnicker
++Pic: Picnicker
++Gender: Female
++Music: Female
++Double Battle: No
++AI: Basic Trainer
++
++Pidgey
++Level: 18
++
++Nidoran F
++Level: 18
++
++=== TRAINER_JEFF_KANTO_ROUTE6 ===
++Name: JEFF
++Class: Camper
++Pic: Camper
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Spearow
++Level: 16
++
++Raticate
++Level: 16
