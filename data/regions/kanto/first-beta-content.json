@@ -23,9 +23,8 @@
     "Route 4: cross the cave exit route and continue toward Cerulean City",
     "Cerulean City: explore the town and visit the Water-type gym",
     "Cerulean Gym: battle Diana and Luis before challenging Misty; record the Cascade Badge in Kanto regional save data and receive TM03 Water Pulse",
-    "Cerulean City: after earning the Cascade Badge, challenge the rival before entering Nugget Bridge; the rival team variant follows the Kanto starter selected in Pallet Town",
     "Cerulean City: after earning the Cascade Badge, challenge the rival; the team variant counters the Kanto starter chosen in Pallet Town",
-    "Route 24 / Nugget Bridge: defeat the five main bridge trainers and the optional sixth trainer; the Team Rocket member becomes challengeable after the five main trainers",
+    "Route 24 / Nugget Bridge: defeat all six bridge trainers; the Team Rocket member becomes challengeable only after all six have been defeated",
     "Route 24 / Nugget Bridge: defeat the Team Rocket member and claim the one-time Nugget reward",
     "Route 25: battle nine trainers while traveling north toward Bill's Sea Cottage",
     "Bill's Sea Cottage: help Bill restore his teleporter system and receive the S.S. Ticket once; if the Bag is full, make room and return to claim it"
@@ -121,7 +120,7 @@
     "Route 24 and Route 25 use native FRLG layouts and existing FRLG trainer definitions; the rival encounter branches on starter identity stored in Kanto regional event flags, and all new event/map behavior still requires sequential engine compilation and emulator playtesting.",
     "Route 24 and Route 25 use native FRLG Kanto layouts; reciprocal connections and the Bill cottage entrance require sequential engine build and emulator playtesting.",
     "The Route 24 rival has three trainer-party variants; the chosen Kanto starter is recorded in project-owned regional event flags, not Emerald story variables.",
-    "The Nugget Bridge reward is guarded by a Kanto regional event flag and can be claimed only once; inventory-space handling must be verified in emulator testing.",
+    "The Nugget Bridge Rocket encounter requires all six Route 24 trainers to be defeated and stores the one-time Nugget reward in Kanto regional event state.",
     "The Bill rescue and S.S. Ticket claim are stored in Kanto regional event flags; a full Bag must not consume the one-time reward."
   ],
   "viridian_city": {
