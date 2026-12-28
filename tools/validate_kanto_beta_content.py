@@ -393,7 +393,7 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("pokemart VermilionMart_InfiniteRegions_Items", "Special_InfiniteRegionsFanClubVoucherClaimed", "ITEM_BIKE_VOUCHER", "Special_InfiniteRegionsOldRodClaimed", "ITEM_OLD_ROD", "EventScript_PkmnCenterNurse_Frlg"):
         if token not in kanto_block_06:
             errors.append(f"Vermilion city services are missing {token}.")
-    for token in ("Step onto the pier to board.$", "The S.S. ANNE has departed.", "Special_InfiniteRegionsSSAnneDepartedCheck", "removeitem ITEM_SS_TICKET, 1", "Special_InfiniteRegionsSSAnneBoarded", "warp MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR, 19, 1"):
+    for token in ("Step onto the pier to board.$", "The S.S. ANNE has departed.", "Special_InfiniteRegionsSSAnneDepartedCheck", "removeitem ITEM_SS_TICKET, 1", "Special_InfiniteRegionsSSAnneBoarded", "warp MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR, 19, 2"):
         if token not in kanto_block_06:
             errors.append(f"S.S. Anne harbor messaging is missing {token}.")
     if not vermilion.get("ship_progression", {}).get("captain_requires_rival_defeated"):
