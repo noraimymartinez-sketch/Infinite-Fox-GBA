@@ -3101,3 +3101,18 @@ new file mode 100644
 +	.string "How are the fish biting?$"
 +VermilionFishingHouse_InfiniteRegions_Text_Decline:
 +	.string "Fishing can be fun. Maybe another time.$"
+
+diff --git a/data/maps/PalletTown_InfiniteRegions/map.json b/data/maps/PalletTown_InfiniteRegions/map.json
+--- a/data/maps/PalletTown_InfiniteRegions/map.json
++++ b/data/maps/PalletTown_InfiniteRegions/map.json
+@@ -51,1 +51,9 @@
+-  "warp_events": [],
++  "warp_events": [
++    {
++      "x": 16,
++      "y": 13,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB",
++      "dest_warp_id": "0"
++    }
++  ],
