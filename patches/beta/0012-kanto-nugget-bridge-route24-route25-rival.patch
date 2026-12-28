@@ -1,8 +1,8 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -895,1 +895,20 @@
- #if IS_FRLG
+@@ -894,2 +894,21 @@
+ #define TRAINER_MISTY_KANTO_GYM           876
 +#define TRAINER_BLUE_CERULEAN_BULBASAUR 877
 +#define TRAINER_BLUE_CERULEAN_CHARMANDER 878
 +#define TRAINER_BLUE_CERULEAN_SQUIRTLE 879
