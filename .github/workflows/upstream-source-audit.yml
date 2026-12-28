@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: rh-hideout/pokeemerald-expansion
-          ref: master
+          ref: 2055c608d21511b5937f73c437a899497ea6ff08
           path: upstream
           fetch-depth: 1
       - name: Set up Python
