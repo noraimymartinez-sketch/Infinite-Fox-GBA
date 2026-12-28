@@ -91,6 +91,34 @@ class KantoBetaContentTests(unittest.TestCase):
         self.assertIn("INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED", contract["regional_event_flags"])
         self.assertIn("INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE", contract["regional_event_flags"])
 
+    def test_underground_path_warp_indices_are_reciprocal(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        from validate_kanto_beta_content import extract_added_file_from_patch
+        import json
+        names = (
+            "Route5_InfiniteRegions",
+            "Route6_InfiniteRegions",
+            "UndergroundPathNorthEntrance_InfiniteRegions",
+            "UndergroundPathNorthSouthTunnel_InfiniteRegions",
+            "UndergroundPathSouthEntrance_InfiniteRegions",
+        )
+        maps = {
+            name: json.loads(extract_added_file_from_patch(patch, f"data/maps/{name}/map.json"))
+            for name in names
+        }
+        self.assertEqual(maps["Route5_InfiniteRegions"]["warp_events"][0]["dest_warp_id"], "1")
+        north = maps["UndergroundPathNorthEntrance_InfiniteRegions"]["warp_events"]
+        self.assertTrue(all(w["dest_map"] == "MAP_INFINITE_REGIONS_ROUTE5" and w["dest_warp_id"] == "0" for w in north[:3]))
+        self.assertEqual((north[3]["dest_map"], north[3]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL", "0"))
+        tunnel = maps["UndergroundPathNorthSouthTunnel_InfiniteRegions"]["warp_events"]
+        self.assertEqual((tunnel[0]["dest_map"], tunnel[0]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE", "3"))
+        self.assertEqual((tunnel[1]["dest_map"], tunnel[1]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE", "3"))
+        south = maps["UndergroundPathSouthEntrance_InfiniteRegions"]["warp_events"]
+        self.assertTrue(all(w["dest_map"] == "MAP_INFINITE_REGIONS_ROUTE6" and w["dest_warp_id"] == "0" for w in south[:3]))
+        self.assertEqual((south[3]["dest_map"], south[3]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL", "1"))
+        route6 = maps["Route6_InfiniteRegions"]["warp_events"]
+        self.assertEqual((route6[0]["dest_map"], route6[0]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE", "1"))
+
     def test_extended_trainer_flags_preserve_emerald_system_flag_offsets(self):
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
         self.assertIn("TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1", patch)
