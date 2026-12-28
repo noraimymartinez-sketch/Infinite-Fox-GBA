@@ -602,7 +602,7 @@ diff --git a/data/maps/Route24_InfiniteRegions/scripts.inc b/data/maps/Route24_I
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/Route24_InfiniteRegions/scripts.inc
-@@ -0,0 +1,103 @@
+@@ -0,0 +1,106 @@
 +Route24_InfiniteRegions_MapScripts::
 +	.byte 0
 +
@@ -626,14 +626,17 @@ new file mode 100644
 +	giveitem ITEM_NUGGET
 +	special Special_InfiniteRegionsNuggetBridgeRewardClaimed
 +	msgbox Route24_InfiniteRegions_Text_RocketReward, MSGBOX_DEFAULT
++	release
 +	end
 +
 +Route24_InfiniteRegions_EventScript_RocketNoRoom::
 +	msgbox Route24_InfiniteRegions_Text_RocketNoRoom, MSGBOX_DEFAULT
++	release
 +	end
 +
 +Route24_InfiniteRegions_EventScript_RocketDone::
 +	msgbox Route24_InfiniteRegions_Text_RocketDone, MSGBOX_NPC
++	release
 +	end
 +
 +Route24_InfiniteRegions_EventScript_Cale::
@@ -706,6 +709,7 @@ new file mode 100644
 +	.string "Seguire entrenando para mejorar.$"
 +Route24_InfiniteRegions_Text_Sign:
 +	.string "PUENTE PEPITA\nRUTA 24 - RUTA 25$"
+
 diff --git a/data/maps/Route25_InfiniteRegions/map.json b/data/maps/Route25_InfiniteRegions/map.json
 new file mode 100644
 --- /dev/null
