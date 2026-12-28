@@ -1,7 +1,7 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -902,1 +902,11 @@
+@@ -902,1 +902,22 @@
  #define TRAINER_HALEY_KANTO_ROUTE25        895
 +#define TRAINER_KEIGO_KANTO_ROUTE6         896
 +#define TRAINER_RICKY_KANTO_ROUTE6         897
@@ -13,11 +13,22 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 +#define TRAINER_DWAYNE_KANTO_GYM            903
 +#define TRAINER_TUCKER_KANTO_GYM            904
 +#define TRAINER_LT_SURGE_KANTO_GYM          905
++#define TRAINER_SAILOR_DYLAN_SS_ANNE                906
++#define TRAINER_SAILOR_HARRY_SS_ANNE                907
++#define TRAINER_GENTLEMAN_THOMAS_SS_ANNE            908
++#define TRAINER_GENTLEMAN_ARTHUR_SS_ANNE            909
++#define TRAINER_LADY_JULIA_SS_ANNE                  910
++#define TRAINER_FISHERMAN_DALE_SS_ANNE              911
++#define TRAINER_SAILOR_EDWARD_SS_ANNE               912
++#define TRAINER_GENTLEMAN_BROOKS_SS_ANNE            913
++#define TRAINER_BLUE_SS_ANNE_BULBASAUR              914
++#define TRAINER_BLUE_SS_ANNE_CHARMANDER             915
++#define TRAINER_BLUE_SS_ANNE_SQUIRTLE               916
 
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
 +++ b/data/maps/map_groups.json
-@@ -1177,1 +1177,8 @@
+@@ -1177,1 +1177,14 @@
 -    "BillSeaCottage_InfiniteRegions"
 +    "BillSeaCottage_InfiniteRegions",
 +    "Route5_InfiniteRegions",
@@ -26,12 +37,18 @@ diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 +    "UndergroundPathNorthEntrance_InfiniteRegions",
 +    "UndergroundPathNorthSouthTunnel_InfiniteRegions",
 +    "UndergroundPathSouthEntrance_InfiniteRegions",
-+    "VermilionGym_InfiniteRegions"
++    "VermilionGym_InfiniteRegions",
++    "SSAnne1FCorridor_InfiniteRegions",
++    "SSAnne2FCorridor_InfiniteRegions",
++    "SSAnneB1FCorridor_InfiniteRegions",
++    "SSAnneDeck_InfiniteRegions",
++    "SSAnneCaptainsOffice_InfiniteRegions",
++    "SSAnneKitchen_InfiniteRegions"
 
 diff --git a/data/event_scripts.s b/data/event_scripts.s
 --- a/data/event_scripts.s
 +++ b/data/event_scripts.s
-@@ -1760,1 +1760,8 @@
+@@ -1760,1 +1760,14 @@
  	.include "data/maps/BillSeaCottage_InfiniteRegions/scripts.inc"
 +	.include "data/maps/Route5_InfiniteRegions/scripts.inc"
 +	.include "data/maps/Route6_InfiniteRegions/scripts.inc"
@@ -40,6 +57,12 @@ diff --git a/data/event_scripts.s b/data/event_scripts.s
 +	.include "data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/scripts.inc"
 +	.include "data/maps/UndergroundPathSouthEntrance_InfiniteRegions/scripts.inc"
 +	.include "data/maps/VermilionGym_InfiniteRegions/scripts.inc"
++	.include "data/maps/SSAnne1FCorridor_InfiniteRegions/scripts.inc"
++	.include "data/maps/SSAnne2FCorridor_InfiniteRegions/scripts.inc"
++	.include "data/maps/SSAnneB1FCorridor_InfiniteRegions/scripts.inc"
++	.include "data/maps/SSAnneDeck_InfiniteRegions/scripts.inc"
++	.include "data/maps/SSAnneCaptainsOffice_InfiniteRegions/scripts.inc"
++	.include "data/maps/SSAnneKitchen_InfiniteRegions/scripts.inc"
 
 diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/CeruleanCity_InfiniteRegions/map.json
 --- a/data/maps/CeruleanCity_InfiniteRegions/map.json
@@ -241,7 +264,7 @@ diff --git a/data/maps/VermilionCity_InfiniteRegions/map.json b/data/maps/Vermil
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/VermilionCity_InfiniteRegions/map.json
-@@ -0,0 +1,96 @@
+@@ -0,0 +1,117 @@
 +{
 +  "id": "MAP_INFINITE_REGIONS_VERMILION_CITY",
 +  "name": "VermilionCity_InfiniteRegions",
@@ -316,6 +339,27 @@ new file mode 100644
 +      "elevation": 0,
 +      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_GYM",
 +      "dest_warp_id": "0"
++    },
++    {
++      "x": 22,
++      "y": 34,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
++      "dest_warp_id": "2"
++    },
++    {
++      "x": 23,
++      "y": 34,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
++      "dest_warp_id": "2"
++    },
++    {
++      "x": 24,
++      "y": 34,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
++      "dest_warp_id": "2"
 +    }
 +  ],
 +  "coord_events": [],
@@ -609,7 +653,7 @@ diff --git a/data/maps/VermilionCity_InfiniteRegions/scripts.inc b/data/maps/Ver
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/VermilionCity_InfiniteRegions/scripts.inc
-@@ -0,0 +1,65 @@
+@@ -0,0 +1,80 @@
 +VermilionCity_InfiniteRegions_MapScripts::
 +	.byte 0
 +
@@ -640,7 +684,19 @@ new file mode 100644
 +VermilionCity_InfiniteRegions_EventScript_Sailor::
 +	lock
 +	faceplayer
++	specialvar VAR_RESULT, Special_InfiniteRegionsSSAnneDepartedCheck
++	goto_if_eq VAR_RESULT, TRUE, VermilionCity_InfiniteRegions_EventScript_SailorDeparted
++	checkitem ITEM_SS_TICKET
++	goto_if_eq VAR_RESULT, FALSE, VermilionCity_InfiniteRegions_EventScript_SailorNoTicket
++	msgbox VermilionCity_InfiniteRegions_Text_SailorTicket, MSGBOX_DEFAULT
++	release
++	end
++VermilionCity_InfiniteRegions_EventScript_SailorNoTicket::
 +	msgbox VermilionCity_InfiniteRegions_Text_Sailor, MSGBOX_DEFAULT
++	release
++	end
++VermilionCity_InfiniteRegions_EventScript_SailorDeparted::
++	msgbox VermilionCity_InfiniteRegions_Text_SailorDeparted, MSGBOX_DEFAULT
 +	release
 +	end
 +VermilionCity_InfiniteRegions_EventScript_CitySign::
@@ -664,8 +720,11 @@ new file mode 100644
 +VermilionCity_InfiniteRegions_Text_Machop:
 +	.string "MACHOP is helping with the harbor work.$"
 +VermilionCity_InfiniteRegions_Text_Sailor:
-+	.string "The S.S. ANNE is being prepared.\n"
-+	.string "Please check back when boarding opens.$"
++	.string "A valid S.S. TICKET is needed to board.$"
++VermilionCity_InfiniteRegions_Text_SailorTicket:
++	.string "Your ticket is valid. Step onto the pier to board.$"
++VermilionCity_InfiniteRegions_Text_SailorDeparted:
++	.string "The S.S. ANNE has departed. It will not return.$"
 +VermilionCity_InfiniteRegions_Text_CitySign:
 +	.string "VERMILION CITY\n"
 +	.string "THE PORT OF EXQUISITE SUNSETS$"
@@ -817,6 +876,191 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 +
 +Raticate
 +Level: 16
++
++=== TRAINER_SAILOR_DYLAN_SS_ANNE ===
++Name: DYLAN
++Class: Sailor
++Pic: Sailor
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Shellder
++Level: 18
++
++Tentacool
++Level: 18
++
++
++=== TRAINER_SAILOR_HARRY_SS_ANNE ===
++Name: HARRY
++Class: Sailor
++Pic: Sailor
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Horsea
++Level: 18
++
++Machop
++Level: 18
++
++
++=== TRAINER_GENTLEMAN_THOMAS_SS_ANNE ===
++Name: THOMAS
++Class: Gentleman
++Pic: Gentleman
++Gender: Male
++Music: Rich
++Double Battle: No
++AI: Basic Trainer
++
++Growlithe
++Level: 19
++
++
++=== TRAINER_GENTLEMAN_ARTHUR_SS_ANNE ===
++Name: ARTHUR
++Class: Gentleman
++Pic: Gentleman
++Gender: Male
++Music: Rich
++Double Battle: No
++AI: Basic Trainer
++
++Ponyta
++Level: 19
++
++
++=== TRAINER_LADY_JULIA_SS_ANNE ===
++Name: JULIA
++Class: Lady
++Pic: Lady
++Gender: Female
++Music: Female
++Double Battle: No
++AI: Basic Trainer
++
++Pidgeotto
++Level: 18
++
++Raticate
++Level: 18
++
++
++=== TRAINER_FISHERMAN_DALE_SS_ANNE ===
++Name: DALE
++Class: Fisherman
++Pic: Fisherman
++Gender: Male
++Music: Hiker
++Double Battle: No
++AI: Basic Trainer
++
++Goldeen
++Level: 18
++
++Poliwag
++Level: 18
++
++
++=== TRAINER_SAILOR_EDWARD_SS_ANNE ===
++Name: EDWARD
++Class: Sailor
++Pic: Sailor
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Machop
++Level: 20
++
++
++=== TRAINER_GENTLEMAN_BROOKS_SS_ANNE ===
++Name: BROOKS
++Class: Gentleman
++Pic: Gentleman
++Gender: Male
++Music: Rich
++Double Battle: No
++AI: Basic Trainer
++
++Nidoran M
++Level: 19
++
++Nidorino
++Level: 19
++
++
++=== TRAINER_BLUE_SS_ANNE_BULBASAUR ===
++Name: BLUE
++Class: Rival
++Pic: Brendan
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Pidgeotto
++Level: 19
++
++Raticate
++Level: 16
++
++Kadabra
++Level: 18
++
++Charmeleon
++Level: 20
++
++
++=== TRAINER_BLUE_SS_ANNE_CHARMANDER ===
++Name: BLUE
++Class: Rival
++Pic: Brendan
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Pidgeotto
++Level: 19
++
++Raticate
++Level: 16
++
++Kadabra
++Level: 18
++
++Wartortle
++Level: 20
++
++
++=== TRAINER_BLUE_SS_ANNE_SQUIRTLE ===
++Name: BLUE
++Class: Rival
++Pic: Brendan
++Gender: Male
++Music: Male
++Double Battle: No
++AI: Basic Trainer
++
++Pidgeotto
++Level: 19
++
++Raticate
++Level: 16
++
++Kadabra
++Level: 18
++
++Ivysaur
++Level: 20
++
 +
 +=== TRAINER_BAILY_KANTO_GYM ===
 +Name: BAILY
@@ -1193,15 +1437,18 @@ diff --git a/include/global.h b/include/global.h
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
-@@ -43,2 +43,7 @@
+@@ -43,2 +43,10 @@
      INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED,
 +    INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_SWITCH_ONE,
 +    INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_DOOR_UNLOCKED,
 +    INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE,
 +    INFINITE_REGIONS_KANTO_EVENT_THUNDER_TM_CLAIMED,
 +    INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED,
++    INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_RIVAL_DEFEATED,
++    INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_CAPTAIN_HELPED,
++    INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_BOARDED,
      INFINITE_REGIONS_KANTO_EVENT_COUNT,
-@@ -64,1 +68,11 @@
+@@ -64,1 +68,18 @@
  u16 Special_InfiniteRegionsSSTicketClaimedCheck(void);
 +u16 Special_InfiniteRegionsThunderGymSwitchOne(void);
 +u16 Special_InfiniteRegionsThunderGymSwitchOneCheck(void);
@@ -1213,6 +1460,13 @@ diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/
 +u16 Special_InfiniteRegionsThunderTmClaimedCheck(void);
 +u16 Special_InfiniteRegionsHM01CutObtained(void);
 +u16 Special_InfiniteRegionsHM01CutCheck(void);
++u16 Special_InfiniteRegionsSSAnneRivalDefeated(void);
++u16 Special_InfiniteRegionsSSAnneRivalDefeatedCheck(void);
++u16 Special_InfiniteRegionsSSAnneCaptainHelped(void);
++u16 Special_InfiniteRegionsSSAnneCaptainHelpedCheck(void);
++u16 Special_InfiniteRegionsSSAnneBoarded(void);
++u16 Special_InfiniteRegionsSSAnneBoardedCheck(void);
++u16 Special_InfiniteRegionsSSAnneDepartedCheck(void);
 
 diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
 --- a/src/infinite_regions/region_state.c
@@ -1255,7 +1509,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        return (gSaveBlock3Ptr->infiniteRegionsEventFlags[region] & (1 << flag)) != 0;
 +    return (gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended[region][(flag - 8) / 8] & (1 << ((flag - 8) % 8))) != 0;
  }
-@@ -357,5 +366,70 @@
+@@ -357,5 +366,127 @@
  u16 Special_InfiniteRegionsSSTicketClaimedCheck(void)
  {
      return InfiniteRegions_GetEventFlag(
@@ -1327,10 +1581,56 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED);
 +}
 
++
++u16 Special_InfiniteRegionsSSAnneRivalDefeated(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_RIVAL_DEFEATED);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsSSAnneRivalDefeatedCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_RIVAL_DEFEATED);
++}
++
++u16 Special_InfiniteRegionsSSAnneCaptainHelped(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_CAPTAIN_HELPED);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsSSAnneCaptainHelpedCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_CAPTAIN_HELPED);
++}
++
++u16 Special_InfiniteRegionsSSAnneBoarded(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_BOARDED);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsSSAnneBoardedCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_BOARDED);
++}
++
++u16 Special_InfiniteRegionsSSAnneDepartedCheck(void)
++{
++    return Special_InfiniteRegionsSSAnneCaptainHelpedCheck()
++        && Special_InfiniteRegionsHM01CutCheck();
++}
+
 diff --git a/data/specials.inc b/data/specials.inc
 --- a/data/specials.inc
 +++ b/data/specials.inc
-@@ -1027,1 +1027,11 @@
+@@ -1027,1 +1027,18 @@
  	def_special Special_InfiniteRegionsSSTicketClaimedCheck
 +	def_special Special_InfiniteRegionsThunderGymSwitchOne
 +	def_special Special_InfiniteRegionsThunderGymSwitchOneCheck
@@ -1342,6 +1642,13 @@ diff --git a/data/specials.inc b/data/specials.inc
 +	def_special Special_InfiniteRegionsThunderTmClaimedCheck
 +	def_special Special_InfiniteRegionsHM01CutObtained
 +	def_special Special_InfiniteRegionsHM01CutCheck
++	def_special Special_InfiniteRegionsSSAnneRivalDefeated
++	def_special Special_InfiniteRegionsSSAnneRivalDefeatedCheck
++	def_special Special_InfiniteRegionsSSAnneCaptainHelped
++	def_special Special_InfiniteRegionsSSAnneCaptainHelpedCheck
++	def_special Special_InfiniteRegionsSSAnneBoarded
++	def_special Special_InfiniteRegionsSSAnneBoardedCheck
++	def_special Special_InfiniteRegionsSSAnneDepartedCheck
 
 diff --git a/src/field_move.c b/src/field_move.c
 --- a/src/field_move.c
@@ -1402,3 +1709,723 @@ diff --git a/include/config/pokemon.h b/include/config/pokemon.h
 @@ -57,1 +57,1 @@
 -#define P_CAN_FORGET_HIDDEN_MOVE         FALSE       // If TRUE, Pokémon can forget any move, even if it is an HM.
 +#define P_CAN_FORGET_HIDDEN_MOVE         TRUE        // If TRUE, Pokémon can forget any move, even if it is an HM.
+
+diff --git a/data/maps/SSAnne1FCorridor_InfiniteRegions/map.json b/data/maps/SSAnne1FCorridor_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnne1FCorridor_InfiniteRegions/map.json
+@@ -0,0 +1,87 @@
++{
++  "id": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
++  "name": "SSAnne1FCorridor_InfiniteRegions",
++  "layout": "LAYOUT_SSANNE_1F_CORRIDOR",
++  "music": "MUS_RG_SS_ANNE",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_S_S_ANNE",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 18,
++      "y": 8,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_UP",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnne1FCorridor_InfiniteRegions_EventScript_Dylan",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 12,
++      "y": 9,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnne1FCorridor_InfiniteRegions_EventScript_Harry",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 3,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 2,
++      "y": 18,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_KITCHEN",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 19,
++      "y": 1,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "1"
++    },
++    {
++      "x": 20,
++      "y": 0,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "dest_warp_id": "1"
++    },
++    {
++      "x": 28,
++      "y": 17,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_B1F_CORRIDOR",
++      "dest_warp_id": "0"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/SSAnne2FCorridor_InfiniteRegions/map.json b/data/maps/SSAnne2FCorridor_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnne2FCorridor_InfiniteRegions/map.json
+@@ -0,0 +1,116 @@
++{
++  "id": "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR",
++  "name": "SSAnne2FCorridor_InfiniteRegions",
++  "layout": "LAYOUT_SSANNE_2F_CORRIDOR",
++  "music": "MUS_RG_SS_ANNE",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_S_S_ANNE",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": 0,
++  "object_events": [
++    {
++      "local_id": "LOCALID_SS_ANNE_RIVAL",
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_BLUE",
++      "x": 30,
++      "y": 2,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnne2FCorridor_InfiniteRegions_EventScript_Rival",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 2,
++      "y": 7,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 2,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnne2FCorridor_InfiniteRegions_EventScript_Thomas",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 8,
++      "y": 7,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_UP_AND_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 2,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnne2FCorridor_InfiniteRegions_EventScript_Arthur",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 2,
++      "y": 2,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 3,
++      "y": 12,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 30,
++      "y": 2,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_CAPTAINS_OFFICE",
++      "dest_warp_id": "0"
++    }
++  ],
++  "coord_events": [
++    {
++      "type": "trigger",
++      "x": 30,
++      "y": 6,
++      "elevation": 3,
++      "var": "VAR_MAP_SCENE_S_S_ANNE_2F_CORRIDOR",
++      "var_value": "0",
++      "script": "SSAnne_2F_Corridor_EventScript_RivalTriggerLeft"
++    },
++    {
++      "type": "trigger",
++      "x": 31,
++      "y": 6,
++      "elevation": 3,
++      "var": "VAR_MAP_SCENE_S_S_ANNE_2F_CORRIDOR",
++      "var_value": "0",
++      "script": "SSAnne_2F_Corridor_EventScript_RivalTriggerMid"
++    },
++    {
++      "type": "trigger",
++      "x": 32,
++      "y": 6,
++      "elevation": 3,
++      "var": "VAR_MAP_SCENE_S_S_ANNE_2F_CORRIDOR",
++      "var_value": "0",
++      "script": "SSAnne_2F_Corridor_EventScript_RivalTriggerRight"
++    }
++  ],
++  "bg_events": []
++}
+
+diff --git a/data/maps/SSAnneB1FCorridor_InfiniteRegions/map.json b/data/maps/SSAnneB1FCorridor_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnneB1FCorridor_InfiniteRegions/map.json
+@@ -0,0 +1,59 @@
++{
++  "id": "MAP_INFINITE_REGIONS_SS_ANNE_B1F_CORRIDOR",
++  "name": "SSAnneB1FCorridor_InfiniteRegions",
++  "layout": "LAYOUT_SSANNE_B1F_CORRIDOR",
++  "music": "MUS_RG_SS_ANNE",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_S_S_ANNE",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": 0,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 6,
++      "y": 5,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_UP",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnneB1FCorridor_InfiniteRegions_EventScript_Julia",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 14,
++      "y": 5,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_UP",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnneB1FCorridor_InfiniteRegions_EventScript_Dale",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 19,
++      "y": 3,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
++      "dest_warp_id": "4"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/SSAnneDeck_InfiniteRegions/map.json b/data/maps/SSAnneDeck_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnneDeck_InfiniteRegions/map.json
+@@ -0,0 +1,108 @@
++{
++  "id": "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
++  "name": "SSAnneDeck_InfiniteRegions",
++  "layout": "LAYOUT_SSANNE_DECK",
++  "music": "MUS_RG_SS_ANNE",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_S_S_ANNE",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 12,
++      "y": 10,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_UP",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnneDeck_InfiniteRegions_EventScript_Edward",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN",
++      "x": 14,
++      "y": 11,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnneDeck_InfiniteRegions_EventScript_BaldingMan",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 13,
++      "y": 13,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
++      "movement_range_x": 4,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnneDeck_InfiniteRegions_EventScript_Sailor",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 6,
++      "y": 9,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnneDeck_InfiniteRegions_EventScript_Brooks",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER_FRLG",
++      "x": 11,
++      "y": 5,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnneDeck_InfiniteRegions_EventScript_Youngster",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 16,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR",
++      "dest_warp_id": "1"
++    },
++    {
++      "x": 16,
++      "y": 9,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR",
++      "dest_warp_id": "1"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/SSAnneCaptainsOffice_InfiniteRegions/map.json b/data/maps/SSAnneCaptainsOffice_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnneCaptainsOffice_InfiniteRegions/map.json
+@@ -0,0 +1,46 @@
++{
++  "id": "MAP_INFINITE_REGIONS_SS_ANNE_CAPTAINS_OFFICE",
++  "name": "SSAnneCaptainsOffice_InfiniteRegions",
++  "layout": "LAYOUT_SSANNE_CAPTAINS_OFFICE",
++  "music": "MUS_RG_SS_ANNE",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_S_S_ANNE",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": 0,
++  "object_events": [
++    {
++      "local_id": "LOCALID_SS_ANNE_CAPTAIN",
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_CAPTAIN",
++      "x": 5,
++      "y": 4,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_UP",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "SSAnneCaptainsOffice_InfiniteRegions_EventScript_Captain",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 3,
++      "y": 7,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR",
++      "dest_warp_id": "2"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/SSAnneKitchen_InfiniteRegions/map.json b/data/maps/SSAnneKitchen_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnneKitchen_InfiniteRegions/map.json
+@@ -0,0 +1,30 @@
++{
++  "id": "MAP_INFINITE_REGIONS_SS_ANNE_KITCHEN",
++  "name": "SSAnneKitchen_InfiniteRegions",
++  "layout": "LAYOUT_SSANNE_KITCHEN",
++  "music": "MUS_RG_SS_ANNE",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_S_S_ANNE",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": 0,
++  "object_events": [],
++  "warp_events": [
++    {
++      "x": 7,
++      "y": 1,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
++      "dest_warp_id": "1"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/SSAnne1FCorridor_InfiniteRegions/scripts.inc b/data/maps/SSAnne1FCorridor_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnne1FCorridor_InfiniteRegions/scripts.inc
+@@ -0,0 +1,39 @@
++SSAnne1FCorridor_InfiniteRegions_MapScripts::
++	map_script MAP_SCRIPT_ON_TRANSITION, SSAnne1FCorridor_InfiniteRegions_EventScript_BoardingGate
++	.byte 0
++
++SSAnne1FCorridor_InfiniteRegions_EventScript_BoardingGate::
++	specialvar VAR_RESULT, Special_InfiniteRegionsSSAnneDepartedCheck
++	goto_if_eq VAR_RESULT, TRUE, SSAnne1FCorridor_InfiniteRegions_EventScript_ReturnToHarbor
++	specialvar VAR_RESULT, Special_InfiniteRegionsSSAnneBoardedCheck
++	goto_if_eq VAR_RESULT, TRUE, SSAnne1FCorridor_InfiniteRegions_EventScript_BoardingAllowed
++	checkitem ITEM_SS_TICKET
++	goto_if_eq VAR_RESULT, FALSE, SSAnne1FCorridor_InfiniteRegions_EventScript_ReturnToHarbor
++	removeitem ITEM_SS_TICKET, 1
++	special Special_InfiniteRegionsSSAnneBoarded
++SSAnne1FCorridor_InfiniteRegions_EventScript_BoardingAllowed::
++	end
++SSAnne1FCorridor_InfiniteRegions_EventScript_ReturnToHarbor::
++	warp MAP_INFINITE_REGIONS_VERMILION_CITY, 23, 33
++	end
++
++SSAnne1FCorridor_InfiniteRegions_EventScript_Dylan::
++	trainerbattle_single TRAINER_SAILOR_DYLAN_SS_ANNE, SSAnne1FCorridor_InfiniteRegions_Text_DylanIntro, SSAnne1FCorridor_InfiniteRegions_Text_DylanDefeat
++	msgbox SSAnne1FCorridor_InfiniteRegions_Text_DylanAfter, MSGBOX_AUTOCLOSE
++	end
++SSAnne1FCorridor_InfiniteRegions_EventScript_Harry::
++	trainerbattle_single TRAINER_SAILOR_HARRY_SS_ANNE, SSAnne1FCorridor_InfiniteRegions_Text_HarryIntro, SSAnne1FCorridor_InfiniteRegions_Text_HarryDefeat
++	msgbox SSAnne1FCorridor_InfiniteRegions_Text_HarryAfter, MSGBOX_AUTOCLOSE
++	end
++SSAnne1FCorridor_InfiniteRegions_Text_DylanIntro:
++	.string "The sea is my home!$"
++SSAnne1FCorridor_InfiniteRegions_Text_DylanDefeat:
++	.string "A rough tide for me.$"
++SSAnne1FCorridor_InfiniteRegions_Text_DylanAfter:
++	.string "The upper deck has more trainers.$"
++SSAnne1FCorridor_InfiniteRegions_Text_HarryIntro:
++	.string "A sailor's life is full of battles!$"
++SSAnne1FCorridor_InfiniteRegions_Text_HarryDefeat:
++	.string "You have steady footing.$"
++SSAnne1FCorridor_InfiniteRegions_Text_HarryAfter:
++	.string "The lower corridor is quieter.$"
+
+diff --git a/data/maps/SSAnne2FCorridor_InfiniteRegions/scripts.inc b/data/maps/SSAnne2FCorridor_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnne2FCorridor_InfiniteRegions/scripts.inc
+@@ -0,0 +1,53 @@
++SSAnne2FCorridor_InfiniteRegions_MapScripts::
++	.byte 0
++
++SSAnne2FCorridor_InfiniteRegions_EventScript_Thomas::
++	trainerbattle_single TRAINER_GENTLEMAN_THOMAS_SS_ANNE, SSAnne2FCorridor_InfiniteRegions_Text_ThomasIntro, SSAnne2FCorridor_InfiniteRegions_Text_ThomasDefeat
++	msgbox SSAnne2FCorridor_InfiniteRegions_Text_ThomasAfter, MSGBOX_AUTOCLOSE
++	end
++SSAnne2FCorridor_InfiniteRegions_EventScript_Arthur::
++	trainerbattle_single TRAINER_GENTLEMAN_ARTHUR_SS_ANNE, SSAnne2FCorridor_InfiniteRegions_Text_ArthurIntro, SSAnne2FCorridor_InfiniteRegions_Text_ArthurDefeat
++	msgbox SSAnne2FCorridor_InfiniteRegions_Text_ArthurAfter, MSGBOX_AUTOCLOSE
++	end
++SSAnne2FCorridor_InfiniteRegions_EventScript_Rival::
++	specialvar VAR_RESULT, Special_InfiniteRegionsSSAnneRivalDefeatedCheck
++	goto_if_eq VAR_RESULT, TRUE, SSAnne2FCorridor_InfiniteRegions_EventScript_RivalAlreadyDefeated
++	specialvar VAR_RESULT, Special_InfiniteRegionsKantoStarterBulbasaurCheck
++	goto_if_eq VAR_RESULT, TRUE, SSAnne2FCorridor_InfiniteRegions_EventScript_RivalBulbasaur
++	specialvar VAR_RESULT, Special_InfiniteRegionsKantoStarterCharmanderCheck
++	goto_if_eq VAR_RESULT, TRUE, SSAnne2FCorridor_InfiniteRegions_EventScript_RivalCharmander
++	goto SSAnne2FCorridor_InfiniteRegions_EventScript_RivalSquirtle
++SSAnne2FCorridor_InfiniteRegions_EventScript_RivalBulbasaur::
++	trainerbattle_single TRAINER_BLUE_SS_ANNE_BULBASAUR, SSAnne2FCorridor_InfiniteRegions_Text_RivalIntro, SSAnne2FCorridor_InfiniteRegions_Text_RivalDefeat, SSAnne2FCorridor_InfiniteRegions_EventScript_RivalWon
++	end
++SSAnne2FCorridor_InfiniteRegions_EventScript_RivalCharmander::
++	trainerbattle_single TRAINER_BLUE_SS_ANNE_CHARMANDER, SSAnne2FCorridor_InfiniteRegions_Text_RivalIntro, SSAnne2FCorridor_InfiniteRegions_Text_RivalDefeat, SSAnne2FCorridor_InfiniteRegions_EventScript_RivalWon
++	end
++SSAnne2FCorridor_InfiniteRegions_EventScript_RivalSquirtle::
++	trainerbattle_single TRAINER_BLUE_SS_ANNE_SQUIRTLE, SSAnne2FCorridor_InfiniteRegions_Text_RivalIntro, SSAnne2FCorridor_InfiniteRegions_Text_RivalDefeat, SSAnne2FCorridor_InfiniteRegions_EventScript_RivalWon
++	end
++SSAnne2FCorridor_InfiniteRegions_EventScript_RivalWon::
++	special Special_InfiniteRegionsSSAnneRivalDefeated
++	msgbox SSAnne2FCorridor_InfiniteRegions_Text_RivalAfter, MSGBOX_DEFAULT
++	end
++SSAnne2FCorridor_InfiniteRegions_EventScript_RivalAlreadyDefeated::
++	msgbox SSAnne2FCorridor_InfiniteRegions_Text_RivalAfter, MSGBOX_DEFAULT
++	end
++SSAnne2FCorridor_InfiniteRegions_Text_ThomasIntro:
++	.string "A gentleman never declines a battle.$"
++SSAnne2FCorridor_InfiniteRegions_Text_ThomasDefeat:
++	.string "A fine performance.$"
++SSAnne2FCorridor_InfiniteRegions_Text_ThomasAfter:
++	.string "The captain's office is upstairs.$"
++SSAnne2FCorridor_InfiniteRegions_Text_ArthurIntro:
++	.string "Allow me to show you my Pokémon.$"
++SSAnne2FCorridor_InfiniteRegions_Text_ArthurDefeat:
++	.string "You have excellent skill.$"
++SSAnne2FCorridor_InfiniteRegions_Text_ArthurAfter:
++	.string "The rival is waiting nearby.$"
++SSAnne2FCorridor_InfiniteRegions_Text_RivalIntro:
++	.string "I knew I'd find you here. Let's battle!$"
++SSAnne2FCorridor_InfiniteRegions_Text_RivalDefeat:
++	.string "I need to train harder.$"
++SSAnne2FCorridor_InfiniteRegions_Text_RivalAfter:
++	.string "I'll beat you next time.$"
+
+diff --git a/data/maps/SSAnneB1FCorridor_InfiniteRegions/scripts.inc b/data/maps/SSAnneB1FCorridor_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnneB1FCorridor_InfiniteRegions/scripts.inc
+@@ -0,0 +1,23 @@
++SSAnneB1FCorridor_InfiniteRegions_MapScripts::
++	.byte 0
++
++SSAnneB1FCorridor_InfiniteRegions_EventScript_Julia::
++	trainerbattle_single TRAINER_LADY_JULIA_SS_ANNE, SSAnneB1FCorridor_InfiniteRegions_Text_JuliaIntro, SSAnneB1FCorridor_InfiniteRegions_Text_JuliaDefeat
++	msgbox SSAnneB1FCorridor_InfiniteRegions_Text_JuliaAfter, MSGBOX_AUTOCLOSE
++	end
++SSAnneB1FCorridor_InfiniteRegions_EventScript_Dale::
++	trainerbattle_single TRAINER_FISHERMAN_DALE_SS_ANNE, SSAnneB1FCorridor_InfiniteRegions_Text_DaleIntro, SSAnneB1FCorridor_InfiniteRegions_Text_DaleDefeat
++	msgbox SSAnneB1FCorridor_InfiniteRegions_Text_DaleAfter, MSGBOX_AUTOCLOSE
++	end
++SSAnneB1FCorridor_InfiniteRegions_Text_JuliaIntro:
++	.string "A cruise is the perfect place for a battle!$"
++SSAnneB1FCorridor_InfiniteRegions_Text_JuliaDefeat:
++	.string "What a lovely match.$"
++SSAnneB1FCorridor_InfiniteRegions_Text_JuliaAfter:
++	.string "The deck is open to visitors.$"
++SSAnneB1FCorridor_InfiniteRegions_Text_DaleIntro:
++	.string "I have been fishing all day.$"
++SSAnneB1FCorridor_InfiniteRegions_Text_DaleDefeat:
++	.string "My catch was not enough.$"
++SSAnneB1FCorridor_InfiniteRegions_Text_DaleAfter:
++	.string "The captain's office is on the upper floor.$"
+
+diff --git a/data/maps/SSAnneDeck_InfiniteRegions/scripts.inc b/data/maps/SSAnneDeck_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnneDeck_InfiniteRegions/scripts.inc
+@@ -0,0 +1,47 @@
++SSAnneDeck_InfiniteRegions_MapScripts::
++	.byte 0
++
++SSAnneDeck_InfiniteRegions_EventScript_Edward::
++	trainerbattle_single TRAINER_SAILOR_EDWARD_SS_ANNE, SSAnneDeck_InfiniteRegions_Text_EdwardIntro, SSAnneDeck_InfiniteRegions_Text_EdwardDefeat
++	msgbox SSAnneDeck_InfiniteRegions_Text_EdwardAfter, MSGBOX_AUTOCLOSE
++	end
++SSAnneDeck_InfiniteRegions_EventScript_Brooks::
++	trainerbattle_single TRAINER_GENTLEMAN_BROOKS_SS_ANNE, SSAnneDeck_InfiniteRegions_Text_BrooksIntro, SSAnneDeck_InfiniteRegions_Text_BrooksDefeat
++	msgbox SSAnneDeck_InfiniteRegions_Text_BrooksAfter, MSGBOX_AUTOCLOSE
++	end
++SSAnneDeck_InfiniteRegions_EventScript_BaldingMan::
++	lock
++	faceplayer
++	msgbox SSAnneDeck_InfiniteRegions_Text_BaldingMan, MSGBOX_DEFAULT
++	release
++	end
++SSAnneDeck_InfiniteRegions_EventScript_Sailor::
++	lock
++	faceplayer
++	msgbox SSAnneDeck_InfiniteRegions_Text_Sailor, MSGBOX_DEFAULT
++	release
++	end
++SSAnneDeck_InfiniteRegions_EventScript_Youngster::
++	lock
++	faceplayer
++	msgbox SSAnneDeck_InfiniteRegions_Text_Youngster, MSGBOX_DEFAULT
++	release
++	end
++SSAnneDeck_InfiniteRegions_Text_EdwardIntro:
++	.string "I guard this deck. Show me your strength!$"
++SSAnneDeck_InfiniteRegions_Text_EdwardDefeat:
++	.string "You have earned my respect.$"
++SSAnneDeck_InfiniteRegions_Text_EdwardAfter:
++	.string "The sea is calm today.$"
++SSAnneDeck_InfiniteRegions_Text_BrooksIntro:
++	.string "A refined battle is an art.$"
++SSAnneDeck_InfiniteRegions_Text_BrooksDefeat:
++	.string "A most impressive performance.$"
++SSAnneDeck_InfiniteRegions_Text_BrooksAfter:
++	.string "The captain's office is nearby.$"
++SSAnneDeck_InfiniteRegions_Text_BaldingMan:
++	.string "The sea air makes a long voyage pleasant.$"
++SSAnneDeck_InfiniteRegions_Text_Sailor:
++	.string "Keep an eye on the waves.$"
++SSAnneDeck_InfiniteRegions_Text_Youngster:
++	.string "I want to become a sailor someday.$"
+
+diff --git a/data/maps/SSAnneCaptainsOffice_InfiniteRegions/scripts.inc b/data/maps/SSAnneCaptainsOffice_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnneCaptainsOffice_InfiniteRegions/scripts.inc
+@@ -0,0 +1,38 @@
++SSAnneCaptainsOffice_InfiniteRegions_MapScripts::
++	.byte 0
++
++SSAnneCaptainsOffice_InfiniteRegions_EventScript_Captain::
++	lock
++	faceplayer
++	specialvar VAR_RESULT, Special_InfiniteRegionsSSAnneCaptainHelpedCheck
++	goto_if_eq VAR_RESULT, TRUE, SSAnneCaptainsOffice_InfiniteRegions_EventScript_AlreadyHelped
++	checkitemspace ITEM_HM01
++	goto_if_eq VAR_RESULT, FALSE, SSAnneCaptainsOffice_InfiniteRegions_EventScript_NoRoom
++	msgbox SSAnneCaptainsOffice_InfiniteRegions_Text_CaptainSick, MSGBOX_DEFAULT
++	msgbox SSAnneCaptainsOffice_InfiniteRegions_Text_CaptainHelped, MSGBOX_DEFAULT
++	giveitem_msg SSAnneCaptainsOffice_InfiniteRegions_Text_HM01Received, ITEM_HM01, 1, MUS_RG_OBTAIN_KEY_ITEM
++	special Special_InfiniteRegionsHM01CutObtained
++	special Special_InfiniteRegionsSSAnneCaptainHelped
++	msgbox SSAnneCaptainsOffice_InfiniteRegions_Text_CutExplain, MSGBOX_DEFAULT
++	warp MAP_INFINITE_REGIONS_VERMILION_CITY, 23, 33
++	end
++SSAnneCaptainsOffice_InfiniteRegions_EventScript_NoRoom::
++	msgbox SSAnneCaptainsOffice_InfiniteRegions_Text_NoRoom, MSGBOX_DEFAULT
++	release
++	end
++SSAnneCaptainsOffice_InfiniteRegions_EventScript_AlreadyHelped::
++	msgbox SSAnneCaptainsOffice_InfiniteRegions_Text_AlreadyHelped, MSGBOX_DEFAULT
++	release
++	end
++SSAnneCaptainsOffice_InfiniteRegions_Text_CaptainSick:
++	.string "The captain is feeling seasick.$"
++SSAnneCaptainsOffice_InfiniteRegions_Text_CaptainHelped:
++	.string "Thank you for helping me. Please accept this HM.$"
++SSAnneCaptainsOffice_InfiniteRegions_Text_HM01Received:
++	.string "{PLAYER} received HM01 CUT.$"
++SSAnneCaptainsOffice_InfiniteRegions_Text_CutExplain:
++	.string "CUT can now be used in the field from the party menu.$"
++SSAnneCaptainsOffice_InfiniteRegions_Text_NoRoom:
++	.string "There is no room for HM01. Make space and return.$"
++SSAnneCaptainsOffice_InfiniteRegions_Text_AlreadyHelped:
++	.string "The captain thanks you again for your help.$"
+
+diff --git a/data/maps/SSAnneKitchen_InfiniteRegions/scripts.inc b/data/maps/SSAnneKitchen_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/SSAnneKitchen_InfiniteRegions/scripts.inc
+@@ -0,0 +1,2 @@
++SSAnneKitchen_InfiniteRegions_MapScripts::
++	.byte 0
