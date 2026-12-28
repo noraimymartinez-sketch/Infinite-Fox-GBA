@@ -118,5 +118,22 @@
     "level": 5,
     "selection": "three interactable Poké Ball objects; selecting one gives the starter and hides all three",
     "status": "map, professor dialogue and starter scripts authored; compile and emulator verification pending"
+  },
+  "kanto_campaign_milestones": {
+    "status": "regional_save_flags_and_specials_added_in_patch_0008; map_objects_and_story_scripts_pending",
+    "flags": [
+      {
+        "id": "INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE",
+        "purpose": "Persist the Pewter Gym badge independently of Emerald badge flags."
+      },
+      {
+        "id": "INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD",
+        "purpose": "Prevent claiming the Pewter Museum side reward more than once."
+      },
+      {
+        "id": "INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT",
+        "purpose": "Persist completion of an optional Viridian Forest event."
+      }
+    ]
   }
 }
