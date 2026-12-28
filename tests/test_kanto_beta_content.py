@@ -156,3 +156,12 @@ if __name__ == "__main__":
             "INFINITE_REGIONS_SAVE_VERSION 3",
         ):
             self.assertIn(token, patch)
+
+    def test_kanto_cut_is_unlocked_by_hm01_and_not_by_a_badge_or_party_move(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        self.assertIn("Special_InfiniteRegionsHM01CutCheck", patch)
+        self.assertIn("InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_KANTO", patch)
+        self.assertIn("kantoCutUnlocked", patch)
+        self.assertIn("FIELD_MOVE_CUT + MENU_FIELD_MOVES", patch)
+        self.assertIn("sPartyMenuInternal->numActions < 5", patch)
+        self.assertIn("INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED", patch)
