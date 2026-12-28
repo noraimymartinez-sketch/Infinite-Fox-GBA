@@ -7,6 +7,7 @@
 struct SaveBlock3 gTestSaveBlock;
 struct SaveBlock3 *gSaveBlock3Ptr = &gTestSaveBlock;
 u16 gSpecialVar_0x8004;
+u16 gSpecialVar_Result;
 static bool8 sWarpStarted;
 static s8 sWarpGroup, sWarpMap, sWarpId;
 static s16 sWarpX, sWarpY;
@@ -39,6 +40,12 @@ int main(void)
     assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_KANTO);
     assert(InfiniteRegions_GetUnlockedRegionMask() == 1);
     assert(gTestSaveBlock.unrelatedEmeraldField == 0xA55A1234);
+    assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
+    Special_InfiniteRegionsStarterChosen();
+    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
+    Special_InfiniteRegionsStarterChosenCheck();
+    assert(gSpecialVar_Result == TRUE);
+    assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
 
     assert(InfiniteRegions_UnlockRegion(INFINITE_REGIONS_REGION_JOHTO));
     assert(InfiniteRegions_SetCurrentRegion(INFINITE_REGIONS_REGION_JOHTO));
@@ -53,6 +60,7 @@ int main(void)
     assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_JOHTO);
     assert(InfiniteRegions_IsRegionUnlocked(INFINITE_REGIONS_REGION_JOHTO));
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, 3));
+    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
 
     /* Migrate a save created by regional schema version zero. */
     memset(&gTestSaveBlock, 0, sizeof(gTestSaveBlock));
