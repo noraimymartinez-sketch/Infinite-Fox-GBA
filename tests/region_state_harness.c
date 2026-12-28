@@ -50,9 +50,13 @@ int main(void)
     assert(Special_InfiniteRegionsMuseumRewardCheck() == TRUE);
     assert(Special_InfiniteRegionsForestEventCompleted() == 0);
     assert(Special_InfiniteRegionsForestEventCheck() == TRUE);
-    assert(!Special_InfiniteRegionsCascadeBadgeCheck());
-    assert(Special_InfiniteRegionsCascadeBadgeEarned() == 0);
-    assert(Special_InfiniteRegionsCascadeBadgeCheck() == TRUE);
+    assert(!Special_InfiniteRegionsCeruleanBadgeCheck());
+    assert(Special_InfiniteRegionsCeruleanBadgeEarned() == 0);
+    assert(Special_InfiniteRegionsCeruleanBadgeCheck() == TRUE);
+    assert(Special_InfiniteRegionsCeruleanTmClaimed() == 0);
+    assert(Special_InfiniteRegionsCeruleanTmCheck() == TRUE);
+    assert(Special_InfiniteRegionsMtMoonResearchCompleted() == 0);
+    assert(Special_InfiniteRegionsMtMoonResearchCheck() == TRUE);
     assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
 
     /* Extended trainer flags must not overlap the legacy Emerald flag range. */
@@ -85,7 +89,9 @@ int main(void)
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE));
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD));
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT));
-    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CASCADE_BADGE));
+    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_BADGE));
+    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_TM_REWARD));
+    assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_MT_MOON_RESEARCH));
     assert(InfiniteRegions_HasTrainerBeenFought(865));
     assert(InfiniteRegions_HasTrainerBeenFought(2047));
 
