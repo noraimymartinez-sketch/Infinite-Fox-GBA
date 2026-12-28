@@ -88,4 +88,5 @@ jobs:
           grep -Fxq '0009-kanto-route2-viridian-forest-pewter-blockout.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
           grep -Fxq '0010-extended-trainer-defeat-flags.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
           grep -Fxq '0011-kanto-route3-mt-moon-cerulean-blockout.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
+          grep -Fxq '0011-kanto-route3-mt-moon-cerulean-blockout.patch' <(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series)
           echo "Project-specific C patches and trainer data are included. A local compatible base ROM is still required for BPS packaging."
