@@ -722,7 +722,7 @@ new file mode 100644
 +	goto_if_eq CeruleanCity_Gym_InfiniteRegions_EventScript_MistyAfter
 +	special Special_InfiniteRegionsCeruleanBadgeEarned
 +	msgbox CeruleanCity_Gym_InfiniteRegions_Text_Badge, MSGBOX_DEFAULT
-++
++
 +CeruleanCity_Gym_InfiniteRegions_EventScript_MistyAfter::
 +	special Special_InfiniteRegionsCeruleanTmCheck
 +	compare VAR_RESULT, TRUE
@@ -736,7 +736,7 @@ new file mode 100644
 +CeruleanCity_Gym_InfiniteRegions_EventScript_MistyPostReward::
 +	msgbox CeruleanCity_Gym_InfiniteRegions_Text_MistyAfter, MSGBOX_DEFAULT
 +	end
-++
++
 +CeruleanCity_Gym_InfiniteRegions_EventScript_NoRoom::
 +	msgbox CeruleanCity_Gym_InfiniteRegions_Text_NoRoom, MSGBOX_DEFAULT
 +	end
