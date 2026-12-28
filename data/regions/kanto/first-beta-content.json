@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
-  "beta": "Kanto opening through Bill's Sea Cottage and the S.S. Ticket event",
-  "status": "thirteen_engine_patches_authored; sequential_patch_application_build_and_emulator_validation_pending",
+  "beta": "Kanto opening through Vermilion City blockout",
+  "status": "fourteen_engine_patches_authored; sequential_patch_application_build_and_emulator_validation_pending",
   "region": "KANTO",
   "starting_location": "MAP_INFINITE_REGIONS_PALLET_TOWN",
   "campaign_flow": [
@@ -27,7 +27,11 @@
     "Route 24 / Nugget Bridge: defeat all six bridge trainers; the Team Rocket member becomes challengeable only after all six have been defeated",
     "Route 24 / Nugget Bridge: defeat the Team Rocket member and claim the one-time Nugget reward",
     "Route 25: battle nine trainers while traveling north toward Bill's Sea Cottage",
-    "Bill's Sea Cottage: help Bill restore his teleporter system and receive the S.S. Ticket once; if the Bag is full, make room and return to claim it"
+    "Bill's Sea Cottage: help Bill restore his teleporter system and receive the S.S. Ticket once; if the Bag is full, make room and return to claim it",
+    "Route 5: travel south from Cerulean City and enter the Underground Path.",
+    "Underground Path: cross the north-south tunnel from Route 5 to Route 6.",
+    "Route 6: challenge six trainers while traveling toward Vermilion City.",
+    "Vermilion City: explore the harbor and town; its buildings, Gym and S.S. Anne boarding remain future work."
   ],
   "pallet_town_events": [
     {
@@ -121,7 +125,9 @@
     "Route 24 and Route 25 use native FRLG Kanto layouts; reciprocal connections and the Bill cottage entrance require sequential engine build and emulator playtesting.",
     "The Route 24 rival has three trainer-party variants; the chosen Kanto starter is recorded in project-owned regional event flags, not Emerald story variables.",
     "The Nugget Bridge Rocket encounter requires all six Route 24 trainers to be defeated and stores the one-time Nugget reward in Kanto regional event state.",
-    "The Bill rescue and S.S. Ticket claim are stored in Kanto regional event flags; a full Bag must not consume the one-time reward."
+    "The Bill rescue and S.S. Ticket claim are stored in Kanto regional event flags; a full Bag must not consume the one-time reward.",
+    "Route 5, Route 6 and the three Underground Path sections use native FRLG layouts with project-namespaced map IDs; their reciprocal map connections and warp IDs require sequential build validation.",
+    "The Vermilion City blockout intentionally omits unfinished building interiors and the S.S. Anne entrance; the S.S. Ticket is obtainable from Bill but is not yet consumed."
   ],
   "viridian_city": {
     "map": "MAP_INFINITE_REGIONS_VIRIDIAN_CITY",
@@ -453,6 +459,64 @@
       "The existing Bill Sea Cottage map and native LAYOUT_ROUTE25_SEA_COTTAGE are reused; no duplicate map or trainer IDs are introduced.",
       "The S.S. Ticket points toward the S.S. Anne in Vermilion City, but the ship interior, boarding sequence and later Bill storyline are not part of this block.",
       "Compilation, save persistence checks and emulator playtesting remain pending."
+    ]
+  },
+  "kanto_block_06": {
+    "status": "route5_route6_underground_path_and_vermilion_city_blockout_authored; sequential_patch_application_build_and_emulator_validation_pending",
+    "maps": [
+      {
+        "map": "MAP_INFINITE_REGIONS_ROUTE5",
+        "layout": "LAYOUT_ROUTE5",
+        "role": "Route from Cerulean City to the northern Underground Path entrance"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
+        "layout": "LAYOUT_UNDERGROUND_PATH_ENTRANCE",
+        "role": "Northern entrance connecting Route 5 with the underground tunnel"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+        "layout": "LAYOUT_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+        "role": "Underground passage connecting both entrances"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
+        "layout": "LAYOUT_UNDERGROUND_PATH_ENTRANCE",
+        "role": "Southern entrance connecting the tunnel with Route 6"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_ROUTE6",
+        "layout": "LAYOUT_ROUTE6",
+        "role": "Six-trainer route leading to Vermilion City"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
+        "layout": "LAYOUT_VERMILION_CITY",
+        "role": "Harbor and town blockout with selected NPCs and signs"
+      }
+    ],
+    "route6_trainers": [
+      "Keigo",
+      "Ricky",
+      "Nancy",
+      "Elijah",
+      "Isabelle",
+      "Jeff"
+    ],
+    "vermilion_npcs": [
+      "Woman",
+      "Old Man 1",
+      "Old Man 2",
+      "Machop",
+      "Sailor"
+    ],
+    "notes": [
+      "Route 5 connects north to Cerulean City and reaches Route 6 only through the Underground Path.",
+      "The tunnel's original hidden-item events are omitted in this block to avoid depending on shared FRLG global item flags.",
+      "Route 6 connects south to Vermilion City; the unfinished Saffron connection is not exposed.",
+      "Vermilion City has no building warps in this block. The Pokémon Center, Mart, Gym, S.S. Anne and Route 11 connections remain future work.",
+      "The S.S. Ticket from Bill's Sea Cottage remains in the Bag until the S.S. Anne boarding block is implemented.",
+      "Compilation, map connectivity, save compatibility and emulator playtesting remain pending."
     ]
   }
 }
