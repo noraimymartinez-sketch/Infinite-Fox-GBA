@@ -294,13 +294,13 @@ def validate(root: Path = ROOT) -> list[str]:
         "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
         "MAP_INFINITE_REGIONS_ROUTE6",
         "MAP_INFINITE_REGIONS_VERMILION_CITY",
+        "MAP_INFINITE_REGIONS_VERMILION_GYM",
     }
     actual_maps = {item.get("id") for item in vermilion.get("maps", [])}
     if actual_maps != required_maps:
         errors.append("Vermilion contract must distinguish the six currently implemented maps.")
     planned_layouts = {item.get("id"): item.get("layout") for item in vermilion.get("planned_maps", [])}
     expected_planned = {
-        "MAP_INFINITE_REGIONS_VERMILION_GYM": "LAYOUT_VERMILION_CITY_GYM",
         "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR": "LAYOUT_SSANNE_1F_CORRIDOR",
         "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR": "LAYOUT_SSANNE_2F_CORRIDOR",
         "MAP_INFINITE_REGIONS_SS_ANNE_B1F_CORRIDOR": "LAYOUT_SSANNE_B1F_CORRIDOR",
@@ -308,7 +308,7 @@ def validate(root: Path = ROOT) -> list[str]:
     }
     if planned_layouts != expected_planned:
         errors.append("Vermilion planned maps must use the exact native FRLG layouts.")
-    if vermilion.get("status") != "partial_engine_patch_present_gym_ss_anne_and_hm01_pending":
+    if vermilion.get("status") != "partial_gym_implemented_ss_anne_and_hm01_pending":
         errors.append("Vermilion contract status must accurately report the incomplete engine implementation.")
     trainer_ids = [item.get("id") for item in vermilion.get("trainers", [])]
     if len(trainer_ids) != len(set(trainer_ids)) or any(not item for item in trainer_ids):
@@ -332,8 +332,22 @@ def validate(root: Path = ROOT) -> list[str]:
     }
     if route6_parties != expected_parties:
         errors.append("Route 6 contract parties must match src/data/trainers.party in patch 0014.")
-    if "TRAINER_LT_SURGE_KANTO_GYM" not in trainer_ids:
-        errors.append("Vermilion Gym contract must include Lt. Surge.")
+    expected_gym_ids = {"TRAINER_BAILY_KANTO_GYM", "TRAINER_DWAYNE_KANTO_GYM", "TRAINER_TUCKER_KANTO_GYM", "TRAINER_LT_SURGE_KANTO_GYM"}
+    if not expected_gym_ids.issubset(set(trainer_ids)):
+        errors.append("Vermilion Gym contract must include its three trainers and Lt. Surge.")
+    gym_map_text = extract_added_file_from_patch(kanto_block_06, "data/maps/VermilionGym_InfiniteRegions/map.json")
+    if not gym_map_text:
+        errors.append("Patch 0014 must add the Vermilion Gym map.")
+    else:
+        try:
+            gym_map = json.loads(gym_map_text)
+            if gym_map.get("id") != "MAP_INFINITE_REGIONS_VERMILION_GYM" or gym_map.get("layout") != "LAYOUT_VERMILION_CITY_GYM":
+                errors.append("Vermilion Gym must use its native FRLG gym layout and regional map ID.")
+        except json.JSONDecodeError:
+            errors.append("Vermilion Gym map JSON is invalid.")
+    for token in ("Special_InfiniteRegionsThunderBadgeEarned", "Special_InfiniteRegionsThunderBadgeCheck", "Special_InfiniteRegionsThunderGymSwitchOne", "Special_InfiniteRegionsThunderGymDoorUnlocked", "TRAINER_BAILY_KANTO_GYM", "TRAINER_DWAYNE_KANTO_GYM", "TRAINER_TUCKER_KANTO_GYM", "INFINITE_REGIONS_SAVE_VERSION 3", "infiniteRegionsEventFlagsExtended[8][7]"):
+        if token not in kanto_block_06:
+            errors.append(f"Vermilion Gym patch is missing {token}.")
     rival_variants = {"TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER", "TRAINER_BLUE_SS_ANNE_SQUIRTLE"}
     if not rival_variants.issubset(set(trainer_ids)):
         errors.append("S.S. Anne rival encounter must define all three Kanto starter variants.")
@@ -344,6 +358,8 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("HM01 Cut field access must not require teaching the move, a badge, or the Move Deleter.")
     if cut_policy.get("hm_move_can_be_forgotten_in_move_management_menu") is not True:
         errors.append("HM moves must remain forgettable through the Pokémon move-management menu.")
+    if len(vermilion.get("regional_event_flags", [])) < 16:
+        errors.append("Regional Kanto event flag contract must include the expanded event storage requirements.")
     if not vermilion.get("validation_gates"):
         errors.append("Vermilion/S.S. Anne contract must define build and emulator validation gates.")
     if "0001-region-state-foundation.patch" not in series:
