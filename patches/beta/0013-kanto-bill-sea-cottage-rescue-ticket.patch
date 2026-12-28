@@ -1,0 +1,131 @@
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+--- a/include/infinite_regions/region_state.h
++++ b/include/infinite_regions/region_state.h
+@@ -43,2 +43,4 @@
+     INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED,
++    INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED,
++    INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED,
+     INFINITE_REGIONS_KANTO_EVENT_COUNT,
+@@ -61,2 +61,6 @@
+ u16 Special_InfiniteRegionsCeruleanRivalDefeated(void);
+ u16 Special_InfiniteRegionsCeruleanRivalCheck(void);
++u16 Special_InfiniteRegionsBillRescued(void);
++u16 Special_InfiniteRegionsBillRescuedCheck(void);
++u16 Special_InfiniteRegionsSSTicketClaimed(void);
++u16 Special_InfiniteRegionsSSTicketClaimedCheck(void);
+
+diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
+--- a/src/infinite_regions/region_state.c
++++ b/src/infinite_regions/region_state.c
+@@ -333,3 +333,27 @@
+ u16 Special_InfiniteRegionsCeruleanRivalCheck(void)
+ {
+     return InfiniteRegions_GetEventFlag(
+         INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED);
+ }
++
++u16 Special_InfiniteRegionsBillRescued(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsBillRescuedCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED);
++}
++
++u16 Special_InfiniteRegionsSSTicketClaimed(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED);
++    return 0;
++}
++
++u16 Special_InfiniteRegionsSSTicketClaimedCheck(void)
++{
++    return InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED);
++}
+
+diff --git a/data/specials.inc b/data/specials.inc
+--- a/data/specials.inc
++++ b/data/specials.inc
+@@ -1023,2 +1023,6 @@
+ 	def_special Special_InfiniteRegionsCeruleanRivalDefeated
+ 	def_special Special_InfiniteRegionsCeruleanRivalCheck
++	def_special Special_InfiniteRegionsBillRescued
++	def_special Special_InfiniteRegionsBillRescuedCheck
++	def_special Special_InfiniteRegionsSSTicketClaimed
++	def_special Special_InfiniteRegionsSSTicketClaimedCheck
+
+diff --git a/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc b/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc
+--- a/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc
++++ b/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc
+@@ -4,10 +4,53 @@
+ BillSeaCottage_InfiniteRegions_EventScript_Bill::
+ 	lock
+ 	faceplayer
+-	msgbox BillSeaCottage_InfiniteRegions_Text_Bill, MSGBOX_DEFAULT
++	specialvar VAR_RESULT, Special_InfiniteRegionsBillRescuedCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq VAR_RESULT, TRUE, BillSeaCottage_InfiniteRegions_EventScript_OfferTicket
++	msgbox BillSeaCottage_InfiniteRegions_Text_BillNeedsHelp, MSGBOX_YESNO
++	compare VAR_RESULT, NO
++	goto_if_eq VAR_RESULT, NO, BillSeaCottage_InfiniteRegions_EventScript_Declined
++	special Special_InfiniteRegionsBillRescued
++	msgbox BillSeaCottage_InfiniteRegions_Text_BillRescued, MSGBOX_DEFAULT
++
++BillSeaCottage_InfiniteRegions_EventScript_OfferTicket::
++	specialvar VAR_RESULT, Special_InfiniteRegionsSSTicketClaimedCheck
++	compare VAR_RESULT, TRUE
++	goto_if_eq VAR_RESULT, TRUE, BillSeaCottage_InfiniteRegions_EventScript_AlreadyGaveTicket
++	checkitemspace ITEM_SS_TICKET
++	compare VAR_RESULT, FALSE
++	goto_if_eq VAR_RESULT, FALSE, BillSeaCottage_InfiniteRegions_EventScript_NoRoom
++	giveitem ITEM_SS_TICKET
++	special Special_InfiniteRegionsSSTicketClaimed
++	msgbox BillSeaCottage_InfiniteRegions_Text_TicketReceived, MSGBOX_DEFAULT
++	msgbox BillSeaCottage_InfiniteRegions_Text_BillThanks, MSGBOX_DEFAULT
++	release
++	end
++
++BillSeaCottage_InfiniteRegions_EventScript_Declined::
++	msgbox BillSeaCottage_InfiniteRegions_Text_BillDeclined, MSGBOX_DEFAULT
++	release
++	end
++
++BillSeaCottage_InfiniteRegions_EventScript_NoRoom::
++	msgbox BillSeaCottage_InfiniteRegions_Text_BillNoRoom, MSGBOX_DEFAULT
++	release
++	end
++
++BillSeaCottage_InfiniteRegions_EventScript_AlreadyGaveTicket::
++	msgbox BillSeaCottage_InfiniteRegions_Text_BillAlreadyGaveTicket, MSGBOX_DEFAULT
+ 	release
+ 	end
+ 
+-BillSeaCottage_InfiniteRegions_Text_Bill:
+-	.string "Soy BILL. Investigo los sistemas de almacenamiento\\n"
+-	.string "POKEMON y la transferencia entre regiones.$"
++BillSeaCottage_InfiniteRegions_Text_BillNeedsHelp:
++	.string "Mi teletransportador se ha averiado.\\p"
++	.string "¿Me ayudas a ponerlo en marcha otra vez?$"
++BillSeaCottage_InfiniteRegions_Text_BillRescued:
++	.string "¡Lo has conseguido! El teletransportador\\n"
++	.string "vuelve a funcionar. ¡Muchas gracias!$"
++BillSeaCottage_InfiniteRegions_Text_TicketReceived:
++	.string "{PLAYER} recibió un BILLETE BARCO.$"
++BillSeaCottage_InfiniteRegions_Text_BillThanks:
++	.string "El S.S. ANNE está en Ciudad Carmín.\\n"
++	.string "Este billete te permitirá embarcar.$"
++BillSeaCottage_InfiniteRegions_Text_BillDeclined:
++	.string "Lo entiendo. Si cambias de opinión,\\n"
++	.string "vuelve a hablar conmigo.$"
++BillSeaCottage_InfiniteRegions_Text_BillNoRoom:
++	.string "No tienes espacio en la mochila.\\n"
++	.string "Haz sitio y vuelve a hablar conmigo.$"
++BillSeaCottage_InfiniteRegions_Text_BillAlreadyGaveTicket:
++	.string "¡Disfruta de tu viaje en el S.S. ANNE!$"
