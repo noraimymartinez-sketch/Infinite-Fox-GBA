@@ -253,91 +253,67 @@
     ],
     "trainers": [
       {
-        "id": "TRAINER_COLTON_KANTO_ROUTE3",
-        "trainer": "COLTON",
-        "trainer_class": "Bug Catcher",
+        "id": "TRAINER_KANTO_ROUTE3_BEN",
+        "party": "Jigglypuff Lv. 10"
+      },
+      {
+        "id": "TRAINER_KANTO_ROUTE3_JANICE",
+        "party": "Pidgey Lv. 11; Nidoran-F Lv. 11"
+      },
+      {
+        "id": "TRAINER_KANTO_ROUTE3_GREG",
         "party": "Weedle Lv. 10; Kakuna Lv. 10"
       },
       {
-        "id": "TRAINER_BEN_KANTO_ROUTE3",
-        "trainer": "BEN",
-        "trainer_class": "Youngster",
-        "party": "Spearow Lv. 11"
-      },
-      {
-        "id": "TRAINER_JANICE_KANTO_ROUTE3",
-        "trainer": "JANICE",
-        "trainer_class": "Lass",
-        "party": "Jigglypuff Lv. 10; Clefairy Lv. 10"
-      },
-      {
-        "id": "TRAINER_GREG_KANTO_ROUTE3",
-        "trainer": "GREG",
-        "trainer_class": "Bug Catcher",
-        "party": "Caterpie Lv. 10; Weedle Lv. 10"
-      },
-      {
-        "id": "TRAINER_SALLY_KANTO_ROUTE3",
-        "trainer": "SALLY",
-        "trainer_class": "Lass",
+        "id": "TRAINER_KANTO_ROUTE3_SALLY",
         "party": "Oddish Lv. 12"
       },
       {
-        "id": "TRAINER_JAMES_KANTO_ROUTE3",
-        "trainer": "JAMES",
-        "trainer_class": "Bug Catcher",
-        "party": "Paras Lv. 11; Venonat Lv. 11"
+        "id": "TRAINER_KANTO_ROUTE3_COLTON",
+        "party": "Caterpie Lv. 12; Metapod Lv. 12"
       },
       {
-        "id": "TRAINER_MARCOS_MT_MOON",
-        "trainer": "MARCOS",
-        "trainer_class": "Hiker",
-        "party": "Geodude Lv. 12; Onix Lv. 12"
+        "id": "TRAINER_KANTO_ROUTE3_ROBIN",
+        "party": "Nidoran-F Lv. 12; Nidoran-M Lv. 12"
       },
       {
-        "id": "TRAINER_JOSH_MT_MOON",
-        "trainer": "JOSH",
-        "trainer_class": "Youngster",
-        "party": "Rattata Lv. 12; Sandshrew Lv. 12"
+        "id": "TRAINER_KANTO_ROUTE4_CRISSY",
+        "party": "Rattata Lv. 13; Pikachu Lv. 13"
       },
       {
-        "id": "TRAINER_MIRIAM_MT_MOON",
-        "trainer": "MIRIAM",
-        "trainer_class": "Lass",
+        "id": "TRAINER_KANTO_MT_MOON_IRIS",
         "party": "Clefairy Lv. 13"
       },
       {
-        "id": "TRAINER_JOVAN_MT_MOON",
-        "trainer": "JOVAN",
-        "trainer_class": "Super Nerd",
-        "party": "Magnemite Lv. 14; Voltorb Lv. 14"
+        "id": "TRAINER_KANTO_MT_MOON_KENT",
+        "party": "Zubat Lv. 12; Paras Lv. 13"
       },
       {
-        "id": "TRAINER_DIANA_CERULEAN_GYM",
-        "trainer": "DIANA",
-        "trainer_class": "Picnicker",
-        "party": "Goldeen Lv. 17; Staryu Lv. 17"
+        "id": "TRAINER_KANTO_MT_MOON_MARCOS",
+        "party": "Geodude Lv. 14; Machop Lv. 14"
       },
       {
-        "id": "TRAINER_LUIS_CERULEAN_GYM",
-        "trainer": "LUIS",
-        "trainer_class": "Swimmer",
-        "party": "Horsea Lv. 17; Shellder Lv. 17"
+        "id": "TRAINER_KANTO_CERULEAN_GYM_LUIS",
+        "party": "Horsea Lv. 16; Shellder Lv. 16"
       },
       {
-        "id": "TRAINER_MISTY_KANTO_GYM",
-        "trainer": "MISTY",
-        "trainer_class": "Leader",
-        "party": "Staryu Lv. 18; Starmie Lv. 20"
+        "id": "TRAINER_KANTO_CERULEAN_GYM_DIANA",
+        "party": "Goldeen Lv. 18"
+      },
+      {
+        "id": "TRAINER_KANTO_MISTY",
+        "party": "Staryu Lv. 18; Starmie Lv. 21"
       }
     ],
     "milestones": [
-      "Cascade Badge is stored in Kanto regional event flags, not Emerald badge/story flags",
-      "Misty awards TM03 Water Pulse when bag space is available"
+      "Cascade Badge is recorded in the Kanto regional event state, not Emerald badge/story flags.",
+      "Misty's TM03 Water Pulse reward is tracked separately and can be claimed once when bag space is available.",
+      "The Mt. Moon researcher gives a one-time Moon Stone reward when the bag has room."
     ],
     "notes": [
       "Maps use native FireRed/LeafGreen Kanto layouts from the pinned upstream engine.",
-      "Mt. Moon is currently represented by a single traversable 1F map with two exits; deeper floors and Team Rocket events remain future work."
+      "Mt. Moon currently uses the 1F layout with one route exit; deeper floors and Team Rocket events remain future work.",
+      "The map and event scripts still require successful patch application, compilation and emulator playtesting."
     ]
   }
 }
