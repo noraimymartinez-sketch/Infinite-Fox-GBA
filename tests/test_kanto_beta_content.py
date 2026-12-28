@@ -15,6 +15,8 @@ class KantoBetaContentTests(unittest.TestCase):
         self.assertIn("MAX_TRAINERS_COUNT_EMERALD (TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXTENDED_COUNT)", patch)
         added_lines = "\n".join(line[1:] for line in patch.splitlines() if line.startswith("+") and not line.startswith("+++"))
         self.assertNotIn("TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1", added_lines)
+        self.assertIn("#define TRAINERS_COUNT_EMERALD     2048", added_lines)
+        self.assertIn("#define MAX_TRAINERS_COUNT_EMERALD (TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXTENDED_COUNT)", added_lines)
 
 if __name__ == "__main__":
     unittest.main()
