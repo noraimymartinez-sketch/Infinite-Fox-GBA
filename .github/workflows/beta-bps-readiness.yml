@@ -63,7 +63,7 @@ jobs:
           gcc -std=c99 -Wall -Wextra -Werror -I "$GITHUB_WORKSPACE/tests/region_state_stubs" upstream/src/infinite_regions/region_state.c tests/region_state_harness.c -o /tmp/region-state-test
           /tmp/region-state-test
       - name: Compile Infinite Regions beta engine (Emerald base)
-        run: make -C upstream -j2
+        run: make -C upstream -j1
       - name: Verify beta engine build output
         run: |
           test -s upstream/pokeemerald.gba
