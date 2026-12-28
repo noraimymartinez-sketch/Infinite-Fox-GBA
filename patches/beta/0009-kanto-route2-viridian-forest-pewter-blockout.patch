@@ -656,8 +656,10 @@ diff --git a/src/data/trainers.party b/src/data/trainers.party
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -856,1 +856,8 @@
- #define TRAINER_MIGUEL_KANTO_ROUTE1         856
+@@ -861,8 +861,17 @@
+ #define TRAINER_MAY_PLACEHOLDER             854
++#define TRAINER_TOMAS_KANTO_ROUTE1          855
++#define TRAINER_MIGUEL_KANTO_ROUTE1         856
 +#define TRAINER_LUCAS_KANTO_ROUTE2          857
 +#define TRAINER_MAYA_KANTO_ROUTE2           858
 +#define TRAINER_KEVIN_KANTO_FOREST          859
@@ -665,9 +667,15 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 +#define TRAINER_SARA_KANTO_FOREST           861
 +#define TRAINER_GUIDE_PEWTER_GYM            862
 +#define TRAINER_BROCK_KANTO_GYM             863
-@@ -869,1 +876,1 @@
--#define TRAINERS_COUNT_EMERALD     857
+ 
+ // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 9 additional trainers before trainer flag space overflows
+ //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
+ //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
+ 
+-#define TRAINERS_COUNT_EMERALD     855
 +#define TRAINERS_COUNT_EMERALD     864
+ #define MAX_TRAINERS_COUNT_EMERALD 864
+
 diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
 --- a/data/maps/map_groups.json
 +++ b/data/maps/map_groups.json
