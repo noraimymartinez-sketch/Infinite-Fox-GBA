@@ -392,6 +392,8 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("Step onto the pier to board.$", "The S.S. ANNE has departed.", "Special_InfiniteRegionsSSAnneDepartedCheck"):
         if token not in kanto_block_06:
             errors.append(f"S.S. Anne harbor messaging is missing {token}.")
+    if '"dest_map": "MAP_INFINITE_REGIONS_PALLET_TOWN_LAB"' not in kanto_block_06:
+        errors.append("Pallet Town must connect to the implemented Oak Lab map.")
     required_kanto_events = {
         "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN",
         "INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE",
