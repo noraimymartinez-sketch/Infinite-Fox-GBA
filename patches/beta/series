@@ -1,5 +1,5 @@
 # Ordered list of unified patches applied to the pinned upstream checkout.
-# 0014 adds the Route 5/Route 6 corridor, Underground Path and Vermilion City blockout; gym and S.S. Anne interiors remain future work.
+# 0014 completes Route 5/Route 6, Vermilion city services, Lt. Surge's Gym, S.S. Anne, HM01/Cut and the regional story gates.
 0001-region-state-foundation.patch
 0002-persistent-regional-progression.patch
 0003-kanto-trainer-parties.patch
