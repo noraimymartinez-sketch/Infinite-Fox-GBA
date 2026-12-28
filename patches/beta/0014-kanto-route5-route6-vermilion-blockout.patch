@@ -1,0 +1,613 @@
+diff --git a/data/maps/map_groups.json b/data/maps/map_groups.json
+--- a/data/maps/map_groups.json
++++ b/data/maps/map_groups.json
+@@ -1177,1 +1177,7 @@
+-    "BillSeaCottage_InfiniteRegions"
++    "BillSeaCottage_InfiniteRegions",
++    "Route5_InfiniteRegions",
++    "Route6_InfiniteRegions",
++    "VermilionCity_InfiniteRegions",
++    "UndergroundPathNorthEntrance_InfiniteRegions",
++    "UndergroundPathNorthSouthTunnel_InfiniteRegions",
++    "UndergroundPathSouthEntrance_InfiniteRegions"
+
+diff --git a/data/event_scripts.s b/data/event_scripts.s
+--- a/data/event_scripts.s
++++ b/data/event_scripts.s
+@@ -1760,1 +1760,7 @@
+ 	.include "data/maps/BillSeaCottage_InfiniteRegions/scripts.inc"
++	.include "data/maps/Route5_InfiniteRegions/scripts.inc"
++	.include "data/maps/Route6_InfiniteRegions/scripts.inc"
++	.include "data/maps/VermilionCity_InfiniteRegions/scripts.inc"
++	.include "data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc"
++	.include "data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/scripts.inc"
++	.include "data/maps/UndergroundPathSouthEntrance_InfiniteRegions/scripts.inc"
+
+diff --git a/data/maps/CeruleanCity_InfiniteRegions/map.json b/data/maps/CeruleanCity_InfiniteRegions/map.json
+--- a/data/maps/CeruleanCity_InfiniteRegions/map.json
++++ b/data/maps/CeruleanCity_InfiniteRegions/map.json
+@@ -20,2 +20,3 @@
+     { "map": "MAP_INFINITE_REGIONS_ROUTE24", "offset": 12, "direction": "up" },
+     { "map": "MAP_INFINITE_REGIONS_ROUTE4", "offset": 10, "direction": "left" }
++    ,{ "map": "MAP_INFINITE_REGIONS_ROUTE5", "offset": 0, "direction": "down" }
+
+diff --git a/data/maps/Route5_InfiniteRegions/map.json b/data/maps/Route5_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route5_InfiniteRegions/map.json
+@@ -0,0 +1,45 @@
++{
++  "id": "MAP_INFINITE_REGIONS_ROUTE5",
++  "name": "Route5_InfiniteRegions",
++  "layout": "LAYOUT_ROUTE5",
++  "music": "MUS_RG_ROUTE3",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_ROUTE_5",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_ROUTE",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_CERULEAN_CITY",
++      "offset": 0,
++      "direction": "up"
++    }
++  ],
++  "object_events": [],
++  "warp_events": [
++    {
++      "x": 31,
++      "y": 31,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
++      "dest_warp_id": "1"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": [
++    {
++      "type": "sign",
++      "x": 32,
++      "y": 32,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "Route5_EventScript_UndergroundPathSign"
++    }
++  ]
++}
+
+diff --git a/data/maps/Route6_InfiniteRegions/map.json b/data/maps/Route6_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route6_InfiniteRegions/map.json
+@@ -0,0 +1,130 @@
++{
++  "id": "MAP_INFINITE_REGIONS_ROUTE6",
++  "name": "Route6_InfiniteRegions",
++  "layout": "LAYOUT_ROUTE6",
++  "music": "MUS_RG_ROUTE3",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_ROUTE_6",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_ROUTE",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++      "offset": -12,
++      "direction": "down"
++    }
++  ],
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
++      "x": 3,
++      "y": 16,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "5",
++      "script": "Route6_EventScript_Keigo",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_CAMPER_FRLG",
++      "x": 12,
++      "y": 21,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "Route6_EventScript_Ricky",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_PICNICKER_FRLG",
++      "x": 13,
++      "y": 21,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "Route6_EventScript_Nancy",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER_FRLG",
++      "x": 20,
++      "y": 25,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route6_EventScript_Elijah",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_PICNICKER_FRLG",
++      "x": 13,
++      "y": 32,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route6_EventScript_Isabelle",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_CAMPER_FRLG",
++      "x": 13,
++      "y": 33,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NORMAL",
++      "trainer_sight_or_berry_tree_id": "3",
++      "script": "Route6_EventScript_Jeff",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 19,
++      "y": 13,
++      "elevation": 0,
++      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
++      "dest_warp_id": "1"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": [
++    {
++      "type": "sign",
++      "x": 21,
++      "y": 15,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "Route6_EventScript_UndergroundPathSign"
++    }
++  ]
++}
+
+diff --git a/data/maps/VermilionCity_InfiniteRegions/map.json b/data/maps/VermilionCity_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionCity_InfiniteRegions/map.json
+@@ -0,0 +1,153 @@
++{
++  "id": "MAP_INFINITE_REGIONS_VERMILION_CITY",
++  "name": "VermilionCity_InfiniteRegions",
++  "layout": "LAYOUT_VERMILION_CITY",
++  "music": "MUS_RG_VERMILLION",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_VERMILION_CITY",
++  "requires_flash": false,
++  "weather": "WEATHER_SUNNY",
++  "map_type": "MAP_TYPE_TOWN",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": [
++    {
++      "map": "MAP_INFINITE_REGIONS_ROUTE6",
++      "offset": 12,
++      "direction": "up"
++    }
++  ],
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_WOMAN_1_FRLG",
++      "x": 22,
++      "y": 11,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
++      "movement_range_x": 4,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionCity_EventScript_Woman",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
++      "x": 17,
++      "y": 9,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionCity_EventScript_OldMan1",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_2",
++      "x": 36,
++      "y": 10,
++      "elevation": 0,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN_AND_LEFT",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionCity_EventScript_OldMan2",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_MACHOP",
++      "x": 35,
++      "y": 11,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
++      "movement_range_x": 2,
++      "movement_range_y": 2,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionCity_EventScript_Machop",
++      "flag": "0"
++    },
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_SAILOR_FRLG",
++      "x": 31,
++      "y": 30,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
++      "movement_range_x": 4,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "VermilionCity_EventScript_Sailor",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [],
++  "coord_events": [
++    {
++      "type": "trigger",
++      "x": 22,
++      "y": 33,
++      "elevation": 0,
++      "var": "VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER",
++      "var_value": "0",
++      "script": "VermilionCity_EventScript_CheckTicketLeft"
++    },
++    {
++      "type": "trigger",
++      "x": 23,
++      "y": 33,
++      "elevation": 0,
++      "var": "VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER",
++      "var_value": "0",
++      "script": "VermilionCity_EventScript_CheckTicketRight"
++    },
++    {
++      "type": "trigger",
++      "x": 22,
++      "y": 32,
++      "elevation": 0,
++      "var": "VAR_TEMP_1",
++      "var_value": "0",
++      "script": "VermilionCity_EventScript_ExitedTicketCheck"
++    },
++    {
++      "type": "trigger",
++      "x": 23,
++      "y": 32,
++      "elevation": 0,
++      "var": "VAR_TEMP_1",
++      "var_value": "0",
++      "script": "VermilionCity_EventScript_ExitedTicketCheck"
++    }
++  ],
++  "bg_events": [
++    {
++      "type": "sign",
++      "x": 33,
++      "y": 6,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "VermilionCity_EventScript_CitySign"
++    },
++    {
++      "type": "sign",
++      "x": 34,
++      "y": 18,
++      "elevation": 0,
++      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
++      "script": "VermilionCity_EventScript_HarborSign"
++    }
++  ]
++}
+
+diff --git a/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/map.json b/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/map.json
+@@ -0,0 +1,66 @@
++{
++  "id": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
++  "name": "UndergroundPathNorthEntrance_InfiniteRegions",
++  "layout": "LAYOUT_UNDERGROUND_PATH_ENTRANCE",
++  "music": "MUS_RG_PEWTER",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_UNDERGROUND_PATH",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL_FRLG",
++      "x": 5,
++      "y": 6,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "UndergroundPath_NorthEntrance_EventScript_Saige",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 5,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_ROUTE5",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 6,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_ROUTE5",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 7,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_ROUTE5",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 7,
++      "y": 4,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
++      "dest_warp_id": "0"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/map.json b/data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/map.json
+@@ -0,0 +1,37 @@
++{
++  "id": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
++  "name": "UndergroundPathNorthSouthTunnel_InfiniteRegions",
++  "layout": "LAYOUT_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
++  "music": "MUS_RG_ROUTE1",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_UNDERGROUND_PATH",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": true,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": null,
++  "object_events": [],
++  "warp_events": [
++    {
++      "x": 4,
++      "y": 3,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
++      "dest_warp_id": "3"
++    },
++    {
++      "x": 3,
++      "y": 60,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
++      "dest_warp_id": "3"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/UndergroundPathSouthEntrance_InfiniteRegions/map.json b/data/maps/UndergroundPathSouthEntrance_InfiniteRegions/map.json
+new file mode 100644
+--- /dev/null
++++ b/data/maps/UndergroundPathSouthEntrance_InfiniteRegions/map.json
+@@ -0,0 +1,66 @@
++{
++  "id": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
++  "name": "UndergroundPathSouthEntrance_InfiniteRegions",
++  "layout": "LAYOUT_UNDERGROUND_PATH_ENTRANCE",
++  "music": "MUS_RG_PEWTER",
++  "region": "REGION_KANTO",
++  "region_map_section": "MAPSEC_UNDERGROUND_PATH",
++  "requires_flash": false,
++  "weather": "WEATHER_NONE",
++  "map_type": "MAP_TYPE_INDOOR",
++  "allow_cycling": false,
++  "allow_escaping": false,
++  "allow_running": true,
++  "show_map_name": true,
++  "floor_number": 0,
++  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
++  "connections": 0,
++  "object_events": [
++    {
++      "type": "object",
++      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2_FRLG",
++      "x": 5,
++      "y": 6,
++      "elevation": 3,
++      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
++      "movement_range_x": 1,
++      "movement_range_y": 1,
++      "trainer_type": "TRAINER_TYPE_NONE",
++      "trainer_sight_or_berry_tree_id": "0",
++      "script": "UndergroundPath_SouthEntrance_EventScript_Woman",
++      "flag": "0"
++    }
++  ],
++  "warp_events": [
++    {
++      "x": 5,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_ROUTE6",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 6,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_ROUTE6",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 7,
++      "y": 8,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_ROUTE6",
++      "dest_warp_id": "0"
++    },
++    {
++      "x": 7,
++      "y": 4,
++      "elevation": 3,
++      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
++      "dest_warp_id": "1"
++    }
++  ],
++  "coord_events": [],
++  "bg_events": []
++}
+
+diff --git a/data/maps/Route5_InfiniteRegions/scripts.inc b/data/maps/Route5_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route5_InfiniteRegions/scripts.inc
+@@ -0,0 +1,2 @@
++Route5_InfiniteRegions_MapScripts::
++	.byte 0
+
+diff --git a/data/maps/Route6_InfiniteRegions/scripts.inc b/data/maps/Route6_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/Route6_InfiniteRegions/scripts.inc
+@@ -0,0 +1,2 @@
++Route6_InfiniteRegions_MapScripts::
++	.byte 0
+
+diff --git a/data/maps/VermilionCity_InfiniteRegions/scripts.inc b/data/maps/VermilionCity_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/VermilionCity_InfiniteRegions/scripts.inc
+@@ -0,0 +1,2 @@
++VermilionCity_InfiniteRegions_MapScripts::
++	.byte 0
+
+diff --git a/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc b/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/UndergroundPathNorthEntrance_InfiniteRegions/scripts.inc
+@@ -0,0 +1,2 @@
++UndergroundPathNorthEntrance_InfiniteRegions_MapScripts::
++	.byte 0
+
+diff --git a/data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/scripts.inc b/data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/scripts.inc
+@@ -0,0 +1,2 @@
++UndergroundPathNorthSouthTunnel_InfiniteRegions_MapScripts::
++	.byte 0
+
+diff --git a/data/maps/UndergroundPathSouthEntrance_InfiniteRegions/scripts.inc b/data/maps/UndergroundPathSouthEntrance_InfiniteRegions/scripts.inc
+new file mode 100644
+--- /dev/null
++++ b/data/maps/UndergroundPathSouthEntrance_InfiniteRegions/scripts.inc
+@@ -0,0 +1,2 @@
++UndergroundPathSouthEntrance_InfiniteRegions_MapScripts::
++	.byte 0
