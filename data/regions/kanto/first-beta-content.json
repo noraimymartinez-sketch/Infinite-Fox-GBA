@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
-  "beta": "Kanto opening through Pewter City blockout",
-  "status": "nine_engine_patches_authored; patch_application_build_and_emulator_validation_pending",
+  "beta": "Kanto opening through Cerulean City blockout",
+  "status": "eleven_engine_patches_authored; sequential_patch_application_build_and_emulator_validation_pending",
   "region": "KANTO",
   "starting_location": "MAP_INFINITE_REGIONS_PALLET_TOWN",
   "campaign_flow": [
@@ -17,7 +17,12 @@
     "Viridian Forest: battle three Bug Catchers and complete a one-time optional researcher event",
     "Pewter City: explore the town and enter the museum and Rock-type gym",
     "Pewter Museum: claim a one-time Potion souvenir and inspect the second-floor exhibit",
-    "Pewter Gym: battle the gym guide and Brock; record the Pewter Badge in Kanto regional save data"
+    "Pewter Gym: battle the gym guide and Brock; record the Pewter Badge in Kanto regional save data",
+    "Route 3: challenge six trainers with mixed teams as the route climbs toward Mt. Moon",
+    "Mt. Moon: explore the native Kanto cave layout and battle four cave explorers",
+    "Route 4: cross the cave exit route and continue toward Cerulean City",
+    "Cerulean City: explore the town and visit the Water-type gym",
+    "Cerulean Gym: battle Diana and Luis before challenging Misty; record the Cascade Badge in Kanto regional save data and receive TM03 Water Pulse"
   ],
   "pallet_town_events": [
     {
@@ -105,7 +110,8 @@
     "Professor Lirio's lab uses the temporary Emerald Birch lab layout and offers Bulbasaur, Charmander or Squirtle at level 5; script parsing and emulator testing remain pending.",
     "The travel guide exposes a yes/no destination prompt for Kanto. Other regions remain locked and have no destination maps yet.",
     "Tomás and Miguel trainer parties are attached to Route 1 map objects; battle execution still needs emulator testing.",
-    "A local compatible Emerald base ROM and trusted SHA-256 are required to create the user's BPS."
+    "A local compatible Emerald base ROM and trusted SHA-256 are required to create the user's BPS.",
+    "Route 3 through Cerulean City use native FRLG Kanto layouts, but map connections, event scripts, trainer battles and badge/TM rewards still require the sequential engine build and emulator playtest."
   ],
   "viridian_city": {
     "map": "MAP_INFINITE_REGIONS_VIRIDIAN_CITY",
@@ -214,6 +220,124 @@
       "All six maps use temporary Emerald layouts; final Kanto-specific map graphics and geometry are not present.",
       "Pewter Badge is stored in Infinite Regions regional event flags, not Emerald/FRLG badge flags.",
       "The seventh additional trainer ID is 863, keeping the Emerald trainer count at 864, below the existing maximum of 864."
+    ]
+  },
+  "kanto_block_03": {
+    "status": "five_native_fr_lg_layout_maps_and_event_scripts_authored; sequential_patch_application_build_and_emulator_validation_pending",
+    "maps": [
+      {
+        "map": "MAP_INFINITE_REGIONS_ROUTE3",
+        "layout": "LAYOUT_ROUTE3",
+        "role": "Six trainers and connections to Pewter City and Route 4"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_MT_MOON_1F",
+        "layout": "LAYOUT_MT_MOON_1F",
+        "role": "Four cave trainers and two exits to Route 4"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_ROUTE4",
+        "layout": "LAYOUT_ROUTE4",
+        "role": "Connections between Route 3, Mt. Moon and Cerulean City"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_CERULEAN_CITY",
+        "layout": "LAYOUT_CERULEAN_CITY",
+        "role": "Town hub and gym entrance"
+      },
+      {
+        "map": "MAP_INFINITE_REGIONS_CERULEAN_GYM",
+        "layout": "LAYOUT_CERULEAN_CITY_GYM",
+        "role": "Two gym trainers and Misty"
+      }
+    ],
+    "trainers": [
+      {
+        "id": "TRAINER_COLTON_KANTO_ROUTE3",
+        "trainer": "COLTON",
+        "trainer_class": "Bug Catcher",
+        "party": "Weedle Lv. 10; Kakuna Lv. 10"
+      },
+      {
+        "id": "TRAINER_BEN_KANTO_ROUTE3",
+        "trainer": "BEN",
+        "trainer_class": "Youngster",
+        "party": "Spearow Lv. 11"
+      },
+      {
+        "id": "TRAINER_JANICE_KANTO_ROUTE3",
+        "trainer": "JANICE",
+        "trainer_class": "Lass",
+        "party": "Jigglypuff Lv. 10; Clefairy Lv. 10"
+      },
+      {
+        "id": "TRAINER_GREG_KANTO_ROUTE3",
+        "trainer": "GREG",
+        "trainer_class": "Bug Catcher",
+        "party": "Caterpie Lv. 10; Weedle Lv. 10"
+      },
+      {
+        "id": "TRAINER_SALLY_KANTO_ROUTE3",
+        "trainer": "SALLY",
+        "trainer_class": "Lass",
+        "party": "Oddish Lv. 12"
+      },
+      {
+        "id": "TRAINER_JAMES_KANTO_ROUTE3",
+        "trainer": "JAMES",
+        "trainer_class": "Bug Catcher",
+        "party": "Paras Lv. 11; Venonat Lv. 11"
+      },
+      {
+        "id": "TRAINER_MARCOS_MT_MOON",
+        "trainer": "MARCOS",
+        "trainer_class": "Hiker",
+        "party": "Geodude Lv. 12; Onix Lv. 12"
+      },
+      {
+        "id": "TRAINER_JOSH_MT_MOON",
+        "trainer": "JOSH",
+        "trainer_class": "Youngster",
+        "party": "Rattata Lv. 12; Sandshrew Lv. 12"
+      },
+      {
+        "id": "TRAINER_MIRIAM_MT_MOON",
+        "trainer": "MIRIAM",
+        "trainer_class": "Lass",
+        "party": "Clefairy Lv. 13"
+      },
+      {
+        "id": "TRAINER_JOVAN_MT_MOON",
+        "trainer": "JOVAN",
+        "trainer_class": "Super Nerd",
+        "party": "Magnemite Lv. 14; Voltorb Lv. 14"
+      },
+      {
+        "id": "TRAINER_DIANA_CERULEAN_GYM",
+        "trainer": "DIANA",
+        "trainer_class": "Picnicker",
+        "party": "Goldeen Lv. 17; Staryu Lv. 17"
+      },
+      {
+        "id": "TRAINER_LUIS_CERULEAN_GYM",
+        "trainer": "LUIS",
+        "trainer_class": "Swimmer",
+        "party": "Horsea Lv. 17; Shellder Lv. 17"
+      },
+      {
+        "id": "TRAINER_MISTY_KANTO_GYM",
+        "trainer": "MISTY",
+        "trainer_class": "Leader",
+        "party": "Staryu Lv. 18; Starmie Lv. 20"
+      }
+    ],
+    "milestones": [
+      "Cascade Badge is stored in Kanto regional event flags, not Emerald badge/story flags",
+      "Misty awards TM03 Water Pulse when bag space is available"
+    ],
+    "notes": [
+      "Maps use native FireRed/LeafGreen Kanto layouts from the pinned upstream engine.",
+      "Mt. Moon is currently represented by a single traversable 1F map with two exits; deeper floors and Team Rocket events remain future work."
     ]
   }
 }
