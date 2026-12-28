@@ -1,0 +1,150 @@
+diff --git a/data/specials.inc b/data/specials.inc
+--- a/data/specials.inc
++++ b/data/specials.inc
+@@ -999,1 +999,3 @@
+ 	def_special Special_InfiniteRegionsTravel, waitstate=1
++	def_special Special_InfiniteRegionsStarterChosen
++	def_special Special_InfiniteRegionsStarterChosenCheck
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+--- a/include/infinite_regions/region_state.h
++++ b/include/infinite_regions/region_state.h
+@@ -13,6 +13,12 @@ enum InfiniteRegionsRegion
+     INFINITE_REGIONS_REGION_COUNT
+ };
+ 
++// Kanto event flags are stored in its own byte inside SaveBlock3. These
++// indexes are never mapped onto Emerald or FRLG VAR_*/FLAG_* identifiers.
++enum InfiniteRegionsKantoEventFlag
++{
++    INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN,
++};
++
+ void InfiniteRegions_Init(void);
+ bool8 InfiniteRegions_IsRegionValid(u8 region);
+ bool8 InfiniteRegions_IsRegionUnlocked(u8 region);
+@@ -29,4 +35,6 @@ bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag);
+ bool8 InfiniteRegions_GetEventFlag(u8 region, u8 flag);
+ void Special_InfiniteRegionsTravel(void);
++void Special_InfiniteRegionsStarterChosen(void);
++void Special_InfiniteRegionsStarterChosenCheck(void);
+ 
+ #endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
+diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
+--- a/src/infinite_regions/region_state.c
++++ b/src/infinite_regions/region_state.c
+@@ -127,3 +127,17 @@ void Special_InfiniteRegionsTravel(void)
+     if (InfiniteRegions_PrepareTravel(region, mapGroup, mapNum, WARP_ID_NONE, 12, 15))
+         WarpIntoMap();
+ }
++
++// These specials deliberately use the Kanto byte in the project-owned
++// regional event array. No Emerald/FRLG story variable or global story flag
++// is allocated for the starter-selection event.
++void Special_InfiniteRegionsStarterChosen(void)
++{
++    InfiniteRegions_SetEventFlag(INFINITE_REGIONS_REGION_KANTO,
++                                 INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN);
++}
++
++void Special_InfiniteRegionsStarterChosenCheck(void)
++{
++    gSpecialVar_Result = InfiniteRegions_GetEventFlag(
++        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN);
++}
+diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/map.json b/data/maps/PalletTown_Lab_InfiniteRegions/map.json
+--- a/data/maps/PalletTown_Lab_InfiniteRegions/map.json
++++ b/data/maps/PalletTown_Lab_InfiniteRegions/map.json
+@@ -53,7 +53,7 @@
+       "movement_range_y": 0,
+       "trainer_type": "TRAINER_TYPE_NONE",
+       "trainer_sight_or_berry_tree_id": "0",
+       "script": "PalletTown_Lab_InfiniteRegions_EventScript_Bulbasaur",
+-      "flag": "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CHIKORITA"
++      "flag": "0"
+     },
+@@ -67,7 +67,7 @@
+       "movement_range_y": 0,
+       "trainer_type": "TRAINER_TYPE_NONE",
+       "trainer_sight_or_berry_tree_id": "0",
+       "script": "PalletTown_Lab_InfiniteRegions_EventScript_Charmander",
+-      "flag": "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CYNDAQUIL"
++      "flag": "0"
+     },
+@@ -81,7 +81,7 @@
+       "movement_range_y": 0,
+       "trainer_type": "TRAINER_TYPE_NONE",
+       "trainer_sight_or_berry_tree_id": "0",
+       "script": "PalletTown_Lab_InfiniteRegions_EventScript_Squirtle",
+-      "flag": "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_TOTODILE"
++      "flag": "0"
+     }
+diff --git a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
+--- a/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
++++ b/data/maps/PalletTown_Lab_InfiniteRegions/scripts.inc
+@@ -4,6 +4,8 @@ PalletTown_Lab_InfiniteRegions_EventScript_ProfessorLirio::
+ 
+ PalletTown_Lab_InfiniteRegions_EventScript_Bulbasaur::
+ 	lock
+ 	faceplayer
++	specialvar VAR_RESULT, Special_InfiniteRegionsStarterChosenCheck
++	goto_if_eq VAR_RESULT, TRUE, PalletTown_Lab_InfiniteRegions_EventScript_StarterAlreadyChosen
+ 	showmonpic SPECIES_BULBASAUR, 10, 3
+ 	msgbox PalletTown_Lab_InfiniteRegions_Text_Bulbasaur, MSGBOX_YESNO
+ 	goto_if_eq VAR_RESULT, NO, PalletTown_Lab_InfiniteRegions_EventScript_Cancel
+ 	givemon SPECIES_BULBASAUR, 5
++	special Special_InfiniteRegionsStarterChosen
+ 	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
+ 	end
+ 
+ PalletTown_Lab_InfiniteRegions_EventScript_Charmander::
+ 	lock
+ 	faceplayer
++	specialvar VAR_RESULT, Special_InfiniteRegionsStarterChosenCheck
++	goto_if_eq VAR_RESULT, TRUE, PalletTown_Lab_InfiniteRegions_EventScript_StarterAlreadyChosen
+ 	showmonpic SPECIES_CHARMANDER, 10, 3
+ 	msgbox PalletTown_Lab_InfiniteRegions_Text_Charmander, MSGBOX_YESNO
+ 	goto_if_eq VAR_RESULT, NO, PalletTown_Lab_InfiniteRegions_EventScript_Cancel
+ 	givemon SPECIES_CHARMANDER, 5
++	special Special_InfiniteRegionsStarterChosen
+ 	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
+ 	end
+ 
+ PalletTown_Lab_InfiniteRegions_EventScript_Squirtle::
+ 	lock
+ 	faceplayer
++	specialvar VAR_RESULT, Special_InfiniteRegionsStarterChosenCheck
++	goto_if_eq VAR_RESULT, TRUE, PalletTown_Lab_InfiniteRegions_EventScript_StarterAlreadyChosen
+ 	showmonpic SPECIES_SQUIRTLE, 10, 3
+ 	msgbox PalletTown_Lab_InfiniteRegions_Text_Squirtle, MSGBOX_YESNO
+ 	goto_if_eq VAR_RESULT, NO, PalletTown_Lab_InfiniteRegions_EventScript_Cancel
+ 	givemon SPECIES_SQUIRTLE, 5
++	special Special_InfiniteRegionsStarterChosen
+ 	goto PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen
+ 	end
+ 
+ PalletTown_Lab_InfiniteRegions_EventScript_StarterChosen::
+ 	setflag FLAG_SYS_POKEMON_GET
+-	setflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CHIKORITA
+-	setflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_CYNDAQUIL
+-	setflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL_TOTODILE
+ 	hidemonpic
+ 	msgbox PalletTown_Lab_InfiniteRegions_Text_Received, MSGBOX_DEFAULT
+ 	releaseall
+ 	end
+ 
++PalletTown_Lab_InfiniteRegions_EventScript_StarterAlreadyChosen::
++	showmonpic SPECIES_NONE, 0, 0
++	msgbox PalletTown_Lab_InfiniteRegions_Text_StarterAlreadyChosen, MSGBOX_DEFAULT
++	release
++	end
++
+ PalletTown_Lab_InfiniteRegions_EventScript_Cancel::
+ 	showmonpic SPECIES_NONE, 0, 0
+ 	release
+@@ -70,3 +82,6 @@ PalletTown_Lab_InfiniteRegions_Text_Received:
+ 	.string "Has elegido a tu primer compañero.\n"
+ 	.string "Cuida de el en tu viaje por KANTO.$"
++
++PalletTown_Lab_InfiniteRegions_Text_StarterAlreadyChosen:
++	.string "Ya has elegido a tu primer compañero.\n"
++	.string "Acompañalo en tu aventura por KANTO.$"
