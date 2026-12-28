@@ -2434,13 +2434,19 @@ diff --git a/data/maps/SSAnneCaptainsOffice_InfiniteRegions/scripts.inc b/data/m
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/SSAnneCaptainsOffice_InfiniteRegions/scripts.inc
-@@ -0,0 +1,38 @@
+@@ -0,0 +1,47 @@
 +SSAnneCaptainsOffice_InfiniteRegions_MapScripts::
 +	.byte 0
 +
 +SSAnneCaptainsOffice_InfiniteRegions_EventScript_Captain::
 +	lock
 +	faceplayer
++	specialvar VAR_RESULT, Special_InfiniteRegionsSSAnneRivalDefeatedCheck
++	goto_if_eq VAR_RESULT, TRUE, SSAnneCaptainsOffice_InfiniteRegions_EventScript_RivalDefeated
++	msgbox SSAnneCaptainsOffice_InfiniteRegions_Text_RivalStillAboard, MSGBOX_DEFAULT
++	release
++	end
++SSAnneCaptainsOffice_InfiniteRegions_EventScript_RivalDefeated::
 +	specialvar VAR_RESULT, Special_InfiniteRegionsSSAnneCaptainHelpedCheck
 +	goto_if_eq VAR_RESULT, TRUE, SSAnneCaptainsOffice_InfiniteRegions_EventScript_AlreadyHelped
 +	checkitemspace ITEM_HM01
@@ -2473,7 +2479,9 @@ new file mode 100644
 +	.string "There is no room for HM01. Make space and return.$"
 +SSAnneCaptainsOffice_InfiniteRegions_Text_AlreadyHelped:
 +	.string "The captain thanks you again for your help.$"
-
++SSAnneCaptainsOffice_InfiniteRegions_Text_RivalStillAboard:
++	.string "A trainer is still aboard. Please settle your battle\n"
++	.string "before I can give you this HM.$"
 diff --git a/data/maps/SSAnneKitchen_InfiniteRegions/scripts.inc b/data/maps/SSAnneKitchen_InfiniteRegions/scripts.inc
 new file mode 100644
 --- /dev/null
