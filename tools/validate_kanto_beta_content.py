@@ -31,7 +31,7 @@ def validate(root: Path = ROOT) -> list[str]:
     kanto_block_02 = (root / "patches/beta/0009-kanto-route2-viridian-forest-pewter-blockout.patch").read_text(encoding="utf-8")
     trainer_flags = (root / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
     kanto_block_03 = (root / "patches/beta/0011-kanto-route3-mt-moon-cerulean-blockout.patch").read_text(encoding="utf-8")
-    kanto_block_04 = (root / "patches/beta/0012-kanto-nugget-bridge-route25-rival.patch").read_text(encoding="utf-8")
+    kanto_block_04 = (root / "patches/beta/0012-kanto-nugget-bridge-route24-route25-rival.patch").read_text(encoding="utf-8")
     milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
@@ -67,7 +67,7 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Beta patch series is missing the extended trainer defeat flag patch.")
     if "0011-kanto-route3-mt-moon-cerulean-blockout.patch" not in series:
         errors.append("Beta patch series is missing the Route 3/Mt. Moon/Cerulean patch.")
-    if "0012-kanto-nugget-bridge-route25-rival.patch" not in series:
+    if "0012-kanto-nugget-bridge-route24-route25-rival.patch" not in series:
         errors.append("Beta patch series is missing the Nugget Bridge/Route 25/rival patch.")
     for token in (
         "TRAINER_COLTON_KANTO_ROUTE3", "TRAINER_BEN_KANTO_ROUTE3",
