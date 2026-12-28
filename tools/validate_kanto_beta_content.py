@@ -32,6 +32,7 @@ def validate(root: Path = ROOT) -> list[str]:
     trainer_flags = (root / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
     kanto_block_03 = (root / "patches/beta/0011-kanto-route3-mt-moon-cerulean-blockout.patch").read_text(encoding="utf-8")
     kanto_block_04 = (root / "patches/beta/0012-kanto-nugget-bridge-route24-route25-rival.patch").read_text(encoding="utf-8")
+    kanto_block_05 = (root / "patches/beta/0013-bill-sea-cottage-ss-ticket.patch").read_text(encoding="utf-8")
     milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
@@ -69,6 +70,8 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Beta patch series is missing the Route 3/Mt. Moon/Cerulean patch.")
     if "0012-kanto-nugget-bridge-route24-route25-rival.patch" not in series:
         errors.append("Beta patch series is missing the Nugget Bridge/Route 25/rival patch.")
+    if "0013-bill-sea-cottage-ss-ticket.patch" not in series:
+        errors.append("Beta patch series is missing the Bill Sea Cottage/S.S. Ticket patch.")
     for token in (
         "MAP_INFINITE_REGIONS_ROUTE24", "MAP_INFINITE_REGIONS_ROUTE25",
         "MAP_INFINITE_REGIONS_BILL_SEA_COTTAGE",
@@ -117,6 +120,20 @@ def validate(root: Path = ROOT) -> list[str]:
     ):
         if token not in kanto_block_04:
             errors.append(f"Kanto block 4 patch is missing {token}.")
+    for token in (
+        "INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED",
+        "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED",
+        "Special_InfiniteRegionsBillRescued",
+        "Special_InfiniteRegionsBillRescuedCheck",
+        "Special_InfiniteRegionsSSTicketClaimed",
+        "Special_InfiniteRegionsSSTicketClaimedCheck",
+        "BillSeaCottage_InfiniteRegions_EventScript_OfferTicket",
+        "BillSeaCottage_InfiniteRegions_EventScript_NoTicketSpace",
+        "checkitemspace ITEM_SS_TICKET",
+        "giveitem_msg BillSeaCottage_InfiniteRegions_Text_TicketReceived, ITEM_SS_TICKET, 1",
+    ):
+        if token not in kanto_block_05:
+            errors.append(f"Kanto block 5 patch is missing {token}.")
     route_maps = {}
     for path, expected_layout in (
         ("data/maps/Route24_InfiniteRegions/map.json", "LAYOUT_ROUTE24"),
@@ -196,7 +213,7 @@ def main() -> int:
         for error in errors:
             print(f"ERROR: {error}")
         return 1
-    print("Kanto beta content contract: OK (Pallet Town through Route 25 and the Cerulean rival encounter are patched; engine build and emulator validation remain pending).")
+    print("Kanto beta content contract: OK (Pallet Town through Bill’s Sea Cottage and the S.S. Ticket event are patched; engine build and emulator validation remain pending).")
     return 0
 
 if __name__ == "__main__":
