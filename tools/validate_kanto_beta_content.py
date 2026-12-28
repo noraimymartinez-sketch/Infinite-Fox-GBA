@@ -301,7 +301,7 @@ def validate(root: Path = ROOT) -> list[str]:
     }
     actual_maps = {item.get("id") for item in vermilion.get("maps", [])}
     if actual_maps != required_maps:
-        errors.append("Vermilion contract must distinguish the six currently implemented maps.")
+        errors.append("Vermilion contract must distinguish the seven implemented maps, including the Gym.")
     planned_layouts = {item.get("id"): item.get("layout") for item in vermilion.get("planned_maps", [])}
     expected_planned = {
         "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR": "LAYOUT_SSANNE_1F_CORRIDOR",
@@ -398,7 +398,7 @@ def main() -> int:
         for error in errors:
             print(f"ERROR: {error}")
         return 1
-    print("Kanto beta content contract: OK (Pallet Town through Vermilion City blockout and the S.S. Ticket event are patched; engine build and emulator validation remain pending).")
+    print("Kanto beta content contract: OK (Pallet Town through Vermilion Gym and the S.S. Ticket event are patched; S.S. Anne, HM01 field integration, engine build and emulator validation remain pending).")
     return 0
 
 if __name__ == "__main__":
