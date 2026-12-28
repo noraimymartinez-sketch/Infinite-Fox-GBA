@@ -273,7 +273,7 @@ diff --git a/data/maps/VermilionCity_InfiniteRegions/map.json b/data/maps/Vermil
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/VermilionCity_InfiniteRegions/map.json
-@@ -0,0 +1,145 @@
+@@ -0,0 +1,152 @@
 +{
 +  "id": "MAP_INFINITE_REGIONS_VERMILION_CITY",
 +  "name": "VermilionCity_InfiniteRegions",
@@ -350,27 +350,6 @@ new file mode 100644
 +      "dest_warp_id": "1"
 +    },
 +    {
-+      "x": 22,
-+      "y": 34,
-+      "elevation": 3,
-+      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
-+      "dest_warp_id": "2"
-+    },
-+    {
-+      "x": 23,
-+      "y": 34,
-+      "elevation": 3,
-+      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
-+      "dest_warp_id": "2"
-+    },
-+    {
-+      "x": 24,
-+      "y": 34,
-+      "elevation": 3,
-+      "dest_map": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
-+      "dest_warp_id": "2"
-+    },
-+    {
 +      "x": 9,
 +      "y": 6,
 +      "elevation": 0,
@@ -399,7 +378,35 @@ new file mode 100644
 +      "dest_warp_id": "1"
 +    }
 +  ],
-+  "coord_events": [],
++  "coord_events": [
++    {
++      "type": "trigger",
++      "x": 22,
++      "y": 33,
++      "elevation": 0,
++      "var": "VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER",
++      "var_value": "0",
++      "script": "VermilionCity_InfiniteRegions_EventScript_BoardSSAnne"
++    },
++    {
++      "type": "trigger",
++      "x": 23,
++      "y": 33,
++      "elevation": 0,
++      "var": "VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER",
++      "var_value": "0",
++      "script": "VermilionCity_InfiniteRegions_EventScript_BoardSSAnne"
++    },
++    {
++      "type": "trigger",
++      "x": 24,
++      "y": 33,
++      "elevation": 0,
++      "var": "VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER",
++      "var_value": "0",
++      "script": "VermilionCity_InfiniteRegions_EventScript_BoardSSAnne"
++    }
++  ],
 +  "bg_events": [
 +    {
 +      "type": "sign",
@@ -690,7 +697,7 @@ diff --git a/data/maps/VermilionCity_InfiniteRegions/scripts.inc b/data/maps/Ver
 new file mode 100644
 --- /dev/null
 +++ b/data/maps/VermilionCity_InfiniteRegions/scripts.inc
-@@ -0,0 +1,88 @@
+@@ -0,0 +1,107 @@
 +VermilionCity_InfiniteRegions_MapScripts::
 +	.byte 0
 +
@@ -751,6 +758,25 @@ new file mode 100644
 +	end
 +VermilionCity_InfiniteRegions_EventScript_HarborDeparted::
 +	msgbox VermilionCity_InfiniteRegions_Text_HarborDeparted, MSGBOX_SIGN
++	end
++
++VermilionCity_InfiniteRegions_EventScript_BoardSSAnne::
++	lockall
++	specialvar VAR_RESULT, Special_InfiniteRegionsSSAnneDepartedCheck
++	goto_if_eq VAR_RESULT, TRUE, VermilionCity_InfiniteRegions_EventScript_BoardingClosed
++	checkitem ITEM_SS_TICKET
++	goto_if_eq VAR_RESULT, FALSE, VermilionCity_InfiniteRegions_EventScript_BoardingNoTicket
++	removeitem ITEM_SS_TICKET, 1
++	special Special_InfiniteRegionsSSAnneBoarded
++	warp MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR, 19, 1
++	end
++VermilionCity_InfiniteRegions_EventScript_BoardingNoTicket::
++	msgbox VermilionCity_InfiniteRegions_Text_HarborNoTicket, MSGBOX_DEFAULT
++	releaseall
++	end
++VermilionCity_InfiniteRegions_EventScript_BoardingClosed::
++	msgbox VermilionCity_InfiniteRegions_Text_HarborDeparted, MSGBOX_DEFAULT
++	releaseall
 +	end
 +
 +VermilionCity_InfiniteRegions_Text_Woman:
