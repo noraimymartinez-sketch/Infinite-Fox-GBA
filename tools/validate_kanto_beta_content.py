@@ -311,7 +311,7 @@ def validate(root: Path = ROOT) -> list[str]:
     }
     if planned_layouts != expected_planned:
         errors.append("Vermilion planned maps must use the exact native FRLG layouts.")
-    if vermilion.get("status") != "partial_gym_implemented_ss_anne_and_hm01_pending":
+    if vermilion.get("status") != "partial_gym_and_hm01_field_access_implemented_ss_anne_pending":
         errors.append("Vermilion contract status must accurately report the incomplete engine implementation.")
     trainer_ids = [item.get("id") for item in vermilion.get("trainers", [])]
     if len(trainer_ids) != len(set(trainer_ids)) or any(not item for item in trainer_ids):
@@ -361,6 +361,9 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("HM01 Cut field access must not require teaching the move, a badge, or the Move Deleter.")
     if cut_policy.get("hm_move_can_be_forgotten_in_move_management_menu") is not True:
         errors.append("HM moves must remain forgettable through the Pokémon move-management menu.")
+    for token in ("Special_InfiniteRegionsHM01CutCheck", "FIELD_MOVE_CUT", "kantoCutUnlocked", "Special_InfiniteRegionsHM01CutObtained"):
+        if token not in kanto_block_06:
+            errors.append(f"HM01 Cut field integration is missing {token}.")
     required_kanto_events = {
         "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN",
         "INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE",
