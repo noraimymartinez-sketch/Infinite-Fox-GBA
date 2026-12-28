@@ -35,7 +35,7 @@ int main(void)
     gTestSaveBlock.unrelatedEmeraldField = 0xA55A1234;
     InfiniteRegions_Init();
     assert(gTestSaveBlock.infiniteRegionsMagic == 0x4952);
-    assert(gTestSaveBlock.infiniteRegionsVersion == 1);
+    assert(gTestSaveBlock.infiniteRegionsVersion == 2);
     assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_KANTO);
     assert(InfiniteRegions_GetUnlockedRegionMask() == 1);
     assert(gTestSaveBlock.unrelatedEmeraldField == 0xA55A1234);
@@ -51,6 +51,19 @@ int main(void)
     assert(Special_InfiniteRegionsForestEventCompleted() == 0);
     assert(Special_InfiniteRegionsForestEventCheck() == TRUE);
     assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
+
+    /* Extended trainer flags must not overlap the legacy Emerald flag range. */
+    assert(!InfiniteRegions_HasTrainerBeenFought(863));
+    assert(!InfiniteRegions_SetTrainerDefeated(863));
+    assert(InfiniteRegions_SetTrainerDefeated(864));
+    assert(InfiniteRegions_HasTrainerBeenFought(864));
+    assert(InfiniteRegions_SetTrainerDefeated(865));
+    assert(InfiniteRegions_ClearTrainerDefeated(864));
+    assert(!InfiniteRegions_HasTrainerBeenFought(864));
+    assert(InfiniteRegions_HasTrainerBeenFought(865));
+    assert(InfiniteRegions_SetTrainerDefeated(2047));
+    assert(InfiniteRegions_HasTrainerBeenFought(2047));
+    assert(!InfiniteRegions_SetTrainerDefeated(2048));
 
     assert(InfiniteRegions_UnlockRegion(INFINITE_REGIONS_REGION_JOHTO));
     assert(InfiniteRegions_SetCurrentRegion(INFINITE_REGIONS_REGION_JOHTO));
@@ -69,15 +82,20 @@ int main(void)
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE));
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD));
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT));
+    assert(InfiniteRegions_HasTrainerBeenFought(865));
+    assert(InfiniteRegions_HasTrainerBeenFought(2047));
 
     /* Migrate a save created by regional schema version zero. */
     memset(&gTestSaveBlock, 0, sizeof(gTestSaveBlock));
     gTestSaveBlock.infiniteRegionsMagic = 0x4952;
-    gTestSaveBlock.infiniteRegionsVersion = 0;
+    gTestSaveBlock.infiniteRegionsVersion = 1;
+    memset(gTestSaveBlock.infiniteRegionsTrainerFlags, 0xFF, sizeof(gTestSaveBlock.infiniteRegionsTrainerFlags));
     gTestSaveBlock.infiniteRegionsCurrent = INFINITE_REGIONS_REGION_JOHTO;
     gTestSaveBlock.infiniteRegionsUnlockedMask = 3;
     InfiniteRegions_Init();
-    assert(gTestSaveBlock.infiniteRegionsVersion == 1);
+    assert(gTestSaveBlock.infiniteRegionsVersion == 2);
+    for (u16 i = 0; i < sizeof(gTestSaveBlock.infiniteRegionsTrainerFlags); i++)
+        assert(gTestSaveBlock.infiniteRegionsTrainerFlags[i] == 0);
     assert(InfiniteRegions_GetCurrentRegion() == INFINITE_REGIONS_REGION_JOHTO);
     assert(InfiniteRegions_IsRegionUnlocked(INFINITE_REGIONS_REGION_JOHTO));
 
