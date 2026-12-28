@@ -1,0 +1,190 @@
+diff --git a/include/constants/opponents.h b/include/constants/opponents.h
+--- a/include/constants/opponents.h
++++ b/include/constants/opponents.h
+@@ -870,8 +870,10 @@
+-#define TRAINERS_COUNT_EMERALD     864
+-#define MAX_TRAINERS_COUNT_EMERALD 864
++#define TRAINER_FLAGS_LEGACY_COUNT 864
++#define TRAINER_FLAGS_EXTENDED_COUNT 1184
++#define TRAINER_FLAGS_EXTENDED_BYTES (TRAINER_FLAGS_EXTENDED_COUNT / 8)
++#define TRAINERS_COUNT_EMERALD     864
++#define MAX_TRAINERS_COUNT_EMERALD (TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXTENDED_COUNT)
+ 
+ #if IS_FRLG
+ #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
+diff --git a/include/constants/flags.h b/include/constants/flags.h
+--- a/include/constants/flags.h
++++ b/include/constants/flags.h
+@@ -1340,9 +1340,9 @@
+ // Trainer Flags
+-// Trainer flags occupy 0x500 - 0x85F, the last 9 of which are unused
+-// See constants/opponents.h. The values there + FLAG_TRAINER_FLAG_START are the flag IDs
++// Legacy trainer flags occupy 0x500 - 0x85F. Higher project trainer IDs use
++// the versioned Infinite Regions SaveBlock3 bitset to avoid shifting system flags.
+ 
+ #define TRAINER_FLAGS_START                                         0x500
+-#define TRAINER_FLAGS_END                                           (TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1) // 0x85F
++#define TRAINER_FLAGS_END                                           (TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1) // 0x85F
+ 
+ // System Flags
+diff --git a/include/global.h b/include/global.h
+--- a/include/global.h
++++ b/include/global.h
+@@ -315,6 +315,7 @@
+     u8 infiniteRegionsUnlockedMask;
+     u8 infiniteRegionsEventFlags[8];
++    u8 infiniteRegionsTrainerFlags[TRAINER_FLAGS_EXTENDED_BYTES];
+ }; /* max size 1624 bytes */
+diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
+--- a/include/infinite_regions/region_state.h
++++ b/include/infinite_regions/region_state.h
+@@ -45,4 +45,7 @@
+ u16 Special_InfiniteRegionsMuseumRewardCheck(void);
+ u16 Special_InfiniteRegionsForestEventCompleted(void);
+ u16 Special_InfiniteRegionsForestEventCheck(void);
++bool8 InfiniteRegions_HasTrainerBeenFought(u16 trainerId);
++bool8 InfiniteRegions_SetTrainerDefeated(u16 trainerId);
++bool8 InfiniteRegions_ClearTrainerDefeated(u16 trainerId);
+ #endif // GUARD_INFINITE_REGIONS_REGION_STATE_H
+diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_state.c
+--- a/src/infinite_regions/region_state.c
++++ b/src/infinite_regions/region_state.c
+@@ -7,7 +7,7 @@
+ #define INFINITE_REGIONS_SAVE_MAGIC 0x4952
+-#define INFINITE_REGIONS_SAVE_VERSION 1
++#define INFINITE_REGIONS_SAVE_VERSION 2
+ #define INFINITE_REGIONS_VALID_MASK ((1 << INFINITE_REGIONS_REGION_COUNT) - 1)
+@@ -31,6 +31,7 @@
+         if (gSaveBlock3Ptr->infiniteRegionsCurrent >= INFINITE_REGIONS_REGION_COUNT)
+             gSaveBlock3Ptr->infiniteRegionsCurrent = INFINITE_REGIONS_REGION_KANTO;
++        memset(gSaveBlock3Ptr->infiniteRegionsTrainerFlags, 0, sizeof(gSaveBlock3Ptr->infiniteRegionsTrainerFlags));
+         gSaveBlock3Ptr->infiniteRegionsVersion = INFINITE_REGIONS_SAVE_VERSION;
+@@ -181,3 +182,37 @@
+ u16 Special_InfiniteRegionsForestEventCheck(void)
+ {
+     return InfiniteRegions_GetEventFlag(
+         INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT);
+ }
++
++static bool8 IsExtendedTrainerFlagId(u16 trainerId)
++{
++    return trainerId >= TRAINER_FLAGS_LEGACY_COUNT && trainerId < MAX_TRAINERS_COUNT;
++}
++
++bool8 InfiniteRegions_HasTrainerBeenFought(u16 trainerId)
++{
++    u16 flagIndex;
++    InfiniteRegions_Init();
++    if (gSaveBlock3Ptr == NULL || !IsExtendedTrainerFlagId(trainerId))
++        return FALSE;
++    flagIndex = trainerId - TRAINER_FLAGS_LEGACY_COUNT;
++    return (gSaveBlock3Ptr->infiniteRegionsTrainerFlags[flagIndex / 8] & (1 << (flagIndex % 8))) != 0;
++}
++
++bool8 InfiniteRegions_SetTrainerDefeated(u16 trainerId)
++{
++    u16 flagIndex;
++    InfiniteRegions_Init();
++    if (gSaveBlock3Ptr == NULL || !IsExtendedTrainerFlagId(trainerId))
++        return FALSE;
++    flagIndex = trainerId - TRAINER_FLAGS_LEGACY_COUNT;
++    gSaveBlock3Ptr->infiniteRegionsTrainerFlags[flagIndex / 8] |= (1 << (flagIndex % 8));
++    return TRUE;
++}
++
++bool8 InfiniteRegions_ClearTrainerDefeated(u16 trainerId)
++{
++    u16 flagIndex;
++    InfiniteRegions_Init();
++    if (gSaveBlock3Ptr == NULL || !IsExtendedTrainerFlagId(trainerId))
++        return FALSE;
++    flagIndex = trainerId - TRAINER_FLAGS_LEGACY_COUNT;
++    gSaveBlock3Ptr->infiniteRegionsTrainerFlags[flagIndex / 8] &= ~(1 << (flagIndex % 8));
++    return TRUE;
++}
+diff --git a/src/battle_setup.c b/src/battle_setup.c
+--- a/src/battle_setup.c
++++ b/src/battle_setup.c
+@@ -1,4 +1,5 @@
+ #include "global.h"
++#include "infinite_regions/region_state.h"
+ #include "data.h"
+@@ -1073,14 +1074,6 @@
+-static u16 GetTrainerAFlag(void)
+-{
+-    return TRAINER_FLAGS_START + TRAINER_BATTLE_PARAM.opponentA;
+-}
+-
+-static u16 GetTrainerBFlag(void)
+-{
+-    return TRAINER_FLAGS_START + TRAINER_BATTLE_PARAM.opponentB;
+-}
+-
+ static bool32 IsPlayerDefeated(u32 battleOutcome)
+@@ -1390,7 +1383,7 @@
+ bool32 GetTrainerFlagFromScriptPointer(const u8 *data)
+ {
+     TrainerBattleParameter *temp = (TrainerBattleParameter*)(data + TRAINERBATTLE_OPCODE_OFFSET);
+-    return FlagGet(TRAINER_FLAGS_START + temp->params.opponentA);
++    return HasTrainerBeenFought(temp->params.opponentA);
+ }
+@@ -1428,20 +1421,20 @@
+     else
+-        return FlagGet(GetTrainerAFlag());
++        return HasTrainerBeenFought(TRAINER_BATTLE_PARAM.opponentA);
+ }
+ 
+ static void SetBattledTrainersFlags(void)
+ {
+     if (TRAINER_BATTLE_PARAM.opponentB != 0)
+-        FlagSet(GetTrainerBFlag());
+-    FlagSet(GetTrainerAFlag());
++        SetTrainerFlag(TRAINER_BATTLE_PARAM.opponentB);
++    SetTrainerFlag(TRAINER_BATTLE_PARAM.opponentA);
+ }
+ 
+ static void UNUSED SetBattledTrainerFlag(void)
+ {
+-    FlagSet(GetTrainerAFlag());
++    SetTrainerFlag(TRAINER_BATTLE_PARAM.opponentA);
+ }
+ 
+ bool8 HasTrainerBeenFought(u16 trainerId)
+ {
+-    return FlagGet(TRAINER_FLAGS_START + trainerId);
++#if IS_FRLG
++    return FlagGet(TRAINER_FLAGS_START + trainerId);
++#else
++    if (trainerId < TRAINER_FLAGS_LEGACY_COUNT)
++        return FlagGet(TRAINER_FLAGS_START + trainerId);
++    if (trainerId >= MAX_TRAINERS_COUNT)
++        return FALSE;
++    return InfiniteRegions_HasTrainerBeenFought(trainerId);
++#endif
+ }
+ 
+ void SetTrainerFlag(u16 trainerId)
+ {
+-    FlagSet(TRAINER_FLAGS_START + trainerId);
++#if IS_FRLG
++    FlagSet(TRAINER_FLAGS_START + trainerId);
++#else
++    if (trainerId < TRAINER_FLAGS_LEGACY_COUNT)
++        FlagSet(TRAINER_FLAGS_START + trainerId);
++    else if (trainerId < MAX_TRAINERS_COUNT)
++        InfiniteRegions_SetTrainerDefeated(trainerId);
++#endif
+ }
+ 
+ void ClearTrainerFlag(u16 trainerId)
+ {
+-    FlagClear(TRAINER_FLAGS_START + trainerId);
++#if IS_FRLG
++    FlagClear(TRAINER_FLAGS_START + trainerId);
++#else
++    if (trainerId < TRAINER_FLAGS_LEGACY_COUNT)
++        FlagClear(TRAINER_FLAGS_START + trainerId);
++    else if (trainerId < MAX_TRAINERS_COUNT)
++        InfiniteRegions_ClearTrainerDefeated(trainerId);
++#endif
+ }
