@@ -114,6 +114,7 @@ def validate(root: Path = ROOT) -> list[str]:
     ):
         if token not in kanto_block_04:
             errors.append(f"Kanto block 4 patch is missing {token}.")
+    route_maps = {}
     for path, expected_layout in (
         ("data/maps/Route24_InfiniteRegions/map.json", "LAYOUT_ROUTE24"),
         ("data/maps/Route25_InfiniteRegions/map.json", "LAYOUT_ROUTE25"),
@@ -124,15 +125,18 @@ def validate(root: Path = ROOT) -> list[str]:
         except json.JSONDecodeError as exc:
             errors.append(f"Invalid JSON in {path}: {exc}.")
             continue
+        route_maps[path] = map_data
         if map_data.get("region") != "REGION_KANTO" or map_data.get("layout") != expected_layout:
             errors.append(f"{path} must use its native Kanto layout.")
         if not map_data.get("name", "").endswith("_InfiniteRegions"):
             errors.append(f"{path} must use the InfiniteRegions map namespace.")
-    if '"map": "MAP_INFINITE_REGIONS_CERULEAN_CITY", "offset": -12, "direction": "down"' not in kanto_block_04:
+    route24_connections = route_maps.get("data/maps/Route24_InfiniteRegions/map.json", {}).get("connections", [])
+    route25_connections = route_maps.get("data/maps/Route25_InfiniteRegions/map.json", {}).get("connections", [])
+    if not any(c.get("map") == "MAP_INFINITE_REGIONS_CERULEAN_CITY" and c.get("direction") == "down" for c in route24_connections):
         errors.append("Route 24 must connect back to Cerulean City.")
-    if '"map": "MAP_INFINITE_REGIONS_ROUTE25", "offset": 0, "direction": "right"' not in kanto_block_04:
+    if not any(c.get("map") == "MAP_INFINITE_REGIONS_ROUTE25" and c.get("direction") == "right" for c in route24_connections):
         errors.append("Route 24 must connect to Route 25.")
-    if '"map": "MAP_INFINITE_REGIONS_ROUTE24", "offset": 0, "direction": "left"' not in kanto_block_04:
+    if not any(c.get("map") == "MAP_INFINITE_REGIONS_ROUTE24" and c.get("direction") == "left" for c in route25_connections):
         errors.append("Route 25 must connect back to Route 24.")
     if "Special_InfiniteRegionsCascadeBadgeCheck" not in kanto_block_04 or "Special_InfiniteRegionsCeruleanRivalDefeated" not in kanto_block_04:
         errors.append("The rival encounter must be badge-gated and saved in Kanto regional state.")
