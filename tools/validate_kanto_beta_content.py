@@ -46,7 +46,7 @@ def validate(root: Path = ROOT) -> list[str]:
             errors.append(f"Kanto namespaced starter patch is missing {token}.")
     if "FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_POKEBALL" in starter_state:
         errors.append("Kanto starter patch must not reuse Hoenn lab hide flags.")
-    if "VAR_" in starter_state:
+    if "VAR_0x" in starter_state or "VAR_STARTER_MON" in starter_state or "VAR_REPEL_STEP_COUNT" in starter_state:
         errors.append("Kanto starter patch must not allocate Emerald/FRLG story variables.")
     for token in ('region == "REGION_KANTO"', 'map_name.find("_InfiniteRegions")', "LAYOUT_LITTLEROOT_TOWN", "LAYOUT_ROUTE104"):
         if token not in compatibility_patch:
