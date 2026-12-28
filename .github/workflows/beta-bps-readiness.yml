@@ -39,6 +39,7 @@ jobs:
           bash -n tools/build_beta_bps.sh
           bash -n tools/prepare_upstream.sh
       # Apply all fourteen project patches sequentially against the pinned Emerald Expansion revision.
+      # Re-run after correcting the unified-diff hunk metadata in patch 0012.
       - name: Checkout pinned upstream engine
         env:
           UPSTREAM_COMMIT: 2055c608d21511b5937f73c437a899497ea6ff08
