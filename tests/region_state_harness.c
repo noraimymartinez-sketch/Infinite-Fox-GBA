@@ -43,6 +43,14 @@ int main(void)
     assert(Special_InfiniteRegionsStarterChosen() == 0);
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
     assert(Special_InfiniteRegionsStarterChosenCheck() == TRUE);
+    assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE));
+    assert(Special_InfiniteRegionsPewterBadgeEarned() == 0);
+    assert(Special_InfiniteRegionsPewterBadgeCheck() == TRUE);
+    assert(Special_InfiniteRegionsMuseumRewardClaimed() == 0);
+    assert(Special_InfiniteRegionsMuseumRewardCheck() == TRUE);
+    assert(Special_InfiniteRegionsForestEventCompleted() == 0);
+    assert(Special_InfiniteRegionsForestEventCheck() == TRUE);
+    assert(Special_InfiniteRegions_GetCurrentRegion == NULL);
     assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
 
     assert(InfiniteRegions_UnlockRegion(INFINITE_REGIONS_REGION_JOHTO));
