@@ -1,0 +1,58 @@
+name: Kanto sequential patch validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/kanto-patch-validation.yml"
+      - "patches/beta/**"
+      - "data/regions/kanto/first-beta-content.json"
+permissions:
+  contents: read
+concurrency:
+  group: kanto-sequential-patch-validation
+  cancel-in-progress: true
+jobs:
+  apply-kanto-patches:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout pinned upstream engine
+        env:
+          UPSTREAM_COMMIT: 2055c608d21511b5937f73c437a899497ea6ff08
+        run: |
+          git init upstream
+          git -C upstream remote add origin https://github.com/rh-hideout/pokeemerald-expansion.git
+          git -C upstream fetch --no-tags --depth=1 origin "$UPSTREAM_COMMIT"
+          git -C upstream checkout --detach FETCH_HEAD
+          test "$(git -C upstream rev-parse HEAD)" = "$UPSTREAM_COMMIT"
+      - name: Apply patches 0001 through 0013 sequentially
+        run: |
+          COUNT=0
+          while IFS= read -r patch; do
+            case "$patch" in ""|"#"*) continue ;; esac
+            COUNT=$((COUNT + 1))
+            test "$COUNT" -le 13
+            echo "Checking and applying $patch"
+            git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
+            git -C upstream apply --verbose "$GITHUB_WORKSPACE/patches/beta/$patch"
+          done < "$GITHUB_WORKSPACE/patches/beta/series"
+          test "$COUNT" -eq 14
+          git -C upstream diff --check
+          tar --exclude=.git -czf /tmp/kanto-pre-0014.tar.gz -C upstream .
+      - name: Upload exact pre-0014 source snapshot
+        uses: actions/upload-artifact@v4
+        with:
+          name: kanto-pre-0014-snapshot
+          path: /tmp/kanto-pre-0014.tar.gz
+          if-no-files-found: error
+          retention-days: 7
+      - name: Apply patch 0014 cumulatively
+        run: |
+          git -C upstream apply --check --verbose "$GITHUB_WORKSPACE/patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch"
+          git -C upstream apply --verbose "$GITHUB_WORKSPACE/patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch"
+          git -C upstream diff --check
+      - name: Confirm all fourteen patches applied
+        run: |
+          test "$(grep -Ev '^[[:space:]]*(#|$)' patches/beta/series | wc -l)" -eq 14
+          echo "All fourteen Kanto patches applied sequentially."
