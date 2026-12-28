@@ -438,7 +438,8 @@
       "The rival battle chooses the counter-starter party using the project-owned Kanto starter flags.",
       "The Rocket reward checks bag space before setting its one-time regional event flag.",
       "Bill's Sea Cottage receives its full rescue/reward interaction in patch 0013; the later S.S. Anne interior and story are still future work.",
-      "All maps, trainer battles and reward events still require sequential patch application, compilation and emulator playtesting."
+      "All maps, trainer battles and reward events still require sequential patch application, compilation and emulator playtesting.",
+      "Kanto event storage stays within the existing eight-bit per-region SaveBlock3 field: starter identity uses a two-bit code; rival, Nugget, Bill-rescue and S.S. Ticket milestones use four reserved extended trainer-flag slots (2044-2047)."
     ]
   },
   "kanto_block_05": {
@@ -458,7 +459,8 @@
     "notes": [
       "The existing Bill Sea Cottage map and native LAYOUT_ROUTE25_SEA_COTTAGE are reused; no duplicate map or trainer IDs are introduced.",
       "The S.S. Ticket points toward the S.S. Anne in Vermilion City, but the ship interior, boarding sequence and later Bill storyline are not part of this block.",
-      "Compilation, save persistence checks and emulator playtesting remain pending."
+      "Compilation, save persistence checks and emulator playtesting remain pending.",
+      "Bill rescue and S.S. Ticket claim use reserved extended trainer-flag slots, preserving the existing SaveBlock3 event-byte size."
     ]
   },
   "kanto_block_06": {
