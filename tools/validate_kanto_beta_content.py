@@ -105,11 +105,11 @@ def validate(root: Path = ROOT) -> list[str]:
         "TRAINER_KELSEY_KANTO_ROUTE25", "TRAINER_NOB_KANTO_ROUTE25",
         "TRAINER_FLINT_KANTO_ROUTE25", "TRAINER_CHAD_KANTO_ROUTE25",
         "TRAINER_HALEY_KANTO_ROUTE25",
-        "INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR",
-        "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER",
-        "INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE",
-        "INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD",
-        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED",
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_CODE_HIGH",
+        "INFINITE_REGIONS_TRAINER_FLAG_CERULEAN_RIVAL_DEFEATED",
+        "INFINITE_REGIONS_TRAINER_FLAG_NUGGET_BRIDGE_REWARD",
+        "INFINITE_REGIONS_TRAINER_FLAG_BILL_RESCUED",
+        "INFINITE_REGIONS_TRAINER_FLAG_SS_TICKET_CLAIMED",
         "Special_InfiniteRegionsKantoStarterBulbasaurChosen",
         "Special_InfiniteRegionsKantoStarterBulbasaurCheck",
         "Special_InfiniteRegionsKantoStarterCharmanderChosen",
@@ -131,8 +131,8 @@ def validate(root: Path = ROOT) -> list[str]:
         if token not in kanto_block_04:
             errors.append(f"Kanto block 4 patch is missing {token}.")
     for token in (
-        "INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED",
-        "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED",
+        "INFINITE_REGIONS_TRAINER_FLAG_BILL_RESCUED",
+        "INFINITE_REGIONS_TRAINER_FLAG_SS_TICKET_CLAIMED",
         "Special_InfiniteRegionsBillRescued",
         "Special_InfiniteRegionsBillRescuedCheck",
         "Special_InfiniteRegionsSSTicketClaimed",
@@ -142,7 +142,7 @@ def validate(root: Path = ROOT) -> list[str]:
         "checkitemspace ITEM_SS_TICKET",
         "giveitem_msg BillSeaCottage_InfiniteRegions_Text_TicketReceived, ITEM_SS_TICKET, 1",
     ):
-        if token not in kanto_block_05:
+        if token not in kanto_block_04 + kanto_block_05:
             errors.append(f"Kanto block 5 patch is missing {token}.")
     route_maps = {}
     for path, expected_layout in (
@@ -189,8 +189,25 @@ def validate(root: Path = ROOT) -> list[str]:
     if (
         "Special_InfiniteRegionsNuggetBridgeRewardCheck" not in kanto_block_04
         or "Special_InfiniteRegionsNuggetBridgeRewardClaimed" not in kanto_block_04
+        or "INFINITE_REGIONS_TRAINER_FLAG_NUGGET_BRIDGE_REWARD" not in kanto_block_04
     ):
         errors.append("The Nugget Bridge reward must be persisted and claimable only once.")
+    if (
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_CODE_HIGH" not in kanto_block_04
+        or "flag >= 8" not in persistent
+        or "INFINITE_REGIONS_TRAINER_FLAG_CERULEAN_RIVAL_DEFEATED" not in kanto_block_04
+    ):
+        errors.append("Kanto story flags must fit the existing eight-bit regional byte and reserved trainer slots.")
+    if any(token in kanto_block_04 + kanto_block_05 for token in (
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR",
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER",
+        "INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE",
+        "INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD",
+        "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED",
+        "INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED",
+        "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED",
+    )):
+        errors.append("Kanto event enum must not exceed its eight-bit SaveBlock3 capacity.")
     for path in (
         "data/maps/Route3_InfiniteRegions/map.json",
         "data/maps/Route4_InfiniteRegions/map.json",
@@ -388,6 +405,17 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Regional Kanto event flag contract exceeds the 64-bit per-region event capacity.")
     if not vermilion.get("validation_gates"):
         errors.append("Vermilion/S.S. Anne contract must define build and emulator validation gates.")
+    for token in (
+        "Special_InfiniteRegionsKantoStarterBulbasaurChosen",
+        "Special_InfiniteRegionsKantoStarterCharmanderChosen",
+        "Special_InfiniteRegionsKantoStarterSquirtleChosen",
+        "Special_InfiniteRegionsCeruleanRivalDefeated",
+        "Special_InfiniteRegionsNuggetBridgeRewardClaimed",
+        "Special_InfiniteRegionsBillRescued",
+        "Special_InfiniteRegionsSSTicketClaimed",
+    ):
+        if token not in milestone_harness:
+            errors.append(f"Regional state harness is missing {token}.")
     if "0001-region-state-foundation.patch" not in series:
         errors.append("Beta patch series must retain its regional foundation.")
     return errors

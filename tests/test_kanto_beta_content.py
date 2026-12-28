@@ -47,7 +47,7 @@ class KantoBetaContentTests(unittest.TestCase):
 
     def test_bill_sea_cottage_rescue_and_ticket_reward_are_present(self):
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0013-bill-sea-cottage-ss-ticket.patch").read_text(encoding="utf-8")
-        for token in ("INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED", "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED", "Special_InfiniteRegionsBillRescued", "Special_InfiniteRegionsSSTicketClaimed", "checkitemspace ITEM_SS_TICKET", "giveitem_msg BillSeaCottage_InfiniteRegions_Text_TicketReceived, ITEM_SS_TICKET, 1", "BillSeaCottage_InfiniteRegions_EventScript_NoTicketSpace"):
+        for token in ("INFINITE_REGIONS_TRAINER_FLAG_BILL_RESCUED", "INFINITE_REGIONS_TRAINER_FLAG_SS_TICKET_CLAIMED", "Special_InfiniteRegionsBillRescued", "Special_InfiniteRegionsSSTicketClaimed", "checkitemspace ITEM_SS_TICKET", "giveitem_msg BillSeaCottage_InfiniteRegions_Text_TicketReceived, ITEM_SS_TICKET, 1", "BillSeaCottage_InfiniteRegions_EventScript_NoTicketSpace"):
             self.assertIn(token, patch)
 
     def test_route5_route6_underground_path_and_vermilion_block_is_present(self):
@@ -124,6 +124,34 @@ class KantoBetaContentTests(unittest.TestCase):
         self.assertEqual((south[3]["dest_map"], south[3]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL", "1"))
         route6 = maps["Route6_InfiniteRegions"]["warp_events"]
         self.assertEqual((route6[0]["dest_map"], route6[0]["dest_warp_id"]), ("MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE", "1"))
+
+
+    def test_kanto_story_flags_fit_existing_saveblock3_capacity(self):
+        root = Path(__file__).resolve().parents[1]
+        patch12 = (root / "patches/beta/0012-kanto-nugget-bridge-route24-route25-rival.patch").read_text(encoding="utf-8")
+        patch13 = (root / "patches/beta/0013-bill-sea-cottage-ss-ticket.patch").read_text(encoding="utf-8")
+        harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
+        for token in (
+            "INFINITE_REGIONS_KANTO_EVENT_STARTER_CODE_HIGH",
+            "INFINITE_REGIONS_TRAINER_FLAG_CERULEAN_RIVAL_DEFEATED",
+            "INFINITE_REGIONS_TRAINER_FLAG_NUGGET_BRIDGE_REWARD",
+            "INFINITE_REGIONS_TRAINER_FLAG_BILL_RESCUED",
+            "INFINITE_REGIONS_TRAINER_FLAG_SS_TICKET_CLAIMED",
+        ):
+            self.assertIn(token, patch12 + patch13)
+        for token in (
+            "INFINITE_REGIONS_KANTO_EVENT_STARTER_BULBASAUR",
+            "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHARMANDER",
+            "INFINITE_REGIONS_KANTO_EVENT_STARTER_SQUIRTLE",
+            "INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD",
+            "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED",
+            "INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED",
+            "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED",
+        ):
+            self.assertNotIn(token, patch12 + patch13)
+        self.assertIn("flag >= 8", (root / "patches/beta/0002-persistent-regional-progression.patch").read_text(encoding="utf-8"))
+        self.assertIn("Special_InfiniteRegionsKantoStarterSquirtleChosen", harness)
+        self.assertIn("Special_InfiniteRegionsSSTicketClaimed", harness)
 
     def test_extended_trainer_flags_preserve_emerald_system_flag_offsets(self):
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
