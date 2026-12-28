@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
   "block": "Kanto: Route 5 through S.S. Anne and Vermilion Gym",
-  "status": "partial_gym_and_hm01_field_access_implemented_ss_anne_pending",
+  "status": "partial_gym_hm01_and_ss_anne_implemented_city_buildings_pending",
   "progression": {
     "prerequisite": "Cascade Badge, Cerulean rival encounter and S.S. Ticket",
     "route_order": [
@@ -50,6 +50,36 @@
       "id": "MAP_INFINITE_REGIONS_VERMILION_GYM",
       "layout": "LAYOUT_VERMILION_CITY_GYM",
       "role": "Implemented: Lt. Surge gym, two-switch barrier puzzle, three trainers, Thunder Badge and retry-safe TM34 reward"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
+      "layout": "LAYOUT_SSANNE_1F_CORRIDOR",
+      "role": "Implemented: boarding gate, ticket consumption after entry, two trainers and links to upper/lower decks and kitchen"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR",
+      "layout": "LAYOUT_SSANNE_2F_CORRIDOR",
+      "role": "Implemented: two trainers and starter-dependent Blue battle"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_B1F_CORRIDOR",
+      "layout": "LAYOUT_SSANNE_B1F_CORRIDOR",
+      "role": "Implemented: two trainers and return connection"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
+      "layout": "LAYOUT_SSANNE_DECK",
+      "role": "Implemented: two trainers and deck NPCs"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_CAPTAINS_OFFICE",
+      "layout": "LAYOUT_SSANNE_CAPTAINS_OFFICE",
+      "role": "Implemented: retry-safe HM01 reward, captain flag and departure condition"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_KITCHEN",
+      "layout": "LAYOUT_SSANNE_KITCHEN",
+      "role": "Implemented: kitchen interior and corridor connection"
     }
   ],
   "connections": [
@@ -355,7 +385,8 @@
     "INFINITE_REGIONS_KANTO_EVENT_NUGGET_BRIDGE_REWARD",
     "INFINITE_REGIONS_KANTO_EVENT_CERULEAN_RIVAL_DEFEATED",
     "INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED",
-    "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED"
+    "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED",
+    "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_BOARDED"
   ],
   "hm01_cut_policy": {
     "field_action_unlocked_when": "HM01 Cut has been obtained and its regional flag is set",
@@ -381,28 +412,7 @@
     "Build the Emerald engine and verify the resulting ROM artifact.",
     "Emulator playtest for Route 5/6 traversal, Underground Path warps, S.S. Anne ticket gating, rival branch, Cut field action and Lt. Surge badge."
   ],
-  "planned_maps": [
-    {
-      "id": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
-      "layout": "LAYOUT_SSANNE_1F_CORRIDOR",
-      "role": "Pending: main passenger corridor and cabin connections"
-    },
-    {
-      "id": "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR",
-      "layout": "LAYOUT_SSANNE_2F_CORRIDOR",
-      "role": "Pending: upper cabins and starter-dependent rival encounter"
-    },
-    {
-      "id": "MAP_INFINITE_REGIONS_SS_ANNE_B1F_CORRIDOR",
-      "layout": "LAYOUT_SSANNE_B1F_CORRIDOR",
-      "role": "Pending: lower cabins and optional trainer battles"
-    },
-    {
-      "id": "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
-      "layout": "LAYOUT_SSANNE_DECK",
-      "role": "Pending: deck and captain/HM01 event"
-    }
-  ],
+  "planned_maps": [],
   "gym_puzzle": {
     "switch_order": [
       "first trash-can switch",
@@ -410,5 +420,10 @@
     ],
     "persistence": "Kanto regional SaveBlock3 event flags",
     "reward": "Thunder Badge; TM34 is retryable if the bag is full"
+  },
+  "ship_progression": {
+    "boarding": "Requires S.S. Ticket; the ticket is removed only after the 1F boarding transition succeeds.",
+    "departure": "The ship departs after both captain-helped and HM01-obtained regional flags are set.",
+    "rival": "The 2F encounter selects the matching Blue party for Bulbasaur, Charmander or Squirtle."
   }
 }
