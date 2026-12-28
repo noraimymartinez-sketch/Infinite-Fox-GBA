@@ -165,6 +165,7 @@ if __name__ == "__main__":
         self.assertIn("FIELD_MOVE_CUT + MENU_FIELD_MOVES", patch)
         self.assertIn("sPartyMenuInternal->numActions < 5", patch)
         self.assertIn("INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED", patch)
+        self.assertIn("P_CAN_FORGET_HIDDEN_MOVE         TRUE", patch)
 
     def test_patch_0014_unified_diff_hunk_counts_are_consistent(self):
         import re
