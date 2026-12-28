@@ -282,6 +282,10 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Vermilion City must connect to the implemented Vermilion Gym.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR" for w in city_warps):
         errors.append("Vermilion City must connect to the implemented S.S. Anne boarding gate.")
+    if len(city_warps) != 8:
+        errors.append("Vermilion City must expose the gym, three harbor tiles and four implemented building entrances.")
+    if any(item.get("status") != "implemented" for item in vermilion.get("vermilion_city_buildings", [])):
+        errors.append("Every Vermilion city service listed in the contract must be implemented in patch 0014.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE" for w in r5.get("warp_events", [])):
         errors.append("Route 5 must provide access to the northern Underground Path entrance.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE" for w in r6.get("warp_events", [])):
