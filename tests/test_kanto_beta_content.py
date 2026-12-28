@@ -50,6 +50,30 @@ class KantoBetaContentTests(unittest.TestCase):
         for token in ("INFINITE_REGIONS_KANTO_EVENT_BILL_RESCUED", "INFINITE_REGIONS_KANTO_EVENT_SS_TICKET_CLAIMED", "Special_InfiniteRegionsBillRescued", "Special_InfiniteRegionsSSTicketClaimed", "checkitemspace ITEM_SS_TICKET", "giveitem_msg BillSeaCottage_InfiniteRegions_Text_TicketReceived, ITEM_SS_TICKET, 1", "BillSeaCottage_InfiniteRegions_EventScript_NoTicketSpace"):
             self.assertIn(token, patch)
 
+    def test_route5_route6_underground_path_and_vermilion_block_is_present(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        from validate_kanto_beta_content import extract_added_file_from_patch
+        expected = {
+            "data/maps/Route5_InfiniteRegions/map.json": "LAYOUT_ROUTE5",
+            "data/maps/Route6_InfiniteRegions/map.json": "LAYOUT_ROUTE6",
+            "data/maps/VermilionCity_InfiniteRegions/map.json": "LAYOUT_VERMILION_CITY",
+            "data/maps/UndergroundPathNorthEntrance_InfiniteRegions/map.json": "LAYOUT_UNDERGROUND_PATH_ENTRANCE",
+            "data/maps/UndergroundPathNorthSouthTunnel_InfiniteRegions/map.json": "LAYOUT_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+            "data/maps/UndergroundPathSouthEntrance_InfiniteRegions/map.json": "LAYOUT_UNDERGROUND_PATH_ENTRANCE",
+        }
+        for path, layout in expected.items():
+            raw = extract_added_file_from_patch(patch, path)
+            self.assertTrue(raw.startswith("{"))
+            data = __import__("json").loads(raw)
+            self.assertEqual(data["region"], "REGION_KANTO")
+            self.assertEqual(data["layout"], layout)
+        for token in (
+            "MAP_INFINITE_REGIONS_ROUTE5", "MAP_INFINITE_REGIONS_ROUTE6",
+            "MAP_INFINITE_REGIONS_VERMILION_CITY",
+            "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+        ):
+            self.assertIn(token, patch)
+
     def test_extended_trainer_flags_preserve_emerald_system_flag_offsets(self):
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
         self.assertIn("TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1", patch)
