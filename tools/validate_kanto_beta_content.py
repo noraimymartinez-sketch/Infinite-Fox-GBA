@@ -36,8 +36,8 @@ def validate(root: Path = ROOT) -> list[str]:
     milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
     listed_patches = [line.strip() for line in series.splitlines() if line.strip() and not line.lstrip().startswith("#")]
-    if len(listed_patches) != 12:
-        errors.append("Beta patch series must contain exactly twelve ordered patches.")
+    if len(listed_patches) != 13:
+        errors.append("Beta patch series must contain exactly thirteen ordered patches.")
     if sum(name.startswith("0012-") for name in listed_patches) != 1:
         errors.append("Beta patch series must contain exactly one canonical 0012 patch.")
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
