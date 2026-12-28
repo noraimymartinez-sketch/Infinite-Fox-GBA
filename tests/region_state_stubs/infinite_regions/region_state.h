@@ -4,6 +4,10 @@
 enum InfiniteRegionsKantoEventFlag
 {
     INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN,
+    INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE,
+    INFINITE_REGIONS_KANTO_EVENT_MUSEUM_REWARD,
+    INFINITE_REGIONS_KANTO_EVENT_VIRIDIAN_FOREST_SIDE_EVENT,
+    INFINITE_REGIONS_KANTO_EVENT_COUNT,
 };
 enum InfiniteRegionsRegion
 {
@@ -29,4 +33,10 @@ bool8 InfiniteRegions_SetEventFlag(u8 region, u8 flag);
 bool8 InfiniteRegions_GetEventFlag(u8 region, u8 flag);
 u16 Special_InfiniteRegionsStarterChosen(void);
 u16 Special_InfiniteRegionsStarterChosenCheck(void);
+u16 Special_InfiniteRegionsPewterBadgeEarned(void);
+u16 Special_InfiniteRegionsPewterBadgeCheck(void);
+u16 Special_InfiniteRegionsMuseumRewardClaimed(void);
+u16 Special_InfiniteRegionsMuseumRewardCheck(void);
+u16 Special_InfiniteRegionsForestEventCompleted(void);
+u16 Special_InfiniteRegionsForestEventCheck(void);
 #endif
