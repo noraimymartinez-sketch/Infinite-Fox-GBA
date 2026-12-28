@@ -40,7 +40,7 @@ int main(void)
     assert(InfiniteRegions_GetUnlockedRegionMask() == 1);
     assert(gTestSaveBlock.unrelatedEmeraldField == 0xA55A1234);
     assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
-    Special_InfiniteRegionsStarterChosen();
+    assert(Special_InfiniteRegionsStarterChosen() == 0);
     assert(InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
     assert(Special_InfiniteRegionsStarterChosenCheck() == TRUE);
     assert(!InfiniteRegions_GetEventFlag(INFINITE_REGIONS_REGION_JOHTO, INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN));
