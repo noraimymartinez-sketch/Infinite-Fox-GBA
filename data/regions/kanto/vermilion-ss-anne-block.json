@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
   "block": "Kanto: Route 5 through S.S. Anne and Vermilion Gym",
-  "status": "content_contract_authored_engine_patch_and_validation_pending",
+  "status": "partial_engine_patch_present_gym_ss_anne_and_hm01_pending",
   "progression": {
     "prerequisite": "Cascade Badge, Cerulean rival encounter and S.S. Ticket",
     "route_order": [
@@ -19,47 +19,32 @@
     {
       "id": "MAP_INFINITE_REGIONS_ROUTE5",
       "layout": "LAYOUT_ROUTE5",
-      "role": "Cerulean south exit, gate approach and Underground Path north entrance"
+      "role": "Implemented: Cerulean south exit and northern Underground Path entrance"
     },
     {
-      "id": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH",
-      "layout": "LAYOUT_UNDERGROUND_PATH",
-      "role": "Interior passage linking Route 5 and Route 6"
+      "id": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
+      "layout": "LAYOUT_UNDERGROUND_PATH_ENTRANCE",
+      "role": "Implemented: northern entrance"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+      "layout": "LAYOUT_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+      "role": "Implemented: tunnel connecting both entrances"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
+      "layout": "LAYOUT_UNDERGROUND_PATH_ENTRANCE",
+      "role": "Implemented: southern entrance"
     },
     {
       "id": "MAP_INFINITE_REGIONS_ROUTE6",
       "layout": "LAYOUT_ROUTE6",
-      "role": "South approach to Vermilion with six trainers"
+      "role": "Implemented: south approach to Vermilion with six trainers"
     },
     {
       "id": "MAP_INFINITE_REGIONS_VERMILION_CITY",
       "layout": "LAYOUT_VERMILION_CITY",
-      "role": "Port town hub, buildings and S.S. Anne harbor"
-    },
-    {
-      "id": "MAP_INFINITE_REGIONS_VERMILION_GYM",
-      "layout": "LAYOUT_VERMILION_CITY_GYM",
-      "role": "Lt. Surge gym puzzle and three trainers"
-    },
-    {
-      "id": "MAP_INFINITE_REGIONS_SS_ANNE_1F",
-      "layout": "LAYOUT_SS_ANNE_1F",
-      "role": "Main passenger deck and cabins"
-    },
-    {
-      "id": "MAP_INFINITE_REGIONS_SS_ANNE_2F",
-      "layout": "LAYOUT_SS_ANNE_2F",
-      "role": "Upper cabins, rival encounter and access to deck"
-    },
-    {
-      "id": "MAP_INFINITE_REGIONS_SS_ANNE_B1F",
-      "layout": "LAYOUT_SS_ANNE_B1F",
-      "role": "Lower cabins and optional trainer battles"
-    },
-    {
-      "id": "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
-      "layout": "LAYOUT_SS_ANNE_DECK",
-      "role": "Captain's quarters and HM01 Cut handoff"
+      "role": "Partial: town blockout only; building and harbor warps are not implemented"
     }
   ],
   "connections": [
@@ -137,50 +122,52 @@
   ],
   "trainers": [
     {
-      "id": "TRAINER_MARC_ROUTE6",
-      "name": "Marc",
+      "id": "TRAINER_KEIGO_KANTO_ROUTE6",
+      "name": "Keigo",
       "party": [
-        "Pidgey Lv. 16",
-        "Pidgeotto Lv. 16"
+        "Weedle Lv. 16",
+        "Caterpie Lv. 16",
+        "Weedle Lv. 16"
       ]
     },
     {
-      "id": "TRAINER_ALICE_ROUTE6",
-      "name": "Alice",
+      "id": "TRAINER_RICKY_KANTO_ROUTE6",
+      "name": "Ricky",
       "party": [
-        "Oddish Lv. 16",
-        "Bellsprout Lv. 16"
+        "Squirtle Lv. 20"
       ]
     },
     {
-      "id": "TRAINER_JACK_ROUTE6",
-      "name": "Jack",
+      "id": "TRAINER_NANCY_KANTO_ROUTE6",
+      "name": "Nancy",
       "party": [
-        "Growlithe Lv. 18"
+        "Oddish Lv. 18",
+        "Pidgey Lv. 18"
       ]
     },
     {
-      "id": "TRAINER_KIM_ROUTE6",
-      "name": "Kim",
+      "id": "TRAINER_ELIJAH_KANTO_ROUTE6",
+      "name": "Elijah",
       "party": [
-        "Pikachu Lv. 16",
-        "Clefairy Lv. 16"
+        "Weedle Lv. 18",
+        "Kakuna Lv. 18",
+        "Venonat Lv. 18"
       ]
     },
     {
-      "id": "TRAINER_RON_ROUTE6",
-      "name": "Ron",
+      "id": "TRAINER_ISABELLE_KANTO_ROUTE6",
+      "name": "Isabelle",
       "party": [
-        "Nidoran♂ Lv. 17",
-        "Nidorino Lv. 17"
+        "Pidgey Lv. 18",
+        "Nidoran F Lv. 18"
       ]
     },
     {
-      "id": "TRAINER_SARA_ROUTE6",
-      "name": "Sara",
+      "id": "TRAINER_JEFF_KANTO_ROUTE6",
+      "name": "Jeff",
       "party": [
-        "Pidgey Lv. 17",
-        "Meowth Lv. 17"
+        "Spearow Lv. 16",
+        "Raticate Lv. 16"
       ]
     },
     {
@@ -361,10 +348,37 @@
   ],
   "validation_gates": [
     "Sequential application of patches 0001-0014 against the pinned upstream commit.",
-    "JSON and map-connection validation for all nine maps.",
-    "Trainer ID uniqueness and trainer table capacity checks.",
-    "Native C harness tests for event persistence, migration and one-time rewards.",
+    "JSON and reciprocal warp validation for the six currently implemented maps; separately validate all planned maps when added.",
+    "Trainer ID uniqueness and trainer table capacity checks, including exact Route 6 IDs and parties.",
+    "Native C harness tests for event persistence, migration, HM01 field access and one-time rewards.",
     "Build the Emerald engine and verify the resulting ROM artifact.",
     "Emulator playtest for Route 5/6 traversal, Underground Path warps, S.S. Anne ticket gating, rival branch, Cut field action and Lt. Surge badge."
+  ],
+  "planned_maps": [
+    {
+      "id": "MAP_INFINITE_REGIONS_VERMILION_GYM",
+      "layout": "LAYOUT_VERMILION_CITY_GYM",
+      "role": "Pending: Lt. Surge gym puzzle, three trainers, badge and regional persistence"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
+      "layout": "LAYOUT_SSANNE_1F_CORRIDOR",
+      "role": "Pending: main passenger corridor and cabin connections"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR",
+      "layout": "LAYOUT_SSANNE_2F_CORRIDOR",
+      "role": "Pending: upper cabins and starter-dependent rival encounter"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_B1F_CORRIDOR",
+      "layout": "LAYOUT_SSANNE_B1F_CORRIDOR",
+      "role": "Pending: lower cabins and optional trainer battles"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
+      "layout": "LAYOUT_SSANNE_DECK",
+      "role": "Pending: deck and captain/HM01 event"
+    }
   ]
 }
