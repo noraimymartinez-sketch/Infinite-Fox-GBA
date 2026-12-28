@@ -79,7 +79,7 @@ new file mode 100644
 +      "y": 31,
 +      "elevation": 0,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
-+      "dest_warp_id": "4"
++      "dest_warp_id": "1"
 +    }
 +  ],
 +  "coord_events": [],
@@ -215,7 +215,7 @@ new file mode 100644
 +      "y": 13,
 +      "elevation": 0,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
-+      "dest_warp_id": "4"
++      "dest_warp_id": "1"
 +    }
 +  ],
 +  "coord_events": [],
@@ -369,7 +369,7 @@ new file mode 100644
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE5",
-+      "dest_warp_id": "1"
++      "dest_warp_id": "0"
 +    },
 +    {
 +      "x": 6,
@@ -390,7 +390,7 @@ new file mode 100644
 +      "y": 4,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
-+      "dest_warp_id": "1"
++      "dest_warp_id": "0"
 +    }
 +  ],
 +  "coord_events": [],
@@ -426,14 +426,14 @@ new file mode 100644
 +      "y": 3,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE",
-+      "dest_warp_id": "4"
++      "dest_warp_id": "3"
 +    },
 +    {
 +      "x": 3,
 +      "y": 60,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE",
-+      "dest_warp_id": "4"
++      "dest_warp_id": "3"
 +    }
 +  ],
 +  "coord_events": [],
@@ -484,7 +484,7 @@ new file mode 100644
 +      "y": 8,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_ROUTE6",
-+      "dest_warp_id": "1"
++      "dest_warp_id": "0"
 +    },
 +    {
 +      "x": 6,
@@ -505,7 +505,7 @@ new file mode 100644
 +      "y": 4,
 +      "elevation": 3,
 +      "dest_map": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
-+      "dest_warp_id": "2"
++      "dest_warp_id": "1"
 +    }
 +  ],
 +  "coord_events": [],
