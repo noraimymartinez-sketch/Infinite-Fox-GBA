@@ -1,13 +1,13 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -870,5 +870,8 @@
+@@ -870,5 +870,9 @@
 -#define TRAINERS_COUNT_EMERALD     864
 -#define MAX_TRAINERS_COUNT_EMERALD 864
 +#define TRAINER_FLAGS_LEGACY_COUNT 864
 +#define TRAINER_FLAGS_EXTENDED_COUNT 1184
 +#define TRAINER_FLAGS_EXTENDED_BYTES (TRAINER_FLAGS_EXTENDED_COUNT / 8)
-+#define TRAINERS_COUNT_EMERALD     864
++#define TRAINERS_COUNT_EMERALD     2048
 +#define MAX_TRAINERS_COUNT_EMERALD (TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXTENDED_COUNT)
  
  #if IS_FRLG
