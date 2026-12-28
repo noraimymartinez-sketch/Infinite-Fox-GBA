@@ -298,20 +298,21 @@ def validate(root: Path = ROOT) -> list[str]:
         "MAP_INFINITE_REGIONS_ROUTE6",
         "MAP_INFINITE_REGIONS_VERMILION_CITY",
         "MAP_INFINITE_REGIONS_VERMILION_GYM",
+        "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
+        "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR",
+        "MAP_INFINITE_REGIONS_SS_ANNE_B1F_CORRIDOR",
+        "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
+        "MAP_INFINITE_REGIONS_SS_ANNE_CAPTAINS_OFFICE",
+        "MAP_INFINITE_REGIONS_SS_ANNE_KITCHEN",
     }
     actual_maps = {item.get("id") for item in vermilion.get("maps", [])}
     if actual_maps != required_maps:
         errors.append("Vermilion contract must distinguish the seven implemented maps, including the Gym.")
     planned_layouts = {item.get("id"): item.get("layout") for item in vermilion.get("planned_maps", [])}
-    expected_planned = {
-        "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR": "LAYOUT_SSANNE_1F_CORRIDOR",
-        "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR": "LAYOUT_SSANNE_2F_CORRIDOR",
-        "MAP_INFINITE_REGIONS_SS_ANNE_B1F_CORRIDOR": "LAYOUT_SSANNE_B1F_CORRIDOR",
-        "MAP_INFINITE_REGIONS_SS_ANNE_DECK": "LAYOUT_SSANNE_DECK",
-    }
+    expected_planned = {}
     if planned_layouts != expected_planned:
         errors.append("Vermilion planned maps must use the exact native FRLG layouts.")
-    if vermilion.get("status") != "partial_gym_and_hm01_field_access_implemented_ss_anne_pending":
+    if vermilion.get("status") != "partial_gym_hm01_and_ss_anne_implemented_city_buildings_pending":
         errors.append("Vermilion contract status must accurately report the incomplete engine implementation.")
     trainer_ids = [item.get("id") for item in vermilion.get("trainers", [])]
     if len(trainer_ids) != len(set(trainer_ids)) or any(not item for item in trainer_ids):
@@ -364,6 +365,9 @@ def validate(root: Path = ROOT) -> list[str]:
     for token in ("Special_InfiniteRegionsHM01CutCheck", "FIELD_MOVE_CUT", "kantoCutUnlocked", "Special_InfiniteRegionsHM01CutObtained", "P_CAN_FORGET_HIDDEN_MOVE         TRUE"):
         if token not in kanto_block_06:
             errors.append(f"HM01 Cut field integration is missing {token}.")
+    for token in ("SSAnne1FCorridor_InfiniteRegions_EventScript_BoardingGate", "Special_InfiniteRegionsSSAnneDepartedCheck", "Special_InfiniteRegionsSSAnneRivalDefeated", "TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER", "TRAINER_BLUE_SS_ANNE_SQUIRTLE", "Special_InfiniteRegionsSSAnneCaptainHelped", "ITEM_HM01", "removeitem ITEM_SS_TICKET, 1"):
+        if token not in kanto_block_06:
+            errors.append(f"S.S. Anne integration is missing {token}.")
     required_kanto_events = {
         "INFINITE_REGIONS_KANTO_EVENT_STARTER_CHOSEN",
         "INFINITE_REGIONS_KANTO_EVENT_PEWTER_BADGE",
