@@ -37,10 +37,12 @@ def validate(root: Path = ROOT) -> list[str]:
     milestone_harness = (root / "tests/region_state_harness.c").read_text(encoding="utf-8")
     errors = []
     listed_patches = [line.strip() for line in series.splitlines() if line.strip() and not line.lstrip().startswith("#")]
-    if len(listed_patches) != 13:
-        errors.append("Beta patch series must contain exactly thirteen ordered patches.")
+    if len(listed_patches) != 14:
+        errors.append("Beta patch series must contain exactly fourteen ordered patches.")
     if sum(name.startswith("0012-") for name in listed_patches) != 1:
         errors.append("Beta patch series must contain exactly one canonical 0012 patch.")
+    if sum(name.startswith("0014-") for name in listed_patches) != 1 or listed_patches[-1] != "0014-kanto-route5-route6-vermilion-blockout.patch":
+        errors.append("Beta patch series must end with exactly one canonical 0014 Kanto Route 5/Route 6/Vermilion patch.")
     if content.get("region") != "KANTO" or content.get("starting_location") != "MAP_INFINITE_REGIONS_PALLET_TOWN":
         errors.append("Kanto beta must start in Pallet Town.")
     required_events = {"IR_PALLET_EVENT_PROFESSOR", "IR_PALLET_EVENT_TRAVEL_GUIDE", "IR_PALLET_EVENT_SIGN"}
