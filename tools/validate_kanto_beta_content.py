@@ -307,7 +307,7 @@ def validate(root: Path = ROOT) -> list[str]:
     }
     actual_maps = {item.get("id") for item in vermilion.get("maps", [])}
     if actual_maps != required_maps:
-        errors.append("Vermilion contract must distinguish the seven implemented maps, including the Gym.")
+        errors.append("Vermilion contract must list all thirteen implemented Kanto maps through the S.S. Anne.")
     planned_layouts = {item.get("id"): item.get("layout") for item in vermilion.get("planned_maps", [])}
     expected_planned = {}
     if planned_layouts != expected_planned:
@@ -387,6 +387,9 @@ def validate(root: Path = ROOT) -> list[str]:
         "INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_DOOR_UNLOCKED",
         "INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE",
         "INFINITE_REGIONS_KANTO_EVENT_THUNDER_TM_CLAIMED",
+        "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_RIVAL_DEFEATED",
+        "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_CAPTAIN_HELPED",
+        "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_BOARDED",
     }
     regional_events = vermilion.get("regional_event_flags", [])
     if not required_kanto_events.issubset(set(regional_events)):
@@ -405,7 +408,7 @@ def main() -> int:
         for error in errors:
             print(f"ERROR: {error}")
         return 1
-    print("Kanto beta content contract: OK (Pallet Town through Vermilion Gym and the S.S. Ticket event are patched; S.S. Anne, HM01 field integration, engine build and emulator validation remain pending).")
+    print("Kanto beta content contract: OK (Pallet Town through S.S. Anne story maps, rival, captain and HM01 field integration are patched; city buildings, engine build and emulator validation remain pending).")
     return 0
 
 if __name__ == "__main__":
