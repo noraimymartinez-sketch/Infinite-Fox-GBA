@@ -106,26 +106,26 @@ diff --git a/data/maps/BillSeaCottage_InfiniteRegions/scripts.inc b/data/maps/Bi
  	end
  
 -BillSeaCottage_InfiniteRegions_Text_Bill:
--	.string "Soy BILL. Investigo los sistemas de almacenamiento\\n"
+-	.string "Soy BILL. Investigo los sistemas de almacenamiento\n"
 -	.string "POKEMON y la transferencia entre regiones.$"
 +BillSeaCottage_InfiniteRegions_Text_BillNeedsHelp:
-+	.string "Soy BILL. Mi sistema de teletransporte ha fallado.\\p"
-+	.string "Necesito ayuda para reiniciar el equipo.\\p"
++	.string "Soy BILL. Mi sistema de teletransporte ha fallado.\p"
++	.string "Necesito ayuda para reiniciar el equipo.\p"
 +	.string "Puedes ayudarme?$"
 +BillSeaCottage_InfiniteRegions_Text_BillRescued:
-+	.string "El sistema vuelve a funcionar!\\p"
++	.string "El sistema vuelve a funcionar!\p"
 +	.string "Gracias por ayudarme. Tengo algo para ti.$"
 +BillSeaCottage_InfiniteRegions_Text_TicketReceived:
-+	.string "{PLAYER} recibio un S.S. TICKET\\n"
++	.string "{PLAYER} recibio un S.S. TICKET\n"
 +	.string "de BILL.$"
 +BillSeaCottage_InfiniteRegions_Text_BillThanks:
-+	.string "El S.S. ANNE esta en Ciudad Carmin.\\p"
++	.string "El S.S. ANNE esta en Ciudad Carmin.\p"
 +	.string "Este billete te permitira subir a bordo.$"
 +BillSeaCottage_InfiniteRegions_Text_Declined:
-+	.string "De acuerdo. Si cambias de opinion,\\n"
++	.string "De acuerdo. Si cambias de opinion,\n"
 +	.string "puedes hablar conmigo otra vez.$"
 +BillSeaCottage_InfiniteRegions_Text_NoTicketSpace:
-+	.string "No tienes espacio en la mochila.\\p"
++	.string "No tienes espacio en la mochila.\p"
 +	.string "Haz sitio y vuelve para recoger el billete.$"
 +BillSeaCottage_InfiniteRegions_Text_TicketAlreadyClaimed:
 +	.string "Disfruta de tu viaje en el S.S. ANNE!$"
