@@ -267,6 +267,8 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Route 6 must connect south to Vermilion City.")
     if not any(c.get("map") == "MAP_INFINITE_REGIONS_ROUTE6" and c.get("direction") == "up" for c in vermilion.get("connections", [])):
         errors.append("Vermilion City must connect north to Route 6.")
+    if vermilion.get("warp_events"):
+        errors.append("Vermilion City must not expose unfinished building or ship interiors in this block.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_NORTH_ENTRANCE" for w in r5.get("warp_events", [])):
         errors.append("Route 5 must provide access to the northern Underground Path entrance.")
     if not any(w.get("dest_map") == "MAP_INFINITE_REGIONS_UNDERGROUND_PATH_SOUTH_ENTRANCE" for w in r6.get("warp_events", [])):
