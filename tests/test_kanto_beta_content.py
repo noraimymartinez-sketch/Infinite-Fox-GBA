@@ -11,7 +11,7 @@ class KantoBetaContentTests(unittest.TestCase):
 
     def test_route3_mt_moon_and_cerulean_block_is_present(self):
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0011-kanto-route3-mt-moon-cerulean-blockout.patch").read_text(encoding="utf-8")
-        for token in ("TRAINER_KANTO_ROUTE3_BEN", "TRAINER_KANTO_MT_MOON_MARCOS", "TRAINER_KANTO_MISTY", "MAP_INFINITE_REGIONS_ROUTE3", "MAP_INFINITE_REGIONS_MT_MOON_1F", "MAP_INFINITE_REGIONS_CERULEAN_CITY_GYM", "Special_InfiniteRegionsCeruleanTmClaimed", "Special_InfiniteRegionsMtMoonResearchCompleted"):
+        for token in ("TRAINER_COLTON_KANTO_ROUTE3", "TRAINER_MARCOS_MT_MOON", "TRAINER_MISTY_KANTO_GYM", "MAP_INFINITE_REGIONS_ROUTE3", "MAP_INFINITE_REGIONS_MT_MOON_1F", "MAP_INFINITE_REGIONS_CERULEAN_GYM", "Special_InfiniteRegionsCeruleanTmClaimed", "Special_InfiniteRegionsMtMoonResearchCompleted"):
             self.assertIn(token, patch)
 
     def test_extended_trainer_flags_preserve_emerald_system_flag_offsets(self):
