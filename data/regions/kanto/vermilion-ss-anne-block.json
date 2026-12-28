@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "Pokemon Infinite Regions",
   "block": "Kanto: Route 5 through S.S. Anne and Vermilion Gym",
-  "status": "partial_engine_patch_present_gym_ss_anne_and_hm01_pending",
+  "status": "partial_gym_implemented_ss_anne_and_hm01_pending",
   "progression": {
     "prerequisite": "Cascade Badge, Cerulean rival encounter and S.S. Ticket",
     "route_order": [
@@ -45,6 +45,11 @@
       "id": "MAP_INFINITE_REGIONS_VERMILION_CITY",
       "layout": "LAYOUT_VERMILION_CITY",
       "role": "Partial: town blockout only; building and harbor warps are not implemented"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_VERMILION_GYM",
+      "layout": "LAYOUT_VERMILION_CITY_GYM",
+      "role": "Implemented: Lt. Surge gym, two-switch barrier puzzle, three trainers, Thunder Badge and retry-safe TM34 reward"
     }
   ],
   "connections": [
@@ -171,35 +176,6 @@
       ]
     },
     {
-      "id": "TRAINER_TRAINER_GYM_GUIDE_VERMILION",
-      "name": "Gym Guide",
-      "party": []
-    },
-    {
-      "id": "TRAINER_TRAINER_GYM_SAILOR_VERMILION",
-      "name": "Sailor",
-      "party": [
-        "Pikachu Lv. 20",
-        "Voltorb Lv. 20"
-      ]
-    },
-    {
-      "id": "TRAINER_TRAINER_GYM_ENGINEER_VERMILION",
-      "name": "Engineer",
-      "party": [
-        "Magnemite Lv. 21"
-      ]
-    },
-    {
-      "id": "TRAINER_LT_SURGE_KANTO_GYM",
-      "name": "Lt. Surge",
-      "party": [
-        "Voltorb Lv. 21",
-        "Pikachu Lv. 18",
-        "Raichu Lv. 24"
-      ]
-    },
-    {
       "id": "TRAINER_SAILOR_DYLAN_SS_ANNE",
       "name": "Dylan",
       "party": [
@@ -289,6 +265,39 @@
         "Kadabra Lv. 18",
         "Ivysaur Lv. 20"
       ]
+    },
+    {
+      "id": "TRAINER_BAILY_KANTO_GYM",
+      "name": "Baily",
+      "party": [
+        "Magnemite Lv. 18",
+        "Voltorb Lv. 18"
+      ]
+    },
+    {
+      "id": "TRAINER_DWAYNE_KANTO_GYM",
+      "name": "Dwayne",
+      "party": [
+        "Pikachu Lv. 19",
+        "Magnemite Lv. 19"
+      ]
+    },
+    {
+      "id": "TRAINER_TUCKER_KANTO_GYM",
+      "name": "Tucker",
+      "party": [
+        "Voltorb Lv. 20",
+        "Magnemite Lv. 20"
+      ]
+    },
+    {
+      "id": "TRAINER_LT_SURGE_KANTO_GYM",
+      "name": "Lt. Surge",
+      "party": [
+        "Voltorb Lv. 21",
+        "Pikachu Lv. 21",
+        "Raichu Lv. 24"
+      ]
     }
   ],
   "story_events": [
@@ -329,7 +338,11 @@
     "INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED",
     "INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE",
     "INFINITE_REGIONS_KANTO_EVENT_FAN_CLUB_VOUCHER",
-    "INFINITE_REGIONS_KANTO_EVENT_OLD_ROD"
+    "INFINITE_REGIONS_KANTO_EVENT_OLD_ROD",
+    "INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_SWITCH_ONE",
+    "INFINITE_REGIONS_KANTO_EVENT_THUNDER_GYM_DOOR_UNLOCKED",
+    "INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE",
+    "INFINITE_REGIONS_KANTO_EVENT_THUNDER_TM_CLAIMED"
   ],
   "hm01_cut_policy": {
     "field_action_unlocked_when": "HM01 Cut has been obtained and its regional flag is set",
@@ -356,11 +369,6 @@
   ],
   "planned_maps": [
     {
-      "id": "MAP_INFINITE_REGIONS_VERMILION_GYM",
-      "layout": "LAYOUT_VERMILION_CITY_GYM",
-      "role": "Pending: Lt. Surge gym puzzle, three trainers, badge and regional persistence"
-    },
-    {
       "id": "MAP_INFINITE_REGIONS_SS_ANNE_1F_CORRIDOR",
       "layout": "LAYOUT_SSANNE_1F_CORRIDOR",
       "role": "Pending: main passenger corridor and cabin connections"
@@ -380,5 +388,13 @@
       "layout": "LAYOUT_SSANNE_DECK",
       "role": "Pending: deck and captain/HM01 event"
     }
-  ]
+  ],
+  "gym_puzzle": {
+    "switch_order": [
+      "first trash-can switch",
+      "second trash-can switch"
+    ],
+    "persistence": "Kanto regional SaveBlock3 event flags",
+    "reward": "Thunder Badge; TM34 is retryable if the bag is full"
+  }
 }
