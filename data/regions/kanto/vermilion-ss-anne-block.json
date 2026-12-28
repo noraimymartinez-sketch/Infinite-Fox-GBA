@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "project": "Pokemon Infinite Regions",
+  "block": "Kanto: Route 5 through S.S. Anne and Vermilion Gym",
+  "status": "content_contract_authored_engine_patch_and_validation_pending",
+  "progression": {
+    "prerequisite": "Cascade Badge, Cerulean rival encounter and S.S. Ticket",
+    "route_order": [
+      "Route 5",
+      "Underground Path North-South",
+      "Route 6",
+      "Vermilion City",
+      "S.S. Anne",
+      "Vermilion Gym"
+    ],
+    "note": "The Underground Path is the east-west bypass beneath Saffron; it must connect Route 5 and Route 6 without unlocking Saffron's full campaign prematurely."
+  },
+  "maps": [
+    {
+      "id": "MAP_INFINITE_REGIONS_ROUTE5",
+      "layout": "LAYOUT_ROUTE5",
+      "role": "Cerulean south exit, gate approach and Underground Path north entrance"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_UNDERGROUND_PATH",
+      "layout": "LAYOUT_UNDERGROUND_PATH",
+      "role": "Interior passage linking Route 5 and Route 6"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_ROUTE6",
+      "layout": "LAYOUT_ROUTE6",
+      "role": "South approach to Vermilion with six trainers"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_VERMILION_CITY",
+      "layout": "LAYOUT_VERMILION_CITY",
+      "role": "Port town hub, buildings and S.S. Anne harbor"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_VERMILION_GYM",
+      "layout": "LAYOUT_VERMILION_CITY_GYM",
+      "role": "Lt. Surge gym puzzle and three trainers"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_1F",
+      "layout": "LAYOUT_SS_ANNE_1F",
+      "role": "Main passenger deck and cabins"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_2F",
+      "layout": "LAYOUT_SS_ANNE_2F",
+      "role": "Upper cabins, rival encounter and access to deck"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_B1F",
+      "layout": "LAYOUT_SS_ANNE_B1F",
+      "role": "Lower cabins and optional trainer battles"
+    },
+    {
+      "id": "MAP_INFINITE_REGIONS_SS_ANNE_DECK",
+      "layout": "LAYOUT_SS_ANNE_DECK",
+      "role": "Captain's quarters and HM01 Cut handoff"
+    }
+  ],
+  "connections": [
+    [
+      "Cerulean City",
+      "Route 5",
+      "south/north reciprocal"
+    ],
+    [
+      "Route 5",
+      "Underground Path",
+      "entrance warp"
+    ],
+    [
+      "Underground Path",
+      "Route 6",
+      "exit warp"
+    ],
+    [
+      "Route 6",
+      "Vermilion City",
+      "south/north reciprocal"
+    ],
+    [
+      "Vermilion City",
+      "Vermilion Gym",
+      "building warp"
+    ],
+    [
+      "Vermilion City harbor",
+      "S.S. Anne 1F",
+      "ticket-gated boarding warp"
+    ],
+    [
+      "S.S. Anne 1F",
+      "S.S. Anne 2F",
+      "interior stairs"
+    ],
+    [
+      "S.S. Anne 1F",
+      "S.S. Anne B1F",
+      "interior stairs"
+    ],
+    [
+      "S.S. Anne 2F",
+      "S.S. Anne Deck",
+      "captain access"
+    ]
+  ],
+  "vermilion_city_buildings": [
+    {
+      "name": "Pokémon Center",
+      "event": "healing and standard services"
+    },
+    {
+      "name": "Poké Mart",
+      "event": "standard shop inventory for current campaign tier"
+    },
+    {
+      "name": "Pokémon Fan Club",
+      "event": "chairman dialogue and one-time Bike Voucher reward"
+    },
+    {
+      "name": "Harbor",
+      "event": "S.S. Ticket check and boarding"
+    },
+    {
+      "name": "Vermilion Gym",
+      "event": "Lt. Surge challenge entrance"
+    },
+    {
+      "name": "Fishing house",
+      "event": "Old Rod handoff, once only"
+    }
+  ],
+  "trainers": [
+    {
+      "id": "TRAINER_MARC_ROUTE6",
+      "name": "Marc",
+      "party": [
+        "Pidgey Lv. 16",
+        "Pidgeotto Lv. 16"
+      ]
+    },
+    {
+      "id": "TRAINER_ALICE_ROUTE6",
+      "name": "Alice",
+      "party": [
+        "Oddish Lv. 16",
+        "Bellsprout Lv. 16"
+      ]
+    },
+    {
+      "id": "TRAINER_JACK_ROUTE6",
+      "name": "Jack",
+      "party": [
+        "Growlithe Lv. 18"
+      ]
+    },
+    {
+      "id": "TRAINER_KIM_ROUTE6",
+      "name": "Kim",
+      "party": [
+        "Pikachu Lv. 16",
+        "Clefairy Lv. 16"
+      ]
+    },
+    {
+      "id": "TRAINER_RON_ROUTE6",
+      "name": "Ron",
+      "party": [
+        "Nidoran♂ Lv. 17",
+        "Nidorino Lv. 17"
+      ]
+    },
+    {
+      "id": "TRAINER_SARA_ROUTE6",
+      "name": "Sara",
+      "party": [
+        "Pidgey Lv. 17",
+        "Meowth Lv. 17"
+      ]
+    },
+    {
+      "id": "TRAINER_TRAINER_GYM_GUIDE_VERMILION",
+      "name": "Gym Guide",
+      "party": []
+    },
+    {
+      "id": "TRAINER_TRAINER_GYM_SAILOR_VERMILION",
+      "name": "Sailor",
+      "party": [
+        "Pikachu Lv. 20",
+        "Voltorb Lv. 20"
+      ]
+    },
+    {
+      "id": "TRAINER_TRAINER_GYM_ENGINEER_VERMILION",
+      "name": "Engineer",
+      "party": [
+        "Magnemite Lv. 21"
+      ]
+    },
+    {
+      "id": "TRAINER_LT_SURGE_KANTO_GYM",
+      "name": "Lt. Surge",
+      "party": [
+        "Voltorb Lv. 21",
+        "Pikachu Lv. 18",
+        "Raichu Lv. 24"
+      ]
+    },
+    {
+      "id": "TRAINER_SAILOR_DYLAN_SS_ANNE",
+      "name": "Dylan",
+      "party": [
+        "Shellder Lv. 18",
+        "Tentacool Lv. 18"
+      ]
+    },
+    {
+      "id": "TRAINER_SAILOR_HARRY_SS_ANNE",
+      "name": "Harry",
+      "party": [
+        "Horsea Lv. 18",
+        "Machop Lv. 18"
+      ]
+    },
+    {
+      "id": "TRAINER_GENTLEMAN_THOMAS_SS_ANNE",
+      "name": "Thomas",
+      "party": [
+        "Growlithe Lv. 19"
+      ]
+    },
+    {
+      "id": "TRAINER_GENTLEMAN_ARTHUR_SS_ANNE",
+      "name": "Arthur",
+      "party": [
+        "Ponyta Lv. 19"
+      ]
+    },
+    {
+      "id": "TRAINER_LADY_JULIA_SS_ANNE",
+      "name": "Julia",
+      "party": [
+        "Pidgeotto Lv. 18",
+        "Raticate Lv. 18"
+      ]
+    },
+    {
+      "id": "TRAINER_FISHERMAN_DALE_SS_ANNE",
+      "name": "Dale",
+      "party": [
+        "Goldeen Lv. 18",
+        "Poliwag Lv. 18"
+      ]
+    },
+    {
+      "id": "TRAINER_SAILOR_EDWARD_SS_ANNE",
+      "name": "Edward",
+      "party": [
+        "Machop Lv. 20"
+      ]
+    },
+    {
+      "id": "TRAINER_GENTLEMAN_BROOKS_SS_ANNE",
+      "name": "Brooks",
+      "party": [
+        "Nidoran♂ Lv. 19",
+        "Nidorino Lv. 19"
+      ]
+    }
+  ],
+  "story_events": [
+    {
+      "id": "IR_KANTO_VERMILION_SS_TICKET_CHECK",
+      "trigger": "interact_with_harbor_guard",
+      "rule": "Require S.S. Ticket; otherwise explain boarding is unavailable."
+    },
+    {
+      "id": "IR_KANTO_VERMILION_RIVAL_SS_ANNE",
+      "trigger": "reach_upper_deck",
+      "rule": "One-time rival battle, variant selected from Kanto starter; persist result in regional save data."
+    },
+    {
+      "id": "IR_KANTO_SS_ANNE_CAPTAIN_HELPED",
+      "trigger": "speak_to_captain",
+      "rule": "After captain event, grant HM01 Cut only if inventory space exists; if full, allow repeat claim."
+    },
+    {
+      "id": "IR_KANTO_VERMILION_SURGE_BADGE",
+      "trigger": "defeat_lt_surge",
+      "rule": "Persist Thunder Badge in Kanto regional state; do not set Emerald story badge flags."
+    },
+    {
+      "id": "IR_KANTO_FAN_CLUB_VOUCHER",
+      "trigger": "speak_to_fan_club_chairman",
+      "rule": "Grant Bike Voucher once; no duplicate reward."
+    },
+    {
+      "id": "IR_KANTO_OLD_ROD",
+      "trigger": "speak_to_fishing_house_npc",
+      "rule": "Grant Old Rod once; preserve reward if Bag is full."
+    }
+  ],
+  "regional_event_flags": [
+    "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_RIVAL_DEFEATED",
+    "INFINITE_REGIONS_KANTO_EVENT_SS_ANNE_CAPTAIN_HELPED",
+    "INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED",
+    "INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE",
+    "INFINITE_REGIONS_KANTO_EVENT_FAN_CLUB_VOUCHER",
+    "INFINITE_REGIONS_KANTO_EVENT_OLD_ROD"
+  ],
+  "hm01_cut_policy": {
+    "field_action_unlocked_when": "HM01 Cut has been obtained and its regional flag is set",
+    "requires_teaching_move_to_party": false,
+    "requires_badge": false,
+    "hm_move_can_be_forgotten_in_move_management_menu": true,
+    "move_deleter_required": false,
+    "persistence": "Kanto regional save flag, migrated safely with SaveBlock3 versioning"
+  },
+  "reward_safety_rules": [
+    "Every one-time item reward checks Bag space before granting and sets its claimed flag only after successful delivery.",
+    "If the Bag is full, the NPC remains able to deliver the reward later.",
+    "Badge, rival, captain and HM events use Kanto regional flags, never Emerald or FRLG story variables.",
+    "S.S. Anne boarding checks the ticket item; the ticket is consumed only on successful boarding.",
+    "S.S. Anne departure is not triggered until the player has completed the captain event and obtained HM01 Cut."
+  ],
+  "validation_gates": [
+    "Sequential application of patches 0001-0014 against the pinned upstream commit.",
+    "JSON and map-connection validation for all nine maps.",
+    "Trainer ID uniqueness and trainer table capacity checks.",
+    "Native C harness tests for event persistence, migration and one-time rewards.",
+    "Build the Emerald engine and verify the resulting ROM artifact.",
+    "Emulator playtest for Route 5/6 traversal, Underground Path warps, S.S. Anne ticket gating, rival branch, Cut field action and Lt. Surge badge."
+  ]
+}
