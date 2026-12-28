@@ -1586,7 +1586,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +        return (gSaveBlock3Ptr->infiniteRegionsEventFlags[region] & (1 << flag)) != 0;
 +    return (gSaveBlock3Ptr->infiniteRegionsEventFlagsExtended[region][(flag - 8) / 8] & (1 << ((flag - 8) % 8))) != 0;
  }
-@@ -357,5 +366,141 @@
+@@ -357,5 +366,143 @@
  u16 Special_InfiniteRegionsSSTicketClaimedCheck(void)
  {
      return InfiniteRegions_GetEventFlag(
@@ -1657,7 +1657,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +    return InfiniteRegions_GetEventFlag(
 +        INFINITE_REGIONS_REGION_KANTO, INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED);
 +}
-
++
 +
 +u16 Special_InfiniteRegionsSSAnneRivalDefeated(void)
 +{
@@ -1703,7 +1703,7 @@ diff --git a/src/infinite_regions/region_state.c b/src/infinite_regions/region_s
 +    return Special_InfiniteRegionsSSAnneCaptainHelpedCheck()
 +        && Special_InfiniteRegionsHM01CutCheck();
 +}
-
++
 +
 +u16 Special_InfiniteRegionsFanClubVoucherClaimed(void)
 +{
