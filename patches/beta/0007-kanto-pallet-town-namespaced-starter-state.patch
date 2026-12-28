@@ -8,7 +8,7 @@ diff --git a/data/specials.inc b/data/specials.inc
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
-@@ -17,1 +17,7 @@
+@@ -17,1 +17,8 @@
  };
 + 
 +// Kanto event flags are stored in its own byte inside SaveBlock3. These
