@@ -13,7 +13,8 @@ class KantoBetaContentTests(unittest.TestCase):
         patch = (Path(__file__).resolve().parents[1] / "patches/beta/0010-extended-trainer-defeat-flags.patch").read_text(encoding="utf-8")
         self.assertIn("TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1", patch)
         self.assertIn("MAX_TRAINERS_COUNT_EMERALD (TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXTENDED_COUNT)", patch)
-        self.assertNotIn("TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1", patch)
+        added_lines = "\n".join(line[1:] for line in patch.splitlines() if line.startswith("+") and not line.startswith("+++"))
+        self.assertNotIn("TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1", added_lines)
 
 if __name__ == "__main__":
     unittest.main()
