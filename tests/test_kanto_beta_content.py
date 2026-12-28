@@ -68,7 +68,7 @@ class KantoBetaContentTests(unittest.TestCase):
             self.assertEqual(data["region"], "REGION_KANTO")
             self.assertEqual(data["layout"], layout)
             if path == "data/maps/VermilionCity_InfiniteRegions/map.json":
-                self.assertEqual(data["warp_events"], [])
+                self.assertEqual(data["warp_events"][0]["dest_map"], "MAP_INFINITE_REGIONS_VERMILION_GYM")
                 self.assertEqual(data["coord_events"], [])
         for token in (
             "MAP_INFINITE_REGIONS_ROUTE5", "MAP_INFINITE_REGIONS_ROUTE6",
@@ -81,8 +81,8 @@ class KantoBetaContentTests(unittest.TestCase):
         import json
         path = Path(__file__).resolve().parents[1] / "data/regions/kanto/vermilion-ss-anne-block.json"
         contract = json.loads(path.read_text(encoding="utf-8"))
-        self.assertEqual(len(contract["maps"]), 6)
-        self.assertEqual(len(contract["planned_maps"]), 5)
+        self.assertEqual(len(contract["maps"]), 7)
+        self.assertEqual(len(contract["planned_maps"]), 4)
         route6 = {item["id"] for item in contract["trainers"] if item["id"].endswith("_ROUTE6")}
         self.assertEqual(route6, {"TRAINER_KEIGO_KANTO_ROUTE6", "TRAINER_RICKY_KANTO_ROUTE6", "TRAINER_NANCY_KANTO_ROUTE6", "TRAINER_ELIJAH_KANTO_ROUTE6", "TRAINER_ISABELLE_KANTO_ROUTE6", "TRAINER_JEFF_KANTO_ROUTE6"})
         self.assertIn("TRAINER_LT_SURGE_KANTO_GYM", {item["id"] for item in contract["trainers"]})
@@ -135,3 +135,20 @@ class KantoBetaContentTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_vermilion_gym_engine_patch_is_complete_for_this_increment(self):
+        patch = (Path(__file__).resolve().parents[1] / "patches/beta/0014-kanto-route5-route6-vermilion-blockout.patch").read_text(encoding="utf-8")
+        from validate_kanto_beta_content import extract_added_file_from_patch
+        gym_map = __import__("json").loads(extract_added_file_from_patch(patch, "data/maps/VermilionGym_InfiniteRegions/map.json"))
+        self.assertEqual(gym_map["id"], "MAP_INFINITE_REGIONS_VERMILION_GYM")
+        self.assertEqual(gym_map["layout"], "LAYOUT_VERMILION_CITY_GYM")
+        self.assertEqual(len(gym_map["warp_events"]), 3)
+        for token in (
+            "TRAINER_BAILY_KANTO_GYM", "TRAINER_DWAYNE_KANTO_GYM",
+            "TRAINER_TUCKER_KANTO_GYM", "TRAINER_LT_SURGE_KANTO_GYM",
+            "Special_InfiniteRegionsThunderBadgeEarned",
+            "Special_InfiniteRegionsThunderGymDoorUnlocked",
+            "infiniteRegionsEventFlagsExtended[8][7]",
+            "INFINITE_REGIONS_SAVE_VERSION 3",
+        ):
+            self.assertIn(token, patch)
