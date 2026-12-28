@@ -202,6 +202,8 @@ if __name__ == "__main__":
         for path, (map_id, layout) in expected.items():
             data = json.loads(extract_added_file_from_patch(patch, path))
             self.assertEqual((data["id"], data["layout"]), (map_id, layout))
+            if map_id == "MAP_INFINITE_REGIONS_SS_ANNE_2F_CORRIDOR":
+                self.assertEqual(data["coord_events"], [])
         for trainer_id in (
             "TRAINER_SAILOR_DYLAN_SS_ANNE", "TRAINER_SAILOR_HARRY_SS_ANNE",
             "TRAINER_GENTLEMAN_THOMAS_SS_ANNE", "TRAINER_GENTLEMAN_ARTHUR_SS_ANNE",
