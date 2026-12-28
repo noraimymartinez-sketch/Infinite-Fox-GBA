@@ -1,7 +1,7 @@
 diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 --- a/include/constants/opponents.h
 +++ b/include/constants/opponents.h
-@@ -895,3 +895,22 @@
+@@ -895,1 +895,20 @@
  #define TRAINER_MISTY_KANTO_GYM           876
 +#define TRAINER_BLUE_CERULEAN_BULBASAUR 877
 +#define TRAINER_BLUE_CERULEAN_CHARMANDER 878
@@ -22,8 +22,6 @@ diff --git a/include/constants/opponents.h b/include/constants/opponents.h
 +#define TRAINER_FLINT_KANTO_ROUTE25     893
 +#define TRAINER_CHAD_KANTO_ROUTE25      894
 +#define TRAINER_HALEY_KANTO_ROUTE25     895
- #if IS_FRLG
- #define TRAINERS_COUNT TRAINERS_COUNT_FRLG
 diff --git a/include/infinite_regions/region_state.h b/include/infinite_regions/region_state.h
 --- a/include/infinite_regions/region_state.h
 +++ b/include/infinite_regions/region_state.h
