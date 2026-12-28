@@ -300,6 +300,9 @@ def validate(root: Path = ROOT) -> list[str]:
         errors.append("Route 6 must define six trainers.")
     if "TRAINER_LT_SURGE_KANTO_GYM" not in trainer_ids:
         errors.append("Vermilion Gym contract must include Lt. Surge.")
+    rival_variants = {"TRAINER_BLUE_SS_ANNE_BULBASAUR", "TRAINER_BLUE_SS_ANNE_CHARMANDER", "TRAINER_BLUE_SS_ANNE_SQUIRTLE"}
+    if not rival_variants.issubset(set(trainer_ids)):
+        errors.append("S.S. Anne rival encounter must define all three Kanto starter variants.")
     if not {"INFINITE_REGIONS_KANTO_EVENT_HM01_CUT_OBTAINED", "INFINITE_REGIONS_KANTO_EVENT_THUNDER_BADGE"}.issubset(set(vermilion.get("regional_event_flags", []))):
         errors.append("HM01 Cut and Thunder Badge must have independent Kanto regional event flags.")
     cut_policy = vermilion.get("hm01_cut_policy", {})
